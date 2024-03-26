@@ -5,7 +5,7 @@
 
 ## Homework 
 
-[Here](.)
+[Kubecon Talk](https://www.youtube.com/watch?v=09GhdXhiv0Q)
 
 ## Video Archive
 
