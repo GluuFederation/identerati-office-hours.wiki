@@ -1,6 +1,6 @@
-Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
-Guest: [Kaliya Young](https://www.linkedin.com/in/kaliya/), Leader in the emerging technology of Self-Sovereign Identity or Decentralized Identity
-Co-Host: [Matt Vogel](https://www.linkedin.com/in/portlandwebdev/), Founder of Center Identity
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
+* Co-Host: [Matt Vogel](https://www.linkedin.com/in/portlandwebdev/), Founder of Center Identity
+* Guest: [Kaliya Young](https://www.linkedin.com/in/kaliya/), Leader in the emerging technology of Self-Sovereign Identity or Decentralized Identity
 
 ## Homework 
 
