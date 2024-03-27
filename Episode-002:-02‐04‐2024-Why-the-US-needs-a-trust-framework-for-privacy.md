@@ -9,7 +9,7 @@
 
 David posits that privacy isn't safe in any digital identity architecture, and without a trust framework operating in the US, we will not implement privacy. 
 
-## Required Homework 
+## Homework 
 
 * [Mobile ID can bring both convenience and citizen privacy](https://www.biometricupdate.com/202107/mobile-id-can-bring-both-convenience-and-citizen-privacy) via [BioMetric Update](https://www.linkedin.com/company/biometric-update/)
 
