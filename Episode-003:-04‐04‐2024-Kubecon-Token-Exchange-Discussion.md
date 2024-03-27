@@ -5,7 +5,7 @@
 
 ## Description
 
-Token exchange seems to be an dependable source of confusion for API developers and security architects. The goal is to have a deeper conversation on Ahmet's design. Do we really need [OAuth 2.0 Token Exchange](https://www.rfc-editor.org/rfc/rfc8693)? Could client authentication be enough? 
+Token exchange seems to be a dependable source of confusion for API developers and security architects. The goal is to have a deeper conversation on Ahmet's design. Do we really need [OAuth 2.0 Token Exchange](https://www.rfc-editor.org/rfc/rfc8693)? Could client authentication be enough? 
 
 ## Homework 
 
