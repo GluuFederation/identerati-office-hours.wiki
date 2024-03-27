@@ -5,7 +5,7 @@
 
 ## Description
 
-Token exchange seems to be a dependable source of confusion for API developers and security architects. The goal is to have a deeper conversation the design Ahmet proposed in the video below. Do we really need [OAuth 2.0 Token Exchange](https://www.rfc-editor.org/rfc/rfc8693)? Could client authentication be enough? 
+Token exchange seems to be a dependable source of confusion for API developers and security architects. The goal is to have a deeper conversation about the design Ahmet proposed in the video below. [OAuth 2.0 Token Exchange](https://www.rfc-editor.org/rfc/rfc8693) has been around for a while. It's probably not officially released in Keycloak because of the questions it raises, especially about inter-dopmain trust. 
 
 ## Homework 
 
