@@ -16,7 +16,8 @@ David posits that privacy isn't safe in any digital identity architecture, and w
 #### Extra Credit 
 
 * MOBILE DRIVER’S LICENSES: Backgrounder and Written Testimony House Financial Services Committee, Hearing on Verifying Identity
-while Preserving Privacy in the Digital Age [pdf](https://democrats-financialservices.house.gov/uploadedfiles/hhrg-117-ba00-wstate-keltsd-20210716.pdf)
+while Preserving Privacy in the Digital Age 
+    * [pdf](https://democrats-financialservices.house.gov/uploadedfiles/hhrg-117-ba00-wstate-keltsd-20210716.pdf)
 
 * Virtual hearing: Task Force on Artificial Intelligence of the Committee on Financial Services, U.S. House of Representatives, July 16, 2021 
     * [Minutes](https://www.govinfo.gov/content/pkg/CHRG-117hhrg45386/html/CHRG-117hhrg45386.htm) 
