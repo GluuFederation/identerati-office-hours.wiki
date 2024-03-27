@@ -5,9 +5,13 @@
 
 [Linkedin Event](.)
 
-## Short Title < 75 Char
+## Short Title < 50 Char
 
-This sentence is exactly 75 characters in length, just so you have an idea.
+This sentence, is exactly 50 characters in length.
+
+## Long Title
+
+TBD
 
 ## Description
 
