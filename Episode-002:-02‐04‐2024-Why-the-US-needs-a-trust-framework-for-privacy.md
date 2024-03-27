@@ -5,7 +5,7 @@
 
 ## Description
 
-David posits that privacy isn't safe in any digital identity architecture, and without a trust framework operating in the US, we will not implement privacy.
+David posits that privacy isn't safe in any digital identity architecture, and without a trust framework operating in the US, we will not implement privacy. 
 
 ## Homework 
 
