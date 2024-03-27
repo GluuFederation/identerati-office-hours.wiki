@@ -8,7 +8,7 @@
 * MOBILE DRIVER’S LICENSES: Backgrounder and Written Testimony House Financial Services Committee, Hearing on Verifying Identity
 while Preserving Privacy in the Digital Age [pdf](https://democrats-financialservices.house.gov/uploadedfiles/hhrg-117-ba00-wstate-keltsd-20210716.pdf)
 
-* Virtual hearing: Task Force on Artificial Intelligence of the Committee on Financial Services, U.S. House of Representatives, July 16, 2021 [Minutes](https://www.govinfo.gov/content/pkg/CHRG-117hhrg45386/html/CHRG-117hhrg45386.htm)[Testimony](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=113929)
+* Virtual hearing: Task Force on Artificial Intelligence of the Committee on Financial Services, U.S. House of Representatives, July 16, 2021 [Minutes](https://www.govinfo.gov/content/pkg/CHRG-117hhrg45386/html/CHRG-117hhrg45386.htm) [Testimony](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=113929)
 
 * [Mobile ID can bring both convenience and citizen privacy](https://www.biometricupdate.com/202107/mobile-id-can-bring-both-convenience-and-citizen-privacy) via [BioMetric Update](https://www.linkedin.com/company/biometric-update/)
 
