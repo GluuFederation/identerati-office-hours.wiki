@@ -2,6 +2,11 @@
 * Co-Host: [Matt Vogel](https://www.linkedin.com/in/portlandwebdev/), Founder of Center Identity
 * Guest: [Kaliya Young](https://www.linkedin.com/in/kaliya/), Leader in the emerging technology of Self-Sovereign Identity or Decentralized Identity
 
+## Description
+
+Kaliya researched Aadhaar in India and wrote this interesting analysis of the differences and similarities between the U.S. Social Security Number or "SSN" and Aadhaar technologies.
+
+
 ## Homework 
 
 [Key Differences Between the U.S. Social Security System and India’s Aadhaar System](https://www.newamerica.org/fellows/reports/anthology-working-papers-new-americas-us-india-fellows/key-differences-between-the-us-social-security-system-and-indias-aadhaar-system-kaliya-young/)
