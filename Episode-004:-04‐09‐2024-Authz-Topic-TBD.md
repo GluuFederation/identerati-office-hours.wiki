@@ -5,9 +5,13 @@
 
 [Linkedin Event](.)
 
+## Short Title < 75 Char
+
+This sentence is exactly 75 characters in length, just so you have an idea.
+
 ## Description
 
-Topic to be suggested by David.
+TBD
 
 ## Homework 
 
@@ -18,8 +22,5 @@ Topic to be suggested by David.
 [Will Be Here](.)
 
 ## Chat Log
-
-
-
 
 
