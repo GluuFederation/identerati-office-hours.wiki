@@ -5,11 +5,12 @@
 
 ## Homework 
 
-[Here](.)
+MOBILE DRIVER’S LICENSES: Backgrounder and Written Testimony House Financial Services Committee, Hearing on Verifying Identity
+while Preserving Privacy in the Digital Age[Here](https://democrats-financialservices.house.gov/uploadedfiles/hhrg-117-ba00-wstate-keltsd-20210716.pdf)
 
-## Video Archive
+## Livestream Archive
 
-[Here](.)
+[Will be Here](.)
 
 ## Chat Log
 
