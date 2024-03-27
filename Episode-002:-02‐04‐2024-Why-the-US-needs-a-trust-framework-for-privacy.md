@@ -3,6 +3,8 @@
 * Co-Host: 
 * Guest: [David Kelts](https://www.linkedin.com/in/dkelts/), Mobile Identity expert for human-centric ID and mDL
 
+[Linkedin Event](https://www.linkedin.com/events/7178599106620108801/comments/)
+
 ## Description
 
 David posits that privacy isn't safe in any digital identity architecture, and without a trust framework operating in the US, we will not implement privacy. 
