@@ -3,7 +3,7 @@
 * Co-Host: 
 * Guest: [David Kelts](https://www.linkedin.com/in/dkelts/), Mobile Identity expert for human-centric ID and mDL
 
-[Linkedin Event](https://www.linkedin.com/events/7178599106620108801/comments/)
+Tuesday April 2, 12:00 CST [Linkedin Event](https://www.linkedin.com/events/7178599106620108801/comments/)
 
 ## Description
 
