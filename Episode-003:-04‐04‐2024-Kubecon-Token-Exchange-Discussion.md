@@ -5,7 +5,7 @@
 
 ## Description
 
-Token exchange seems to be a dependable source of confusion for API developers and security architects. The goal is to have a deeper conversation about the design Ahmet proposed in the video below. [OAuth 2.0 Token Exchange](https://www.rfc-editor.org/rfc/rfc8693) has been around for a while. It's probably not officially released in Keycloak because of the questions it raises, especially about inter-dopmain trust. 
+[OAuth 2.0 Token Exchange](https://www.rfc-editor.org/rfc/rfc8693) has been around for a while, and for just as long, token exchange seems to be a dependable source of confusion for API developers and security architects. The goal is to have a deeper conversation about the design Ahmet proposed in the Kubecon talk he gave with Letz Yaara (see video below). "Token Exchange" is probably not officially released in Keycloak because of the questions it raises, especially about inter-domain trust. 
 
 ## Homework 
 
