@@ -11,9 +11,9 @@ Token exchange seems to be a dependable source of confusion for API developers a
 
 [Kubecon Talk](https://www.youtube.com/watch?v=09GhdXhiv0Q) *OAuth2 Token Exchange for Microservice API Security - Ahmet Soormally & Letz Yaara, Tyk*
 
-## Video Archive
+## Livestream Archive
 
-[Here](.)
+[Will Be Here](.)
 
 ## Chat Log
 
