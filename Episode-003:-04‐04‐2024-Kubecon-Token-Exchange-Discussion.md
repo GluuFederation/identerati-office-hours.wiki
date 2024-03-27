@@ -3,6 +3,10 @@
 * Co-Host: 
 * Guest: [Ahmet Soormally](https://www.linkedin.com/in/ahmet-soormally/), Head of R&D, Tyk
 
+## Description
+
+Token exchange seems to be an dependable source of confusion for API developers and security architects. The goal is to have a deeper conversation on Ahmet's design. Do we really need [OAuth 2.0 Token Exchange](https://www.rfc-editor.org/rfc/rfc8693)? Could client authentication be enough? 
+
 ## Homework 
 
 [Kubecon Talk](https://www.youtube.com/watch?v=09GhdXhiv0Q) *OAuth2 Token Exchange for Microservice API Security - Ahmet Soormally & Letz Yaara, Tyk*
