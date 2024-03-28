@@ -9,7 +9,7 @@ Welcome to Identerati Office Hours Wiki, or the "IOH Wiki" for short!
 
 * **Host**: Mike Schwartz, Gluu
 
-* **Guest Co-Host**: identerati of the week help ask questions and moderate chat 
+* **Guest Co-Host(s)**: identerati of the week help ask questions and moderate chat 
 
 * **Guest**: Identerati suggests a topic and a short homework assignment for background.
 
