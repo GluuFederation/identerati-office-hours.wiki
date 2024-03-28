@@ -1,0 +1,16 @@
+Welcome to Identerati Office Hours Wiki, or the "IOH Wiki" for short! 
+
+* Linkedin Event Page: [Follow](https://www.linkedin.com/company/identerati-office-hours) the Linkedin IOH Page for notifications about new episodes
+
+* Format: 25 minutes interview / 15 minutes Q&A on any topic
+
+
+## Rules 
+
+* **Host**: Mike Schwartz
+
+* **Guest Co-Host**: Different identerati every week, helps ask questions and moderate chat
+
+* **Guest**: Suggests a topic and a short homework assignment for background.
+
+
