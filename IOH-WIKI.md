@@ -13,4 +13,12 @@ Welcome to Identerati Office Hours Wiki, or the "IOH Wiki" for short!
 
 * **Guest**: Identerati suggests a topic, description and a short homework assignment for background.
 
+## Questions 
 
+* What topic did you suggest for discussion, and why?
+* How did you find yourself working in identity? 
+* In what area of identity do you specialize?
+* What are the biggest challenges you see for the organizations or people you serve?
+* What is the most important thing you posted on Linkedin this week and why?
+* What are the most likely disruptive technologies you see coming in your area of identity?
+* Where do you see organizations materializing business value through excellence in identity?
