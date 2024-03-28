@@ -11,6 +11,6 @@ Welcome to Identerati Office Hours Wiki, or the "IOH Wiki" for short!
 
 * **Guest Co-Host**: Different identerati every week, helps ask questions and moderate chat
 
-* **Guest**: Suggests a topic and a short homework assignment for background.
+* **Guest**: identerati suggests a topic and a short homework assignment for background.
 
 
