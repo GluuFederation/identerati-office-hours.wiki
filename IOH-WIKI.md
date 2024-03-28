@@ -1,6 +1,6 @@
 Welcome to Identerati Office Hours Wiki, or the "IOH Wiki" for short! 
 
-* Linkedin Event Page: [Follow](https://www.linkedin.com/company/identerati-office-hours) the Linkedin IOH Page for notifications about new episodes
+* [Follow](https://www.linkedin.com/company/identerati-office-hours) the Linkedin IOH Page for notifications about new episodes
 
 * Format: 25 minutes interview / 15 minutes Q&A on any topic
 
