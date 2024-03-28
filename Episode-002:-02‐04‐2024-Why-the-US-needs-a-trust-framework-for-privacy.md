@@ -27,9 +27,6 @@ while Preserving Privacy in the Digital Age
 
 [Will be Here](.)
 
-## Chat Log
-
-
 
  
 
