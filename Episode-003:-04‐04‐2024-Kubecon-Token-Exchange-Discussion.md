@@ -15,9 +15,6 @@
 
 [Will Be Here](.)
 
-## Chat Log
-
-
 
  
 
