@@ -6,6 +6,8 @@
 
 Kaliya researched Aadhaar in India and wrote this interesting analysis of the differences and similarities between the U.S. Social Security Number or "SSN" and Aadhaar technologies.
 
+[Linkedin Event](https://www.linkedin.com/company/100973771/)
+
 
 ## Homework 
 
@@ -16,8 +18,6 @@ Kaliya researched Aadhaar in India and wrote this interesting analysis of the di
 ## Livestream Audio
 
 [Will be Here](.)
-
-## Chat Log
 
 
 
