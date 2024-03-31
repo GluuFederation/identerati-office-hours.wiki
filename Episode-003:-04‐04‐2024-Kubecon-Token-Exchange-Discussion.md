@@ -1,6 +1,6 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
-* Co-Host: 
+* Co-Host: [Jacob Ideskog](https://www.linkedin.com/in/ideskog/), CTO Curity
 * Guest: [Ahmet Soormally](https://www.linkedin.com/in/ahmet-soormally/), Head of R&D, Tyk
 
 ## Description
