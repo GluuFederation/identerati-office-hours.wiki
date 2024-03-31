@@ -1,6 +1,6 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
-* Co-Host: [Ross Foard](https://www.linkedin.com/in/ross-foard/)
+* Co-Host: [Ross Foard](https://www.linkedin.com/in/ross-foard/), Private citizen
 * Guest: [David Kelts](https://www.linkedin.com/in/dkelts/), Mobile Identity expert for human-centric ID and mDL
 
 Tuesday April 2, 12:00 CST [Linkedin Event](https://www.linkedin.com/events/7178599106620108801/comments/)
