@@ -3,9 +3,8 @@
 * Co-Host: [Ross Foard](https://www.linkedin.com/in/ross-foard/), US citizen
 * Guest: [David Kelts](https://www.linkedin.com/in/dkelts/), Mobile Identity expert for human-centric ID and mDL
 
-Tuesday April 2, 12:00 CST [Linkedin Event](https://www.linkedin.com/events/7178599106620108801/comments/)
-[
-Linkedin Discussion](https://www.linkedin.com/posts/nynymike_identerati-office-hours-us-needs-a-trust-activity-7181034547692679168-4k-E?utm_source=share&utm_medium=member_desktop)
+  *Tuesday April 2, 12:00 CST [Linkedin Event](https://www.linkedin.com/events/7178599106620108801/comments/)
+  * [Linkedin Discussion](https://www.linkedin.com/posts/nynymike_identerati-office-hours-us-needs-a-trust-activity-7181034547692679168-4k-E?utm_source=share&utm_medium=member_desktop)
 
 
 ## Description
