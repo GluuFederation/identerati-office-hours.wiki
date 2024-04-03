@@ -29,7 +29,7 @@ while Preserving Privacy in the Digital Age
 
 [Here](https://drive.google.com/file/d/16A4rvFotLxbWD2F4M7KFOu_S2u4yQrkE/view?usp=sharing)
 
-# Mike's takeaways
+## Mike's takeaways
 
 * Without a trust framework, citizens may have little recourse when breaches occur. 
 
