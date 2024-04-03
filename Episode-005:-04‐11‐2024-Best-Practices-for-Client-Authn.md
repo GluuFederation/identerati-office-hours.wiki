@@ -8,10 +8,11 @@
 ## Short Title < 50 Char
 
 This sentence, is exactly 50 characters in length.
+Best Practices for Client Authn
 
 ## Long Title
 
-TBD
+Best Practices for Client Authentication
 
 ## Description
 
