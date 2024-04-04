@@ -1,17 +1,17 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
-* Co-Host: 
 * Guest: [David Brossard](https://www.linkedin.com/in/davidbrossard/), CTO Axiomatics
+* Co-Host: 
 
 [Linkedin Event](.)
 
 ## Short Title < 50 Char
 
-This sentence, is exactly 50 characters in length.
+Authz: Authz Renaissance: Why now?
 
 ## Long Title
 
-TBD
+Identerati Office Hours, Episode 004: Authz: Authz Renaissance: Why now?
 
 ## Description
 
