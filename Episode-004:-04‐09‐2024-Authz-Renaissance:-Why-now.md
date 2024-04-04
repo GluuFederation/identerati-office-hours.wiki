@@ -1,7 +1,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
 * Guest: [David Brossard](https://www.linkedin.com/in/davidbrossard/), CTO Axiomatics
-* Co-Host: [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/)
+* Co-Host: [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/), VP Product & Standards at Strata Identity
 
 [Linkedin Event](.)
 
