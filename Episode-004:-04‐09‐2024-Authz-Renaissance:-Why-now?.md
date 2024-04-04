@@ -15,20 +15,14 @@ Identerati Office Hours, Episode 004: Authz: Authz Renaissance: Why now?
 
 ## Description
 
-By and large, authentication has been solved. Granted, there are aspects such as
-strong authentication, account recovery, and identity proofing that are still being worked
-on but overall enterprises now have a solid authentication and user management
-foundation. So, what’s next? Well, if enterprises know who their constituents are, they
-still struggle to understand what those constituents can do and on what
-data/services/applications. Up to now, authorization has been dealt with in silos: inside a
-given app, database, framework. There have been attempts over the past 15 years to
-externalize authorization. One notable example is the advent of XACML (a sibling to
-SAML, both founded in 2001 under the helm of OASIS).
+By and large, authentication has been solved. You’re authenticated, now what? 
 
-The past 5 years have seen a new plethora of standards arise such as ALFA,
-Graph-based authorization, Zanzibar, and more. NIST published their seminal paper on
-ABAC and released NGAC. So, what’s happening with authorization and what can we
+Up to now, authorization has been dealt with in silos: inside a given app, database, framework. 
+
+There have been attempts over the past 15 years to externalize authorization, e.g. [XACML](https://groups.oasis-open.org/communities/tc-community-home2?CommunityKey=67afe552-0921-49b7-9a85-018dc7d3ef1d). In the past 5 years, there has been a kind of authz renaissance, with a plethora of new authorization standards (and architectures) arising such as ALFA, graph-based authorization, Zanzibar, and more. NIST published their seminal paper on ABAC and released NGAC. So, what’s happening with authorization and what can we
 expect in the next few years?
+
+And what is the range of solutions that might finally enable enterprises to control access to data, services and applications. 
 
 Join Mike and David as they delve into the world of AuthZ.
 
