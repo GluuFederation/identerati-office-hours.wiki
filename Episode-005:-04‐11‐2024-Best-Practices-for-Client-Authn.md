@@ -35,7 +35,7 @@ In this episode, we'll dive into best practices for client authentication. Is `p
 ## Homework 
 
 * [RHC 7523](https://www.rfc-editor.org/rfc/rfc7523.txt)  JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants 
-* [UK Open Banking DCR Spec](https://openbanking.atlassian.net/wiki/spaces/DZ/pages/36667724/OpenBanking+OpenID+Dynamic+Client+Registration+Specification+-+v1.0.0-rc2#OpenBankingOpenIDDynamicClientRegistrationSpecification-v1.0.0-rc2-SoftwareStatementAssertion(SSA))
+* Software Statement docs in the [UK Open Banking DCR Spec](https://openbanking.atlassian.net/wiki/spaces/DZ/pages/36667724/OpenBanking+OpenID+Dynamic+Client+Registration+Specification+-+v1.0.0-rc2#OpenBankingOpenIDDynamicClientRegistrationSpecification-v1.0.0-rc2-SoftwareStatementAssertion(SSA))
 
 ## Livestream Audio Archive
 
