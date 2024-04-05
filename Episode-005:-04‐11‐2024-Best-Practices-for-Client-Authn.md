@@ -11,7 +11,7 @@ Best Practices for Client Authn
 
 ## Long Title
 
-Best Practices for Client Authentication
+Identerati Office Hours Livestream - Episode 5 - Best Practices for Client Authn
 
 ## Description
 
