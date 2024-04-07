@@ -1,4 +1,3 @@
-
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
 * Guest: [?](.)
 * Co-Host: [?](.)
@@ -15,7 +14,7 @@ Identerati Office Hours Livestream - Episode 6 - IIW 38 IOH Livestream
 
 ## Description
 
-Join us at IIW Mon 4pm for a spontaneous discussion about potentially any topic in digital identity.
+Join us at IIW, Tue at 6pm for a spontaneous discussion about potentially any topic in digital identity. 
 
 ## Homework 
 
