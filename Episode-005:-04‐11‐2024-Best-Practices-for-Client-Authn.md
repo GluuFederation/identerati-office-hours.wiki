@@ -30,7 +30,7 @@ So in the past seven years, you'd expect developers to be moving toward `private
 
 Except they really aren't. 
 
-In this episode, we'll dive into best practices for client authentication. Is `private_key_jwt` really so hard? And if we're moving in this direction, how can we achieve more efficiency, especially with regard to managing trust with clients. 
+In this episode, we'll dive into best practices for client authentication. Is `private_key_jwt` really so hard? And if we're moving in this direction, how can we achieve more efficiency, especially with regard to managing trust with clients?
 
 ## Homework 
 
