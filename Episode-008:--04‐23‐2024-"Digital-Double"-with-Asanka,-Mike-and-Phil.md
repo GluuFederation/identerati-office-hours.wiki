@@ -1,0 +1,25 @@
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
+* Guest: [Asanka Abeysinghe](https://www.linkedin.com/in/asankaabeysinghe), CTO WS02
+* Co-Host: [Phil Windley](https://www.linkedin.com/in/windley), Digital identity expert
+
+[Linkedin Event](.)
+
+## Short Title < 50 Char
+
+"Digital Double" with Asanka, Mike and Phil
+
+## Long Title
+
+Identerati Office Hours Livestream - Episode 8 - "Digital Double" with Asanka, Mike and Phil
+
+## Description
+
+A "digital double" is the fusion of each person’s identity and personality. Can this approach reduce friction and help businesses build a seamless customer access experience? What kind of tools and rules would we need to make a digital double possible? Join WS02 CTO Askana Abeysinghe and [author](https://a.co/d/hC1V5xe) and identity legend Phil Windley to flush out this idea.
+
+## Homework 
+
+* [Creating a seamless access experience with the digital double](https://venturebeat.com/virtual/creating-a-seamless-access-experience-with-the-digital-double/)
+
+## Livestream Audio Archive
+
+[Will Be Here](.)
