@@ -1,7 +1,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
 * Guest: [Ralph Bragg](https://www.linkedin.com/in/ralphbragg/overlay/background-image/), Co-Founder/CTO Raidiam
-* Co-Host: [?](.)
+* Co-Host: [Dick Hardt](https://www.linkedin.com/in/dickhardt/)
 
 [Linkedin Event](.)
 
