@@ -30,7 +30,7 @@ Join Mike and David as they delve into the world of AuthZ.
 
 * [A Taxonomy of Modern Authorization Models - IDPro](https://idpro.org/a-taxonomy-of-modern-authorization-models/)
 * [Q&A: Authorization in 20 years - what will change? - Axiomatics](https://axiomatics.com/blog/qa-authorization-in-20-years-what-will-change)
-* [ABAC, ReBAC, Zanzibar, ALFA… How and Why Should I Implement Authorization in My APIs?](https://www.youtube.com/watch?v=byI_Jjb0c6c)
+* [David's talk at Nordic API's March 2023; ABAC, ReBAC, Zanzibar, ALFA… How and Why Should I Implement Authorization in My APIs?](https://www.youtube.com/watch?v=byI_Jjb0c6c)
 
 ## Livestream Archive
 
