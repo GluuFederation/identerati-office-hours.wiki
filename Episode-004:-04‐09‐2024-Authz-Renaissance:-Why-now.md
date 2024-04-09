@@ -45,7 +45,7 @@ Join Mike and David as they delve into the world of AuthZ.
 
 * OPA's success contributed to the Authz renaissance, but we were moving in that direction anyway with innovations like Zanzibar, continuous authentication, and zero trust. 
 
-* Authz can save money on compliance and increase developer productivity. But authz vendors should perhaps focus on solving more specific business challenges if they want to emulate the success of OPA. Although, adoption of the open source and commercial success are not always related (listen to Mike's Open Source Underdogs [podcast](https://opensourceunderdogs.com/episode-68-solomon-hykes-co-founder-ceo-dagger/) with Docker Founder Solomon Hykes), and we don't know how Styra the company is doing.
+* Authz can save money on compliance and increase developer productivity. But authz vendors should perhaps focus on solving more specific business challenges if they want to emulate the success of OPA. Although, adoption of the open source and commercial success are not always related (listen to Mike's Open Source Underdogs [podcast](https://opensourceunderdogs.com/episode-68-solomon-hykes-co-founder-ceo-dagger/) with Docker Founder Solomon Hykes).
 
 * The [OpenID AuthZEN](https://openid.net/wg/authzen/) working group is seeking to standardize the interface to PDPs in an authorization model neutral way. Perhaps if this existed, more API gateway vendors would call a PDP instead of using OAuth tokens directly for authorization. 
 
