@@ -1,5 +1,5 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
-* Guest: [Asanka Abeysinghe](https://www.linkedin.com/in/asankaabeysinghe), CTO WS02
+* Guest: [Asanka Abeysinghe](https://www.linkedin.com/in/asankaabeysinghe), CTO WSO2
 * Co-Host: [Phil Windley](https://www.linkedin.com/in/windley), Digital identity expert
 
 [Linkedin Event](.)
