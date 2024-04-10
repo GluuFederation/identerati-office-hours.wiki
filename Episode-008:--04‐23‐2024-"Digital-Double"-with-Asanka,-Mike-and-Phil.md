@@ -16,7 +16,7 @@ Identerati Office Hours Livestream - Episode 8 - "Digital Double" with Asanka, M
 
 India Listeners: Our first Tuesday episode at 9:30AM IST. We're going to try to do this at least once a month! 
 
-A "digital double" is the fusion of each person’s identity and personality. Can this approach reduce friction and help businesses build a seamless customer access experience? What kind of tools and rules would we need to make a digital double possible? To flush out this idea, join Asanka Abeysinghe, CTO of WS02 and Phil Windley, [author](https://a.co/d/hC1V5xe) and identity legend.
+A "digital double" is the fusion of each person’s identity and personality. Can this approach reduce friction and help businesses build a seamless customer access experience? What kind of tools and rules would we need to make a digital double possible? To flush out this idea, join Asanka Abeysinghe, CTO of WSO2 and Phil Windley, [author](https://a.co/d/hC1V5xe) and identity legend.
 
 ## Homework 
 
