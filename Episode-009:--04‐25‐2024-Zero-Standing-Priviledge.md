@@ -1,6 +1,6 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
 * Guest: [Ian Glazer](https://www.linkedin.com/in/iglazer/), Founder Weave Identity
-* Co-Host: [Vlad Shapiro](https://www.linkedin.com/in/vladislav-shapiro-0392902/)
+* Co-Host: [Vlad Shapiro](https://www.linkedin.com/in/vladislav-shapiro-0392902/), Vice President, Infrastructure Security Technologies Brown Brothers Harriman
 
 [Linkedin Event](.)
 
