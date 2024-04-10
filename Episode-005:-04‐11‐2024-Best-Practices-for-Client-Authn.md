@@ -3,7 +3,7 @@
 * Guest: [Ralph Bragg](https://www.linkedin.com/in/ralphbragg/overlay/background-image/), Co-Founder/CTO Raidiam
 * Co-Host: [Dick Hardt](https://www.linkedin.com/in/dickhardt/)
 
-[Linkedin Event](.)
+[Linkedin Event](https://www.linkedin.com/events/episode005-04-11-2024bestpracti7183247203325427712/)
 
 ## Short Title < 50 Char
 
