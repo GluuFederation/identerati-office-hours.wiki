@@ -34,7 +34,7 @@ Join Mike and David as they delve into the world of AuthZ.
 
 ## Livestream Archive
 
-[Will Be Here](.)
+[Here](https://drive.google.com/file/d/1-jAhnRkr56NGaSKoRPqT9RJrO0oBcEDr/view?usp=sharing)
 
 ## Take aways
 
