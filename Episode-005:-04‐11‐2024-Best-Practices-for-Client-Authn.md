@@ -56,7 +56,7 @@ One time:
 3. Perform DCR: set `jwks` param (or point to hosted jwks via `jwks_url`)
 
 For each token request:
-1. Generate JSON payload and HS256 sign JWT with JWK from JWKS
+1. Generate JSON payload and PS256 sign JWT with JWK from JWKS
 2. send request to Token Endpoint with
     * client_assertion_type=`urn:ietf:params:oauth:client-assertion-type:jwt-bearer`
     * client_assertion=`JWT HERE`
