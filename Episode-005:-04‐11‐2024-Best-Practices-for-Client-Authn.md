@@ -22,6 +22,8 @@ API developers are familiar with "client credentials"--normally a `client_id` an
 * private_key_jwt
 * none
 
+NOTE: PKCE is not a client authn method! It's more accurately a kind of `state`.
+
 [Nat Sakimura](https://www.linkedin.com/in/natsakimura/) presented a nice security summary of these different mechanisms in 2017: 
 
 ![image](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/2706f932-9b22-425e-b023-413aa0d33c8d)
