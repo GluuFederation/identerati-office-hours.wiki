@@ -41,6 +41,25 @@ In this episode, we'll dive into best practices for client authentication. Is `p
 
 ![image](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/a9ad6b8e-2ced-4f75-a4f8-1b27d5792b52)
 
+### Client Authn Process
+
+##### Current 
+* Find developer portal
+* Create client and download `client_id` / `client_secret`
+* Enter `client_id` / `client_secret` into app, probably in the clear
+* Call token API with BASIC / POST 
+
+#### Future
+One time: 
+1. Generate a keypair and store it in something like a `p12` keystore file
+2. Output keys as `jwks` 
+3. Perform DCR: set `jwks` param (or point to hosted jwks via `jwks_url`)
+
+For each token request:
+1. Generate JSON payload and HS256 sign JWT with JWK from JWKS
+2. send request to Token Endpoint with
+    * client_assertion_type=`urn:ietf:params:oauth:client-assertion-type:jwt-bearer`
+    * client_assertion=`JWT HERE`
 
 ## Livestream Audio Archive
 
