@@ -57,7 +57,7 @@ One time:
 
 For each token request:
 1. Generate JSON payload and PS256 sign JWT with JWK from JWKS
-2. send request to Token Endpoint with
+2. send request to Token Endpoint with params
     * client_assertion_type=`urn:ietf:params:oauth:client-assertion-type:jwt-bearer`
     * client_assertion=`JWT HERE`
 
