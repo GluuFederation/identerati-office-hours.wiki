@@ -39,6 +39,9 @@ In this episode, we'll dive into best practices for client authentication. Is `p
 
 * [Linkedin Post - 𝐩𝐨𝐩𝐮𝐥𝐚𝐫 𝐚𝐮𝐭𝐡𝐞𝐧𝐭𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐦𝐞𝐭𝐡𝐨𝐝𝐬 𝐟𝐨𝐫 𝐑𝐄𝐒𝐓 𝐀𝐏𝐈𝐬](https://www.linkedin.com/posts/tauseeffayyaz_systemdesign-coding-interviewtips-activity-7182853121495154688-LZVi)
 
+![image](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/a9ad6b8e-2ced-4f75-a4f8-1b27d5792b52)
+
+
 ## Livestream Audio Archive
 
 [Will Be Here](.)
