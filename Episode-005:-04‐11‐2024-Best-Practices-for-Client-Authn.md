@@ -15,14 +15,16 @@ Identerati Office Hours Livestream - Episode 5 - Best Practices for Client Authn
 
 ## Description
 
-API developers are familiar with "client credentials"--normally a `client_id` and `client_secret`. In OAuth, client authentication happens at the token endpoint. OpenID Connect Core [defines](https://www.linkedin.com/in/justin-smith-engineer/) five possible mechanisms for client authentication: 
+API developers are familiar with using "client credentials"--normally a `client_id` and `client_secret`--to authenticate to an API Server (i.e. "Resource Server" or "RS"). In OAuth, client credentials are used to obtain an access token at the token endpoint, which is presented to the RS as a bearer token (i.e. `Authorization: Bearer mF_9.B5f-4.1JqM).  
+
+In OAuth, client authentication happens at the token endpoint. OpenID Connect Core [defines](https://www.linkedin.com/in/justin-smith-engineer/) five possible mechanisms for client authentication: 
 * client_secret_basic
 * client_secret_post
 * client_secret_jwt
 * private_key_jwt
 * none
 
-NOTE: PKCE is not a client authn method! It's more accurately a kind of `state`.
+NOTE: PKCE is not a client authn method. It's similar to a `state` parameter for the Authorization Server--it shows that the same client that requested the code is showing up to collect the token.
 
 [Nat Sakimura](https://www.linkedin.com/in/natsakimura/) presented a nice security summary of these different mechanisms in 2017: 
 
@@ -84,6 +86,20 @@ Payload:
   "exp": 1516759000 
 }
 ```
+
+## Takeaways
+
+* Dick disagreed that PKCE is not client authentication. Maybe it is a kind of ephemeral authentication for that session: I'm this client with this `redirect_uri` and when I come back to get a token, I can prove I'm the one who is associated with this code flow.
+
+* Ralph asserts that although there are barriers to moving to `private_key_jwt` authentication, that we're seeing the practice move from the financial services community to enterprise. 
+
+* Step one of `private_key_jwt` itself is a challenge. If we don't store the key properly, it might not be any more secure than storing the shared secret in clear text. Yes we can use [AWS Key Management Service](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html) and generate a key and sign a JWT in two commands, but this is not inexpensive for developers. We didn't even get into how one would go from generating the key, to generating a JWKS, and then using a JWK to sign the JWT. For your average developer, this is hard. 
+
+* Dick made an excellent distinction between first party APIs and thirds party APIs--the trust implications are very different. And most APIs are first party.  However, what is the appropriate level of security for first party API's--that also depends on the domain. 
+
+* In Australia, Connect.Id is a service that enables citizens to use their bank identity to login to websites. Perhaps this is an example of a service that is seeing a wider audience of API developers, adjacent to the financial services sector, adopt `private_key_jwt` authentication. 
+
+* We didn't have a chance to address the Linkedin post about "Some popular mechanisms for REST API authentication". But Ralph's list is very different, for example the post has no mentioni of MTLS authentication or DPoP authentication. Perhaps this highlights the disconnect between the API community and the OAuth community about best practices. 
 
 ## Livestream Audio Archive
 
