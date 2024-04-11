@@ -61,6 +61,26 @@ For each token request:
     * client_assertion_type=`urn:ietf:params:oauth:client-assertion-type:jwt-bearer`
     * client_assertion=`JWT HERE`
 
+Header:
+```
+{
+  "alg": "RS256",
+  "typ": "JWT",
+  "kid": "<kid here>"
+}
+```
+Payload:
+```
+{
+  "iss": "28d0-4522-b10c-a4902c71c2f8",
+  "sub": "28d0-4522-b10c-a4902c71c2f8",
+  "aud": "<token endpoint here>",
+   "jti": "864f-49c4-aae6-7bfa7af73457",
+  "iat": 1516239022,
+  "exp": 1516759000 
+}
+```
+
 ## Livestream Audio Archive
 
 [Will Be Here](.)
