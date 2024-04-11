@@ -41,7 +41,7 @@ In this episode, we'll dive into best practices for client authentication. Is `p
 * [RFC 7523](https://www.rfc-editor.org/rfc/rfc7523.txt)  JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants 
 * Software Statement docs in the [UK Open Banking DCR Spec](https://openbanking.atlassian.net/wiki/spaces/DZ/pages/36667724/OpenBanking+OpenID+Dynamic+Client+Registration+Specification+-+v1.0.0-rc2#OpenBankingOpenIDDynamicClientRegistrationSpecification-v1.0.0-rc2-SoftwareStatementAssertion(SSA))
 
-* [Linkedin Post](https://www.linkedin.com/posts/tauseeffayyaz_systemdesign-coding-interviewtips-activity-7182853121495154688-LZVi) which provides a perspective on how API developers think about this topic.
+* [Linkedin Post](https://www.linkedin.com/posts/tauseeffayyaz_systemdesign-coding-interviewtips-activity-7182853121495154688-LZVi) which provides a perspective on how API developers think about this topic. WARNING: we are not advocating this content... it's just for context.
 
 ![image](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/a9ad6b8e-2ced-4f75-a4f8-1b27d5792b52)
 
