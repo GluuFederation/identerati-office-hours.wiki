@@ -15,7 +15,7 @@ Identerati Office Hours Livestream - Episode 5 - Best Practices for Client Authn
 
 ## Description
 
-API developers are familiar with using "client credentials"--normally a `client_id` and `client_secret`--to authenticate to an API Server (i.e. "Resource Server" or "RS"). In OAuth, client credentials are presented while obtaining an access_token at the token endpoint. The access_token is then presented to the RS as a bearer token (i.e. `Authorization: Bearer mF_9.B5f-4.1JqM).  
+API developers are familiar with using "client credentials"--normally a `client_id` and `client_secret`--to authenticate to an API Server (i.e. "Resource Server" or "RS"). In OAuth, client credentials are presented while obtaining an access_token at the token endpoint. The client then sends the access_token to the API in the Authorization header, e.g. `Authorization: Bearer mF_9.B5f-4.1JqM).`  
 
 In OAuth, client authentication happens at the token endpoint. OpenID Connect Core [defines](https://www.linkedin.com/in/justin-smith-engineer/) five possible mechanisms for client authentication: 
 * client_secret_basic
