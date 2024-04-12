@@ -27,7 +27,7 @@ OpenID Connect Core [defines](https://www.linkedin.com/in/justin-smith-engineer/
 * private_key_jwt
 * none
 
-NOTE: In Mike's opinion, PKCE is not a client authn method. It's a correlation identifier, similar to a `state` parameter (for the Authorization Server)--it shows that the same client that requested the code is showing up to collect the token.
+NOTE: In Mike's opinion, PKCE is not a client authn method. It's a correlation identifier, similar in purpose to a `state` parameter (for the Authorization Server)--it shows that the same client that requested the code is showing up to collect the token.
 
 [Nat Sakimura](https://www.linkedin.com/in/natsakimura/) presented a nice security summary of these different mechanisms in 2017: 
 
