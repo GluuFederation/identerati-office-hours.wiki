@@ -20,7 +20,7 @@ API developers are familiar with using "client credentials"--normally a `client_
 Authorization: Bearer mF_9.B5f-4.1JqM).
 ```  
 
-In OAuth, client authentication happens at the token endpoint. OpenID Connect Core [defines](https://www.linkedin.com/in/justin-smith-engineer/) five possible mechanisms for client authentication: 
+OpenID Connect Core [defines](https://www.linkedin.com/in/justin-smith-engineer/) five possible mechanisms for client authentication at the token endpoint: 
 * client_secret_basic
 * client_secret_post
 * client_secret_jwt
