@@ -1,5 +1,7 @@
 ##  Title: Live from IIW: Open ID 4 VP + OpenID4VP over Browser API
 
+![image](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/5b13ab21-875e-4d76-9ab7-ad9a029de552)
+
 ## Presenters
 * [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/)
 * [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/)
