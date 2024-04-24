@@ -1,0 +1,19 @@
+## Rethinking the Rush to Policy as Code
+
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
+* Guest: [Patrick Parker](https://www.linkedin.com/in/patrickparker/), Founder / CEO [EmpowerID](https://empowerid.com/)
+* Co-Host: [Paul Figura](https://www.linkedin.com/in/paulfigura/), Chief Architect at [Indigo Consulting Canada](https://www.indigoconsulting.ca/)
+
+[Linkedin Event](.)
+
+## Description
+
+Policy as Code (PoC) is current in vogue. This method extends the principles of Infrastructure as Code to security policies, enabling teams to manage policies with the same tools and processes they use for code, such as version control, code review, continuous integration, and deployment. PoC facilitates dynamic and granular security controls that can adapt to changes in real-time, enhancing both security posture and operational agility. But does PoC actually insurce critical technical management or operational oversight? For what organizations or use cases is it best suited? 
+
+## Homework 
+
+* [Whitepaper](.)
+
+## Livestream Audio Archive
+
+[Will Be Here](.)
