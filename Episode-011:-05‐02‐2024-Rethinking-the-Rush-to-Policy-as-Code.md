@@ -1,6 +1,6 @@
 ## Rethinking the Rush to Policy as Code
 
-* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Patrick Parker](https://www.linkedin.com/in/patrickparker/), Founder / CEO [EmpowerID](https://empowerid.com/)
 * Co-Host: [Paul Figura](https://www.linkedin.com/in/paulfigura/), Chief Architect at [Indigo Consulting Canada](https://www.indigoconsulting.ca/)
 
