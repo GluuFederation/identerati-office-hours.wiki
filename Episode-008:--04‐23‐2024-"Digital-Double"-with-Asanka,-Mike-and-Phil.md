@@ -1,16 +1,12 @@
+## "Digital Double" with WSO2, Gluu and Phil Windley
+
+![image](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/913aeabc-f54d-49f2-8143-b70d28e6b834)
+
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO Gluu
 * Guest: [Asanka Abeysinghe](https://www.linkedin.com/in/asankaabeysinghe), CTO WSO2
 * Co-Host: [Phil Windley](https://www.linkedin.com/in/windley), Digital identity expert
 
 [Linkedin Event](https://www.linkedin.com/events/digitaldouble-discussionws02-gl7183914694586384384/)
-
-## Short Title < 50 Char
-
-"Digital Double" with Asanka, Mike and Phil
-
-## Long Title
-
-Identerati Office Hours Livestream - Episode 8 - "Digital Double" with Asanka, Mike and Phil
 
 ## Description
 
@@ -21,7 +17,8 @@ A "digital double" is the fusion of each person’s identity and personality. Ca
 ## Homework 
 
 * [Creating a seamless access experience with the digital double](https://venturebeat.com/virtual/creating-a-seamless-access-experience-with-the-digital-double/)
+* [Order](https://a.co/d/8Jl2vyW) a copy of Phil's book <img width="298" alt="image" src="https://github.com/GluuFederation/identerati-office-hours/assets/3717101/973e4208-848c-4494-92e9-87c2f9aeaae6">
 
 ## Livestream Audio Archive
 
-[Will Be Here](.)
+[here](https://drive.google.com/file/d/1-59t0-YuX47l5E3t-w7LAW4ho5LuwPkN/view?usp=sharing)
