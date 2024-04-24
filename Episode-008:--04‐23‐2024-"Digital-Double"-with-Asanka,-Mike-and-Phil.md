@@ -17,7 +17,9 @@ A "digital double" is the fusion of each person’s identity and personality. Ca
 ## Homework 
 
 * [Creating a seamless access experience with the digital double](https://venturebeat.com/virtual/creating-a-seamless-access-experience-with-the-digital-double/)
-* [Order](https://a.co/d/8Jl2vyW) a copy of Phil's book <img width="298" alt="image" src="https://github.com/GluuFederation/identerati-office-hours/assets/3717101/973e4208-848c-4494-92e9-87c2f9aeaae6">
+* [Order](https://a.co/d/8Jl2vyW) a copy of Phil's book 
+
+<img width="298" alt="image" src="https://github.com/GluuFederation/identerati-office-hours/assets/3717101/973e4208-848c-4494-92e9-87c2f9aeaae6">
 
 ## Livestream Audio Archive
 
