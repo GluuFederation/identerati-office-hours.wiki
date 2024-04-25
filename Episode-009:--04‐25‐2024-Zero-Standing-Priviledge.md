@@ -8,6 +8,15 @@
 
 "Least privilege" is the total entitlements required to perform a job over time.  But has the time come to redefine least privilege as the minimum "what is needed right now for the task at hand" and not "what might I need right now"? Identity guru Ian Glazer makes the case that this is the direction we need to go.
 
+** Questions 
+
+* How does zero standing privilege differ from least privilege or zero trust? 
+* Is this just a workforce strategy, or does it apply to consumers and citizens? 
+* If we are moving to "task granularity" from "person granularity", what are the minimum features that enterprise software vendors would need to implement zero standing privilege? 
+* What's the business value? Security hygiene is great, but can I ship more widgets or see more patients? Is there one business you can think of where this approach would create 10x value over just doing nothing?
+* Role management and access certification: has it failed to work or failed to scale? Could AI step in? 
+
+
 ## Homework 
 
 * Ian's article [The Least Privilege Fallacy or How I Learned to Stop Worrying and Love Zero Standing Privilege](https://sgnl.ai/2024/01/the-least-privilege-fallacy-or-how-i-learned-to-stop-worrying-and-love-zero-standing-privilege/)
