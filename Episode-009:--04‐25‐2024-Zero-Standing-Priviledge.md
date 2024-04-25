@@ -8,7 +8,7 @@
 
 "Least privilege" is the total entitlements required to perform a job over time.  But has the time come to redefine least privilege as the minimum "what is needed right now for the task at hand" and not "what might I need right now"? Identity guru Ian Glazer makes the case that this is the direction we need to go.
 
-** Questions 
+## Questions 
 
 * How does zero standing privilege differ from least privilege or zero trust? 
 * Is this just a workforce strategy, or does it apply to consumers and citizens? 
