@@ -15,10 +15,8 @@
 * If we are moving to "task granularity" from "person granularity", what are the minimum features that enterprise software vendors would need to implement zero standing privilege? 
 * What's the business value? Security hygiene is great, but can I ship more widgets or see more patients? Is there one business you can think of where this approach would create 10x value over just doing nothing?
 * Role management and access certification: has it failed to work or failed to scale? Could AI step in? 
-
-### Tx Token Draft
-* [Replacement Txn-Token Flow](https://www.ietf.org/archive/id/draft-tulshibagwale-oauth-transaction-tokens-05.html#name-replacement-txn-token-flow)
-![tx-token-replacement-token-flow](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/5e639499-89c8-4ce8-b54d-75dbbf0a9a61)
+* It seems like you are advocating for the [Replacement Txn-Token Flow](https://www.ietf.org/archive/id/draft-tulshibagwale-oauth-transaction-tokens-05.html#name-replacement-txn-token-flow)
+![tx-token-replacement-token-flow](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/5e639499-89c8-4ce8-b54d-75dbbf0a9a61) But how would you decide what token to issue in response to the request? 
 
 ## Homework 
 
