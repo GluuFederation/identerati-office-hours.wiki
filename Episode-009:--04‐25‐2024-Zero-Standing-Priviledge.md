@@ -10,7 +10,7 @@
 
 ## Questions 
 
-* How does zero standing privilege differ from least privilege or zero trust? 
+1. How does zero standing privilege differ from least privilege or zero trust? 
 * Ok to show before and after graphs
 * Is this actually an alignment of workforce doing what's already best practice in the consumer space? 
 * If we are moving to "task granularity" from "person granularity", what are the minimum features that enterprise software vendors would need to implement zero standing privilege? 
