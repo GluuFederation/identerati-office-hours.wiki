@@ -11,7 +11,8 @@
 ## Questions 
 
 * How does zero standing privilege differ from least privilege or zero trust? 
-* Is this just a workforce strategy, or does it apply to consumers and citizens? 
+* Ok to show before and after graphs
+* Is this actually an alignment of workforce doing what's already best practice in the consumer space? 
 * If we are moving to "task granularity" from "person granularity", what are the minimum features that enterprise software vendors would need to implement zero standing privilege? 
 * What's the business value? Security hygiene is great, but can I ship more widgets or see more patients? Is there one business you can think of where this approach would create 10x value over just doing nothing?
 * Role management and access certification: has it failed to work or failed to scale? Could AI step in? 
