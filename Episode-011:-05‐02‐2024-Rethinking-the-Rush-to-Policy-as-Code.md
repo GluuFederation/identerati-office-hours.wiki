@@ -12,7 +12,7 @@ Policy as Code (PoC) is current in vogue. This method extends the principles of 
 
 ## Homework 
 
-* [Whitepaper](.)
+* [RETHINKING THE RUSH TO POLICY AS CODE: Balancing Agility with Security Fundamentals](https://gluu.co/rethink-rush-empowerid)
 
 ## Livestream Audio Archive
 
