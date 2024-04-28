@@ -7,7 +7,7 @@
 
 ## Description
 
-Enterprise applications for NFTs are emerging, and many commentators see the technology as foundational in the Web3 or metaverse, if those things ever happen. Does decentralized identity share some common patterns with Bitcoin and NFTs? They share the same techno-libertarian roots, and they all pull off a very similar trick. They all prove the uniqueness, or equivalently, the originality, of certain digital events, without relying on any official or central authority. Are there some applications for enterprise and the digital identity landscape? 
+Do proposed decentralized identity solutions share some common patterns with Bitcoin and NFTs? They share the same techno-libertarian roots, and they all pull off a very similar trick--proving the uniqueness of certain digital events, without relying on any official or central authority. Are there some lessons to be learned and what are the applications for enterprise and the digital identity landscape? 
 
 ## Homework 
 
