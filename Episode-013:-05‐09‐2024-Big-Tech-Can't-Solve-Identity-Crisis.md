@@ -1,6 +1,6 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Jeffrey Schwartz](https://www.linkedin.com/in/patrickparker/), Founder / CEO [EmpowerID](https://empowerid.com/)
+* Guest: [Jeffrey Schwartz](https://www.linkedin.com/in/jeffrey-alan-schwartz/), Founder / CEO [Dentity](https://www.dentity.com/)
 * Co-Host: [?](.)
 
 [Linkedin Event Will be here](.)
