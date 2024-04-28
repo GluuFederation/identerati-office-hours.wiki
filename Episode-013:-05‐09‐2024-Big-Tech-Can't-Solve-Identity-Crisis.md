@@ -3,7 +3,7 @@
 * Guest: [Jeffrey Schwartz](https://www.linkedin.com/in/patrickparker/), Founder / CEO [EmpowerID](https://empowerid.com/)
 * Co-Host: [?](.)
 
-[Linkedin Event](.)
+[Linkedin Event Will be here](.)
 
 ## Description
 
