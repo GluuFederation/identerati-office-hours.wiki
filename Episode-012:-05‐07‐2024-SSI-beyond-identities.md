@@ -3,7 +3,7 @@
 * Guest: [Alexandre Gomes](https://www.linkedin.com/in/oalegomes/)
 * Co-Host: [Edgar Silva](https://www.linkedin.com/in/jedgarsilva/)
 
-[Linkedin Event Will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/ssibeyondidentities7190826705991749634/)
 
 ## Description
 
