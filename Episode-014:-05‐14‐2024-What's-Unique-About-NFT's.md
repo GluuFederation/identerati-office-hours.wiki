@@ -3,7 +3,7 @@
 * Guest: [Stephen Wilson](https://www.linkedin.com/in/lockstep/), Principal Analyst [Constellation Research](https://www.constellationr.com/)
 * Co-Host: [?](.)
 
-[Linkedin Event Will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode014-what-suniqueaboutnft7190833786236932096/)
 
 ## Description
 
