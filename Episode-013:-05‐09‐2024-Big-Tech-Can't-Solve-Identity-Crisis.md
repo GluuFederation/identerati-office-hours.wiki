@@ -13,7 +13,8 @@ The internet was born without identity, which has a number of significant conseq
 
 ## Homework 
 
-* [?](.)
+* [Web5: A Fresh Blueprint for App Development](https://developer.tbd.website/blog/why-would-companies-embrace-web5/)
+* [A Beginner-Friendly Illustrated Guide to Verifiable Credentials](https://dev.to/tbdevs/the-illustrated-beginners-guide-to-cryptographic-identity-verification-51f0)
 
 ## Livestream Audio Archive
 
