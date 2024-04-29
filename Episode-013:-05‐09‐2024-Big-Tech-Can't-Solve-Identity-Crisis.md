@@ -13,6 +13,10 @@ The internet was born without identity, which has a number of significant conseq
 
 ## Homework 
 
+* [Idris Elba makes case to verify all social media users, not just public figures](https://abcnews.go.com/GMA/Culture/idris-elba-makes-case-verify-social-media-users/story?id=78924003)
+
+* Pew Research Center: [Americans’ complicated feelings about social media in an era of privacy concerns](https://www.pewresearch.org/short-reads/2018/03/27/americans-complicated-feelings-about-social-media-in-an-era-of-privacy-concerns/)
+
 * [Web5: A Fresh Blueprint for App Development](https://developer.tbd.website/blog/why-would-companies-embrace-web5/)
 * [A Beginner-Friendly Illustrated Guide to Verifiable Credentials](https://dev.to/tbdevs/the-illustrated-beginners-guide-to-cryptographic-identity-verification-51f0)
 
