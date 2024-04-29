@@ -7,7 +7,9 @@
 
 ## Description
 
-How digital identity can empower consumers to build trust online, and why we can't rely on Big Tech to solve the identity crisis.
+_How digital identity can empower consumers to build trust online, and why we can't rely on Big Tech to solve the identity crisis._
+
+The internet was born without identity, which has a number of significant consequences. More than 25 million people in the US have been victims of identity theft, there are unspeakable abuses of anonymity, and it’s very difficult to create counterparty trust with peers online. As the internet brings us closer to strangers outside our circle of trust, consumers are left with inadequate options to create trust with strangers online. They can do nothing, rely on fake social media profiles, purchase public records data, or rely on the platforms for their safety and security. Seemingly, the last option seems most efficient, but in practice, consumers can’t rely on Big Tech or the social media giants to verify their users, or even prove if they are human. This “crisis of identity” has never been more acute, which keeps us coming back to the same question: why can’t we rely on the platforms we use every day to verify their users?
 
 ## Homework 
 
