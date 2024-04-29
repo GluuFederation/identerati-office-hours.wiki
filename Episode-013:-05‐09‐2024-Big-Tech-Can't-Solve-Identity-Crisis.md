@@ -1,7 +1,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Jeffrey Schwartz](https://www.linkedin.com/in/jeffrey-alan-schwartz/), Founder / CEO [Dentity](https://www.dentity.com/)
-* Co-Host: [?](.)
+* Co-Host: [Rizel Scarlett](https://www.linkedin.com/in/rizel-bobb-semple/), Staff Developer Advocate at [TBD](https://developer.tbd.website/)
 
 [Linkedin Event Will be here](.)
 
