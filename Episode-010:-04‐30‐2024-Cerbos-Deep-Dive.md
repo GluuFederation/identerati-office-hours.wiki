@@ -12,6 +12,15 @@
 
 ## Takeaways 
 
+1. Cerbos is focusing on developers--saving them time when writing new applications--avoiding the need to spend time on yet another one-off internal authorization scaffolding. 
+
+2. While other policy formats enable more complexity, Cerbos focuses on one use case which addresses a large swath of the requirements: subject - action - resource: allow | deny. So while other policy expression languages offer more flexibility, this constraint simplifies the life of developers so they don't need to learn another programming language.
+
+3. Although it can run on any platform (even in a Webassembly component), Cerbos has a cloud-native design orientation. A typical deployment model for Cerbos is running as a sidecar next to the application that needs the authz decision. 
+
+4. Cerbos avoids lazy loading, which leads to latency and cache integrity issues. While the policies, config and keys are fetched at startup, Cerbos is stateless, and always returns a decision. This means that application is sending data for policy input, for example a JWT from an OpenID or OAuth server or other application-specific data. 
+
+5. Cerbos has really cool t-shirts.
 
 ## Homework 
 
