@@ -4,7 +4,7 @@
 * Guest: [Emre Baran](https://www.linkedin.com/in/emrebaran/), Co-Founder / CEO
 * Co-Host: [Brad Tumy](https://www.linkedin.com/in/bradtumy/), Founder Tumy Technology, Host Identity Heros Podcast
 
-[Linkedin Event](https://www.linkedin.com/events/episode10-cerbosdeepdive7189030118256738305/)
+[Linkedin Event](https://www.linkedin.com/events/episode010-cerbosdeepdive7189028041644302336/theater/?lipi=urn%3Ali%3Apage%3Ad_flagship3_event%3Bj6LRE5%2BNS%2FCk%2BWThX48acQ%3D%3D)
 
 ## Description
 
