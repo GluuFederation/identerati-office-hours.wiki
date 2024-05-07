@@ -26,6 +26,6 @@ Did you know Self-Sovereign Identity is not only about identities? In this episo
 
 ## Livestream Audio Archive
 
-[Will Be Here](.)
+[Here](https://drive.google.com/file/d/1nmVnGTCd7ydx0W5qDUOXZenAL2yVbF7I/view?usp=sharing)
 
 
