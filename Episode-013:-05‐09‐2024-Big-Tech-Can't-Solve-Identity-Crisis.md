@@ -21,6 +21,8 @@ The internet was born without identity, which has a number of significant conseq
 
 * [A Beginner-Friendly Illustrated Guide to Verifiable Credentials](https://dev.to/tbdevs/the-illustrated-beginners-guide-to-cryptographic-identity-verification-51f0)
 
+* [Dentity: Swipe Right Safely](https://www.youtube.com/watch?v=hnNZcqfbBFE)
+
 ## Livestream Audio Archive
 
 [Will Be Here](.)
