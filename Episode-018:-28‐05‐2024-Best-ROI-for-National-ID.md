@@ -1,0 +1,20 @@
+
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Guest: [Kalyan Kulkarni ](https://www.linkedin.com/in/kkkulkarni/) 
+* Co-Host: [Armando Peña](https://www.linkedin.com/in/ajmanzueta/)
+
+[Linkedin Event will be here](.)
+
+## Description
+
+This episode Kalyan will discuss and even demo how Bhutan rolled out foundational identity with the CREDEBL Platform. We'll also discuss the Singapore SingPass model, which enables sign-in to over 2,700+ services government and private sector websites. We'll discuss what are the keys to getting adoption and how to drive the highest return on invesment for national id programs.
+
+## Homework 
+
+* [Credebl Website](https://credebl.id/)
+* [Linkedin Post: Nat'l Digital Identity Act](https://www.linkedin.com/posts/activity-7180205261083594752-ls8u)
+* [SingPass Home](https://www.singpass.gov.sg/main)
+
+## Livestream Audio Archive
+
+[Will Be Here](.)
