@@ -31,7 +31,8 @@ The internet was born without identity, which has a number of significant conseq
 
 * What's the difference between Dentity and Id.me or Clear? Maybe they are centralized, but I thought the technology doesn't matter, as long as they are solving the business problem? Why is storing data in a wallet in the person's browser or phone better then storing it on the server?
 
-* How has the rollout of Dentity to the AARP community progressed? I met a Microsoft engineer who asserted that presenting a QR code results in >50% dropoff. Is your solution simple enough for grandma and grandpa? 
+* How has the rollout of Dentity to the AARP community progressed? I met a Microsoft engineer who asserted that presenting a QR code results in >50% dropoff. Is your solution simple enough for grandma and grandpa? In the Pew Research you referenced, only 37% were even on social media. 
+
 
  
 
