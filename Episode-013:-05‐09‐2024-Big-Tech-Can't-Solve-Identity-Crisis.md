@@ -33,6 +33,9 @@ The internet was born without identity, which has a number of significant conseq
 
 * How has the rollout of Dentity to the AARP community progressed? I met a Microsoft engineer who asserted that presenting a QR code results in >50% dropoff. Is your solution simple enough for grandma and grandpa? In the Pew Research you referenced, only 37% were even on social media. 
 
+* The Pew Research actually suggests Americans trust Big Tech more then telcos or the federal government.
+![image](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/d7a13a40-221b-4ba3-9dde-e6b2ce8c952c)
+
 
  
 
