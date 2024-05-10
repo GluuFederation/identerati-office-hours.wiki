@@ -39,9 +39,20 @@ The internet was born without identity, which has a number of significant conseq
 
 ![image](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/d7a13a40-221b-4ba3-9dde-e6b2ce8c952c)
 
+## Takeaways 
 
- 
+1. In the gig economy, peer-to-peer marketplaces, and online dating, individuals are rightfully worried about being scammed. AI will only make things worse. So the "crisis" Jeff sees is that consumers need to know that they are interacting with a real person.
+
+2. Dentity is growing it's membership 10x per year: 20k, 200k, 2M... that's impressive. But the unique selling proposition of decentralized identity is largely irrelevant to the users or the relying parties. What they seem to like is that fact that Dentity does a good job at document verification and liveness detection, with good usability at a fair price.
+
+3. Mike is not convinced that decentralized identity will do much to decrease the blast radius of privacy breaches because even if you make a verifiable presentation, the RP may still store information about you, and they may do a bad job protecting their infrastructure. Hopefully what we're seeing is that at least passwords won't be included in that breached data.
+
+4. When SSI technology is able to mainstream may be years, or it may be decades. No one really knows. The EU's adoption of a wallet-based citizen credential will hopefully accellerate adoption. Today, most people don't know what a digital wallet is. And even if they did, they'd probably want it backed up in the iCloud. 
+
+5. People trust phone manufactures more then they trust social media companies. Could Microsoft / Google / Apple enable peer-to-peer counter-party trust? Yes... and people would flock to it. But will they prioritize this use case? 
+
+6. Jeff pointed out that the opportunity cost to society for our inability to foster online trust is huge. How many more cars would be sold online? How many more people might try online dating? How many more handy-people would find work? Not solving this crisis also has a cost. 
 
 ## Livestream Audio Archive
 
-[Will Be Here](.)
+[Here](https://drive.google.com/file/d/1LWKIcc1uWKmBTkUgp6_RbU2yGJjZ1ljr/view?usp=sharing)
