@@ -23,6 +23,12 @@ The internet was born without identity, which has a number of significant conseq
 
 * [Dentity: Swipe Right Safely](https://www.youtube.com/watch?v=hnNZcqfbBFE)
 
+## Questions
+
+* Why is "counter-party risk" an existential challenge for ecommerce / online transactions? 
+
+* The purpose of "Dentity" is to allow people to identify each other. But what does that really mean? 
+
 ## Livestream Audio Archive
 
 [Will Be Here](.)
