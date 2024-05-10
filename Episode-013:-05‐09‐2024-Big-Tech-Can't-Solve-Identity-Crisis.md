@@ -25,9 +25,15 @@ The internet was born without identity, which has a number of significant conseq
 
 ## Questions
 
-* Why is "counter-party risk" an existential challenge for ecommerce / online transactions? 
+* What is the business problem that "Dentity" solves? 
 
-* The purpose of "Dentity" is to allow people to identify each other. But what does that really mean? 
+* Why is "counter-party risk" a new consideration for the gig economy in particular.
+
+* Aren't the gig platforms like AirBnb providing identity proofing, security and reputation.
+
+* You can verify that the document is unique, but how do you know if the document has been revoked? 
+
+* How has the rollout of Dentity to the AARP community progressed? For example, Microsoft says that scanning a QR code has been a blocker for a lot of users. Are AARP members proving your the usability of your app? 
 
 ## Livestream Audio Archive
 
