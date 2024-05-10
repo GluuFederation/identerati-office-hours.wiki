@@ -3,7 +3,7 @@
 * Guest: [Jeffrey Schwartz](https://www.linkedin.com/in/jeffrey-alan-schwartz/), Founder / CEO [Dentity](https://www.dentity.com/)
 * Co-Host: [Rizel Scarlett](https://www.linkedin.com/in/rizel-bobb-semple/), Staff Developer Advocate at [TBD](https://developer.tbd.website/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode013-bigtechcan-tsolveide7190830016551649281/)
+[Linkedin Event](https://www.linkedin.com/events/episode013-bigtechcan-tsolveide7190815446231605250/theater/)
 
 ## Description
 
