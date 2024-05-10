@@ -25,15 +25,15 @@ The internet was born without identity, which has a number of significant conseq
 
 ## Questions
 
-* What is the business problem that "Dentity" solves? 
+* What is the business problem that "Dentity" solves?
 
-* Why is "counter-party risk" a new consideration for the gig economy in particular.
+* Why is "counter-party risk" a new consideration for the gig economy in particular. Aren't the gig platforms like AirBnb providing identity proofing, security and reputation.
 
-* Aren't the gig platforms like AirBnb providing identity proofing, security and reputation.
+* What's the difference between Dentity and Id.me or Clear? Maybe they are centralized, but I thought the technology doesn't matter, as long as they are solving the business problem? 
 
-* You can verify that the document is unique, but how do you know if the document has been revoked? 
+* How has the rollout of Dentity to the AARP community progressed? I met a Microsoft engineer who asserted that presenting a QR code results in >50% dropoff. Is your solution simple enough for grandma and grandpa? 
 
-* How has the rollout of Dentity to the AARP community progressed? For example, Microsoft says that scanning a QR code has been a blocker for a lot of users. Are AARP members proving your the usability of your app? 
+ 
 
 ## Livestream Audio Archive
 
