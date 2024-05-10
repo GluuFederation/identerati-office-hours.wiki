@@ -27,13 +27,15 @@ The internet was born without identity, which has a number of significant conseq
 
 * What is the business problem that "Dentity" solves?
 
-* Why is "counter-party risk" a new consideration for the gig economy in particular. Aren't the gig platforms like AirBnb providing identity proofing, security and reputation.
+* Why is "counter-party risk" a new consideration for the gig economy in particular. 
+
+* Aren't the gig platforms like AirBnb providing identity proofing, security and reputation.
 
 * What's the difference between Dentity and Id.me or Clear? Maybe they are centralized, but I thought the technology doesn't matter, as long as they are solving the business problem? Why is storing data in a wallet in the person's browser or phone better then storing it on the server?
 
 * How has the rollout of Dentity to the AARP community progressed? I met a Microsoft engineer who asserted that presenting a QR code results in >50% dropoff. Is your solution simple enough for grandma and grandpa? In the Pew Research you referenced, only 37% were even on social media. 
 
-* The Pew Research actually suggests Americans trust Big Tech more then telcos or the federal government.
+* In 2016, the Pew Research actually suggests Americans trust Big Tech more then telcos or the federal government. But now that Gen Z are adults, has that changed? 
 ![image](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/d7a13a40-221b-4ba3-9dde-e6b2ce8c952c)
 
 
