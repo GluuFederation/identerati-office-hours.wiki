@@ -3,7 +3,7 @@
 * Guest: [Kalyan Kulkarni ](https://www.linkedin.com/in/kkkulkarni/) Co-Founder/CEO of [AyanWorks](https://www.ayanworks.com/)
 * Co-Host: [Armando Peña](https://www.linkedin.com/in/ajmanzueta/) Digital Transformation Director at the Ministry of Economy, Planning and Development, Dominican Republic
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode018-bestroifornationalid7194510433456693248/)
 
 ## Description
 
