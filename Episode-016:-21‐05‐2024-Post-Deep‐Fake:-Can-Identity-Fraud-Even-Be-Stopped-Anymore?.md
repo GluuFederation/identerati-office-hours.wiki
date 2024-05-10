@@ -3,7 +3,7 @@
 * Guest: [Ofer Friedman](https://www.linkedin.com/in/ofriedman/)
 * Co-Host: [David Mahdi](https://www.linkedin.com/in/dmahdi/)
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode016-postdeep-fake-canide7194502753220538368/)
 
 ## Description
 
