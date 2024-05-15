@@ -1,5 +1,21 @@
 Short Link to this Page: **[https://gluu.co/wallarm-24](https://gluu.co/wallarm-24)**
 
+## Assumptions
+* Person authn happened
+* OAuth Client authn happened
+  * Client has previously registered and obtained a client_id 
+  * Cliont has obtained a JWT access token, optionally on behalf of a person
+  * Client authn can happen via either:
+     * shared secret
+     * MTLS/SPIFFIE
+     * Private key JWT
+
+## Course Grain v. Fine Grain? 
+* Course Grain? 
+  * Should this HTTP request URL Path + OAuth Access Token Scope value
+* Fine Grain? 
+  * Should the drop down be greyed out?
+
 ## Authz Decision Tree
 
 <img width="1034" alt="image" src="https://github.com/GluuFederation/identerati-office-hours/assets/3717101/f7f1bc20-ed2a-4cf3-9dc9-fb0e909bb1c7">
