@@ -22,7 +22,7 @@ Short Link to this Page: **[https://gluu.co/wallarm-24](https://gluu.co/wallarm-
 
 Controlling access to API endpoints is critical for business success. In the past 5 years, there has been a plethora of new authorization solutions. Is it finally time to externalize policies, i.e. to remove them from API code and Gateways? Fine Grain? Course Grain? What's a developer to do?
 
-## Links
+## Homework
 
 * [IDPro Authz Taxonomy](https://idpro.org/a-taxonomy-of-modern-authorization-models/)
 * [Identerati Office Hours Episode 4](https://gluu.co/ioh-wiki-4)
