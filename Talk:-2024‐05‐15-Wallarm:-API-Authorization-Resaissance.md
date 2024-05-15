@@ -1,0 +1,11 @@
+## Topic
+
+Controlling access to API endpoints is critical for business success. In the past 5 years, there has been a plethora of new authorization solutions. Is it finally time to externalize policies, i.e. to remove them from API code and Gateways? Fine Grain? Course Grain? What's a developer to do?
+
+## Links
+
+* [IDPro Authz Taxonomy](https://idpro.org/a-taxonomy-of-modern-authorization-models/)
+* [OPA](https://github.com/open-policy-agent/opa) - Open Policy Agent
+* [OpenFGA](.)
+* [Cedar]()
+* [Amazon Verified Permissions](https://aws.amazon.com/verified-permissions/)
