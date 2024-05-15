@@ -5,6 +5,7 @@
 * How many of you have multiple IDPs for workforce identity? Multiple IDPs for Consumer identity?
 * How many of you have to show auditors code in order to comply with a security audit of policies? 
 * How many of you leverage SBOMs? 
+* Have you noticed that there are a lot of new authz companies out there? 
 
 ## Assumptions
 * Person authn happened
