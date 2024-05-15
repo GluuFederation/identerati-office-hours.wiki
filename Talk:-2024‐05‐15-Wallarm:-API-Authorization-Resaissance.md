@@ -1,4 +1,4 @@
-## **[https://gluu.co/wallarm-24](https://gluu.co/wallarm-24)**
+# **[https://gluu.co/wallarm-24](https://gluu.co/wallarm-24)**
 
 ## Assumptions
 * Person authn happened
