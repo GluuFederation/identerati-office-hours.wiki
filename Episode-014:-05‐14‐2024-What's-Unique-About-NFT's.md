@@ -12,6 +12,7 @@ Do proposed decentralized identity solutions share some common patterns with Bit
 ## Homework 
 
 * [What's Unique About NFTs](https://lockstep.com.au/whats-unique-about-nfts/)
+* [ERC-721: Non-Fungible Token Standard](https://eips.ethereum.org/EIPS/eip-721)
 
 ## Livestream Audio Archive
 
