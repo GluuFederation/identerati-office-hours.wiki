@@ -15,6 +15,7 @@ Do proposed decentralized identity solutions share some common patterns with Bit
 * [ERC-721: Non-Fungible Token Standard](https://eips.ethereum.org/EIPS/eip-721)
 * [DID Method Registry](https://w3c.github.io/did-spec-registries/#did-methods)
 * [ERC-4910](https://eips.ethereum.org/EIPS/eip-4910)
+* [Almost everything you read about the blockchain is wrong](https://lockstep.com.au/almost-everything-you-read-about-the-blockchain-is-wrong/)
 
 ## Livestream Audio Archive
 
