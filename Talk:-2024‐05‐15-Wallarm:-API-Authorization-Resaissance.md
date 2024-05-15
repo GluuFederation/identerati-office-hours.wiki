@@ -1,5 +1,11 @@
 # **[https://gluu.co/wallarm-24](https://gluu.co/wallarm-24)**
 
+## Questions:
+* How many externalize policy management?
+* How many of you have multiple IDPs for workforce identity? Multiple IDPs for Consumer identity?
+* How many of you have to show auditors code in order to comply with a security audit of policies? 
+* How many of you leverage SBOMs? 
+
 ## Assumptions
 * Person authn happened
 * Client authn happened
