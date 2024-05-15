@@ -1,7 +1,22 @@
 Short Link to this Page: **[https://gluu.co/wallarm-24](https://gluu.co/wallarm-24)**
 
+## Authz Decision Tree
+
 <img width="1034" alt="image" src="https://github.com/GluuFederation/identerati-office-hours/assets/3717101/f7f1bc20-ed2a-4cf3-9dc9-fb0e909bb1c7">
 
+## 3 Interesting Open Source PDPs
+
+* [OPA](https://github.com/open-policy-agent/opa) - Open Policy Agent
+  * Pros: Rego programming langugage can express any policy! 
+  * Cons: High bar for developers to learn new programming lanaguage
+
+* [OpenFGA](https://github.com/openfga) 
+  * Pros: Relationship based
+  * Cons: Relationship based
+
+* [Cedar](https://github.com/cedar-policy), e.g. [Amazon Verified Permissions](https://aws.amazon.com/verified-permissions/)
+  * Deterministic
+  * Not as flexible (but more expressive then RBAC!)
 
 ## Topic
 
@@ -10,8 +25,4 @@ Controlling access to API endpoints is critical for business success. In the pas
 ## Links
 
 * [IDPro Authz Taxonomy](https://idpro.org/a-taxonomy-of-modern-authorization-models/)
-* [OPA](https://github.com/open-policy-agent/opa) - Open Policy Agent
-* [OpenFGA](https://github.com/openfga)
-* [Cedar](https://github.com/cedar-policy)
-* [Amazon Verified Permissions](https://aws.amazon.com/verified-permissions/)
 * [Identerati Office Hours Episode 4](https://gluu.co/ioh-wiki-4)
