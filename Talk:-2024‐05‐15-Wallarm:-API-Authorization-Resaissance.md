@@ -8,6 +8,7 @@ Controlling access to API endpoints is critical for business success. In the pas
 
 * [IDPro Authz Taxonomy](https://idpro.org/a-taxonomy-of-modern-authorization-models/)
 * [OPA](https://github.com/open-policy-agent/opa) - Open Policy Agent
-* [OpenFGA](.)
-* [Cedar]()
+* [OpenFGA](https://github.com/openfga)
+* [Cedar](https://github.com/cedar-policy)
 * [Amazon Verified Permissions](https://aws.amazon.com/verified-permissions/)
+* [Identerati Office Hours Episode 4](https://gluu.co/ioh-wiki-4)
