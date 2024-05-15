@@ -2,7 +2,7 @@ Short Link to this Page: **[https://gluu.co/wallarm-24](https://gluu.co/wallarm-
 
 ## Assumptions
 * Person authn happened
-* OAuth Client authn happened
+* Client authn happened
   * Client has previously registered and obtained a client_id 
   * Cliont has obtained a JWT access token, optionally on behalf of a person
   * Client authn can happen via either:
