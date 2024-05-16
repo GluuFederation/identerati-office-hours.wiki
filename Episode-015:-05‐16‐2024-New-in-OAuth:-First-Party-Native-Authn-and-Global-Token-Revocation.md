@@ -10,8 +10,10 @@ Discussion of two emerging OAuth Specs: First Party Native Authentication and Gl
 
 ## Questions
 
+* Discovery: `global_token_revocation_endpoint`
+* What about revoking Client Credential Grant tokens? 
 * No scope is defined for the revoke endpoint? Maybe say SHOULD be protected with `oauth_global_token_revocation_allowed`
-* 
+
 
 ## Homework 
 
