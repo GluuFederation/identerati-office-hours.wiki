@@ -16,6 +16,7 @@ Discussion of two emerging OAuth Specs: First Party Native Authentication and Gl
 * [Security Event Tokens](https://www.rfc-editor.org/rfc/rfc8417.html)
 * [Subject Identifiers for Security Event Tokens](https://www.rfc-editor.org/rfc/rfc9493.html) 
 * [OAuth 2 Client ID Scheme](https://www.ietf.org/archive/id/draft-looker-oauth-client-id-scheme-00.html)
+* [OpenID Continuous Access Evaluation Profile](https://openid.net/specs/openid-caep-specification-1_0.html)
 
 ## Screenshots
 
