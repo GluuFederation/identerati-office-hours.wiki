@@ -31,4 +31,4 @@ Do proposed decentralized identity solutions share some common patterns with Bit
 
 ## Livestream Audio Archive
 
-[Will Be Here](.)
+[Here](https://drive.google.com/file/d/1LWKIcc1uWKmBTkUgp6_RbU2yGJjZ1ljr/view?usp=drive_link)
