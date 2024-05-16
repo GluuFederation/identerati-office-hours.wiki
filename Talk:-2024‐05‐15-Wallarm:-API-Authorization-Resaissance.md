@@ -11,7 +11,7 @@
 * Person authn happened
 * Client authn happened
   * Client has previously registered and obtained a client_id 
-  * Cliont has obtained a JWT access token, optionally on behalf of a person
+  * Client has obtained a JWT access token, optionally on behalf of a person
   * Client authn can happen via either:
      * shared secret
      * MTLS/SPIFFIE
