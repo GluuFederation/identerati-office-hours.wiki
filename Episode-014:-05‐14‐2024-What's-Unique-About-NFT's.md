@@ -1,7 +1,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Stephen Wilson](https://www.linkedin.com/in/lockstep/), Principal Analyst [Constellation Research](https://www.constellationr.com/)
-* Co-Host: [John Wolpert](https://www.linkedin.com/in/johnwolpert/), Author of [The Two Butt Rule](https://a.co/d/9e4ghnh)
+* Co-Host: [Otto Mora](https://www.linkedin.com/in/otto-mora/), Tech. Product Manager - [Polygon ID](https://www.polygonid.com/)
 
 [Linkedin Event](https://www.linkedin.com/events/episode014-what-suniqueaboutnft7190833786236932096/)
 
