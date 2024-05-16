@@ -1,6 +1,10 @@
 # **[https://gluu.co/wallarm-24](https://gluu.co/wallarm-24)**
 
-## Questions:
+## Topic
+
+Controlling access to API endpoints is critical for business success. In the past 5 years, there has been a plethora of new authorization solutions. Is it finally time to externalize policies, i.e. to remove them from API code and Gateways? Fine Grain? Course Grain? What's a developer to do?
+
+## Audience Questions:
 * How many externalize policy management?
 * How many of you have multiple IDPs for workforce identity? Multiple IDPs for Consumer identity?
 * How many of you have to show auditors code in order to comply with a security audit of policies? 
@@ -41,11 +45,7 @@
   * Deterministic
   * Not as flexible (but more expressive then RBAC!)
 
-## Topic
-
-Controlling access to API endpoints is critical for business success. In the past 5 years, there has been a plethora of new authorization solutions. Is it finally time to externalize policies, i.e. to remove them from API code and Gateways? Fine Grain? Course Grain? What's a developer to do?
-
-## Homework
+## Read Also
 
 * [IDPro Authz Taxonomy](https://idpro.org/a-taxonomy-of-modern-authorization-models/)
 * [Identerati Office Hours Episode 4:  Authz Renaissance: Why now?](https://gluu.co/ioh-wiki-4)
