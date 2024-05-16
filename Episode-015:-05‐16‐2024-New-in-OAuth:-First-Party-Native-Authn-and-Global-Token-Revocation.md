@@ -16,7 +16,7 @@ Discussion of two emerging OAuth Specs: First Party Native Authentication and Gl
 
 ### Global Token Revocation
 
-* What about revoking Client Credential Grant tokens? 
+* What about revoking Client Credential Grant tokens? RFC 9493 defines "
 * This spec adds OP metadata `global_token_revocation_endpoint`. Why not suggest a scope for protection like `global_token_revocation_allowed`?
 
 ## Homework 
