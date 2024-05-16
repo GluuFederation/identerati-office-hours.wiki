@@ -10,7 +10,7 @@ Discussion of two emerging OAuth Specs: First Party Native Authentication and Gl
 
 ## Questions
 
-* No scope is defined for the revoke endpoint? Maybe say SHOULD be protected with `global_token_revocation_allowed`
+* No scope is defined for the revoke endpoint? Maybe say SHOULD be protected with `oauth_global_token_revocation_allowed`
 * 
 
 ## Homework 
