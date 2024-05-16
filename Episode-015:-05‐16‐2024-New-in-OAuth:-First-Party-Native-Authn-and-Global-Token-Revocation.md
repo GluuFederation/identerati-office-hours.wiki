@@ -12,7 +12,7 @@ Discussion of two emerging OAuth Specs: First Party Native Authentication and Gl
 ## Homework 
 
 * [OAuth 2.0 for First-Party Native Applications](https://datatracker.ietf.org/doc/draft-parecki-oauth-first-party-apps/)
-* [Global Token Revocation](https://www.ietf.org/archive/id/draft-parecki-oauth-global-token-revocation-03.html)
+* [Global Token Revocation](https://datatracker.ietf.org/doc/draft-parecki-oauth-global-token-revocation/)
 * [Security Event Tokens](https://www.rfc-editor.org/rfc/rfc8417.html)
 * [Subject Identifiers for Security Event Tokens](https://www.rfc-editor.org/rfc/rfc9493.html) 
 * [OAuth 2 Client ID Scheme](https://www.ietf.org/archive/id/draft-looker-oauth-client-id-scheme-00.html)
