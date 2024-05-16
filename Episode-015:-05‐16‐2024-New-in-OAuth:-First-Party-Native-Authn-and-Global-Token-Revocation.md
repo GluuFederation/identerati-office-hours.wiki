@@ -8,16 +8,6 @@
 
 Discussion of two emerging OAuth Specs: First Party Native Authentication and Global Token Revocation.
 
-## Questions
-
-### First Party Native Authn
-* Why was a new code flow needed without the browser? 
-* What is the current state? Any new drafts? Feedback from OAuth WG members? 
-
-### Global Token Revocation
-
-* What about revoking Client Credential Grant tokens? URI requires some way to reference a client by URI? 
-* This spec adds OP metadata `global_token_revocation_endpoint`. Why not suggest a scope for protection like `global_token_revocation_allowed`?
 
 ## Homework 
 
@@ -32,6 +22,17 @@ Discussion of two emerging OAuth Specs: First Party Native Authentication and Gl
 ![first-party-request](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/08104289-57cf-48c5-a35d-08835dda9a0a)
 ![revoke-request](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/dfb63154-367f-4091-bbfa-34e68a5ad464)
 ![chain-trust-device](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/a651bb83-854d-4e64-85e8-0659950b8494)
+
+## Questions
+
+### First Party Native Authn
+* Why was a new code flow needed without the browser? 
+* What is the current state? Any new drafts? Feedback from OAuth WG members? 
+
+### Global Token Revocation
+
+* What about revoking Client Credential Grant tokens? URI requires some way to reference a client by URI? 
+* This spec adds OP metadata `global_token_revocation_endpoint`. Why not suggest a scope for protection like `global_token_revocation_allowed`?
 
 ## Livestream Audio Archive
 
