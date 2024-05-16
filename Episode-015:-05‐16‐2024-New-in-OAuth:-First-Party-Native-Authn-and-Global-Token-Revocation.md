@@ -8,6 +8,11 @@
 
 Discussion of two emerging OAuth Specs: First Party Native Authentication and Global Token Revocation.
 
+## Questions
+
+* No scope is defined for the revoke endpoint? Maybe say SHOULD be protected with `global_token_revocation_allowed`
+* 
+
 ## Homework 
 
 * [OAuth 2.0 for First-Party Native Applications](https://www.ietf.org/archive/id/draft-parecki-oauth-first-party-native-apps-00.html)
