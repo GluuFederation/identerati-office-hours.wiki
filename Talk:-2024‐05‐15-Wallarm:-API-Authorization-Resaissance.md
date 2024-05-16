@@ -19,7 +19,7 @@
 
 ## Course Grain v. Fine Grain? 
 * Course Grain? 
-  * Should this HTTP request URL Path + OAuth Access Token Scope value
+  * Filter requests, e.g. allow POST to URL only with OAuth access token scope value = "write" 
 * Fine Grain? 
   * Should the drop down be greyed out?
 
