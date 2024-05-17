@@ -47,6 +47,8 @@ Controlling access to API endpoints is critical for business success. In the pas
   * Deterministic
   * Not as flexible (but more expressive then RBAC!)
 
+* Honorable mention: [Alpha](https://alfa.guide/), [Topaz](https://www.topaz.sh/), [Cerbos](https://docs.cerbos.dev/cerbos/latest/index.html), [OSO](https://github.com/osohq/oso), [OPAL](https://github.com/permitio/opal)
+
 ## Read Also
 
 * [IDPro Authz Taxonomy](https://idpro.org/a-taxonomy-of-modern-authorization-models/)
