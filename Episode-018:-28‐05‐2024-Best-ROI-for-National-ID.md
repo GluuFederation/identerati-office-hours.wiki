@@ -2,7 +2,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Panelist: [Kalyan Kulkarni](https://www.linkedin.com/in/kkkulkarni/) Co-Founder/CEO of [AyanWorks](https://www.ayanworks.com/)
 * Panelist: [Armando Peña](https://www.linkedin.com/in/ajmanzueta/) Digital Transformation Director at the Ministry of Economy, Planning and Development, Dominican Republic
-* Panelist: [[Jacques von Benecke](https://www.linkedin.com/in/jacquesvonbenecke/overlay/about-this-profile/)](https://www.linkedin.com/in/jacquesvonbenecke/) CTO Druk Holding and Investment
+* Panelist: [Jacques von Benecke](https://www.linkedin.com/in/jacquesvonbenecke/overlay/about-this-profile/) CTO Druk Holding and Investment
 
 
 [Linkedin Event](https://www.linkedin.com/events/episode018-bestroifornationalid7194510433456693248/)
