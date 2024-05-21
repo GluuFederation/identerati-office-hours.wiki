@@ -13,9 +13,13 @@ Identity fraud is becoming big business. New web sites like OnlyFake.org (now re
 
 * What are the current attacks that use or could use deep fake technology? 
 
+* In the article, it mentioned that payments are targeted unless crypto is up. BTC traded over $70k this week, so do you see more activity in crypto right now? 
+
+* Are challenger banks more concerned about preventing deep fake attacks then established banks? Why is that the case? 
+
 * As a vendor, what did you see as the key challenges to detecting deep fakes? 
 
-* 
+* What is a multi-layer AI defense look like. What aspects of the video do you analyze? 
 
 ## Homework 
 
