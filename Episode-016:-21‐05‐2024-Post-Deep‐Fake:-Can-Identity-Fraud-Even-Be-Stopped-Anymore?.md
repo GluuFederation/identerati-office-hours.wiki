@@ -23,6 +23,8 @@ Identity fraud is becoming big business. New web sites like OnlyFake.org (now re
 
 * If it were halftime, and we were looking at the scoreboard, are the fraudsters winning? 
 
+* How do you differntiate from ID.ME, Clear, Dentity, SmileID etc. ? 
+
 ## Homework 
 
 * [“The arms race is on” – AU10TIX’s Ofer Friedman on the AI deepfake threat](https://paymentexpert.com/2024/05/03/au10tixs-ofer-friedman-ai-deepfake/)
