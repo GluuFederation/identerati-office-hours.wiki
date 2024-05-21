@@ -11,9 +11,6 @@ Software to assist with Identity Governance, and reviewing user's access has bee
 
 ## Homework 
 
-* [What's Unique About NFTs](https://lockstep.com.au/whats-unique-about-nfts/)
-
-
 [White paper based on DoD Identity Governance project](https://www.opentext.com/customers/us-department-of-defense-contractor)
 [Talk](https://www.youtube.com/watch?v=yzDSk2zzQCU)
 
