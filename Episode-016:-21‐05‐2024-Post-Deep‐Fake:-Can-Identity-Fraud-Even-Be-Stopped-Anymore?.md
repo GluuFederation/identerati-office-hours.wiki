@@ -27,6 +27,8 @@ Identity fraud is becoming big business. New web sites like OnlyFake.org (now re
 
 * How do you differntiate from ID.ME, Clear, Dentity, SmileID etc. ? 
 
+* Have you seen much interest in Re-usable identity? How reusable is it if you need a different reusable identity at every RP? 
+
 ## Homework 
 
 * [“The arms race is on” – AU10TIX’s Ofer Friedman on the AI deepfake threat](https://paymentexpert.com/2024/05/03/au10tixs-ofer-friedman-ai-deepfake/)
