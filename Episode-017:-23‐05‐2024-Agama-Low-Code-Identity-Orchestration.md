@@ -12,6 +12,7 @@ Agama is a domain specific language ("DSL") for identity orchestration. It's gov
 ## Homework 
 
 * [Agama Docs](https://docs.jans.io/head/agama/introduction/)
+* [Agama Landing Page](https://gluu.org/agama-lab)
 * [Agama Project of the Week Videos](https://gluu.org/agama-project-of-the-week/)
 * [Agama Lab](https://cloud.gluu.org/agama-lab)
 
