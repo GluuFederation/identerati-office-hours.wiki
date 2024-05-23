@@ -16,6 +16,16 @@ Agama is a domain specific language ("DSL") for identity orchestration. It's gov
 * [Agama Project of the Week Videos](https://gluu.org/agama-project-of-the-week/)
 * [Agama Lab](https://cloud.gluu.org/agama-lab)
 
+## Takeaways
+
+* Real-time debugging would be nice. This might be more of an IDP feature then an Agama feature per se. Could the Agama transpiler provide some runtime interface to get back debug info or to insert a break? Also, an Agama policy language extension for Visual Studio Code would be nice, not necessarily as an alternative to the drag and drop interface, but for people who are reviewing the actual Agama source code. 
+
+* Gluu is targeting Agama support for both Keycloak and Janssen Auth Server. This would make Agama the only identity orchestration solution that runs on more then one IDP. Mike is not sure if any other IDPs will adopt it, perhaps because as Prabath points out, vendors might not want easy portability of this kind of custom code.
+
+* In both the Jans and Keycloak implementations, an Agama Flow is invoked by specifying the `acr_values` param of an [OpenID Connect Authn Request](https://openid.net/specs/openid-connect-core-1_0.html#AuthRequest). It could be possible to invoke a flow in another way, but that would be up to the IDP.
+
+* The four "special" agama commands or "blocks" are : RRF, RFAC, Trigger and Call. The rest of Agama will look pretty similar to other programming languages. You could think of Agama as a very tight interface that facilitates re-use of code.
+
 ## Livestream Audio Archive
 
 [Here](https://drive.google.com/file/d/1v1UBu_UVVEXwffuHUN8ruf4LTWgsu2A4/view?usp=sharing)
