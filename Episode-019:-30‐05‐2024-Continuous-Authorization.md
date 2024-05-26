@@ -2,7 +2,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Identerati
 
-[Linkedin Event Will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode019-continuousauthorizat7200355702454837249/)
 
 ## Description
 
