@@ -1,7 +1,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Jim Montgomery](https://www.linkedin.com/in/jimmontgomery/)
-* Co-Host: [ ](.)
+* Co-Host: [Frank Wray](https://www.linkedin.com/in/frankwray/)
 
 [Linkedin Event Will Be Here](.)
 
