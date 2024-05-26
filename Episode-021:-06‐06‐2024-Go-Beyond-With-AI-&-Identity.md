@@ -4,7 +4,7 @@
 * Guest: [Mike Berthold](https://www.linkedin.com/in/mikeberthold/), Senior Solutions Architect [Okta](https://okta.com)
 * Co-Host: [Gautam Hazari](https://www.linkedin.com/in/gautam-hazari/), CTO [Sekura.id](https://sekura.id/)
 
-[Linkedin Event Will Be Here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode021-gobeyondwithai-ident7200618569909346304/)
 
 ## Description
 
