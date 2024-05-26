@@ -3,7 +3,7 @@
 * Guest: [Jim Montgomery](https://www.linkedin.com/in/jimmontgomery/)
 * Co-Host: [Frank Wray](https://www.linkedin.com/in/frankwray/)
 
-[Linkedin Event Will Be Here](.)
+[Linkedin Event](https://www.linkedin.com/events/identitygovernanceforthewholeen7200359669708513280/)
 
 ## Description
 
