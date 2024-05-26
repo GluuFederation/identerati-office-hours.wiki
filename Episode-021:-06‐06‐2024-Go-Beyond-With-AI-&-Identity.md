@@ -1,6 +1,6 @@
 ## Title: Go Beyond With AI & Identity
 
-* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder / CEO [Gluu](https://gluu.org)
 * Guest: [Mike Berthold](https://www.linkedin.com/in/mikeberthold/), Senior Solutions Architect [Okta](https://okta.com)
 * Co-Host: [Gautam Hazari](https://www.linkedin.com/in/gautam-hazari/), CTO [Sekura.id](https://sekura.id/)
 
