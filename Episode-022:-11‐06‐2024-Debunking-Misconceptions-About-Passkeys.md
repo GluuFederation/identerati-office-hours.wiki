@@ -5,7 +5,7 @@ Title: Debunking Misconceptions About Passkeys
 * Guest: [Tim Cappalli](https://www.linkedin.com/in/timcappalli/), Identity Standards & Strategy @ Okta
 * Co-Host: [Matthew Miller](https://www.linkedin.com/in/iammatthewmiller/) Software Engineering Technical Leader at Cisco
 
-[Linkedin Event Will Be Here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode022-debunkingmisconcepti7200362778124034048/)
 
 ## Description
 
