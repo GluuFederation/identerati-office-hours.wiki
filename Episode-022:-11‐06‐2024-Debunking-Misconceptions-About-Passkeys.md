@@ -18,7 +18,7 @@ In this episode Tim and Matthew are going to discuss the top misconceptions.
 ## Homework 
 
 * [What are Passkeys?](https://passkeys.dev/docs/intro/what-are-passkeys/)
-* [Known Issues](https://passkeys.dev/docs/reference/known-issues/)
+* [Known Passkey Issues](https://passkeys.dev/docs/reference/known-issues/)
 *  Extra Credit: [Why Passkey Implementation is 100x Harder Than You Think – Misconceptions, Pitfalls and Unknown Unknowns](https://www.corbado.com/blog/passkey-implementation-pitfalls-misconceptions-unknowns) 
 
 ## Takeaways 
