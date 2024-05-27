@@ -4,7 +4,7 @@
 * Guest: [Shayne Miel](https://www.linkedin.com/in/shaynemiel/), Principal Engineer, [Cisco](https://cisco.com)
 * Co-Host: [Mike Kiser](https://www.linkedin.com/in/mike-kiser/), Director of Strategy and Standards, [Sailpoint](https://sailpoint.com)
 
-[Linkedin Event Will Be Here](.)
+[Linkedin Event](https://www.linkedin.com/events/sharedsignals-caep7200903786519814144/)
 
 ## Description
 
