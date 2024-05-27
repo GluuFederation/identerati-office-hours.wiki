@@ -1,8 +1,8 @@
 ## Title: Shared Signals / CAEP
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Shayne Miel](https://www.linkedin.com/in/shaynemiel/)
-* Co-Host: [Mike Kiser](https://www.linkedin.com/in/mike-kiser/)
+* Guest: [Shayne Miel](https://www.linkedin.com/in/shaynemiel/), Principal Engineer, [Cisco](https://cisco.com)
+* Co-Host: [Mike Kiser](https://www.linkedin.com/in/mike-kiser/), Director of Strategy and Standards, [Sailpoint](https://sailpoint.com)
 
 [Linkedin Event Will Be Here](.)
 
