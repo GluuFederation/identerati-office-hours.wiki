@@ -1,0 +1,24 @@
+## Title: Shared Signals / CAEP
+
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Guest: [Shayne Miel](https://www.linkedin.com/in/shaynemiel/)
+* Co-Host: [Mike Kiser](https://www.linkedin.com/in/mike-kiser/)
+
+[Linkedin Event Will Be Here](.)
+
+## Description
+
+Shared Signals wants to limit the damage of compromised accounts used from one website to gain access to accounts on another website. CAEP uses the Shared Signals event framework to defines some typical events: Session Revoked, Credential Change, Assurance Level Change, Device Compliance Change, Session Established. What's the current state of Shared Singals and CAEP? What are the enterprise use cases? What are the lessons learned from the "big IDP" space implementing this standard? 
+
+## Homework 
+
+* [OIDF WG Share Signals](https://openid.net/wg/sharedsignals/)
+* [CAEP 1.0 - Implementer's Draft](https://openid.net/specs/openid-sharedsignals-framework-1_0.html)
+
+## Takeaways 
+
+* TBD
+
+## Livestream Audio Archive
+
+[Will be Here](.)
