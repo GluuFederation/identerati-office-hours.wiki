@@ -1,4 +1,4 @@
-## Title: Go Beyond With AI & Identity
+## Title: Mobile Authentication Using OAuth and FIDO
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Godwin Amila](https://www.linkedin.com/in/godwin-amila/), Associate Director / Solutions Architect, [WSO2](https://wso2.com/)
