@@ -1,4 +1,4 @@
-## Title: Mobile Authentication Using OAuth and FIDO
+## Title: Enhancing User Experience in First Party Native Applications
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Godwin Amila](https://www.linkedin.com/in/godwin-amila/), Associate Director / Solutions Architect, [WSO2](https://wso2.com/)
@@ -8,11 +8,11 @@
 
 ## Description
 
-TBD
+In native mobile applications, authentication often involves redirecting users to an external browser to complete the login process. This approach disrupts the seamless user experience that mobile app users expect. It is essential to have a standardized approach to authentication in first-party mobile applications to ensure both security and user experience are optimized
 
 ## Homework 
 
-* TBD
+* [Enhancing User Experience in First Party Native Applications](https://medium.com/@godwinamila/enhancing-user-experience-in-first-party-native-applications-7aa6b724da40)
 
 ## Takeaways 
 
