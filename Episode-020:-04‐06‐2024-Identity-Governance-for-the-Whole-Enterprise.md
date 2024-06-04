@@ -1,7 +1,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Jim Montgomery](https://www.linkedin.com/in/jimmontgomery/), Techno Wizard at [TriVir](https://trivir.com/)
-* Co-Host: [Frank Wray](https://www.linkedin.com/in/frankwray/), Director, Identity & Access Management PracticeDirector, Identity & Access Management Practice, [Templar Shield](https://www.templarshield.com/)
+* Co-Host: [Frank Wray](https://www.linkedin.com/in/frankwray/), Director, Identity & Access Management Practice, [Templar Shield](https://www.templarshield.com/)
 
 [Linkedin Event](https://www.linkedin.com/events/identitygovernanceforthewholeen7200357817797533696/theater/)
 
