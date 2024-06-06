@@ -19,7 +19,13 @@ AI represents a huge opportunity for digital identity advancement potential: pro
 
 ## Takeaways 
 
-* TBD
+* Advances in AI are impacting many areas of identity and security. Some of the impacts we discussed were: deep fake videos, smarter phishing emails, behavioral biometrics, less burdensome workforce access certification campaigns, side channel attacks. Enterprise identity architects must prioritize based on which AI solutions offer the most impact.
+
+* AI is contributing to the need for a more "continuous" security posture. But enterprise's ability to evaluate policies is not new: even old products like Siteminder and IBM TAM were "Policy Decision Points". For applications to use AI, developers will need to change how they use with the security infrastructure.
+
+* AI is driving advances in behavorial biometrics. Smart phones present a new opportunity to collect data about people. If it were non-identifying (e.g. gyro data), perhaps it could be useful for authentication without degrading privacy. Although the idea that the device is collecting data to build a behaviorial biometric profile that consumers don't understand might be creepy to some people.
+
+* LLM's are really good at writing phishing emails (or SMS). But is this an "identity" problem? 
 
 ## Livestream Audio Archive
 
