@@ -4,7 +4,7 @@
 * Guest: [Mike Berthold](https://www.linkedin.com/in/mikeberthold/), Senior Solutions Architect [Okta](https://okta.com)
 * Co-Host: [Gautam Hazari](https://www.linkedin.com/in/gautam-hazari/), CTO [Sekura.id](https://sekura.id/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode021-gobeyondwithai-ident7200618569909346304/)
+[Linkedin Event](https://www.linkedin.com/events/gobeyondwithai-identity7200613540808855553/theater/)
 
 ## Description
 
@@ -29,4 +29,4 @@ AI represents a huge opportunity for digital identity advancement potential: pro
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1jkRs-BkfRxaL2kG-1K9i63lNceUy70qV/view?usp=sharing)
