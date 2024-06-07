@@ -1,8 +1,8 @@
 ## Title: Holy Grail: A Physical and Logical Access Card
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest:  [Mike Baker](https://www.linkedin.com/in/mikebaker1/)
-* Guest: [Darren Wieder](https://www.linkedin.com/in/darren-wieder-5a02011/)
+* Guest:  [Mike Baker](https://www.linkedin.com/in/mikebaker1/), Dir. of Channel Sales [Sentry](https://sentryenterprises.com/)
+* Guest: [Darren Wieder](https://www.linkedin.com/in/darren-wieder-5a02011/), VP Sales [Sentry](https://sentryenterprises.com/)
 
 [Linkedin Event will be here](.)
 
