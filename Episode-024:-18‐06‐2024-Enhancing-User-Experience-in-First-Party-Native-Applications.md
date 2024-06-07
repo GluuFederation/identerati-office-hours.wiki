@@ -4,7 +4,7 @@
 * Guest: [Godwin Amila](https://www.linkedin.com/in/godwin-amila/), Associate Director / Solutions Architect, [WSO2](https://wso2.com/)
 * Co-Host: [Rifaat Shekh-Yusef](https://www.linkedin.com/in/rifaat-shekh-yusef-438905/), Director of Engineering - Identity & Cybersecurity Consulting, [EY](https://www.ey.com/)
 
-[Linkedin Event Will Be Here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode024-enhancinguserexperie7204936586860367872/)
 
 ## Description
 
