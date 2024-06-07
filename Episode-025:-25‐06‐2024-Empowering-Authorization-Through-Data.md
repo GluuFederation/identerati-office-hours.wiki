@@ -2,9 +2,9 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Eric Anderson](https://www.linkedin.com/in/identityalchemist/), Identity Alchemist
-* Co-Host: [?](.)
+* Co-Host: [Dr. Rogério Rondini](https://www.linkedin.com/in/rrondini/), Senior Manager Digital Identity at [PwC](https://www.pwc.com/) Cybersecurity Forensics & Privacy
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode025-empoweringauthorizat7204947965499568128/)
 
 ## Description
 
