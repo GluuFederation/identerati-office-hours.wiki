@@ -4,7 +4,7 @@
 * Guest: [Sebastian Rohr](https://www.linkedin.com/in/sebastianrohr/), Co-Founder [Umbrella Associates](https://www.umbrella.associates/)
 * Co-Host: [Henk Marsman](https://www.linkedin.com/in/henkmarsman/), Principal Consultant Identity and Access Management, [SonicBee](https://www.sonicbee.eu/)
 
-[Linkedin Event Will Be Here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode023-eic2024debrief7204929603239350272/)
 
 ## Description
 
