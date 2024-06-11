@@ -22,7 +22,7 @@ In this episode Tim and Matthew are going to discuss the top misconceptions:
 * passkeys sync my biometric data
 * websites get my biometrics
 * passkeys don't work on linux
-* attestation is DRM 
+* User Verification is DRM 
 
 ## Homework 
 
