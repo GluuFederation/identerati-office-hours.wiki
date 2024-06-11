@@ -5,7 +5,7 @@ Title: Debunking Misconceptions About Passkeys
 * Guest: [Tim Cappalli](https://www.linkedin.com/in/timcappalli/), Identity Standards & Strategy @ Okta
 * Co-Host: [Matthew Miller](https://www.linkedin.com/in/iammatthewmiller/) Software Engineering Technical Leader at Cisco
 
-[Linkedin Event](https://www.linkedin.com/events/episode022-debunkingmisconcepti7200362778124034048/)
+[Linkedin Event](https://www.linkedin.com/events/debunkingmisconceptionsaboutpas7200360808755699713/theater/?lipi=urn%3Ali%3Apage%3Ad_flagship3_event%3B%2B7WWoAUjRPuNuZFekTixLQ%3D%3D)
 
 ## Description
 
@@ -33,8 +33,14 @@ In this episode Tim and Matthew are going to discuss the top misconceptions:
 
 ## Takeaways 
 
-* TBD
+* Is there the potential for lockin? Yes, although the same case could be made for any password manager. But I think it's defensible. In chapter one of his awesome book [The Effective Engineer](https://a.co/d/i7ZD1LL), Edmond Lau says "Focus on High-Leverage Activities"--i.e. focus on the tasks that produce the most value. Are passkeys perfect--heck no! But for consumers, the biggest attack surface area is stolen passwords and phishing. So if we can reduce this impact, and reduce vendor lock-in later, as General Patton said, "A good plan [diligently] executed now is better than a perfect plan executed next week". 
+
+* When you register a FIDO credential, you are not storing any biometric template on the server, or providing any identifier that can be used by third parties to correlate you (like your gmail or apple id). Importantly, a federated IDP cannot track the websites you visit, because the keychain delivers the key to your browser--it doesn't return tokens to the RP. Matt mentioned that the FIDO specs might even deprecate sending the modality of the second factor (e.g. fingerprint, pin, etc) to the RP. 
+
+* While IMHO passkeys were initially targeted at consumers, workforce adoption is possible. To paraphrase Tim, it's closer then ever. But there are still gaps in user experience that may present challenges to workforce deployments, like enrollment or weird behavior from browsers supporting "legacy" passkey features. 
+
+* Webauthn is about the browser, but for mobile (iOS / Android) operating system calls it's mostly analogous. IMHO, passkey adoption may make more sense in first party mobile applications where there is more control of the user experience. The variety of browsers and end user FIDO devices make passkey support for workforce or consumer web authentication somewhat unpredictable. First party native applications don't need claims, they just need authn, so passkeys are a great fit--offering better user experience, security and privacy. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1afd-Nc4cacJ3B4ddown8oiDDYedPhj65/view?usp=sharing)
