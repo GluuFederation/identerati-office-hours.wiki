@@ -15,14 +15,15 @@ Tim wrote on Linkedin:
 
 In this episode Tim and Matthew are going to discuss the top misconceptions:
 
-* passkeys are just big tech lock in
-* passkeys are proprietary
-* passkeys require my phone every time
-* a password in a password manager is just as secure
-* passkeys sync my biometric data
-* websites get my biometrics
-* passkeys don't work on linux
-* User Verification is DRM 
+* User Verification is DRM  - Tim
+* Passkeys are just big tech lock in. What is CXP? - Matt
+* passkeys are proprietary - Tim
+* passkeys sync my biometric data / websites get my biometrics- Matt
+* Enterprises waiting for passkey panacea - Tim
+* Passkey = federated login * Tim
+* Passkeys require my phone every time - Matt
+* a password in a password manager is just as secure - Tim
+* passkeys don't work on linux - Matt
 
 ## Homework 
 
