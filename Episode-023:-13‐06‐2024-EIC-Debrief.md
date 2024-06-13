@@ -18,17 +18,15 @@ Couldn't make it to "EIC" (the European Identity Conference)? Luckily Sebastian 
 
 ## Topics
 
-* Martin's main message (**Sebastian**)
-
 * Passkey Takeaway (**Henk**)
 
-* John Phillips said "2024 is the year that Decentralised Identity became centre stage" ... but what was your takeaway on Verfiable Credentials? (**Sebastian**)
+* John Phillips said "2024 is the year that Decentralised Identity became centre stage" ... but what was your takeaway on Verfiable Credentials?
 
-* Authz takeaway for enterprise (**Henk**) - Is an AI the ultimate policy authoring tool? 
+* Authz takeaway for enterprise... is an AI the ultimate policy authoring tool? 
 
-* Most notable IAG Innovation (**Sebastian**)
+* Most notable IAG Innovation 
 
-* Cool biometric product / application (**Henk**)
+* Cool biometric product / application 
 
 ## Livestream Audio Archive
 
