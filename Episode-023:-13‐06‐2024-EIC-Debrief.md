@@ -30,7 +30,7 @@ Couldn't make it to "EIC" (the European Identity Conference)? Luckily Sebastian 
 
 * Cool biometric product / application (**Henk**)
 
-* Ping/FR vibe (**Sebastian**)
+* Intractable Challenges (**Sebastian**)
 
 ## Livestream Audio Archive
 
