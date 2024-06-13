@@ -30,8 +30,6 @@ Couldn't make it to "EIC" (the European Identity Conference)? Luckily Sebastian 
 
 * Cool biometric product / application (**Henk**)
 
-* Intractable challenges - where didn't we make progress? (**Sebastian**)
-
 ## Livestream Audio Archive
 
 [Will be Here](.)
