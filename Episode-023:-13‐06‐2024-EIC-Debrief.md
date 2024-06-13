@@ -24,13 +24,13 @@ Couldn't make it to "EIC" (the European Identity Conference)? Luckily Sebastian 
 
 * John Phillips said "2024 is the year that Decentralised Identity became centre stage" ... but what was your takeaway on Verfiable Credentials? (**Sebastian**)
 
-* Authz takeaway for enterprise (**Henk**)
+* Authz takeaway for enterprise (**Henk**) - Is an AI the ultimate policy authoring tool? 
 
 * Most notable IAG Innovation (**Sebastian**)
 
 * Cool biometric product / application (**Henk**)
 
-* Intractable Challenges (**Sebastian**)
+* Intractable challenges - where didn't we make progress? (**Sebastian**)
 
 ## Livestream Audio Archive
 
