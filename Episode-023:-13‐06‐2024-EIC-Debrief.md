@@ -18,7 +18,7 @@ Couldn't make it to "EIC" (the European Identity Conference)? Luckily Sebastian 
 
 ## Topics
 
-* Passkey Takeaway (**Henk**)
+* Passkey Takeaway
 
 * John Phillips said "2024 is the year that Decentralised Identity became centre stage" ... but what was your takeaway on Verfiable Credentials?
 
@@ -28,6 +28,16 @@ Couldn't make it to "EIC" (the European Identity Conference)? Luckily Sebastian 
 
 * Cool biometric product / application 
 
+## Takeways
+
+* Wallets take center stage! Digital identity mandates in the EU and more investment in the technology will lead to quicker adoption. Enterprises will have new options for identity proofing workforce, and interacting with consumers.  But the timing is still unclear, as there are still many business, legal and technicals details to figure out. 
+
+* LLMs could help with some of the mundane tasks of IGA, like access certification campaigns. Low-code offerings and DSLs could become even more userful tools if LLMs can train on these tools. The hottest new programming language is English! 
+
+* The Authorati (authz gurus) may be the new Identerati! New authz vendors attended EIC for the first time, like Cerbos. The OpenID Foundation AuthZen working group is making progress to provide a common interface for applications to use a RESTful API to obtain authz decisions. Umbrella Associates Authz beer was laucnhed... clearly things are happening in this space. But how will enterprises govern non-RBAC authz approaches? Not clear? Maybe AI? 
+
+* Next year in Berlin? See you there! 
+
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[Here](https://drive.google.com/file/d/1E-VC_nfUmQI0WRICQbSkRrN_OnEB0nOw/view?usp=sharing)
