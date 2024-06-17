@@ -13,6 +13,7 @@ In native mobile applications, authentication often involves redirecting users t
 ## Homework 
 
 * [Enhancing User Experience in First Party Native Applications](https://medium.com/@godwinamila/enhancing-user-experience-in-first-party-native-applications-7aa6b724da40)
+* [Janssen Project "Mobile DPoP / FIDO" wiki page](https://github.com/JanssenProject/jans/wiki/Mobile-DPoP-FIDO-Authn) and [Jans Chip Android Project](https://github.com/JanssenProject/jans/tree/main/demos/jans-chip/android)
 
 ## Takeaways 
 
