@@ -19,7 +19,7 @@ with a focus on Europe by Wolfi Christi and Alan Toner.
 
 #### Extra Credit Homework
 
-* Legal Paper:[Chain-Link Confidentiality](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2045818) approach to protecting online privacy. 
+* Legal Paper: [Chain-Link Confidentiality](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2045818) approach to protecting online privacy. 
 * [Summary IIW 37 Session 11B](https://ericscouten.dev/2023/iiw/#session-11b-selective-disclosure-is-useless-we-have-receipts) Selective Disclosure is Useless: We Have Receipts
 
 ## Takeaways 
