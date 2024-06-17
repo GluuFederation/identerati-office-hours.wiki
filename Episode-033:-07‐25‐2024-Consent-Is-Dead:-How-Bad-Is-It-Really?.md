@@ -17,7 +17,7 @@ identity graph system based on an analysis of software documentation
 with a focus on Europe by Wolfi Christi and Alan Toner.
 * [Sustainable Privacy](https://github.com/SmithSamuelM/Papers/blob/master/whitepapers/SustainablePrivacy.pdf) by [Samuel M. Smith, Phd](https://www.linkedin.com/in/samuel-m-smith/)
 
-Extra Credit: 
+#### Extra Credit Homework
 
 * Legal Paper:[Chain-Link Confidentiality](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2045818) approach to protecting online privacy. 
 * [Summary IIW 37 Session 11B](https://ericscouten.dev/2023/iiw/#session-11b-selective-disclosure-is-useless-we-have-receipts) Selective Disclosure is Useless: We Have Receipts
