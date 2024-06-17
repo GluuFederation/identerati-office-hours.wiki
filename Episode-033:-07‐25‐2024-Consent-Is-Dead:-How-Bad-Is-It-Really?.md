@@ -12,8 +12,6 @@ At EIC24, Eve laid out a case that digital consent is a fiction. How bad is the 
 
 ## Homework 
 
-Better start early to prepare for this one! 
-
 * [Pervasive identity surveillance for marketing purposes]() A technical report on personal data processing for LiveRamp’s “RampID”
 identity graph system based on an analysis of software documentation
 with a focus on Europe by Wolfi Christi and Alan Toner.
