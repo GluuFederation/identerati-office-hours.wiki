@@ -1,0 +1,33 @@
+## Title: Consent Is Dead: How Bad Is It Really?
+
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Guest:  [Eve Maler](https://www.linkedin.com/in/evemaler/), 
+* Co-Host: [?](.)
+
+[Linkedin Event will be here](.)
+
+## Description
+
+At EIC24, Eve laid out a case that digital consent is a fiction. How bad is the situation? How does it impact identity, security, and privacy? And do identitarians need to start getting their heads around the identity resolution industry?
+
+## Homework 
+
+Better start early to prepare for this one! 
+
+* [Pervasive identity surveillance for marketing purposes]() A technical report on personal data processing for LiveRamp’s “RampID”
+identity graph system based on an analysis of software documentation
+with a focus on Europe by Wolfi Christi and Alan Toner.
+* [Sustainable Privacy](https://github.com/SmithSamuelM/Papers/blob/master/whitepapers/SustainablePrivacy.pdf) by [Samuel M. Smith, Phd](https://www.linkedin.com/in/samuel-m-smith/)
+
+Extra Credit: 
+
+* Legal Paper:[Chain-Link Confidentiality](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2045818) approach to protecting online privacy. 
+* [Summary IIW 37 Session 11B](https://ericscouten.dev/2023/iiw/#session-11b-selective-disclosure-is-useless-we-have-receipts) Selective Disclosure is Useless: We Have Receipts
+
+## Takeaways 
+
+* TBD
+
+## Livestream Audio Archive
+
+[Will be Here](.)
