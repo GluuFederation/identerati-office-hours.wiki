@@ -6,18 +6,16 @@
 
 [Linkedin Event will be here](.)
 
-## Homework 
-
-Read this:
-
 ## Description
 
-Enterprises commonly use terms of conditions and data sharing agreements that do not legally manage consent. The Transparency Performance Schema ("TPS"), developed at [Kantara](https://kantarainitiative.org/), is used by regulators to standardize the consent records of notice to facilitate enterprise enforcement of GDPR transparency and consent regulations.
+Enterprises commonly use terms and conditions and data sharing agreements that do not legally manage consent. The "Transparency Performance Schema for Regulators" (TPS4R), developed at [Kantara](https://kantarainitiative.org/), is a framework designed to provide a standardized approach for enterprises to report and demonstrate their compliance with regulatory requirements related to data transparency and privacy. The schema focuses on performance metrics and transparency reporting, aiming to facilitate clear communication between enterprises and regulatory bodies.
 
+## Homework 
+
+**Read this**:
 
 ### Transparency Performance Schema for Regulators (TPS4R) by the Kantara Initiative
 
-The "Transparency Performance Schema for Regulators" (TPS4R) defined by the Kantara Initiative is a framework designed to provide a standardized approach for enterprises to report and demonstrate their compliance with regulatory requirements related to data transparency and privacy. The schema focuses on performance metrics and transparency reporting, aiming to facilitate clear communication between enterprises and regulatory bodies.
 
 ##### Key Elements of TPS4R
 
