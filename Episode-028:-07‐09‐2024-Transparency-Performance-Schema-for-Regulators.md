@@ -8,7 +8,7 @@
 
 ## Homework 
 
-Read this;
+Read this:
 
 ## Description
 
