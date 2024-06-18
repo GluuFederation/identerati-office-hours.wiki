@@ -12,8 +12,11 @@
 
 ## Homework 
 
-* []()
+* [?](.)
 
+#### Add'l info
+
+* [OpenFGA Project Home](https://openfga.dev/)
 
 ## Takeaways 
 
