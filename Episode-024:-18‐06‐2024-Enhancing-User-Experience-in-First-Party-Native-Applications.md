@@ -36,7 +36,7 @@ In native mobile applications, authentication often involves redirecting users t
 
 * OAuth Authorization Sever ("AS") may want to prevent open dynamic registration for clients that have access to this first party native authn flow, or restrict access for DCR without a valid [software statement JWT](https://datatracker.ietf.org/doc/html/rfc7591#section-2.3)
 
-* If you like this spec, make sure to make your support known by posting on the OAuth email list when a call for adoption happens, which might be sometime soon after the July IETF meeting in Vancouver. 
+* If you like this spec, make sure to make your support known by posting on the OAuth email list when a call for adoption happens, which might be sometime soon after the July IETF meeting in Vancouver. Also, callout to implementors to share their experience with the spec. 
 
 ## Livestream Audio Archive
 
