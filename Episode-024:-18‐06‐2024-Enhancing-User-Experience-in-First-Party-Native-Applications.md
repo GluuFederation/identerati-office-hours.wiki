@@ -19,6 +19,7 @@ In native mobile applications, authentication often involves redirecting users t
 #### See Also
 
 * [Episode 15: New in OAuth: First Party Native Authn and Global Token Revocation](https://gluu.co/ioh-wiki-15)
+* [The Use of Attestation in OAuth 2.0 Dynamic Client Registration](https://www.ietf.org/archive/id/draft-tschofenig-oauth-attested-dclient-reg-00.html)
 
 ## Diagrams from the Episode
 
