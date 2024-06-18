@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Rolf Lindemann](https://www.linkedin.com/in/rolf-lindemann-a0678248/), 
-* Co-Host: [?](.)
+* Co-Host: [John Bradley](https://www.linkedin.com/in/ve7jtb/)
 
 [Linkedin Event](https://www.linkedin.com/events/holygrail-aphysicalandlogicalac7204963440136769537/)
 
