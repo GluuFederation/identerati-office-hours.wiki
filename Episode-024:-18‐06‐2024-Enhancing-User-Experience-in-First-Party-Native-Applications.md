@@ -20,6 +20,14 @@ In native mobile applications, authentication often involves redirecting users t
 
 * [Episode 15: New in OAuth: First Party Native Authn and Global Token Revocation](https://gluu.co/ioh-wiki-15)
 
+## Diagrams from the Episode
+
+![topology-first-party-native-auth](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/0f0ce064-50c6-4380-821c-9cb076768fa2)
+
+![first-party-authn](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/5de428ef-f620-42cf-8314-2d5de1b63fea)
+
+
+
 ## Takeaways 
 
 * TBD
