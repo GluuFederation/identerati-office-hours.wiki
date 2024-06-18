@@ -8,15 +8,11 @@
 
 ## Description
 
-
+Often vendors suggest our customers to manage things--robotic process automation (RPA), service accounts, etc--in an IGA system. Naaahh, that's not how you manage those type of accounts! 
 
 ## Homework 
 
-* [?](.)
-
-#### Add'l info
-
-* [OpenFGA Project Home](https://openfga.dev/)
+* [Introduction to Privileged Access Management](https://bok.idpro.org/article/id/101/)
 
 ## Takeaways 
 
