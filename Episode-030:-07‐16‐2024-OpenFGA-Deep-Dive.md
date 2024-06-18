@@ -12,7 +12,7 @@ OpenFGA (Open Fine-Grained Authorization) is a [CNCF](https://www.cncf.io/) sand
 
 ## Homework 
 
-* [?](.)
+* [Implementing Modern Cloud Native Authorization Using OpenFGA](https://youtu.be/5NkJHeToEwo?si=c_CAmvyG7sTpsCrI)
 
 #### Add'l info
 
