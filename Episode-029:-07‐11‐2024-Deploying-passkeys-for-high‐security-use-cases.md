@@ -1,8 +1,8 @@
 ## Title: Deploying passkeys for high‐security use cases
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest:  [Rolf Lindemann](https://www.linkedin.com/in/rolf-lindemann-a0678248/), 
-* Co-Host: [John Bradley](https://www.linkedin.com/in/ve7jtb/)
+* Guest:  [Rolf Lindemann](https://www.linkedin.com/in/rolf-lindemann-a0678248/), VP Products at [Nok Nok Labs](https://noknok.com/)
+* Co-Host: [John Bradley](https://www.linkedin.com/in/ve7jtb/), Distinguished Architect at [Yubico](https://yubico.com)
 
 [Linkedin Event](https://www.linkedin.com/events/holygrail-aphysicalandlogicalac7204963440136769537/)
 
