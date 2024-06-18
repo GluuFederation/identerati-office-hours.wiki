@@ -12,7 +12,8 @@ Often vendors suggest our customers to manage things--robotic process automation
 
 ## Homework 
 
-* [Introduction to Privileged Access Management](https://bok.idpro.org/article/id/101/)
+* Blog: [Governance of things – II](https://www.sonicbee.eu/governance-of-things-ii/)
+* IdPro Article: [Introduction to Privileged Access Management](https://bok.idpro.org/article/id/101/)
 
 ## Takeaways 
 
