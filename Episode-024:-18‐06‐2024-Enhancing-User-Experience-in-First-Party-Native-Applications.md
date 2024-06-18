@@ -30,7 +30,13 @@ In native mobile applications, authentication often involves redirecting users t
 
 ## Takeaways 
 
-* TBD
+* The First Party Native Authn draft is the answer to mobile app developers' request for "backchannel" authentication that doesn't risk popping the end user into a browser flow.
+
+* Reasons to use First Party Native Authn: (1) peer-reviewed protocol developed by security experts; (2) ability to centralize some business logic without impacting app interface; (3) availability of standard libraries in various programming languages; (4) developer productivity; 
+
+* OAuth Authorization Sever ("AS") may want to prevent open dynamic registration for clients that have access to this first party native authn flow, or restrict access for DCR without a valid [software statement JWT](https://datatracker.ietf.org/doc/html/rfc7591#section-2.3)
+
+* If you like this spec, make sure to make your support known by posting on the OAuth email list when a call for adoption happens, which might be sometime soon after the July IETF meeting in Vancouver. 
 
 ## Livestream Audio Archive
 
