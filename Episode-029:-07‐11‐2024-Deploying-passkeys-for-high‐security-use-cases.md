@@ -1,4 +1,4 @@
-## Title: Holy Grail: A Physical and Logical Access Card
+## Title: Deploying passkeys for high‐security use cases
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Rolf Lindemann](https://www.linkedin.com/in/rolf-lindemann-a0678248/), 
