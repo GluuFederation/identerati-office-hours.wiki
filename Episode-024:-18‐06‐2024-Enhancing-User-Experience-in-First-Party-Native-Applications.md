@@ -16,6 +16,10 @@ In native mobile applications, authentication often involves redirecting users t
 * [Janssen Project "Mobile DPoP / FIDO" wiki page](https://github.com/JanssenProject/jans/wiki/Mobile-DPoP-FIDO-Authn) and [Jans Chip Android Project](https://github.com/JanssenProject/jans/tree/main/demos/jans-chip/android)
 * [Draft OAuth 2.0 for First-Party Native Applications](https://www.ietf.org/archive/id/draft-parecki-oauth-first-party-native-apps-00.html) 
 
+#### See Also
+
+* [Episode 15: New in OAuth: First Party Native Authn and Global Token Revocation](https://gluu.co/ioh-wiki-15)
+
 ## Takeaways 
 
 * TBD
