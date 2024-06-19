@@ -2,9 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Mark Lizar](https://www.linkedin.com/in/marklizar/), Digital Transparency & Consent Expert
-* Co-Host: [?](.)
-
-[Linkedin Event will be here](.)
+* Co-Host: [Salvatore (Sal) D'Agostino](https://www.linkedin.com/in/idmachines), Consented Surveillance Expert
 
 ## Description
 
