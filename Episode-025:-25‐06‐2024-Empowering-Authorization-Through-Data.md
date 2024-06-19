@@ -14,6 +14,7 @@ Authorization decisions are only as good as the data used to make them. An ident
 
 * [Webinar Slides](https://www.cisa.gov/sites/default/files/cdm_files/FNR_CGB_TRNG_JunWebinarSlides.pdf)
 * [ILM Playbook](https://www.idmanagement.gov/playbooks/ilm/)
+* [DHS Credential Management Overview](https://www.cisa.gov/sites/default/files/cdm_files/FNR_CGB_TRNG_JunWebinarSlides.pdf)
 
 ## Takeaways 
 
