@@ -34,7 +34,7 @@ In native mobile applications, authentication often involves redirecting users t
 
 * Reasons to use First Party Native Authn: (1) peer-reviewed protocol developed by security experts; (2) ability to centralize some business logic without impacting app interface; (3) availability of standard libraries in various programming languages; (4) developer productivity; 
 
-* OAuth Authorization Sever ("AS") may want to prevent open dynamic registration for clients that have access to this first party native authn flow, or restrict access for DCR without a valid [software statement JWT](https://datatracker.ietf.org/doc/html/rfc7591#section-2.3)
+* OAuth Authorization Sever ("AS") may want to prevent open dynamic registration for clients that have access to this first party native authn flow, or restrict access for DCR without a valid [software statement JWT](https://datatracker.ietf.org/doc/html/rfc7591#section-2.3). As there is no new grant type (the `code` grant type is used at the token endpoint), to restrict access to the `authz_challenge` endpoint it may need to be OAuth protected, requiring an access token with a certain scope.
 
 * If you like this spec, make sure to make your support known by posting on the OAuth email list when a call for adoption happens, which might be sometime soon after the July IETF meeting in Vancouver. Also, callout to implementors to share their experience with the spec. 
 
