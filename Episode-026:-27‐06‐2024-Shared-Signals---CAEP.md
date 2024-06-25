@@ -23,7 +23,7 @@ Shared Signals wants to limit the damage of compromised accounts used from one w
 
 * Even with new modes of authn and authz--for example sending user claims in a JWT v. publishing user claims in LDAP--having a master user record can improve the quality of authoritzation decisions by providing the right information at the right time. 
 
-* 
+* It may be easier to create a virtualized view of identity data, cleaned and de-duplicated, then it is to convince data owners to fix their data. Or it may not be possible for the stream of data to normalize their data. Many enterprises can benefit from this approach, and having a single view of a user entity can drive down costs for IDM, IAM and IGA infrastructure deployments. 
 
 ![iam-building-blocks ](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/46a0f69b-4168-4dc1-a88d-8fc115c79912)
 _(Diagram Mike showed in the episode)_
