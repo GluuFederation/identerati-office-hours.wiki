@@ -2,9 +2,9 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Darrell Geusz](https://www.linkedin.com/in/darrell-geusz-72a8324/), Product Lead, PingOne Neo 
-* Co-Host: [?](.)
+* Co-Host: [Adrian Doerk](https://www.linkedin.com/in/adrian-doerk/), Co-founder [Lissi](https://www.lissi.id/)
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode35-nextgenopenbankingand7211853039371005952/)
 
 ## Description
 
