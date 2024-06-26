@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Andres Aguiar](https://www.linkedin.com/in/aaguiar) 
-* Co-Host: [?](.)
+* Co-Host: [Damian Schenkelman](https://www.linkedin.com/in/damianschenkelman/)
 
 [Linkedin Event will be here](.)
 
