@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [André Koot](https://www.linkedin.com/in/meneer), IAM Strategist, [SonicBee](https://www.sonicbee.eu/)
-* Co-Host: [?](.)
+* Co-Host: [Senthil C.](https://www.linkedin.com/in/techproductmanagement/), Salesforce Senior Manager, Security Engineering and Product Management
 
 [Linkedin Event](https://www.linkedin.com/events/episode32-nothingsiniga-conside7211834609519452160/)
 
