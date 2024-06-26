@@ -4,7 +4,7 @@
 * Guest:  [Eve Maler](https://www.linkedin.com/in/evemaler/), 
 * Co-Host: [Jean-François Lombardo](https://www.linkedin.com/in/jflombardo/)
 
-[Linkedin Event](https://www.linkedin.com/events/consentisdead-howbadisitreally7211840068531965953/theater/)
+[Linkedin Event](https://www.linkedin.com/events/episode33-consentisdead-howbadi7211842134562230272/)
 
 ## Description
 
