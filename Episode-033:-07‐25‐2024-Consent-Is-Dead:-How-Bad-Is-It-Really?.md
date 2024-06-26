@@ -1,8 +1,8 @@
 ## Title: Consent Is Dead: How Bad Is It Really?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest:  [Eve Maler](https://www.linkedin.com/in/evemaler/), 
-* Co-Host: [Jean-François Lombardo](https://www.linkedin.com/in/jflombardo/)
+* Guest:  [Eve Maler](https://www.linkedin.com/in/evemaler/), Digital identity futurist and strategist
+* Co-Host: [Jean-François Lombardo](https://www.linkedin.com/in/jflombardo/), AWS, Principal Solution Architect, Security Specialist
 
 [Linkedin Event](https://www.linkedin.com/events/episode33-consentisdead-howbadi7211842134562230272/)
 
