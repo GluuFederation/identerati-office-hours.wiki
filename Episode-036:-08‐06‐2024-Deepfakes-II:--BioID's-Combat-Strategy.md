@@ -4,7 +4,7 @@
 * Guest: [Ann-Kathrin Freiberg](https://www.linkedin.com/in/ann-kathrin-freiberg/), VP Business Development, [BioID](https://bioid.com)
 * Co-Host: [?](.)
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode36-whytheusneedsatrustfr7211857684919148546/)
 
 ## Description
 
