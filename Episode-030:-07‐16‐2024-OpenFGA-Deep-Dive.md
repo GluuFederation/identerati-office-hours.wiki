@@ -4,7 +4,7 @@
 * Guest:  [Andres Aguiar](https://www.linkedin.com/in/aaguiar) 
 * Co-Host: [Damian Schenkelman](https://www.linkedin.com/in/damianschenkelman/)
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/https-www-linkedin-com-events-o7211830078278680577/)
 
 ## Description
 
