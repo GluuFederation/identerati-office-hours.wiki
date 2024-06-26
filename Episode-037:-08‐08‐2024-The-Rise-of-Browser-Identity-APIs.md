@@ -3,7 +3,7 @@
 * Guest: [Sam Goto](https://www.linkedin.com/in/samuelgoto/), Senior Staff Software Engineer - Google Chrome
 * Co-Host: [?](.)
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode037-theriseofbrowseriden7211860895654690816/)
 
 ## Description
 
