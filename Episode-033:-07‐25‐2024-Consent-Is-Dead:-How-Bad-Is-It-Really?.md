@@ -2,9 +2,9 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Eve Maler](https://www.linkedin.com/in/evemaler/), 
-* Co-Host: [?](.)
+* Co-Host: [Jean-François Lombardo](https://www.linkedin.com/in/jflombardo/)
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/consentisdead-howbadisitreally7211840068531965953/theater/)
 
 ## Description
 
