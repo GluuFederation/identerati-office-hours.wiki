@@ -4,6 +4,8 @@
 * Guest:  [Mark Lizar](https://www.linkedin.com/in/marklizar/), Digital Transparency & Consent Expert
 * Co-Host: [Salvatore (Sal) D'Agostino](https://www.linkedin.com/in/idmachines), Consented Surveillance Expert
 
+[Linkedin Event](https://www.linkedin.com/events/episode028-transparencyperforma7211812568149938176/)
+
 ## Description
 
 Enterprises commonly use terms and conditions and data sharing agreements that do not legally manage consent. The "Transparency Performance Schema for Regulators" (TPS4R), developed at [Kantara](https://kantarainitiative.org/), is a framework designed to provide a standardized approach for enterprises to report and demonstrate their compliance with regulatory requirements related to data transparency and privacy. The schema focuses on performance metrics and transparency reporting, aiming to facilitate clear communication between enterprises and regulatory bodies.
