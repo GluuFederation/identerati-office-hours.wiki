@@ -7,7 +7,7 @@
 
 ## Description
 
-In the last few years, there have been a number of new browser APIs proposed and implemented that assist developers to authenticate people or establish idenbtity. This talk will discuss a few of these, like WebAuthn, WebOTP, FedCM, DBSC and the Digital Credentials API.
+In the last few years, there have been a number of new browser APIs proposed and implemented that assist developers to authenticate people or establish identity. This talk will discuss a few of these, like WebAuthn, WebOTP, FedCM, DBSC and the Digital Credentials API.
 
 ## Homework 
 
