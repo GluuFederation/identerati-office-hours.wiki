@@ -4,7 +4,7 @@
 * Guest:  [André Koot](https://www.linkedin.com/in/meneer), IAM Strategist, [SonicBee](https://www.sonicbee.eu/)
 * Co-Host: [?](.)
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode32-nothingsiniga-conside7211834609519452160/)
 
 ## Description
 
