@@ -17,7 +17,16 @@ Authorization decisions are only as good as the data used to make them. An ident
 
 ## Takeaways 
 
-* TBD
+* Enterprises have many data silos that contain information about a person. Each data sources may be authoratative for certain user claims. It's desirable for enterprises to create a "master data record" for a person joins data from these disparate silos, prioritizing data from authoritative sources, eliminating duplicate accounts, and "cleaning" (or transforming) data as necessary. 
+
+* [Radiant Logic](https://www.radiantlogic.com/) is an enterprise tool that accomplishes this using very productive tools to create a common schema defining the authorative sources, and to implement synchronization rules to keep the data current. The result is a virtualized view of identity data across the enterprise that can provide accurate information about users to IDM, IAM and IGA infrastructure. How to do this without Radiant Logic is unclear... probably involves writing a custom purpose-built solution. 
+
+* Even with new modes of authn and authz--for example sending user claims in a JWT v. publishing user claims in LDAP--having a master user record can improve the quality of authoritzation decisions by providing the right information at the right time. 
+
+* It may be easier to create a virtualized view of identity data, cleaned and de-duplicated, then it is to convince data owners to fix their data. Or it may not be possible for the stream of data to normalize their data. Many enterprises can benefit from this approach, and having a single view of a user entity can drive down costs for IDM, IAM and IGA infrastructure deployments. 
+
+![iam-building-blocks ](https://github.com/GluuFederation/identerati-office-hours/assets/3717101/46a0f69b-4168-4dc1-a88d-8fc115c79912)
+_(Diagram Mike showed in the episode)_
 
 ## Livestream Audio Archive
 
