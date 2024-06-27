@@ -14,6 +14,7 @@ Shared Signals wants to limit the damage of compromised accounts used from one w
 
 * [OIDF WG Share Signals](https://openid.net/wg/sharedsignals/)
 * [CAEP 1.0 - Implementer's Draft](https://openid.net/specs/openid-sharedsignals-framework-1_0.html)
+* [SCIM Profile for Security Event Tokens](https://datatracker.ietf.org/doc/html/draft-ietf-scim-events-06)
 
 ## Takeaways 
 
