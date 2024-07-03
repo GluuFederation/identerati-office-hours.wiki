@@ -17,7 +17,13 @@ There are a bunch of FIDO keys in the card form factor, but most of them don't h
 
 ## Takeaways 
 
-* TBD
+* [Sentry](https://sentryenterprises.com/) is making some of the most innovative identity cards I've seen. They have combined advanced fingerprint reader, FIDO NFC interface, and an RFID antenna in a tiny battery-less hardware footprint and a normal credit card width. It can use the power from the reader to light up OLEDs on the card. And at around $25 MSRP, it's competitively priced. 
+
+* Hardware-enforced one-time enrollment prevents card sharing. Any device with resettable firmware or re-enrollment is ok for self-asserted identity. But for organizational identity, it is helpful to know that the card can't be enrolled after issuance. 
+
+* The NFC passkey interface is probably better for mobile applications then browsers right now--the passkey experience on the browser is not optimized for physical hardware keys. But for high assurance use cases, combining a physical access token with a device would mitigate risk of fraud. For example, presenting an NFC passkey could make sense for access to a digital wallet. 
+
+* "Light" fingerprints are not a problem for this card, becauuse the finger print sensor uses a three dimensional scan so it's not really even looking at the finger "print". It might be more accurate to say "finger-reader". 
 
 ## Livestream Audio Archive
 
