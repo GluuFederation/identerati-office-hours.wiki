@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Dan Robertson](https://www.linkedin.com/in/danrxn/), Founder & Author [Product Intuition](https://productintuition.com/)
-* Co-Host: [?](.)
+* Co-Host: [Duncan McIntosh](https://www.linkedin.com/in/duncan-mcintosh-765a03174/), Lead Product Owner -Strategic Identity Services -NatWest
 
 [Linkedin Event will be here](.)
 
