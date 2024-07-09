@@ -16,14 +16,7 @@ Decentralized identity wallets are the keys to unlocking vast potential business
 
 ## Takeaways 
 
-* We need "privacy seatbelts" for the Internet! Without regulation we can't expect the Internet to get any safer to traverse. 
-
-* The TPS4R is a roadmap for consent receipt deployment. [Consent Receipts](https://kantarainitiative.org/download/7902/) provide a 
-record of the consent granted by an individual, and a mechanism to track that consent across domain boundaries. The TPS4R helps flush out the requirements for governments to audit compliance by enterprises, encouraging adoption of consent receipts to make it easier to comply. 
-
-* Don't confuse consent with permission.  Consent is the act of giving approval after thoughtful consideration. Permission is the act of granting authorization. Consent typically requires that the consenting party is fully informed, whereas permission might not always involve detailed information sharing.
-
-* It's easy to cynically dismiss techincal soliutions that enhance privacy because of decades of failure to achieve results--things have gotten worse not better. But hard problems require hard solutions. Maybe we're finally on the cusp of success as advocates for our increasingly digital society gain adherents in government.
+TBD
 
 ## Livestream Audio Archive
 
