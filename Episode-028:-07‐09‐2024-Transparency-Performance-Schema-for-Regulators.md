@@ -48,8 +48,15 @@ Overall, the TPS4R can be a valuable tool for enterprise IT organizations to man
 
 ## Takeaways 
 
-* TBD
+* We need "privacy seatbelts" for the Internet! Without regulation we can't expect the Internet to get any safer to traverse. 
+
+* The TPS4R is a roadmap for consent receipt deployment. [Consent Receipts](https://kantarainitiative.org/download/7902/) provide a 
+record of the consent granted by an individual, and enable a mechanism to track that consent across domain boundaries. The TPS4R helps flush out the requirements for governments to audit compliance by enterprises, encouraging adoption of consent receipts to make it easier to comply. 
+
+* Don't confuse consent with permission.  Consent is the act of giving approval after thoughtful consideration. Permission is the act of granting authorization. Consent typically requires that the consenting party is fully informed, whereas permission might not always involve detailed information sharing.
+
+* It's easy to cynically dismiss techincal solutions that enhance privacy because of decades of failure to achieve results--things have gotten worse not better. But hard problems require hard solutions. Maybe we're finally on the cusp of success as advocates for our increasingly digital society gain adherents in government.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[Will be Here](https://drive.google.com/file/d/1i0uqLhr3wy58Gc1bL4fXPyr9XF1jC-Fk/view?usp=sharing)
