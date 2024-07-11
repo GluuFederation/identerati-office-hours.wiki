@@ -19,7 +19,13 @@ The good news is that there are strategies for overcoming these challenges, maki
 
 ## Takeaways 
 
-* TBD
+* Is it 2FA? How much time you got?
+
+* Apple in particular didn't want to tie passkeys to a device. Apple wants you to get lots of devices, and they want you to be able to use your passkeys on any of them. So for consumer use cases, "Synced Passkeys" are preferable. Apple, Google and Microsoft are already "Passkey Providers". However, other Passkey Providers are arising, for example, companies that offer password management. Obviously, protecting your account at the Password Provider becomes even more critical. You're only as strong as how you protect that Passkey Provider account. 
+
+* For high security use cases, you may actual need device bound keys--whether that's tied to a mobile device or a physical key. The provenance of the authentication is called into question when you use Synced Passkeys. 
+
+* USB / NFC keys offer use on multiple devices without losing the device ownership factor... basically sneaker-net.
 
 ## Livestream Audio Archive
 
