@@ -18,7 +18,8 @@ Vulnerable Humans, on the other hand, highlight the inherent weaknesses in human
 
 ## Takeaways 
 
-
+* 
+* 
 
 ## Livestream Audio Archive
 
