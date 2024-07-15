@@ -1,5 +1,7 @@
 Title: You got the JWT... now what?
+
 Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org/)
+
 Guest: [Rolf Lindemann](https://www.linkedin.com/in/gemanor/), Engineering Leader at [Permit.io](https://www.permit.io/)
 
 [Linkedin Event]()
