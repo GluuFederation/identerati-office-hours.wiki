@@ -12,8 +12,7 @@
 
 * [.](.)
 * [.](.)
-* IETF Draft: [.)
-    * 
+* 
 
 ## Takeaways 
 
