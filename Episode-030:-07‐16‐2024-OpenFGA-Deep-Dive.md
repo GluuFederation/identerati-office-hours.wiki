@@ -26,7 +26,7 @@ OpenFGA (Open Fine-Grained Authorization) is a [CNCF](https://www.cncf.io/) sand
 
 ## Takeaways 
 
-* TBD
+* The graph-based model scales 
 
 ## Livestream Audio Archive
 
