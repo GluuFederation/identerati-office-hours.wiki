@@ -26,7 +26,13 @@ OpenFGA (Open Fine-Grained Authorization) is a [CNCF](https://www.cncf.io/) sand
 
 ## Takeaways 
 
-* The graph-based model scales 
+* Relationship-based Access Control (ReBAC) is a cloud authorization model that works particularly well when you have so many policies, you can't possible load them all in memory. Unlike OPA, although you could run OpenFGA as a sidecar, the PIP for OpenFGA is a normally a database, so it makes more sense to run it as a centralized cloud service.
+
+* File sharing is the commonly used example for ReBAC, as file sharing has a stable data model, and millions of consumers use it to define their own policies to share a plethora of resources. But OpenFGA is not limited to this use case. OpenFGA is a good way to model many authz use cases. For example Canonical is using OpenFGA to model authorization for its Juju orchestration platform. 
+
+* Okta issues tokens and provides enterprise identity governance tools, but they didn't have a way for application developers to rely on a cloud service to authorize access request from applications. OpenFGA emerged as the best solution for their requirements. Enabling developers to externalize policies will enable them to get more value out of Okta's cloud identity services. 
+
+* Andres and Damian were supportive of the OpenID AuthZen interface work. The AuthZen standard will need to mature a little before the work is scheduled. 
 
 ## Livestream Audio Archive
 
