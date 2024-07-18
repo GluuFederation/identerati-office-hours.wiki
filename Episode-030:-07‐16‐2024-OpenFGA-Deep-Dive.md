@@ -20,10 +20,6 @@ OpenFGA (Open Fine-Grained Authorization) is a [CNCF](https://www.cncf.io/) sand
 * [OpenFGA Home Page](https://openfga.dev/)
 * [OpenFGA Github Home](https://github.com/openfga)
 
-#### Add'l info
-
-* [OpenFGA Project Home](https://openfga.dev/)
-
 ## Takeaways 
 
 * Relationship-based Access Control (ReBAC) is a cloud authorization model that works particularly well when you have so many policies, you can't possible load them all in memory. Unlike OPA, although you could run OpenFGA as a sidecar, the PIP for OpenFGA is a normally a database, so it makes more sense to run it as a centralized cloud service.
