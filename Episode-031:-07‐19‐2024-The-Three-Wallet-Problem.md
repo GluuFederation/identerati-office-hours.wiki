@@ -12,7 +12,7 @@ Decentralized identity wallets are the keys to unlocking vast potential business
 ## Homework 
 
 * [Wallet Strategy Part 3: The Three-Wallet Problem](https://blog.productintuition.com/p/wallet-strategy-pt-3-decentralized-identity-ssi)
-* [Apple, Goolge, Microsoft interop demo at IIW](https://www.linkedin.com/posts/nynymike_apple-google-and-microsoft-engineers-present-activity-7186406609395355648-yU7z)
+* [Apple, Goolge, Microsoft cross platform verifiable presentation interop demo at IIW](https://www.linkedin.com/posts/nynymike_apple-google-and-microsoft-engineers-present-activity-7186406609395355648-yU7z)
 
 ## Takeaways 
 
