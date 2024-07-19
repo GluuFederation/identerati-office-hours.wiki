@@ -2,9 +2,8 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Dan Robertson](https://www.linkedin.com/in/danrxn/), Founder & Author [Product Intuition](https://productintuition.com/)
-* Co-Host: [Duncan McIntosh](https://www.linkedin.com/in/duncan-mcintosh-765a03174/), Lead Product Owner -Strategic Identity Services -NatWest
 
-[Linkedin Event will be here](.)
+[here](https://www.linkedin.com/events/episode31-thethreewalletproblem7216548686250590208/)
 
 ## Description
 
@@ -13,11 +12,18 @@ Decentralized identity wallets are the keys to unlocking vast potential business
 ## Homework 
 
 * [Wallet Strategy Part 3: The Three-Wallet Problem](https://blog.productintuition.com/p/wallet-strategy-pt-3-decentralized-identity-ssi)
+* [Apple, Goolge, Microsoft interop demo at IIW](https://www.linkedin.com/posts/nynymike_apple-google-and-microsoft-engineers-present-activity-7186406609395355648-yU7z)
 
 ## Takeaways 
 
-TBD
+* We can't ask consumers to install a wallet for each issuer or verifier. While user fatigue might not set in at three wallets, certainly by wallet thirty, most people will give up. If this is the case, is there any room for wallet providers other then Microsoft, Google, and Apple? 
+
+* The essential technology behind a wallet is the storage of private keys--and the ability to restore these keys to a new device in the event that the device is lost, or maybe you have more then one device. How different is this problem from passkeys? This also points to the big three OS vendors becoming dominant in the wallet space.  
+
+* Decentralized identity is a "multi-sided market" where the benefits from network effects increase as more users from each group join. For example, credit card ecosystems need people with credit cards, retail stores with point of sale devices, and banks issuers. We can't focus on the needs of consumers alone to build a Wallet product. 
+
+* Open source wallet components will be important to provide the building materials for startups (and other organizations) that want to focus on solving business problems, not on the non-differentiated infrastructure. Who will use these, for what applications, in what time frame... it's unclear. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/15I7DdSWiInnHGFtGkAu1N0xsUDsGOF3T/view?usp=sharing)
