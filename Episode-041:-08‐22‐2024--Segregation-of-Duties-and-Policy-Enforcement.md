@@ -48,7 +48,7 @@ In other conversations:
 
 ## Homework 
 
-* Just read the above
+* [HighTable Blog on ISO 27001 Annex A 5.3 Segregation of Duties](https://hightable.io/iso-27001-annex-a-5-3-segregation-of-duties/)
 
 ## Takeaways 
 
