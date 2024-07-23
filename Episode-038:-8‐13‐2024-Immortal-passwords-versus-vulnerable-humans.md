@@ -3,7 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Lee Tschetter](https://www.linkedin.com/in/leets/), Sr. Product Manager at [Cerby](https://www.cerby.com/)
 
-[Linkedin Event]( )
+[Linkedin Event will be here](.)
 
 ## Description 
 
@@ -13,13 +13,11 @@ Vulnerable Humans, on the other hand, highlight the inherent weaknesses in human
 
 ## Homework 
 
-* 
-* 
+* [Lee's Summary Google Doc](https://docs.google.com/document/d/19AE3-tF1ahR7Aq3lN7Yx7pwVfviNlYhJzLfU-3k1iT0/edit?usp=sharing)
 
 ## Takeaways 
 
-* 
-* 
+TBD
 
 ## Livestream Audio Archive
 
