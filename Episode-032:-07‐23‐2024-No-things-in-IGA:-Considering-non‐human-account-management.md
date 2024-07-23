@@ -6,6 +6,17 @@
 
 [Linkedin Event](https://www.linkedin.com/events/episode32-nothingsiniga7211833102048841730/theater/)
 
+## Artwork
+
+![machine-identity](https://github.com/user-attachments/assets/80b137d8-df3e-47f0-b814-9fd7beedb549)
+
+
+***
+
+
+![CIS 2018 - What makes OpenID client software good_](https://github.com/user-attachments/assets/c650d048-1c4b-4b9b-81ad-70b05f7eaaaa)
+
+
 ## Description
 
 Often vendors suggest our customers to manage things--robotic process automation (RPA), service accounts, etc--in an IGA system. Naaahh, that's not how you manage those type of accounts! 
