@@ -4,7 +4,7 @@
 * Guest:  [André Koot](https://www.linkedin.com/in/meneer), IAM Strategist, [SonicBee](https://www.sonicbee.eu/)
 * Co-Host: [Senthil C.](https://www.linkedin.com/in/techproductmanagement/), Salesforce Senior Manager--Security Engineering / Product Management
 
-[Linkedin Event](https://www.linkedin.com/events/episode32-nothingsiniga-conside7211834609519452160/)
+[Linkedin Event](https://www.linkedin.com/events/episode32-nothingsiniga7211833102048841730/theater/)
 
 ## Description
 
@@ -15,7 +15,8 @@ Often vendors suggest our customers to manage things--robotic process automation
 * Blog: [Governance of things – II](https://www.sonicbee.eu/governance-of-things-ii/)
 * IdPro Article: [Introduction to Privileged Access Management](https://bok.idpro.org/article/id/101/)
 * [SGNL](https://sgnl.ai/) Blog: [Access Risks of Non-Human Identities](https://sgnl.ai/2024/07/access-risks-of-non-human-identities) by [Atul T](https://www.linkedin.com/in/tulshi/)
-nist-207
+[Identifying stakeholders in access governance](https://www.sonicbee.eu/identifying-stakeholders-in-access-governance/)
+* [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)
 
 ## Takeaways 
 
