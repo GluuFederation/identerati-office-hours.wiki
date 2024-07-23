@@ -3,14 +3,18 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Jeffery Stollman](https://www.linkedin.com/in/jeffstollman/), Principal Consultant at [Rocky Mountain Technical Marketing](http://www.rmtminc.com/)
 
-[Linkedin Event]()
+[Linkedin Event will be here](.)
 
 ## Description
 
+1. Can a blockchain be made to support the many new regulations that require the “Right of Erasure”?
+2. If so, how can it then remain an immutable source of truth?
+3. Does a solution require a specialized blockchain or can it be applied to existing blockchains?
+4. What are the issues that arise from incorporating the solution?
+
 ## Homework 
 
-* 
-* 
+* [Patent: Systems and Methods for Extending the Utility of Blockchains Through Use of Related Child Blockchains](https://patents.google.com/patent/US20220230169A1/en?oq=us17589349)
 
 ## Takeaways 
 
