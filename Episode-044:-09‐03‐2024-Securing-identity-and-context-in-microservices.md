@@ -1,0 +1,24 @@
+## Title: Securing identity and context in microservices
+
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Guest: [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi), CTO / Co-Founder [SGNL](https://sgnl.ai)
+* Co-Host: [?](.)
+
+[Linkedin Event will be here](.)
+
+## Description
+
+Defending against privileged user compromise and software supply chain attacks requires newer standards that can reduce the trust in non-human (or machine) identities used by services to communicate with each other. Transaction tokens is a new proposed standard in the IETF which can effectively defend against these attacks. Learn all about it in this episode with Atul Tulshibagwale, CTO of SGNL, the inventor of CAEP and an Okta Identity 25 Listee. 
+
+## Homework 
+
+* [OAuth TX Token Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-transaction-tokens/)
+* [KubeCon 2023 presentation(https://www.youtube.com/results?search_query=kubecon+2023+securing+identity+and+authorization)
+
+## Takeaways 
+
+* TBD
+
+## Livestream Audio Archive
+
+[Will be Here](.)
