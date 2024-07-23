@@ -13,7 +13,7 @@ Defending against privileged user compromise and software supply chain attacks r
 ## Homework 
 
 * [OAuth TX Token Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-transaction-tokens/)
-* [KubeCon 2023 presentation(https://www.youtube.com/results?search_query=kubecon+2023+securing+identity+and+authorization)
+* [KubeCon 2023 presentation](https://www.youtube.com/results?search_query=kubecon+2023+securing+identity+and+authorization)
 
 ## Takeaways 
 
