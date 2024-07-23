@@ -22,7 +22,7 @@ Often vendors suggest our customers to manage things--robotic process automation
 
 * Traditional RBAC models were not designed to handle non person users. Enterprises should not use the Join-Move-Leave lifecycle to manage access for non-person entities. Password rotation doesn't apply to service accounts--it is preferable to use asynchronous authentication anyway. 
 
-* Andre suggests a new lifecycle : Create - Provision - Authenticate - Manage/Maintain - Deprovision Access ? 
+* Andre suggests a new lifecycle for non person entity access governance: Create - Provision - Authenticate - Manage/Maintain - Deprovision Access ? 
 
 * Rather then blanket user role based permissions, we should move to "just-in-time access", granted to authorize a specific task, upon successful evaluation of relevant policies. To accomplish this, application developers need to externalize policies, and infrastructure products (e.g. API gateways) need to support delegating authorization. 
 
