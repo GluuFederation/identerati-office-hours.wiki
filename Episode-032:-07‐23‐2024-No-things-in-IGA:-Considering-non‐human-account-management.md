@@ -24,7 +24,7 @@ Often vendors suggest our customers to manage things--robotic process automation
 
 * Andre suggests a new lifecycle for non person entity access governance: Create - Provision - Authenticate - Manage/Maintain - Deprovision Access ? 
 
-* Rather then blanket user role based permissions, we should move to "just-in-time access", granted to authorize a specific task, upon successful evaluation of relevant policies. To accomplish this, application developers need to externalize policies, and infrastructure products (e.g. API gateways) need to support delegating authorization. 
+* Rather then blanket role based permissions, we should move to "just-in-time access", granted to authorize a specific task, upon successful evaluation of relevant policies. To accomplish this, application developers need to externalize policies, and infrastructure products (e.g. API gateways) need to support delegating authorization. 
 
 * Each instance of a machines should register a unqiue public key used for subsequent authentication. This is essential to audit all the actions performed by a person using a specific software instance. Both FIDO and OAuth offer mechanisms for cryptographic registration.
 
