@@ -14,6 +14,7 @@ Often vendors suggest our customers to manage things--robotic process automation
 
 * Blog: [Governance of things – II](https://www.sonicbee.eu/governance-of-things-ii/)
 * IdPro Article: [Introduction to Privileged Access Management](https://bok.idpro.org/article/id/101/)
+* [Access Risks of Non-Human Identities](https://sgnl.ai/2024/07/access-risks-of-non-human-identities) by [Atul T](https://www.linkedin.com/in/tulshi/)
 
 ## Takeaways 
 
