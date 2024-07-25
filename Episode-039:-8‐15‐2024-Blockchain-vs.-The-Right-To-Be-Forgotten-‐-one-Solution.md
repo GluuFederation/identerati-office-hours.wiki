@@ -14,6 +14,8 @@
 
 ## Homework 
 
+* [Supporting the Right To Erasure on Blockchains](https://www.rmtminc.com/page/supporting-the-right-to-erasure-on-blockchains.html)
+
 * US Patent: [Systems and Methods for Extending the Utility of Blockchains Through Use of Related Child Blockchains](https://patents.google.com/patent/US20220230169A1/en?oq=us17589349)
 
 ## Takeaways 
