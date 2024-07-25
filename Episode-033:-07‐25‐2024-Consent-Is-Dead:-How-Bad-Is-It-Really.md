@@ -24,7 +24,13 @@ with a focus on Europe by Wolfi Christi and Alan Toner.
 
 ## Takeaways 
 
-* TBD
+* Eve introduced this idea of recursive consent revocation to address how identity data is sold and re-sold downstream. For example, if I leave Facebook, I not only want FB to delete my data, I want the myriad third parties they shared my data with to comply with my request to be forgotten. However, compliance will be a challenge--how can a government or even a person even know who has their data? 
+
+* "License" might be the best model to control our personal data downstream... something like digital rights management for your content.
+
+* As the homework illustrates, even non-PII might can be used to identify someone if you have enough data. For example, your browser resolution, city, and the time of day might be enough. Luckily, the main application for this tech is to target ads, not identify specific people. 
+
+* Selective disclosure is good--only release the minimum data required. But verifiers introduce a lot of trust issues, and perhaps we need more collective bargaining power to get downstream brokers of identity data to respect our consent.
 
 ## Livestream Audio Archive
 
