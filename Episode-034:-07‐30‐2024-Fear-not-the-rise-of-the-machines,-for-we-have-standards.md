@@ -4,7 +4,7 @@
 * Guest: [Pieter Kasselman](https://www.linkedin.com/in/pieter-kasselman-0259862), Principal Program Manager [Microsoft](https://microsoft.com)
 * Co-Host: [Evan Gilman](https://www.linkedin.com/in/evan2645/), Co-founder of [SPIRL](https://spirl.com)
 
-[Linkedin Event](https://www.linkedin.com/events/episode34-fearnottheriseofthema7211848032160468992/)
+[Linkedin Event](https://www.linkedin.com/events/episode34-fearnottheriseofthema7211844959417556993/theater/)
 
 ## Description
 
@@ -20,7 +20,14 @@ Machine identities have been proliferating, outnumbering human identities by a c
 
 ## Takeaways 
 
-* TBD
+* A SPIFFIE URI is a way to identify a workload, like `spiffe://example.org/serviceA`. It can be carried in different kinds of credentials, for example, an X.509 certificate
+```
+X509v3 extensions:
+    X509v3 Subject Alternative Name: 
+        URI:spiffe://example.org/serviceA
+```
+or as a claim in a JWT token. 
+
 
 ## Livestream Audio Archive
 
