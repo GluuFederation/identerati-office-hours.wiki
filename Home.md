@@ -2,7 +2,8 @@
 
 Welcome to Identerati Office Hours Wiki, or the "IOH Wiki" for short! 
 
-* [Follow](https://www.linkedin.com/company/identerati-office-hours) the Linkedin IOH Page for notifications about new episodes
+* [Follow](https://www.linkedin.com/company/identerati-office-hours) the Linkedin IOH Page for online and IRL events.
+* [YouTube](https://gluu.co/live)
 
 * Format: 25 minutes interview / 15 minutes Q&A on any topic
 
