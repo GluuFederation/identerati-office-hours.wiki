@@ -4,7 +4,7 @@
 * Guest: [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi), CTO / Co-Founder [SGNL](https://sgnl.ai)
 * Co-Host: Tentative, Tariq Shaikh of IDPro fame
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode44-securingidentityandco7224525129299456001/)
 
 ## Description
 
