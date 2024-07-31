@@ -24,7 +24,7 @@ Machine identities have been proliferating, outnumbering human identities by a c
 
 * SPIFFIE and "OAuth 2.0 Attestation-Based Client Authentication" serve a similar purpose: to provide a stable self-asserted identify for the workload that is registering. Overlap with FIDO "Make Credential" ??? 
 
-* Workloads can assert identity during OAuth dynamic client registration ("DCR"). For example see "The Use of Attestation in OAuth 2.0 Dynamic Client Registration" IETF draft. This solves the missing `entityID` for RP's in OpenID/OAuth.
+* Workloads can assert identity during OAuth dynamic client registration ("DCR"). For example see "The Use of Attestation in OAuth 2.0 Dynamic Client Registration" [IETF draft](https://datatracker.ietf.org/doc/draft-tschofenig-oauth-attested-dclient-reg/). This solves the missing `entityID` for RP's in OpenID/OAuth.
 
 * During DCR, a client may also present a software statement assertion ("SSA"), mentioned in section 2.3 of "OAuth 2.0 Dynamic Client Registration Protocol", to convey trust (i.e. authorization) and audit metadata to a workload.
 
