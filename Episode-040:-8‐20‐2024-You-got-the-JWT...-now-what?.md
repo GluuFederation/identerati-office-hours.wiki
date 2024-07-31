@@ -4,7 +4,7 @@
 * Guest: [Gabriel Manor - Liechtman](https://www.linkedin.com/in/gemanor/), Engineering Leader at [Permit.io](https://www.permit.io/)
 * Co-Host: [Alexandre Babeanu](https://www.linkedin.com/in/ababeanu/), CTO [3Edges](https://www.3edges.com/)
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode40-yougotthejwt-nowwhat7224511847792623616/)
 
 ## Description 
 
