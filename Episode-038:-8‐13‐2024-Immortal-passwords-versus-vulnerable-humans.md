@@ -2,8 +2,9 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Lee Tschetter](https://www.linkedin.com/in/leets/), Sr. Product Manager at [Cerby](https://www.cerby.com/)
+* Co-Host: [Gautam Dev](https://www.linkedin.com/in/securityguru/), Security Guru
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode38-immortalpasswordsvers7224501063909789696/)
 
 ## Description 
 
