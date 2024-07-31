@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi), CTO / Co-Founder [SGNL](https://sgnl.ai)
-* Co-Host: [?](.)
+* Co-Host: Tentative, Tariq Shaikh of IDPro fame
 
 [Linkedin Event will be here](.)
 
