@@ -4,7 +4,7 @@
 * Guest: [Alexandre Sieira](https://www.linkedin.com/in/sieira/), Information Security Entrepreneur , [Tenchi Security](https://www.tenchisecurity.com/)
 * Co-Host: [Marc Boorshtein](https://www.linkedin.com/in/marc-boorshtein-5979a82/), CTO [Tremolo Security](https://www.tremolosecurity.com/)
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode43-intersectionofiamwith7224517041200775168/theater/)
 
 ## Description
 
