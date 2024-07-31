@@ -26,7 +26,7 @@ Machine identities have been proliferating, outnumbering human identities by a c
 
 * Workloads can assert identity during OAuth dynamic client registration ("DCR"). For example see [The Use of Attestation in OAuth 2.0 Dynamic Client Registration IETF draft](https://datatracker.ietf.org/doc/draft-tschofenig-oauth-attested-dclient-reg/). 
 
-* During DCR, a client may also present a software statement assertion ("SSA"), mentioned in section 2.3 of "OAuth 2.0 Dynamic Client Registration Protocol", to convey trust (i.e. authorization) and audit metadata to a workload.
+* During DCR, a client may also present a software statement assertion ("SSA"), mentioned in [section 2.3](https://www.rfc-editor.org/rfc/rfc7591.html#section-2.3) of RFC 7591: OAuth 2.0 Dynamic Client Registration Protocol, to convey trust (i.e. authorization) and audit metadata to a workload.
 
 ## Livestream Audio Archive
 
