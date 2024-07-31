@@ -1,1 +1,30 @@
-jjj
+## Title: Securing identity and context in microservices
+
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Guest: [Omri Gazitt](https://www.linkedin.com/in/ogazitt), Co-founder / CEO at [Aserto](https://www.aserto.com/)
+* Co-Host: [?](.)
+
+[Linkedin Event will be here](.)
+
+## Description
+
+Q: Where should you enforce your authorization policy?
+A: Everywhere you can!
+
+There are four common scenarios and enforcement points for a defense-in-depth strategy:
+⚡ during the authentication ceremony
+⚡ in the resource server
+⚡ at the API gateway
+⚡ in service-to-service communication
+
+## Homework 
+
+* Aserto blog: [Where should I enforce my authorization policy?](https://www.aserto.com/blog/where-should-i-enforce-my-authorization-policy)
+
+## Takeaways 
+
+* TBD
+
+## Livestream Audio Archive
+
+[Will be Here](.)
