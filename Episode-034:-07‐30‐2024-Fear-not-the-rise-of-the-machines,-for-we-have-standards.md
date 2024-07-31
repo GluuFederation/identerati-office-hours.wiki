@@ -22,9 +22,9 @@ Machine identities have been proliferating, outnumbering human identities by a c
 
 * A SPIFFIE URI is a way to identify a workload, like `spiffe://example.org/serviceA`. It can be carried in different kinds of credentials, for example, "X509v3 Subject Alternative Name" or the `sub` claim of a JWT.  
 
-* SPIFFIE and the "OAuth 2.0 Attestation-Based Client Authentication" [IETF draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-attestation-based-client-auth/) serve a similar purpose: to provide a stable self-asserted identify for the workload that is registering. FIDO "Make Credential" also does this with more default privacy. 
+* SPIFFIE and the [OAuth 2.0 Attestation-Based Client Authentication IETF draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-attestation-based-client-auth/) serve a similar purpose: to provide a stable self-asserted identify for the workload that is registering. FIDO "Make Credential" also does this with more default privacy. This solves the missing `entityID` for RP's in OpenID/OAuth.
 
-* Workloads can assert identity during OAuth dynamic client registration ("DCR"). For example see "The Use of Attestation in OAuth 2.0 Dynamic Client Registration" [IETF draft](https://datatracker.ietf.org/doc/draft-tschofenig-oauth-attested-dclient-reg/). This solves the missing `entityID` for RP's in OpenID/OAuth.
+* Workloads can assert identity during OAuth dynamic client registration ("DCR"). For example see [The Use of Attestation in OAuth 2.0 Dynamic Client Registration IETF draft](https://datatracker.ietf.org/doc/draft-tschofenig-oauth-attested-dclient-reg/). 
 
 * During DCR, a client may also present a software statement assertion ("SSA"), mentioned in section 2.3 of "OAuth 2.0 Dynamic Client Registration Protocol", to convey trust (i.e. authorization) and audit metadata to a workload.
 
