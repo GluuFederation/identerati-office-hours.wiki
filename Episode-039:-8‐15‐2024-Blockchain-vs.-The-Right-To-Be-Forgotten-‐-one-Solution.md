@@ -3,7 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Jeffery Stollman](https://www.linkedin.com/in/jeffstollman/), Principal Consultant at [Rocky Mountain Technical Marketing](http://www.rmtminc.com/)
 
-[Linkedin Event will be here](.)
+[Linkedin Event](https://www.linkedin.com/events/episode38-blockchainvs-theright7224505436098416642/)
 
 ## Description
 
