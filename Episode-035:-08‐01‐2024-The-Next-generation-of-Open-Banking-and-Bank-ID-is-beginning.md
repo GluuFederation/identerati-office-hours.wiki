@@ -16,9 +16,15 @@ The increased mobility of users and their demand for personalized, unified omnic
 * [The Decentralized Identity Journey has Begun in Financial Services](https://www.kuppingercole.com/sessions/5333/1)
 * [Customer Futures Perspective: I don’t just want my bank to fight fraud - I want my digital wallet to help too](https://www.customerfutures.com/p/customer-futures-perspective-i-dont?utm_source=publication-search)
 
-## Takeaways 
+## Gluu Takeaways 
 
-* TBD
+* Citizens like the experience of using bankid in countries where it's available, like Canada or Sweden. However, there has to be a better way then a big proxy, for which the privacy implications are non-optimal. 
+
+* Banks mobile applications will transform into wallets. A Verifiable Credential (VC) issued to a bank wallet can be presented internally at the bank, or to third parties. But credentials are paired to a device--end users who have a lot of devices will have to sync VC's to each device? This may lead to a situation where VCs are sprinked over many devices. One privacy solution raises another.
+
+* For most countries (not Singapore or Estonia...), compared to the government, banks are more capable of authenticating a person and probably do a better job at identity proofing. Although banks obviously can't provide foundational identity.
+
+* Banks will both consume and issue verifiable credentials--that is certain. But into which wallets, aligning with which trust federations, and tech stacks? TBD... And then the end user culture needs time to learn these new identity rituals. 
 
 ## Livestream Audio Archive
 
