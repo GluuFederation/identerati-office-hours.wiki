@@ -10,13 +10,17 @@
 
 What are the priorities and tradeoffs of certain approaches to building a national identity infrastructure? How can you build a system that enables people to assert their identity and claims, and also protects their privacy ?
 
-- National ID ROI is driven by its use for gov't and private sector adoption, so focus on RPs! What are the most pressing use cases? Voting? Healthcare? Opening bank account ? 
+- What are the most pressing use cases? Voting? Healthcare? Opening bank account ? 
 
-- How to avoid the foundational ID privacy pitfalls of Aadhaar? What to put on the blockchain (if anything) ? 
+- How to balance the tradeoffs of privacy, fraud reduction, and poverty reduction presented by a system like Aadhaar.
 
-- Why did Singpass get right in Singapore ? 
+- Do Verifiable Credentials offer a "leapfrog opportunity"? 
 
-- How to engage with the [50-in-5 initiative](https://50in5.net/)? 
+- What to put on the blockchain (if anything) ? 
+
+- What did Singpass get right in Singapore ? 
+
+- Whether to engage with the [50-in-5 initiative](https://50in5.net/), [DPGA](https://digitalpublicgoods.net/), or [Govstack](https://www.govstack.global/)
 
 - Sovereignty vs availability ? 
 
