@@ -14,9 +14,9 @@ In the past year AI has hit center stage - the tech world is talking about the f
 
 * IndyKite Blog: [Enhancing AI Trust With Identity](https://www.indykite.com/blogs/enhancing-ai-trust-with-identity)
 
-* [The economic potential of generative AI: The next productivity frontier](https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier)
+* McKinsey Article: [The economic potential of generative AI: The next productivity frontier](https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier)
 
-* [The AI Future Is Already Here, It’s Just Not Productized Yet](https://a16z.com/ai-workflow-productivity/)
+* Andreessen Horowitz blog: [The AI Future Is Already Here, It’s Just Not Productized Yet](https://a16z.com/ai-workflow-productivity/)
 
 ## Takeaways 
 
