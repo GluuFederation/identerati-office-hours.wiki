@@ -8,7 +8,7 @@
 
 ## Description
 
-[Cedar](https://www.cedarpolicy.com/en) is a policy syntax invented by Amazon. It's used by the [AWS Verified Permissions](https://aws.amazon.com/verified-permissions/), Authz-as-a-Service offering. Gluu is working on a new product at the Janssen Project called the "Cedarling"--which leverages the Cedar policy syntax and Amazon's open source Cedar Rust engine. The Cedarling can run anywhere--as a local agent in the browser, embedded in a mobile application, or as a cloud service. It needs no data, because it trusts the JWT tokens that are input to the request by the application to do an action on a resource. Beyond policy evaluation, the Cedarlng agent has two other capabilities: JWT validation (signature and status); Audit logging. In this episode, Mike will present Gluu's current progress on the Cedarling and show a demo of the Cedarling in action! 
+[Cedar](https://www.cedarpolicy.com/en) is a policy syntax invented by Amazon. It's used by the [AWS Verified Permissions](https://aws.amazon.com/verified-permissions/), Authz-as-a-Service offering. Gluu is working on a new product at the Janssen Project called the "Cedarling"--which leverages the Cedar policy syntax and Amazon's open source Cedar Rust engine. The Cedarling can run anywhere--as a local agent in the browser, embedded in a mobile application, or as a cloud service. It needs no data, because it trusts the JWT tokens that are input to the request by the application. Beyond policy evaluation, the Cedarlng agent has two other capabilities: JWT validation and audit logging. In this episode, Mike will present Gluu's current progress on the Cedarling and show a demo of the Cedarling in action! 
 
 ## Homework 
 
