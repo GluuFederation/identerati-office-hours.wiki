@@ -12,8 +12,11 @@ There is no safe haven of anonymity for internet users. Users are being universa
 ## Homework 
 
 a) https://internetsafetylabs.org/spotlight/the-worldwide-web-of-human-surveillance-identity-resolution-customer-data-platforms/
+
 b) https://unifiedid.com/docs/intro
+
 c) https://crackedlabs.org/en/identity-surveillance
+
 d) https://euid.eu/ (bonus link)
 
 ## Takeaways 
