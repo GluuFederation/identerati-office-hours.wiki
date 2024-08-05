@@ -2,6 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Chintan Jain](https://www.linkedin.com/in/chintanj/), Senior Cybersecurity & Identity Executive  [HILTON]
+* Co-Host: [.](.), . at [.](website)
 
 [Linkedin Event](https://github.com/GluuFederation/identerati-office-hours/wiki/)
 
