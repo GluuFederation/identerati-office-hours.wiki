@@ -1,21 +1,25 @@
-Title: Universal Online Identification, or On the Internet Everyone Knows You’re a Dog
+## Title: Universal Online Identification, or On the Internet Everyone Knows You’re a Dog
 
-Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org/)
-Guest: [Lisa LeVasseur](https://www.linkedin.com/in/lisalevasseur/), Founder of Internet Safety Labs
-Co-Host: [?](https://github.com/GluuFederation/identerati-office-hours/wiki/),
-[Linkedin Event will be here](https://github.com/GluuFederation/identerati-office-hours/wiki/)
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Guest:  [Lisa LeVasseur](https://www.linkedin.com/in/lisalevasseur/), Founder of Internet [Safety Labs](https://internetsafetylabs.org/about-us/)
 
-Description
-Topic: There is no safe haven of anonymity for internet users. Users are being universally identified for marketing purposes as a matter of practice. Identity resolution and customer data platforms are the evil twin of identity and access management. These are mature industries that are highly interconnected with hundreds of publishers (i.e. brands) AND amongst themselves. Moreover, nearly 40% of companies that perform identity resolution are registered data brokers. There's insufficient awareness and regulatory oversight of these industries, and privacy policies are inadequate to explain the worldwide networks of marketing entities sharing and selling user data. People deserve better.
+[Linkedin Event](https://github.com/GluuFederation/identerati-office-hours/wiki/)
 
-Homework
-a) https://internetsafetylabs.org/spotlight/the-worldwide-web-of-human-surveillance-identity-resolution-customer-data-platforms/
-b) https://unifiedid.com/docs/intro
-c) https://crackedlabs.org/en/identity-surveillance
-d) https://euid.eu/ (bonus link)
+## Description 
 
-Takeaways
+There is no safe haven of anonymity for internet users. Users are being universally identified for marketing purposes as a matter of practice. Identity resolution and customer data platforms are the evil twin of identity and access management. These are mature industries that are highly interconnected with hundreds of publishers (i.e. brands) AND amongst themselves. Moreover, nearly 40% of companies that perform identity resolution are registered data brokers. There's insufficient awareness and regulatory oversight of these industries, and privacy policies are inadequate to explain the worldwide networks of marketing entities sharing and selling user data. People deserve better.
+
+## Homework 
+
+* a) https://internetsafetylabs.org/spotlight/the-worldwide-web-of-human-surveillance-identity-resolution-customer-data-platforms/
+* b) https://unifiedid.com/docs/intro
+* c) https://crackedlabs.org/en/identity-surveillance
+* d) https://euid.eu/ (bonus link)
+
+## Takeaways 
+
 TBD
 
-Livestream Audio Archive
-[Will be Here](https://github.com/GluuFederation/identerati-office-hours/wiki/)
+## Livestream Audio Archive
+
+[Will be Here](.)
