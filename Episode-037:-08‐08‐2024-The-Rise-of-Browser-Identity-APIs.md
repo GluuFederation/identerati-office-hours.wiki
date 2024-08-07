@@ -1,7 +1,6 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Sam Goto](https://www.linkedin.com/in/samuelgoto/), Senior Staff Software Engineer - Google Chrome
-* Co-Host: [?](.)
 
 [Linkedin Event](https://www.linkedin.com/events/episode037-theriseofbrowseriden7211860895654690816/)
 
