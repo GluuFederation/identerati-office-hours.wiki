@@ -1,8 +1,9 @@
 ## Title: Why is Identity and Access Management asleep at the wheel? 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Lasse Andresen](https://www.linkedin.com/in/lasseandresen/)
-* Co-Host: [?](.), 
+* Guest: [Lasse Andresen](https://www.linkedin.com/in/lasseandresen/), 
+Founder & CEO [IndyKite](https://www.indykite.com/)
+* Co-Host: [Moushmi Banerjee](https://www.linkedin.com/in/moushmi-banerjee-7935351/), Senior Software Architect AI, [Okta](https://okta.com)
 
 [Linkedin Event will be here](.)
 
