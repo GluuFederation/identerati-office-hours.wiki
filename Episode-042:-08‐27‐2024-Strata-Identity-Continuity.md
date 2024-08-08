@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Granville Schmidt](https://www.linkedin.com/in/granvilleschmidt/), Chief Architect, [Strata](https://www.strata.io/)
-* Co-Host: [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/), VP Product & Standards at Strata Identity, [Strata](https://www.strata.io/)
+* Co-Host: [?](.)
 
 [Linkedin Event will be here](.)
 
