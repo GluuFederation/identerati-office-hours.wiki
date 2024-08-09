@@ -1,4 +1,4 @@
-## Title: Digital Insanity: Exploring the Flexibility of NIST Digital Identity Assurance Levels
+## Title: Digital Insanity: Flexibility of NIST Digital Identity Assurance Levels
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Kenneth Myers](https://www.linkedin.com/in/idmken)
