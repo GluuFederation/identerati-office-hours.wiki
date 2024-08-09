@@ -12,9 +12,9 @@ NIST Special Publication 800-63-3 base volume is all about digital identity risk
 
 ## Homework 
 
-[DIRA Playbook](https://www.idmanagement.gov/playbooks/dira/)
-[ICCWS 18.1.1032](https://doi.org/10.34190/iccws.18.1.1032)
-[NIST SP800-63-3](https://pages.nist.gov/800-63-3/sp800-63-3.html)
+* [DIRA Playbook](https://www.idmanagement.gov/playbooks/dira/)
+* [ICCWS 18.1.1032](https://doi.org/10.34190/iccws.18.1.1032)
+* [NIST SP800-63-3](https://pages.nist.gov/800-63-3/sp800-63-3.html)
 
 ## Takeaways 
 
