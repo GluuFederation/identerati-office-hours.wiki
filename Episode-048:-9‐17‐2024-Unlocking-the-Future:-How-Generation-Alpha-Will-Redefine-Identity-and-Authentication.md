@@ -4,7 +4,7 @@
 * Guest:  [Chintan Jain](https://www.linkedin.com/in/chintanj/), Senior Cybersecurity & Identity Executive  [HILTON]
 * Co-Host: [Dan Johnson](https://www.linkedin.com/in/danjohnson/) CEO / Principal Analyst, [Clockhouse Solutions](https://clockhousesolutions.com/)
 
-[Linkedin Event](https://github.com/GluuFederation/identerati-office-hours/wiki/)
+[Linkedin Event](https://www.linkedin.com/events/episode48-unlockingthefuture-ho7228524188922232832/)
 
 [Identiverse 2024](https://identiverse.com/idv24/session/2089625/)
 
