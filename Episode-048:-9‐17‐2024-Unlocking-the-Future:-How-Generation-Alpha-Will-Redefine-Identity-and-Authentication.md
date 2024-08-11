@@ -14,7 +14,8 @@ Predicting exactly how Generation Alpha (born from 2010 onwards) will identify a
 
 ## Homework 
 
-* 
+* No homework for Gen Y
+
 ## Takeaways 
 
 TBD
