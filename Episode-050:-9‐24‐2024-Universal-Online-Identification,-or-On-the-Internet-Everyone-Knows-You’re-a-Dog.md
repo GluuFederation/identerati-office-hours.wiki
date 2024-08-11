@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Lisa LeVasseur](https://www.linkedin.com/in/lisalevasseur/), Founder of Internet [Safety Labs](https://internetsafetylabs.org/about-us/)
-* Co-Host: [.](.), . at [.](WEBSITE)
+* Co-Host: [?](.)
 
 [Linkedin Event](https://github.com/GluuFederation/identerati-office-hours/wiki/)
 
