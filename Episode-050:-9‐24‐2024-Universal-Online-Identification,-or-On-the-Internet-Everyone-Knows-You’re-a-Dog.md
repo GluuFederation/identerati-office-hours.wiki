@@ -12,10 +12,10 @@ There is no safe haven of anonymity for internet users. Users are being universa
 
 ## Homework 
 
-* https://internetsafetylabs.org/spotlight/the-worldwide-web-of-human-surveillance-identity-resolution-customer-data-platforms/
-* https://unifiedid.com/docs/intro
-* https://crackedlabs.org/en/identity-surveillance
-* https://euid.eu/ (bonus link)
+* [The Worldwide Web of Human Surveillance: Identity Resolution & Customer Data Platforms](https://internetsafetylabs.org/spotlight/the-worldwide-web-of-human-surveillance-identity-resolution-customer-data-platforms/)
+* [Unified ID 2.0 Overview](https://unifiedid.com/docs/intro)
+* [Pervasive identity surveillance for marketing purposes](https://crackedlabs.org/en/identity-surveillance)
+* [European Unified ID](https://euid.eu/)
 
 ## Takeaways 
 
