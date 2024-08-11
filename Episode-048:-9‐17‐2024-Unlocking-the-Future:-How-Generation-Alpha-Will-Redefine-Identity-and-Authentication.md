@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Chintan Jain](https://www.linkedin.com/in/chintanj/), Senior Cybersecurity & Identity Executive  [HILTON]
-* Co-Host: [?](.)
+* Co-Host: [Dan Johnson](https://www.linkedin.com/in/danjohnson/) CEO / Principal Analyst, [Clockhouse Solutions](https://clockhousesolutions.com/)
 
 [Linkedin Event](https://github.com/GluuFederation/identerati-office-hours/wiki/)
 
