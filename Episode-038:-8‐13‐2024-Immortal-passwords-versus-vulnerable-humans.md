@@ -16,6 +16,10 @@ Vulnerable Humans, on the other hand, highlight the inherent weaknesses in human
 
 * [Lee's Summary Google Doc](https://docs.google.com/document/d/19AE3-tF1ahR7Aq3lN7Yx7pwVfviNlYhJzLfU-3k1iT0/edit?usp=sharing)
 
+* Cerby Graphic
+
+![cerby-3-how-it-works](https://github.com/user-attachments/assets/38eb55e0-af61-473e-a55a-1ae99545bbd8)
+
 ## Takeaways 
 
 TBD
