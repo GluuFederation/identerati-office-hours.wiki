@@ -22,7 +22,13 @@ Vulnerable Humans, on the other hand, highlight the inherent weaknesses in human
 
 ## Takeaways 
 
-TBD
+* There are a large swath of "disconnected apps" used by enterprise--websites that aren't covered by the corporate SSO. Social media is a good example--a personal account on Linkedin may have access to public-facing corporate content. There is no SSO to Linkedin and access to certain individual profiles might be delegated to an admin. How do you govern Linkedin access? 
+
+* For end users, Cerby's product makes it easier to authenticate; for enterprise IT staff, it makes it easier to show compliance with security requirements for password rotation or MFA. Stop expecting humans to do work that should be automated--that goes for end users and IT staff tasked with documenting access for compliance. 
+
+* You could say Cerby is a password vault that uses federated login (e.g. Entra, Okta, etc) and offers better IGA tooling. But Cerby is also at war with lame MFA. They will try to figure out how to hack the website authn requirements so there is no need to bother the end-user. 
+
+* Cerby can potentially consume Shared Signals from the OpenID Provider and act on that information. Or perhaps Cerby can expand into fraud detection. It's an interesting space between the enterprise sanctioned apps and the expansive edge of everything else you need to get your job done. 
 
 ## Livestream Audio Archive
 
