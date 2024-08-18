@@ -3,7 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Co-Host: [Praveen Kumar Marupadige](https://www.linkedin.com/in/praveenmaru/overlay/about-this-profile/), Blockchain / Identity Guru
 
-Note guest who proposed the session, [Jeffery Stollman](https://www.linkedin.com/in/jeffstollman/), did not show. 
+**Note:** guest who proposed the session, [Jeffery Stollman](https://www.linkedin.com/in/jeffstollman/), did not show. 
 
 [Youtube Video](https://www.youtube.com/live/T9jpkPHMoP4?si=sSVLV2t29eFKI01x)
 
