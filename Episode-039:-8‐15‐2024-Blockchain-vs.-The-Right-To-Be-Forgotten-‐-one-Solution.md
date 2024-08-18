@@ -20,7 +20,9 @@
 
 ## Takeaways 
 
-TBD
+* New Rule: Episode starts no later then 3 min after the hour, even if the guest doesn't show! 
+
+* You shouldn't put PII on the blockchain... but if you do... and you want to remove that data later... you could through versioning. But is the inability to remove data from a blockchain preventing adoption of blockchain anywhere? Praveen and Mike couldn't think of any use cases where this approach would justify the extra complexity of versioning the blockchaim. 
 
 ## Livestream Audio Archive
 
