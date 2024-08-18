@@ -1,7 +1,9 @@
 ## Title: Blockchain vs. The Right To Be Forgotten - one Solution.
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest:  [Jeffery Stollman](https://www.linkedin.com/in/jeffstollman/), Principal Consultant at [Rocky Mountain Technical Marketing](http://www.rmtminc.com/)
+* Co-Host: [Praveen Kumar Marupadige](https://www.linkedin.com/in/praveenmaru/overlay/about-this-profile/), Blockchain / Identity Guru
+
+Note, the original Guest who proposed the session [Jeffery Stollman](https://www.linkedin.com/in/jeffstollman/), Principal Consultant at [Rocky Mountain Technical Marketing](http://www.rmtminc.com/)... did not show. 
 
 [Youtube Video](https://www.youtube.com/live/T9jpkPHMoP4?si=sSVLV2t29eFKI01x)
 
