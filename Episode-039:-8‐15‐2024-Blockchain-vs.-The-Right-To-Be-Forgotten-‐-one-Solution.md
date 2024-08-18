@@ -26,6 +26,10 @@ Note guest who proposed the session, [Jeffery Stollman](https://www.linkedin.com
 
 * You shouldn't put PII on the blockchain... but if you do... and you want to remove that data later... you could through versioning. But is the inability to remove data from a blockchain preventing adoption of blockchain anywhere? Praveen and Mike couldn't think of any use cases where this approach would justify the extra complexity of versioning the blockchaim. 
 
+Here's a picture from the patent that sort of gives you an idea:
+
+![replace-blockchain](https://github.com/user-attachments/assets/6c9cf043-1a02-4012-8441-7cd1905d6010)
+
 ## Livestream Audio Archive
 
 [here](https://drive.google.com/file/d/11UPmb-p_VDZPayGbffWltIvqUegFzUTc/view?usp=drive_link)
