@@ -50,4 +50,4 @@ What are the priorities and tradeoffs of certain approaches to building a nation
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1SBDxW-h-i3VN06HfPJBuCuaiuIQwORo5/view?usp=drive_link)
