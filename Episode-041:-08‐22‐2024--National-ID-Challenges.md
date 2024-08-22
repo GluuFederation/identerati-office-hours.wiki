@@ -30,9 +30,9 @@ What are the priorities and tradeoffs of certain approaches to building a nation
 
 * [No, the government isn't planning to introduce ID cards](https://takes.jamesomalley.co.uk/p/trust-but-verify) - 
 
-* [DIACC Overview](https://diacc.ca/the-diacc/)
-
 * [Key Differences Between the U.S. Social Security System and India’s Aadhaar System](https://www.newamerica.org/fellows/reports/anthology-working-papers-new-americas-us-india-fellows/key-differences-between-the-us-social-security-system-and-indias-aadhaar-system-kaliya-young/)
+
+* [DIACC Overview](https://diacc.ca/the-diacc/)
 
 * [India Enterprise Architecture At-a-Glance 2024 Edition](https://www.youtube.com/watch?v=vyxcWtPSjEM)
 
