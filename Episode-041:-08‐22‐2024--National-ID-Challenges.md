@@ -4,7 +4,7 @@
 * Guest: [Hosni Dubu](https://www.linkedin.com/in/hosni-dubu-852261222/), Cybersecurity professional from DRC
 * Co-Host: [Joni Brennan](https://www.linkedin.com/in/jonibrennan/), President at Digital ID & Authentication Council of Canada - [DIACC](https://diacc.ca/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode41-nationalidchallenges7224862552084598784/)
+[Youtube](https://www.youtube.com/live/d_n5TpF_eLo?si=Ze56IeYS-wjikTj2)
 
 ## Description
 
