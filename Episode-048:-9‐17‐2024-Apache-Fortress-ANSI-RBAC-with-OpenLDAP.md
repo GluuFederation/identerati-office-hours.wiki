@@ -12,7 +12,9 @@ RBAC is battle tested. Its properties and limitations are well understood. It al
 
 ## Homework 
 
-* 
+* [Fortress Home](https://directory.apache.org/fortress/)
+
+* [Role-based access control Wikipedia](https://en.wikipedia.org/wiki/Role-based_access_control)
 
 ## Takeaways 
 
