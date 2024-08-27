@@ -8,7 +8,7 @@
 
 ## Description 
 
-RBAC is battle tested. Its properties and limitations are well understood. It aligns perfectly with existing enterprise security governance tools. Join us for a deep dive into Apache Fortress, a Java framework which implements ANSI RBAC and leverages OpenLDAP for persistence. In this livestream, we'll explore the architecture of Apache Fortress and discuss how enterprises can use it develop applications that align with centralized access management controls. 
+RBAC is battle tested. Its properties and limitations are well understood. It aligns perfectly with existing enterprise security governance tools. Join us for a deep dive into Apache Fortress, a Java framework which implements ANSI RBAC and leverages OpenLDAP for persistence. In this livestream, we'll explore the architecture of Apache Fortress and discuss how enterprises can use it develop applications that align with centralized access management controls. And we'll consider RBAC's history: what have we learned?
 
 ## Homework 
 
