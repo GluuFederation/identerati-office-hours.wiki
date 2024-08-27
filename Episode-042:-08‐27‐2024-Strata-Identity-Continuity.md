@@ -18,8 +18,8 @@ If you're running a business, an IAM outage can ruin your day... and result in l
 
 ## Takeaways 
 
-* TBD
+* The Strata "Orchestrator" can run in the cloud or on-prem, and acts as the SAML IDP, OpenID Provider or even LDAP server for local applications. Strata supports use cases where the Orchestrator is detachable--in other words may go offline for a time. In these cases the Orchestrator re-connects to the mothership and pulls its latest configuration. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1BiSG5EjZ9k7YoZaX9tESvVH8Q7QcOPjW/view?usp=drive_link)
