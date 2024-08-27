@@ -1,4 +1,4 @@
-## Title: Product Managers Strategies for Trust and Safety 
+## Title: Product Manager Strategies for Trust and Safety 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Dario Salice](https://www.linkedin.com/in/dasali/), Founder ProtectYour.Business
