@@ -4,7 +4,7 @@
 * Guest: [Granville Schmidt](https://www.linkedin.com/in/granvilleschmidt/), Chief Architect, [Strata Identity](https://www.strata.io/)
 * Co-Host: [Mark Callahan ](https://www.linkedin.com/in/contentmatters), Senior Director of Product Marketing,  [Strata Identity](https://www.strata.io/)
 
-[YouTube](https://www.youtube.com/live/Py0ZqLc0b_g?si=_Hd5DOE-cpLYelCW)
+[YouTube Recording](https://www.youtube.com/live/Py0ZqLc0b_g?si=_Hd5DOE-cpLYelCW)
 
 ## Description
 
