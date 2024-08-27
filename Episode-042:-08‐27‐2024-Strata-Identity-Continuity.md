@@ -14,6 +14,7 @@ If you're running a business, an IAM outage can ruin your day... and result in l
 
 * [Introducing Identity Continuity™](https://www.strata.io/blog/identity-continuity/uninterrupted-access-during-idp-outage)
 * [The cost of downtime: IT outages, brownouts & your bottom line](https://queue-it.com/blog/cost-of-downtime/)
+* [CNBC: Microsoft-CrowdStrike issue causes ‘largest IT outage in history’](https://www.cnbc.com/2024/07/19/latest-live-updates-on-a-major-it-outage-spreading-worldwide.html)
 
 ## Takeaways 
 
