@@ -13,6 +13,7 @@ If you're running a business, an IAM outage can ruin your day... and result in l
 ## Homework 
 
 * [Introducing Identity Continuity™](https://www.strata.io/blog/identity-continuity/uninterrupted-access-during-idp-outage)
+* [The cost of downtime: IT outages, brownouts & your bottom line](https://queue-it.com/blog/cost-of-downtime/)
 
 ## Takeaways 
 
