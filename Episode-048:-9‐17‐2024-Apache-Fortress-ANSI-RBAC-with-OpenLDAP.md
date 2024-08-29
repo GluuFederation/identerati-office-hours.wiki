@@ -2,9 +2,9 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Shawn McKinney](https://www.linkedin.com/in/shawn-mckinney-5238672), Software Architect at [Symas Corporation](https://symas.com)
-* Co-Host: [?](.)
+* Co-Host: [Nate Klingenstein](https://www.linkedin.com/in/nklingenstein/), Sr. Systems Engineer at The Johns Hopkins University
 
-[Linkedin Event will be here](.)
+[RSVP Linkedin](https://www.linkedin.com/events/episode48-apachefortress-ansirb7234780267742191616/)
 
 ## Description 
 
