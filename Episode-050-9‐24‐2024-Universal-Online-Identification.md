@@ -2,9 +2,9 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Lisa LeVasseur](https://www.linkedin.com/in/lisalevasseur/), Founder of Internet [Safety Labs](https://internetsafetylabs.org/about-us/)
-* Co-Host: [?](.)
+* [Pernille Tranberg](https://www.linkedin.com/in/pernilletranberg), Independent advisor in data and AI Ethics. Data Democracy and individual data control.
 
-[Linkedin Event](https://github.com/GluuFederation/identerati-office-hours/wiki/)
+[RSVP Linkedin here](https://www.linkedin.com/events/episode50-universalonlineidenti7235386732882354176/)
 
 ## Description 
 
