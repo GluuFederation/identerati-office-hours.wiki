@@ -1,10 +1,10 @@
 ## Title: Jumping the Decentralized Identity S Curve
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest:  [Tina Srivastava](https://www.linkedin.com/in/tina-s-8291438a)
-* Co-Host: [?](.)
+* Guest:  [Tina Srivastava](https://www.linkedin.com/in/tina-s-8291438a), Co-Founder, [Badge](https://www.badgeinc.com/)
+* Co-Host: [Rew Islam](https://www.linkedin.com/in/rewislam/), [FIDO Alliance](https://fidoalliance.org/) Co-Chair, [Dashlane](https://www.dashlane.com/) Director of Engineering and Innovation
 
-[Linkedin Event]()
+[RSVP on Linkedin Event](https://www.linkedin.com/events/episode54-jumpingthedecentraliz7235405534034608128/)
 
 ## Description 
 
