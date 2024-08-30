@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Kenneth Myers](https://www.linkedin.com/in/idmken)
-* Co-Host: [?](.)
+* Co-Host: [Tom Clancy, CIDPRO](https://www.linkedin.com/in/tom-clancy-jr), Principal Identity, Credential, and Access Management (ICAM) Engineer at [MITRE](https://www.mitre.org/)
 
 [Linkedin Event]()
 
