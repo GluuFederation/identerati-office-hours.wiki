@@ -2,9 +2,9 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Annet Steenbergen](https://www.linkedin.com/in/annet-steenbergen-150072b), Advisor, EU Digital Wallet Consortium
-* Co-Host: [?](.), 
+* Co-Host: [Teemu Kääriäinen](https://www.linkedin.com/in/teemu-k%C3%A4%C3%A4ri%C3%A4inen-72a05725), Senior Advisor at the Finnish Ministry of Finance
 
-[Linkedin Event will be here](.)
+[RSVP on Linkedin here](https://www.linkedin.com/events/episode49-latestnewsoneuwalleti7235381443563036672/)
 
 ## Description
 
