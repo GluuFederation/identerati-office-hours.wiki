@@ -1,7 +1,7 @@
 ## Title: Flexibility of NIST Digital Identity Assurance Levels
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest:  [Kenneth Myers](https://www.linkedin.com/in/idmken)
+* Guest:  [Kenneth Myers](https://www.linkedin.com/in/idmken), Dr. Identity Nerd
 * Co-Host: [Tom Clancy, CIDPRO](https://www.linkedin.com/in/tom-clancy-jr), Principal Identity, Credential, and Access Management (ICAM) Engineer at [MITRE](https://www.mitre.org/)
 
 [Linkedin Event]()
