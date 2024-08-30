@@ -1,10 +1,10 @@
 ## Title: What is Canada's 103-1 Digital Trust and Identity Certification?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest:  [Tim Bouma](https://www.linkedin.com/in/trbouma)
-* Co-Host: [?](.)
+* Guest:  [Tim Bouma](https://www.linkedin.com/in/trbouma), Special Advisor, Canada Digital Governance Council
+* Co-Host: [Bonnie Yau](https://www.linkedin.com/in/bonnieyau), Acting Chief Operating Officer, [Digital Trust Laboratory of Canada](https://dtlab-labcn.org/)
 
-[Linkedin Event]()
+[RSVP on Linkedin](https://www.linkedin.com/events/episode52-canada-s103-1digitalt7235398844518187008/)
 
 ## Description 
 
