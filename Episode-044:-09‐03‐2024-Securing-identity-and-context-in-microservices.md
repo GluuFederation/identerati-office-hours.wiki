@@ -17,6 +17,7 @@ Defending against privileged user compromise and software supply chain attacks r
 **Extra Credit**
 
 * [Secure Identity and Context in Microservices with Tratteria](https://sgnl.ai/2024/09/secure-identity-and-context-in-microservices-with-tratteria/)
+* [Securing Identity and Context in Microservices with Tratteria Open Source](https://www.youtube.com/watch?v=iKjMJIx-u9w)
 * [OAuth TX Token Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-transaction-tokens/)
 * [OAuth 2.0 Rich Authorization Requests](https://datatracker.ietf.org/doc/html/rfc9396)
 
