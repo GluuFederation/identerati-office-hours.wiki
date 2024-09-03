@@ -13,9 +13,9 @@
 ## Homework 
 
 * [Cedar Policy Engine Design](https://www.youtube.com/watch?v=k6pPcnLuOXY&t=1779s) - 23 min video
-* [Why was Cedar Created Blog](https://cedarland.blog/design/why-cedar/content.html)
 * [Cedarling Docs](https://docs.jans.io/head/admin/lock/cedarling/)
 * [Lock Docs](https://docs.jans.io/head/admin/lock/)
+* [IOH Episode 45 Slides](https://gluu.co/ioh-45-slides)
 
 ## Takeaways 
 
