@@ -15,6 +15,12 @@ Defending against privileged user compromise and software supply chain attacks r
 * [KubeCon 2023: Securing Identity and Authorization in Microservices](https://www.youtube.com/watch?v=k4tusY8-pXs&t=9s) 36min
 * [OAuth TX Token Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-transaction-tokens/)
 
+## Slides
+
+![atul-ioh-44-image-1](https://github.com/user-attachments/assets/d9d04873-1189-4acb-a69a-ef1351023f87)
+
+![atul-ioh-44-image-2](https://github.com/user-attachments/assets/0861bc02-7627-44c1-a2c2-b873ccee379a)
+
 ## Takeaways 
 
 * TBD
