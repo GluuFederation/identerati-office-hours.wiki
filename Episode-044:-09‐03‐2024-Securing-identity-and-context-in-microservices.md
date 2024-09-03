@@ -12,12 +12,12 @@ Defending against privileged user compromise and software supply chain attacks r
 
 ## Homework 
 
-* [KubeCon 2023: Securing Identity and Authorization in Microservices](https://www.youtube.com/watch?v=k4tusY8-pXs&t=9s) 36min
+* [KubeCon 2023: Securing Identity and Authorization in Microservices](https://www.youtube.com/watch?v=k4tusY8-pXs&t=9s) 36 min
 
 **Extra Credit**
 
+* [Securing Identity and Context in Microservices with Tratteria Open Source](https://www.youtube.com/watch?v=iKjMJIx-u9w) 23 min
 * [Secure Identity and Context in Microservices with Tratteria](https://sgnl.ai/2024/09/secure-identity-and-context-in-microservices-with-tratteria/)
-* [Securing Identity and Context in Microservices with Tratteria Open Source](https://www.youtube.com/watch?v=iKjMJIx-u9w)
 * [OAuth TX Token Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-transaction-tokens/)
 * [OAuth 2.0 Rich Authorization Requests](https://datatracker.ietf.org/doc/html/rfc9396)
 
@@ -29,7 +29,13 @@ Defending against privileged user compromise and software supply chain attacks r
 
 ## Takeaways 
 
-* TBD
+* Transaction Tokens are complimentary to SPIFFE and MTLS, which you could say help to secure the transport layer and a base level of which service should be able to "talk to each other". 
+
+* While you could include any claims for authorization details in an OAuth access token, transaction tokens help to standardize how this information is conveyed. Defining a new JWT token gives domains more granularity for deployment of the technology, for example shorter expiration times.
+
+* There is some overlap with the WIMSE Working Group's efforts, although Transaction Tokens pre-dates that effort, and will be ready for deployment sooner, hopefully we'll see an RFC in 2025.
+
+* SGNL has released a new Open Source framework called Tratteria ("TraT" is shorthand for "transaction token").  The framework consists of a TraTs issuance service, a Kubernetes custom controller for configuration management, and sidecar agents for verifying TraTs.  
 
 ## Livestream Audio Archive
 
