@@ -2,9 +2,9 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Dario Salice](https://www.linkedin.com/in/dasali/), Founder ProtectYour.Business
-* Co-Host: [?](.)
+* Co-Host: [Jeroen Kemperman](https://www.linkedin.com/in/kempermanjjr)
 
-[Linkedin Event]()
+[Linkedin Event](.)
 
 ## Description 
 
@@ -14,6 +14,9 @@ When it comes to preventing bad actions on online platforms, the goals are diffe
 
 * [Why Inverted Product Managers?](https://www.linkedin.com/feed/update/urn:li:activity:7140024044329779200)
 * [The personas are different?](https://www.linkedin.com/feed/update/urn:li:activity:7140373241826545664)
+
+Extra Credit
+* [Jeroen kemperman Inverted PM blog](https://www.jeroenkemperman.nl/category/inverted-pm/)
 * [Inverted Product Management Group on LinkedIn](https://www.linkedin.com/groups/12902712/)
 
 ## Takeaways 
