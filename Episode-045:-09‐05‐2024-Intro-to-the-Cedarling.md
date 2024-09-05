@@ -21,7 +21,9 @@ Extra Credit:
 
 ## Takeaways 
 
-* TBD
+* Cedar is performant, expressive, analyzable, and has ergonomic syntax (e.g. human readible policies). Amazon's Cedar Rust Engine is small enough to embed in a browser-based application (via WASM) or mobile app. 
+
+* The Cedarling helps developers secure their applications where the identity data is sent via JWTs. The Cedarling never makes a database or network request to evaluate a policy.
 
 ## Livestream Audio Archive
 
