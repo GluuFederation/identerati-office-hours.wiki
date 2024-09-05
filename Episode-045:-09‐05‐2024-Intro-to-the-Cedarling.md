@@ -1,4 +1,4 @@
-## Title: Intro to the Cedarling for front-end security
+## Title: Intro to the Cedarling
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Co-Host: [Kevin Kampman](https://www.linkedin.com/in/kkampman), Senior Consulting AnalystSenior Consulting Analyst
