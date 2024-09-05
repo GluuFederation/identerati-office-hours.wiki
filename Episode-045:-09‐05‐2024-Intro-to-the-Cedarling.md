@@ -23,7 +23,13 @@ Extra Credit:
 
 * Cedar is performant, expressive, analyzable, and has ergonomic syntax (e.g. human readible policies). Amazon's Cedar Rust Engine is small enough to embed in a browser-based application (via WASM) or mobile app. 
 
-* The Cedarling helps developers secure their applications where the identity data is sent via JWTs. The Cedarling never makes a database or network request to evaluate a policy.
+* The Cedarling helps developers secure their applications where the identity data is sent via JWTs. The Cedarling never makes a database or network request to evaluate a policy. Application policies are loaded once locally or from the web.
+
+* The Cedarling is built in Rust, with bindings available for WASM, Android, iOS, and Python. The key advantage of Rust is that all core code is there, so there is no delta in functionality between the different Cedarling distributions. 
+
+* The Cedarling can perform JWT signature validation and other esoteric OAuth hygiene, like checking the status of a JWT. The Cedarling also creates an audit log for every authorization decision. 
+
+* Enterprise featuers: If every browser and mobile application has a Cedarling component running, enterprises need a way to centralize log collection and reporting. Gluu's commercial offering will offer some of these reports which enable organizations to identify attackers and mitigate a security compromise. 
 
 ## Livestream Audio Archive
 
