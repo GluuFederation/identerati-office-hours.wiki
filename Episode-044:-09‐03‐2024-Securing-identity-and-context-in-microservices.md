@@ -1,7 +1,7 @@
 ## Title: Securing identity and context in microservices
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi), CTO / Co-Founder [SGNL](https://sgnl.ai)
+* Guest: [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi), CTO [SGNL](https://sgnl.ai)
 
 [YouTube](https://www.youtube.com/live/OgAFxtJE76A?si=Bi_CxPCE7LkuFw4g)
 
