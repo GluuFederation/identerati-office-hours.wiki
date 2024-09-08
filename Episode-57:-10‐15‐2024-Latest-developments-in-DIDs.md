@@ -12,6 +12,10 @@ Decentralied Identifiers (DIDs) are being used in numerous digital identity proj
 
 ## Homework 
 
+* [?](.)
+
+Extra Credit: 
+
 - https://www.w3.org/TR/did-core/
 - https://w3c.github.io/did-resolution/
 - https://w3c.github.io/did-extensions/
