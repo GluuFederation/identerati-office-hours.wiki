@@ -8,7 +8,7 @@
 
 ## Description 
 
-Will businesses leverage decentralized identities to issue credentials to authorize its workforce to transact? Is federated identity enough, or is this a use case for decentralized identity? How do businesses even assert a legal identity? What new tools and rules are needed to minimize the transaction costs of inter-domain trust? In this episode, we'll discuss if a "Corporate Wallet" is a key enabler for digital transformation for both an organization's workforce and its end-users.
+Will your future business leverage decentralized identities to issue credentials to authorize its workforce to transact? Is federated identity enough, or is this a use case for decentralized identity? How does a business even assert a legal identity? What new tools and rules are needed to minimize the transaction costs of inter-domain trust? In this episode, we'll discuss if a "Corporate Wallet" is a key enabler for digital transformation for both an organization's workforce and its end-users.
 
 ## Homework 
 
