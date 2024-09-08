@@ -13,7 +13,8 @@ Will businesses leverage decentralized identities to issue credentials to author
 ## Homework 
 
 * [LEIs to enable corporate digital identity through verifiable credentials](https://www.ledgerinsights.com/lei-corporate-digital-identity-verifiable-credentials-did/)
-* [Video: KC May 2023: Digital Organizational Identity With the Verifiable Legal Entity Identifier (vLEI)](https://www.kuppingercole.com/watch/digital-organizational-identity-with-vlei-eic2023)
+* [What is an LEI number? (Legal Entity Identifier](https://youtu.be/hWhXUI39oJA?si=dfSLUO79uyKxDpuP)
+
 
 ## Takeaways 
 
