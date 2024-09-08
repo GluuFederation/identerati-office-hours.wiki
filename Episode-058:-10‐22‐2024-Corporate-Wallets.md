@@ -14,7 +14,7 @@ Will your future business leverage decentralized identities to issue credentials
 
 * [LEIs to enable corporate digital identity through verifiable credentials](https://www.ledgerinsights.com/lei-corporate-digital-identity-verifiable-credentials-did/)
 * [What is an Legal Entity Identifier number?](https://youtu.be/hWhXUI39oJA?si=dfSLUO79uyKxDpuP) 2 min video
-
+* [vLEI Dymysteified IIW presentation](https://gluu.co/vlei-demystified)
 
 ## Takeaways 
 
