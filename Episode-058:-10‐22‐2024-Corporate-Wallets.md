@@ -16,6 +16,11 @@ Will your future business leverage decentralized identities to issue credentials
 * [vLEI Demysteified IIW presentation](https://gluu.co/vlei-demystified)
 * [LEIs to enable corporate digital identity through verifiable credentials](https://www.ledgerinsights.com/lei-corporate-digital-identity-verifiable-credentials-did/)
 
+Extra credit
+
+* [vLEI Demystified Part 1: Comprehensive Overview](https://medium.com/finema/vlei-demystified-part-1-comprehensive-overview-212349c09643)
+* [vLEI Demystified Part 2: Identity Verification](https://medium.com/finema/vlei-demystified-part-2-identity-verification-519102614b8e)
+
 ## Takeaways 
 
 TBD
