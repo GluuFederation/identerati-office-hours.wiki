@@ -12,7 +12,7 @@ SPIFFE is a framework to generate identities for software systems in dynamic and
 
 ## Homework 
 
-* [Idea: Saturn - Payment Authorization Wallet](https://cyberphone.github.io/wallet-core/doc/)
+* [Redhat Blog: Introduction to confidential virtual machines](https://www.redhat.com/en/blog/introduction-confidential-virtual-machines)
 
 ## Takeaways 
 
