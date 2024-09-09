@@ -4,7 +4,7 @@
 * Guest: [Omri Gazitt](https://www.linkedin.com/in/ogazitt), Co-founder / CEO at [Aserto](https://www.aserto.com/)
 * Co-Host: [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/), Founder / Chief Identity Officer at [HatSec](https://www.hatsec.com/)
 
-[Linkedin Event will be here](.)
+[RSVP on Linkedin](https://www.linkedin.com/events/multi-layerauthz-yesplease7227047959689904128/)
 
 ## Description
 
