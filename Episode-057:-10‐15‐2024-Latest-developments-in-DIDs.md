@@ -12,7 +12,7 @@ Decentralied Identifiers (DIDs) are being used in numerous digital identity proj
 
 ## Homework 
 
-* [?](.)
+* [DID Youtube Playlist](https://www.youtube.com/playlist?list=PLPJ0j1AA-fpIfxbaasYNRyI9JDYnLsss8)
 
 Extra Credit: 
 
