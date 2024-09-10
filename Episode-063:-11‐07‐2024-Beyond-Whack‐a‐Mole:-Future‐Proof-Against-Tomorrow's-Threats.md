@@ -12,8 +12,8 @@ Heather Vescent takes us beyond the endless game of reactive cybersecurity—wha
 
 ## Homework 
 
-*  Using Strategic Foresight to Plan for Security Evolution (Read sections 5 & 6)
-https://www.researchgate.net/publication/330542765_Shifting_Paradigms_Using_Strategic_Foresight_to_Plan_for_Security_Evolution
+*  [Using Strategic Foresight to Plan for Security Evolution](https://www.researchgate.net/publication/330542765_Shifting_Paradigms_Using_Strategic_Foresight_to_Plan_for_Security_Evolution) -- Read sections 5 & 6
+
 
 ## Takeaways 
 
