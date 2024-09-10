@@ -23,7 +23,15 @@ There are four common scenarios and enforcement points for a defense-in-depth st
 
 ## Takeaways 
 
-* To implement Zero Trust, we need to look the front door, and all the doors behind it! We all agreed, we want authz everywhere, and we want externalized policies. 
+* Lock the front door, and all the doors behind it! Zero Trust! Zero Standing Privilege. That's the direction enterprises are headed. 
+
+* Agreed: authz is everywhere and we need to externalize policies. If PDPs are everywhere, we can't have 100 different PDP ways to do everythying. We need standard ways to express policies, standard ways to query for authorization, and standard ways to log security events.  
+
+* A "stateful" PDP retains some form of memory or state between policy evaluations. A "stateless" PDP evaluates based on the current input, without reference to past decisions or data. The former is better for large cloud PDPs, the latter is better to embed in a web or mobile application. 
+
+* The PDP audit log is a gold mine for forensic analysis. Without it, most application developers don't consistently log security decisions. And given that 94% have broken access control accord to OWASP, that makes it hard to respond to a breach.
+
+
 
 ## Livestream Audio Archive
 
