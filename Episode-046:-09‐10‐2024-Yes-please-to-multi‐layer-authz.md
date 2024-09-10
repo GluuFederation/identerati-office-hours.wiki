@@ -4,7 +4,7 @@
 * Guest: [Omri Gazitt](https://www.linkedin.com/in/ogazitt), Co-founder / CEO at [Aserto](https://www.aserto.com/)
 * Co-Host: [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/), Founder / Chief Identity Officer at [HatSec](https://www.hatsec.com/)
 
-[RSVP on Linkedin](https://www.linkedin.com/events/multi-layerauthz-yesplease7227047959689904128/)
+[Youtube Video](https://www.youtube.com/live/DFNTdU5GscE?si=eMmTDGb-JU27JU8c)
 
 ## Description
 
@@ -23,8 +23,8 @@ There are four common scenarios and enforcement points for a defense-in-depth st
 
 ## Takeaways 
 
-* TBD
+* To implement Zero Trust, we need to look the front door, and all the doors behind it! We all agreed, we want authz everywhere, and we want externalized policies. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1Sj6Id9LFRuCcEH1x9bekCk9HEOQ59iZ3/view?usp=sharing)
