@@ -19,6 +19,12 @@ In the past year AI has hit center stage - the tech world is talking about the f
 
 * Andreessen Horowitz blog: [The AI Future Is Already Here, It’s Just Not Productized Yet](https://a16z.com/ai-workflow-productivity/)
 
+* [Okta AI](https://www.okta.com/products/okta-ai/)
+
+* [Okta Threat Protection](https://www.okta.com/products/identity-threat-protection/)
+
+* [Okta AI Whitepaper](https://www.okta.com/resources/whitepaper-okta-ai/)
+
 ## Takeaways 
 
 * TBD
