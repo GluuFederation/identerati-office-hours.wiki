@@ -36,6 +36,8 @@ Defending against privileged user compromise and software supply chain attacks r
 
 * SGNL has released a new Open Source framework called Tratteria ("TraT" is shorthand for "transaction token").  The framework consists of a TraTs issuance service, a Kubernetes custom controller for configuration management, and sidecar agents for verifying TraTs.  
 
+* Janssen Auth Server also support transaction tokens. See Jans [docs](https://docs.jans.io/head/admin/auth-server/tokens/oauth-tx-tokens/)
+
 ## Livestream Audio Archive
 
 [Here](https://drive.google.com/file/d/12LLA5i_ePV69c6ccU6TywVMHH3EkKwWj/view?usp=drive_link)
