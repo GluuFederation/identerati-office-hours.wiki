@@ -1,4 +1,4 @@
-## Title: Corporate Wallets
+## Title: Reflecting on FIDO's evolution to passkeys
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann), FIDO Guru
