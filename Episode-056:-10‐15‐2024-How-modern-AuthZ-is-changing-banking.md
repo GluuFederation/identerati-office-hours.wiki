@@ -1,4 +1,4 @@
-## Title: How modern AuthZ is changing banking
+## Title: How modern AuthZ will change banking
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Or Weis](https://www.linkedin.com/in/orweis), Co-Founder / CEO at Permit.io
