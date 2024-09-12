@@ -31,7 +31,7 @@ In the past year AI has hit center stage - the tech world is talking about the f
 
 * AI is a boon to SaaS identity services--it uses proprietary models, requires lots of capital, and results in real value for customers. Encumbent SaaS identity vendors like Okta and Microsoft clearly recognize this opporunity. And firms like IndyKite also believe there is room for startups to build AI identity SaaS services.
 
-* Trust in AI models depends on the provenance of the data, and the metadata available to train the model. This means a lot of data sitting in "data lakes". It's critical to remove an PII from that data lake. 
+* Trust in AI models depends on the provenance of the data, and the metadata available to train the model. This means a lot of data sitting in "data lakes". It's critical to remove any PII from that data lake. 
 
 * Authz is needed to make insights from AI actionabl--this is clearly why identity companies are moving into authorization. Okta is investing in OpenFGA and a commercial authz offering; IndyKite acquired 3Edges. Note both Okta and IndyKite are investing in graph-based authorization solutions. 
 
