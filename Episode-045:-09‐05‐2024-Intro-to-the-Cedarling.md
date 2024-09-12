@@ -4,7 +4,7 @@
 * Co-Host: [Kevin Kampman](https://www.linkedin.com/in/kkampman), Senior Consulting AnalystSenior Consulting Analyst
 [TechVision Research](https://techvisionresearch.com/)
 
-[Watch YouTube Here](https://www.youtube.com/live/eAexoiMlBQQ?si=Zm8PlmqsNUylZguK)
+[Watch YouTube](https://www.youtube.com/live/eAexoiMlBQQ?si=Zm8PlmqsNUylZguK)
 
 ## Description
 
