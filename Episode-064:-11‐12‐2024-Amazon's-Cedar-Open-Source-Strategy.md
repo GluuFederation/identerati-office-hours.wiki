@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Ricardo Sueiras](https://www.linkedin.com/in/ricardosueiras/), Principal Developer Advocate] [AWS](https://www.linkedin.com/company/2382910/)
-* Co-Host: [?](.)
+* Co-Host: [Julian Lovelock ](https://www.linkedin.com/in/julian-lovelock/), Technical Product Manager at AWS
 
 [Linkedin Event](.)
 
