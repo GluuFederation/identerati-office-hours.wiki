@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Alen Horvat](https://www.linkedin.com/in/alen-horvat-0418b551), Lead Architect, [European Blockchain Services Infrastructure](https://ec.europa.eu/digital-building-blocks/sites/display/EBSI/Home)
-* Co-Host: [?](.)
+* Co-Host: [Nuttawut Kongsuwan](https://www.linkedin.com/in/nuttawut-kongsuwan-682661169/)
 
 [Linkedin Event](.)
 
