@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Heather Vescent](https://www.linkedin.com/in/heathervescent/), Keynote Speaker at [Cybersecurity Futurist](https://thepurpletornado.com/)
-* Co-Host: [?](.)
+* Co-Host: [Eric Leach ](https://www.linkedin.com/in/carlericleach/), Senior Identerati
 
 [Linkedin Event](.)
 
