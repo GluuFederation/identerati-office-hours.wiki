@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Anders Rundgren](https://www.linkedin.com/in/andersrundgren) Digital Banking Expert
-* Co-Host: [?](.)
+* Co-Host: [Michael Buckland](https://www.linkedin.com/in/michael-buckland-270724181)
 
 [Linkedin Event](.)
 
