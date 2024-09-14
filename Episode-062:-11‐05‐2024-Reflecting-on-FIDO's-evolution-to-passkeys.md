@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann), FIDO Guru
-* Co-Host: [?](.)
+* Co-Host: [Jari Takkala](https://www.linkedin.com/in/jaritakkala), Engineer
 
 [Linkedin Event](.)
 
