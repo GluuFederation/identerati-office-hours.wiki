@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Or Weis](https://www.linkedin.com/in/orweis), Co-Founder / CEO at Permit.io
-* Co-Host: [?](.)
+* Co-Host: [Dave Hyland](https://www.linkedin.com/in/dphhyland/), Founder at [ID Partners](https://www.idpartners.com.au/)
 
 [Linkedin Event](.)
 
