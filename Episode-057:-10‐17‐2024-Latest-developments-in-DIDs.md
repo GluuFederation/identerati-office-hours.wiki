@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Markus Sabadello](https://www.linkedin.com/in/markus-sabadello-353a0821), Founder Danube Technologies
-* Co-Host: [?](.)
+* Co-Host: [Drummond Reed](https://www.linkedin.com/in/drummondreed/), Director, Trust Services at [Gen Digital](https://www.gendigital.com/us/en/)
 
 [Linkedin Event](.)
 
