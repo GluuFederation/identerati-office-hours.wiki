@@ -4,7 +4,7 @@
 * Guest:  [Shawn McKinney](https://www.linkedin.com/in/shawn-mckinney-5238672), Software Architect at [Symas Corporation](https://symas.com)
 * Co-Host: [Nate Klingenstein](https://www.linkedin.com/in/nklingenstein/), Sr. Systems Engineer at The Johns Hopkins University
 
-[RSVP Linkedin](https://www.linkedin.com/events/episode48-apachefortress-ansirb7234780267742191616/)
+[Youtube Video](https://www.youtube.com/live/6r2zvN7BTlQ?si=5rZhZKrT6QGcMDPB)
 
 ## Description 
 
@@ -18,8 +18,8 @@ RBAC is battle tested. Its properties and limitations are well understood. It al
 
 ## Takeaways 
 
-TBD
+* RBAC provides a base level of authorization utility for organizations. It's not enough per se, but it's a foundational part of enterprise access control.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1grhj1dfAng2bYclcwVLG-0anHSOjAQ85/view?usp=drive_link)
