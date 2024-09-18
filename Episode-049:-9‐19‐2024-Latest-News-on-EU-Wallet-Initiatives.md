@@ -15,7 +15,7 @@ Currently, the [EU Digital Wallet Consortium (EWC)](https://www.linkedin.com/com
 🔹 Buying a Ticket for a Tourist Tour
 🔹 Purchasing a Domestic Ferry Ticket
 
-The idea is that citizens will present verifiable credentail presentation from their wallet, presumably online. Where does this effor fit into the other EU initiatives, pilots and organizations. What are the currently anticipated gaps in the technology, business and legal landscape that would present challenges to scale the EU wallet identity ecosystem? And where should identerati go to stay current on progress? 
+The idea is that citizens will present verifiable credentail presentation from their wallet, presumably online. Where does this effort fit into the other EU initiatives, pilots and organizations. What are the currently anticipated gaps in the technology, business and legal landscape that would present challenges to scale the EU wallet identity ecosystem? And where should identerati go to stay current on progress? 
 
 ## Homework 
 
