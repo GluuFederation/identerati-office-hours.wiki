@@ -18,7 +18,13 @@ RBAC is battle tested. Its properties and limitations are well understood. It al
 
 ## Takeaways 
 
-* RBAC provides a base level of authorization utility for organizations. It's not enough per se, but it's a foundational part of enterprise access control.
+* RBAC provides a base level of authorization utility for organizations. Yes, enterprises also need non-role policies! But RBAC is a foundational part of enterprise access control.
+
+* "Was this person authorized at this time?"  More contextual access control mechanisms cannot definitively answer this question.  RBAC systems that tightly implement the ANSI spec reliably produce evidence that a person had the right roles at the time of access.
+
+* An "BAC" that doesn't have a specification is an aspiration. Where is the ABAC spec? So is ABAC really a spec at all. Cedar is well specified. Does that mean that Cedar-based access control should be called Ce-BAC? 
+
+* You still need enterprice IAG tools to manage enterprise roles (i.e. to avoid role explostion) and for certification--make sure the right people are in those roles, or RBAC is useless!
 
 ## Livestream Audio Archive
 
