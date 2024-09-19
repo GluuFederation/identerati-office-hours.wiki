@@ -25,7 +25,7 @@ The idea is that citizens will present verifiable credentail presentation from t
 
 ## Takeaways 
 
-* Most member states will probably miss the 2026 EU deadline to issue digital wallets. The EWC is finishing Pilot one, with Pilots two and three still planned. More data is needed.
+* Most member states will probably miss the 2026 EU deadline to issue digital wallets. The EWC is finishing pilot one, with pilots two and three still planned. More data is needed.
 
 * To eliminate the random filing cabinet filled with passport photocopies... we're going to need to make the presentation of identity more usable to normal people. Websites and mobile applications will do much of the heavy lifting in the background. This is just an imaginary example, but what if the Airbnb app is a digital wallet that gathers your travel credentials and verifies that you are the actual person arriving at the hotel? Maybe the Airbnb host doesn't even need to be there if GPS location is confirmed. And Airbnb could disclose the identity of the person to the authorities if necessary. 
 
