@@ -10,10 +10,10 @@
 
 Currently, the [EU Digital Wallet Consortium (EWC)](https://www.linkedin.com/company/eu-digital-identity-wallet-consortium-ewc/) is testing digital wallets across four critical scenarios:
 
-🔹 Payment Use Cases
-🔹 Completing a Flight Online Check-In
-🔹 Buying a Ticket for a Tourist Tour
-🔹 Purchasing a Domestic Ferry Ticket
+- 🔹 Payment Use Cases
+- 🔹 Completing a Flight Online Check-In
+- 🔹 Buying a Ticket for a Tourist Tour
+- 🔹 Purchasing a Domestic Ferry Ticket
 
 The idea is that citizens will present verifiable credentail presentation from their wallet, presumably online. Where does this effort fit into the other EU initiatives, pilots and organizations. What are the currently anticipated gaps in the technology, business and legal landscape that would present challenges to scale the EU wallet identity ecosystem? And where should identerati go to stay current on progress? 
 
@@ -25,7 +25,13 @@ The idea is that citizens will present verifiable credentail presentation from t
 
 ## Takeaways 
 
-* TBD
+* Most member states will probably miss the 2026 EU deadline to issue digital wallets. The EWC is finishing Pilot one, with Pilots two and three still planned. More data is needed.
+
+* To eliminate the random filing cabinet filled with passport photocopies... we're going to need to make the presentation of identity more usable to normal people. Websites and mobile applications will do much of the heavy lifting in the background. This is just an imaginary example, but what if the Airbnb app is a digital wallet that gathers your travel credentials and verifies that you are the actual person arriving at the hotel? Maybe the Airbnb host doesn't even need to be there if GPS location is confirmed. And Airbnb could disclose the identity of the person to the authorities if necessary. 
+
+* Even with the introduction of digital wallets and travel credentials, their usage will be limited to the RP's that trust them. Right now the US TSA trust mobile drivers licenses for Arizona, presented from an Apple Wallet. Will we need a one-off agreement between each RP and Wallet vendor? With a new three-way trust model--Issuer, Holder, Verifier--we need new public and private sector trust models. It's critical to focus on the RP's, because that's ultimately where the value of a credential is realized. 
+
+* IMHO, the biggest consumer value wallets offer is a higher assurance online booking which results in a faster checkin. The potential for seclective disclosure is also promising, although consumers are already pretty cynical about identity fraud risk.
 
 ## Livestream Audio Archive
 
