@@ -29,9 +29,9 @@ The idea is that citizens will present verifiable credentail presentation from t
 
 * To eliminate the random filing cabinet filled with passport photocopies... we're going to need to make the presentation of identity more usable to normal people. Websites and mobile applications will do much of the heavy lifting in the background. This is just an imaginary example, but what if the Airbnb app is a digital wallet that gathers your travel credentials and verifies that you are the actual person arriving at the hotel? Maybe the Airbnb host doesn't even need to be there if GPS location is confirmed. And Airbnb could disclose the identity of the person to the authorities if necessary. 
 
-* Even with the introduction of digital wallets and travel credentials, their usage will be limited to the RP's that trust them. Right now the US TSA trust mobile drivers licenses for Arizona, presented from an Apple Wallet. Will we need a one-off agreement between each RP and Wallet vendor? With a new three-way trust model--Issuer, Holder, Verifier--we need new public and private sector trust models. It's critical to focus on the RP's, because that's ultimately where the value of a credential is realized. 
+* Even with the introduction of digital wallets and travel credentials, their usage will be limited to the RP's that trust them. Right now the US TSA trusts mobile drivers licenses for Arizona, presented from an Apple Wallet. Will we need a one-off agreement between each RP and Wallet vendor? With a new three-way trust model--Issuer, Holder, Verifier--we need new public and private sector trust models. It's critical to focus on the RP's, because that's ultimately where the value of a credential is realized. 
 
-* IMHO, the biggest consumer value wallets offer is a higher assurance online booking which results in a faster checkin. The potential for seclective disclosure is also promising, although consumers are already pretty cynical about identity fraud risk.
+* IMHO, the biggest consumer value wallets offer in the travel sector is a higher assurance online booking which results in a faster checkin. The potential for seclective disclosure is also promising, although consumers are already pretty cynical about identity fraud risk.
 
 ## Livestream Audio Archive
 
