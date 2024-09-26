@@ -4,7 +4,7 @@
 * Guest:  [Kenneth Myers](https://www.linkedin.com/in/idmken), Dr. Identity Nerd
 * Co-Host: [Tom Clancy, CIDPRO](https://www.linkedin.com/in/tom-clancy-jr), Principal Identity, Credential, and Access Management (ICAM) Engineer at [MITRE](https://www.mitre.org/)
 
-[Linkedin Event]()
+[YouTube Video](https://www.youtube.com/live/4aTyaaD6HKU?si=qaJyfLCr4-jXw-I3)
 
 ## Description 
 
@@ -18,8 +18,14 @@ NIST Special Publication 800-63-3 base volume is all about digital identity risk
 
 ## Takeaways 
 
-TBD
+* 800-63 version 3 presents a new concept of "harm categories" to help organizations determine the appropriate level of identity proofing, authentication and federation.  We didn't mention this in the livestream, but it's sort of like the "impact" considerations of a threat model. 
+
+*  800-63 assurance levels into three parts, to oversimplify: identity proofing, authentication and federation. But when mapped against the harms, it seems uncommon that you'd have a different assurance level to mitigate any particular harm. 
+
+* In a Zero Trust infrastructure, assurance level is a continuum--each resource may have a different requirement for assurance. 
+
+* Using the highest possible assurance level is not always possible--to increase accessibility it may be acceptable to accept a lower assurance level. Also from a productivity standpoint, maximizing friction to increase assurance is expensive.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1Kg9kSVDoenoXwtv7nQKVlDe2tTN5DZ_A/view?usp=sharing)
