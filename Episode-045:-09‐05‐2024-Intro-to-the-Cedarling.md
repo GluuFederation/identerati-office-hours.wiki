@@ -15,7 +15,7 @@
 * [Cedar Policy Engine Design](https://www.youtube.com/watch?v=k6pPcnLuOXY&t=1779s) - 23 min video
 
 Extra Credit: 
-* [Cedarling Docs](https://docs.jans.io/head/admin/lock/cedarling/)
+* [Cedarling Docs](https://docs.jans.io/head/cedarling/)
 * [Lock Docs](https://docs.jans.io/head/admin/lock/)
 * [IOH Episode 45 Slides](https://gluu.co/ioh-45-slides)
 
