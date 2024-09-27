@@ -16,7 +16,7 @@
 
 Extra Credit: 
 * [Cedarling Docs](https://docs.jans.io/head/cedarling/)
-* [Lock Docs](https://docs.jans.io/head/admin/lock/)
+* [Janssen Server Lock](https://docs.jans.io/head/janssen-server/lock/)
 * [IOH Episode 45 Slides](https://gluu.co/ioh-45-slides)
 
 ## Takeaways 
