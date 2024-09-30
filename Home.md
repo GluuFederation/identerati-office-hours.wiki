@@ -20,3 +20,6 @@ Welcome to the Identerati Office Hours Wiki!
 | 56 | [How modern AuthZ will change banking](https://gluu.co/ioh-wiki-56) | [Or Weis](https://www.linkedin.com/in/orweis/) | [Dave Hyland](https://www.linkedin.com/in/dphhyland/) | 
 | 55 | [Certificate Rotation: Why TLS is still a pain point](https://gluu.co/ioh-wiki-55) | [Ben Burkert](https://www.linkedin.com/in/benburkert/) | 
 | 54 | [Jumping the Decentralized Identity S Curve](https://gluu.co/ioh-wiki-54) | [Tina Srivastava](https://www.linkedin.com/in/tina-s-8291438a/) | [Rew Islam](https://www.linkedin.com/in/rewislam/) | 
+| 53 | [ID Transformer Okta to Ping in 45 Days](https://gluu.co/ioh-wiki-53) | [Steve Giovannetti](https://www.linkedin.com/in/stevegiovannetti/) | 
+| 52 | [Canada's 103‐1 Digital Trust and Identity](https://gluu.co/ioh-wiki-52) | [Tim Bouma](https://www.linkedin.com/in/trbouma/) | [Bonnie Yau](https://www.linkedin.com/in/bonnieyau/) | 
+| 51 | [NIST Digital Identity Assurance Levels](https://gluu.co/ioh-wiki-51) | [Kenneth Myers](https://www.linkedin.com/in/idmken/) | [Tom Clancy](https://www.linkedin.com/in/tom-clancy-jr/) | 
