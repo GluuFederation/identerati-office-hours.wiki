@@ -10,7 +10,7 @@ Welcome to the Identerati Office Hours Wiki!
 | ------------- |:-------------:| ------| --------|
 | 65            | [Improving bank mobile security](https://gluu.co/ioh-wiki-65) | [Anders Rundgren](https://www.linkedin.com/in/andersrundgren/) | [Michael Buckland](https://www.linkedin.com/in/michael-buckland-270724181/) |
 | 64 | [Amazon's Cedar Open Source Strategy](https://gluu.co/ioh-wiki-64) | [Ricardo Sueiras](https://www.linkedin.com/in/ricardosueiras/) | [Julian Lovelock](https://www.linkedin.com/in/julian-lovelock/overlay/about-this-profile/) | 
-| 63 | [Beyond Whack‐a‐Mole: Future‐Proof Against Tomorrow's Threats](https://gluu.co/ioh-wiki-63) [Heather Vescent ](https://www.linkedin.com/in/heathervescent/) | [Eric Leach ](https://www.linkedin.com/in/carlericleach/) |
+| 63 | [Beyond Whack‐a‐Mole: Future‐Proof Against Tomorrow's Threats](https://gluu.co/ioh-wiki-63) | [Heather Vescent](https://www.linkedin.com/in/heathervescent/) | [Eric Leach](https://www.linkedin.com/in/carlericleach/) |
 | 62 | ... | TBD | TBD | 
 | 61 | ... | TBD | TBD | 
 | 60 | ... | TBD | TBD | 
