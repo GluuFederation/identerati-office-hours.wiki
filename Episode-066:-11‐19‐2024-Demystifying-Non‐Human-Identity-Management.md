@@ -11,7 +11,7 @@ In today’s digital landscape, the rise of Cloud, SaaS, Generative AI, and data
 
 ## Homework 
 
-1. https://www.natoma.id/blog/demystifying-non-human-identities
+* https://www.natoma.id/blog/demystifying-non-human-identities
 
 ## Takeaways 
 
