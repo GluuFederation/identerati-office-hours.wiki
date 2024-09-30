@@ -16,4 +16,4 @@ Welcome to the Identerati Office Hours Wiki!
 | 60 | ... | TBD | TBD | 
 | 59 | [Product Manager Strategies for Trust and Safety](https://gluu.co/ioh-wiki-59) | [Dario Salice ](https://www.linkedin.com/in/dasali/) | [Jeroen Kemperman](https://www.linkedin.com/in/kempermanjjr/overlay/about-this-profile/) | 
 | 58 | [Corporate Wallets](https://gluu.co/ioh-wiki-58) | [Alen Horvat](https://www.linkedin.com/in/alen-horvat-0418b551/) | [Nuttawut Kongsuwan ](https://www.linkedin.com/in/nuttawut-kongsuwan-682661169/) | 
-| 57 | ... | TBD | TBD | 
+| 57 | [Latest developments in DIDs](https://gluu.co/ioh-wiki-57) | [Markus Sabadello](https://www.linkedin.com/in/markus-sabadello-353a0821/) | [Drummond Reed](https://www.linkedin.com/in/drummondreed/) | 
