@@ -14,5 +14,5 @@ Welcome to the Identerati Office Hours Wiki!
 | 62 | [Reflecting on FIDO's evolution to passkeys](https://gluu.co/ioh-wiki-62) | [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann/overlay/about-this-profile/)| [[Jari Takkala](https://www.linkedin.com/in/jaritakkala/overlay/about-this-profile/) |
 | 61 | ... | TBD | TBD | 
 | 60 | ... | TBD | TBD | 
-| 59 | ... | TBD | TBD | 
+| 59 | Product Manager Strategies for Trust and Safety | [Dario Salice ](https://www.linkedin.com/in/dasali/) | [[Jeroen Kemperman](https://www.linkedin.com/in/kempermanjjr/overlay/about-this-profile/) | 
 | 58 | ... | TBD | TBD | 
