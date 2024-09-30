@@ -19,3 +19,4 @@ Welcome to the Identerati Office Hours Wiki!
 | 57 | [Latest developments in DIDs](https://gluu.co/ioh-wiki-57) | [Markus Sabadello](https://www.linkedin.com/in/markus-sabadello-353a0821/) | [Drummond Reed](https://www.linkedin.com/in/drummondreed/) | 
 | 56 | [How modern AuthZ will change banking](https://gluu.co/ioh-wiki-56) | [Or Weis](https://www.linkedin.com/in/orweis/) | [Dave Hyland](https://www.linkedin.com/in/dphhyland/) | 
 | 55 | [Certificate Rotation: Why TLS is still a pain point](https://gluu.co/ioh-wiki-55) | [Ben Burkert](https://www.linkedin.com/in/benburkert/) | 
+| 54 | [Jumping the Decentralized Identity S Curve](https://gluu.co/ioh-wiki-54) | [Tina Srivastava](https://www.linkedin.com/in/tina-s-8291438a/) | [Rew Islam](https://www.linkedin.com/in/rewislam/) | 
