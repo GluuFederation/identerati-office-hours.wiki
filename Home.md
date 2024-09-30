@@ -9,7 +9,7 @@ Welcome to the Identerati Office Hours Wiki!
 | Episode       | Title         | Guest | Co-Host |
 | ------------- |:-------------:| ------| --------|
 | 65            | [Improving bank mobile security](https://gluu.co/ioh-wiki-65) | [Anders Rundgren](https://www.linkedin.com/in/andersrundgren/) | [Michael Buckland](https://www.linkedin.com/in/michael-buckland-270724181/) |
-| 64 | ... | TBD | TBD | 
+| 64 | [Amazon's Cedar Open Source Strategy](https://gluu.co/ioh-wiki-64) | [Ricardo Sueiras](https://www.linkedin.com/in/ricardosueiras/)] | [Julian Lovelock](https://www.linkedin.com/in/julian-lovelock/overlay/about-this-profile/) | 
 | 63 | ... | TBD | TBD | 
 | 62 | ... | TBD | TBD | 
 | 61 | ... | TBD | TBD | 
