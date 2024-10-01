@@ -34,3 +34,21 @@ Welcome to the Identerati Office Hours Wiki!
 | 42 | [Strata Identity Continuity](https://gluu.co/ioh-wiki-42) | [Granville Schmidt](https://www.linkedin.com/in/granvilleschmidt/) | [Mark Callahan](https://www.linkedin.com/in/contentmatters/) | 
 | 41 | [National ID Challenges](https://gluu.co/ioh-wiki-41) | [Hosni Dubu](https://www.linkedin.com/in/hosni-dubu-852261222/) | [Joni Brennan](https://www.linkedin.com/in/jonibrennan/) | 
 | 40 | [You got the JWT... now what](https://gluu.co/ioh-wiki-40) | [Gabriel Manor - Liechtman](https://www.linkedin.com/in/gemanor/) | [Alexandre Babeanu](https://www.linkedin.com/in/ababeanu/) | 
+| 39 | [Blockchain vs. The Right To Be Forgotten ‐ one Solution](https://gluu.co/ioh-wiki-39) | [Jeffery Stollman](https://www.linkedin.com/in/jeffstollman/) | [Praveen Kumar Marupadige](https://www.linkedin.com/in/praveenmaru/) |
+| 38 | [Immortal passwords versus vulnerable humans](https://gluu.co/ioh-wiki-38) | [Lee Tschetter](https://www.linkedin.com/in/leets/) | [Gautam Dev](https://www.linkedin.com/in/securityguru/) |
+| 37 | [The Rise of Browser Identity APIs](https://gluu.co/ioh-wiki-37) | [Samuel Goto](https://www.linkedin.com/in/samuelgoto/) |
+| 36 | [Deepfakes II: BioID's Combat Strategy](https://gluu.co/ioh-wiki-36) | [Ann-Kathrin Freiberg](https://www.linkedin.com/in/ann-kathrin-freiberg/) | [Pavel Balashov](https://www.linkedin.com/in/pollinked/) |
+| 35 | [The Next generation of Open Banking and Bank ID is beginning](https://gluu.co/ioh-wiki-35) | [Darrell Geusz](https://www.linkedin.com/in/darrell-geusz-72a8324/) | [Adrian Doerk](https://www.linkedin.com/in/adrian-doerk/) |
+| 34 | [Fear not the rise of the machines, for we have standards](https://gluu.co/ioh-wiki-34) | [Pieter Kasselman](https://www.linkedin.com/in/pieter-kasselman-0259862/) | [Evan Gilman](https://www.linkedin.com/in/evan2645/) |
+| 33 | [Consent Is Dead: How Bad Is It Really](https://gluu.co/ioh-wiki-33) | [Eve Maler](https://www.linkedin.com/in/evemaler/) | [Jean-François LOMBARDO](https://www.linkedin.com/in/jflombardo/) |
+| 32 | [No things in IGA: Considering non‐human account management](https://gluu.co/ioh-wiki-32) | [André Koot](https://www.linkedin.com/in/meneer/) | [Senthil Chandrasekaran](https://www.linkedin.com/in/techproductmanagement/) |
+| 31 | [The Three Wallet Problem](https://gluu.co/ioh-wiki-31) | [Dan Robertson](https://www.linkedin.com/in/danrxn/) | 
+| 30 | [OpenFGA Deep Dive](https://gluu.co/ioh-wiki-30) | [Andres Aguiar](https://www.linkedin.com/in/aaguiar/) | [Damian Schenkelman](https://www.linkedin.com/in/damianschenkelman/) |
+| 29 | [Deploying passkeys for high‐security use cases](https://gluu.co/ioh-wiki-29) | [Rolf Lindemann](https://www.linkedin.com/in/rolf-lindemann-a0678248/) | [John Bradley](https://www.linkedin.com/in/ve7jtb/) |
+| 28 | [Transparency Performance Schema for Regulators](https://gluu.co/ioh-wiki-28) | [Salvatore (Sal) D'Agostino](https://www.linkedin.com/in/idmachines/) | [Mark (Smartopian) Lizar](https://www.linkedin.com/in/marklizar/) |
+| 27 | [Holy Grail: A Physical and Logical Access Card](https://gluu.co/ioh-wiki-27) | [Mike Baker](https://www.linkedin.com/in/mikebaker1/) | [Darren Wieder](https://www.linkedin.com/in/darren-wieder-5a02011/) |
+| 26 | [Shared Signals CAEP](https://gluu.co/ioh-wiki-26) | [Shayne Miel](https://www.linkedin.com/in/shaynemiel/) | [Mike Kiser](https://www.linkedin.com/in/mike-kiser/) |
+| 25 | [Empowering Authorization Through Data](https://gluu.co/ioh-wiki-25) | [Eric Anderson](https://www.linkedin.com/in/identityalchemist/) | [(Dr) Rogério (Augusto) Rondini](https://www.linkedin.com/in/rrondini/) |
+| 24 | [Enhancing User Experience in First Party Native Applications](https://gluu.co/ioh-wiki-24) | [Rifaat Shekh-Yusef](https://www.linkedin.com/in/rifaat-shekh-yusef-438905/) | [Godwin Amila](https://www.linkedin.com/in/godwin-amila/) |
+| 23 | [EIC Debrief](https://gluu.co/ioh-wiki-23) | [Sebastian Rohr](https://www.linkedin.com/in/sebastianrohr/) | [Henk Marsman](https://www.linkedin.com/in/henkmarsman/) |
+| 22 | [Debunking Misconceptions About Passkeys](https://gluu.co/ioh-wiki-23) | [Tim Cappalli](https://www.linkedin.com/in/timcappalli/) | [Matthew Miller](https://www.linkedin.com/in/iammatthewmiller/) |
