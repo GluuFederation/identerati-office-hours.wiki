@@ -4,7 +4,7 @@
 * Guest:  [Tim Bouma](https://www.linkedin.com/in/trbouma), Special Advisor, Canada Digital Governance Council
 * Co-Host: [Bonnie Yau](https://www.linkedin.com/in/bonnieyau), Acting Chief Operating Officer, [Digital Trust Laboratory of Canada](https://dtlab-labcn.org/)
 
-[RSVP on Linkedin](https://www.linkedin.com/events/episode52-canada-s103-1digitalt7235398844518187008/)
+[Youtube Video](https://www.youtube.com/live/xG4eBuVpsqg?si=A1_8avXRYUNRAP12)
 
 ## Description 
 
@@ -21,6 +21,7 @@ What is it? And how can those outside of Canada benefit from the work?
 #### Extra-Credit 
   * [CAN/DGSI 103-2: Healthcare – Part 2](https://dgc-cgn.org/standards/find-a-standard/standards-in-digital-trust/digital-trust/)
   * [CAN/DGSI 103-3: Credentials – Part 3](https://dgc-cgn.org/standards/find-a-standard/standards-in-digital-trust/digital-credentials/)
+ * [Public Sector Profile of the Pan-Canadian Trust Framework](https://github.com/canada-ca/PCTF-CCP)
 
 ## Takeaways 
 
