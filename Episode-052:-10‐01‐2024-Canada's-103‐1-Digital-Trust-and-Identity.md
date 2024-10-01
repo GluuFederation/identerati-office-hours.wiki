@@ -24,7 +24,13 @@ What is it? And how can those outside of Canada benefit from the work?
 
 ## Takeaways 
 
-TBD
+* The genesis of the 103-1 Digital Trust and Identity certification was to formalize how the federal government of Canada assessed the governance, policies and procedures behind the digital identity asserted by the ten autonomous provinces. Learning from this process was formalized in the certification standard.
+
+* 103-1 which is about identity "Fundamentals" covers several operational program processes: person identity, relationships, credentials and consent management.  103-2 addresses considerations specific to healthcare. 103-3 covers more details about digital credentials. 
+
+* These digital identity program governance standards are fit for global use. Even if not directly adopted, the standards are a good starting point for a government (or even private sector organization) to achieve uniformity aross some of their jurisdictions.
+
+* One area that 103-1 addresses is relationships, for example a person may be a principal at an Organization. Is this a claim? Or is it a credential that should be asserted by the Organization (if they can issue digital assertions)? Consent management is also considered in 103-1, but not all the details are fully flushed out. There is room for improvement in these docs, which contiue to evolve.
 
 ## Livestream Audio Archive
 
