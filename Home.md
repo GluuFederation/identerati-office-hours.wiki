@@ -51,4 +51,25 @@ Welcome to the Identerati Office Hours Wiki!
 | 25 | [Empowering Authorization Through Data](https://gluu.co/ioh-wiki-25) | [Eric Anderson](https://www.linkedin.com/in/identityalchemist/) | [(Dr) Rogério (Augusto) Rondini](https://www.linkedin.com/in/rrondini/) |
 | 24 | [Enhancing User Experience in First Party Native Applications](https://gluu.co/ioh-wiki-24) | [Rifaat Shekh-Yusef](https://www.linkedin.com/in/rifaat-shekh-yusef-438905/) | [Godwin Amila](https://www.linkedin.com/in/godwin-amila/) |
 | 23 | [EIC Debrief](https://gluu.co/ioh-wiki-23) | [Sebastian Rohr](https://www.linkedin.com/in/sebastianrohr/) | [Henk Marsman](https://www.linkedin.com/in/henkmarsman/) |
-| 22 | [Debunking Misconceptions About Passkeys](https://gluu.co/ioh-wiki-23) | [Tim Cappalli](https://www.linkedin.com/in/timcappalli/) | [Matthew Miller](https://www.linkedin.com/in/iammatthewmiller/) |
+| 22 | [Debunking Misconceptions About Passkeys](https://gluu.co/ioh-wiki-22) | [Tim Cappalli](https://www.linkedin.com/in/timcappalli/) | [Matthew Miller](https://www.linkedin.com/in/iammatthewmiller/) |
+| 21 | [Go Beyond With AI & Identity](https://gluu.co/ioh-wiki-21) | [Mike Berthold](https://www.linkedin.com/in/mikeberthold/) | [Gautam Hazari](https://www.linkedin.com/in/gautam-hazari/) |
+| 20 | [Identity Governance for the Whole Enterprise](https://gluu.co/ioh-wiki-20) | [Jim Montgomery](https://www.linkedin.com/in/jimmontgomery/) | [Frank (Francisco) Wray](https://www.linkedin.com/in/frankwray/) |
+| 19 | [Continuous Authorization](https://gluu.co/ioh-wiki-19) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |
+| 18 | [Best ROI for National ID](https://gluu.co/ioh-wiki-18) | [Jacques von Benecke](https://www.linkedin.com/in/jacquesvonbenecke/) | [Armando J. Manzueta Peña](https://www.linkedin.com/in/ajmanzueta/) | [Kalyan Kulkarni](https://www.linkedin.com/in/kkkulkarni/) |
+| 17 | [Agama Low Code Identity Orchestration](https://gluu.co/ioh-wiki-17) | [Prabath Siriwardena](https://www.linkedin.com/in/prabathsiriwardena/) | [Dhaval Desai](https://www.linkedin.com/in/dhavaltdesai/) |
+| 16 | [Post Deep‐Fake: Can Identity Fraud Even Be Stopped Anymore?](https://gluu.co/ioh-wiki-16) | [Ofer Friedman](https://www.linkedin.com/in/ofriedman/) | [David Mahdi](https://www.linkedin.com/in/dmahdi/) |
+| 15 | [New in OAuth: First Party Native Authn and Global Token Revocation](https://gluu.co/ioh-wiki-15) | [Aaron Parecki](https://www.linkedin.com/in/aaronparecki/) |
+| 14 | [What's Unique About NFT's](https://gluu.co/ioh-wiki-14) | [Stephen Wilson](https://www.linkedin.com/in/lockstep/) | [Otto Mora](https://www.linkedin.com/in/otto-mora/) |
+| 13 | [Big Tech Can't Solve Identity Crisis](https://gluu.co/ioh-wiki-13) | [Rizel (Bobb-Semple) Scarlett](https://www.linkedin.com/in/rizel-bobb-semple/) | [Jeffrey Schwartz](https://www.linkedin.com/in/jeffrey-alan-schwartz/) |
+| 12 | [SSI beyond identities](https://gluu.co/ioh-wiki-12) | [Alexandre Gomes](https://www.linkedin.com/in/oalegomes/) | [Edgar Silva](https://www.linkedin.com/in/jedgarsilva/) |
+| 11 | [Rethinking the Rush to Policy as Code](https://gluu.co/ioh-wiki-11) | [Paul Figura](https://www.linkedin.com/in/paulfigura/) | [Patrick Parker](https://www.linkedin.com/in/patrickparker/) |
+| 10 | [Cerbos Deep Dive](https://gluu.co/ioh-wiki-10) | [Brad Tumy](https://www.linkedin.com/in/bradtumy/) | [Emre Baran](https://www.linkedin.com/in/emrebaran/) |
+| 9 | [Zero Standing Priviledge](https://gluu.co/ioh-wiki-9) | [Ian Glazer](https://www.linkedin.com/in/iglazer/) | [Vladislav Shapiro](https://www.linkedin.com/in/vladislav-shapiro-0392902/) |
+| 8 | ["Digital Double" with Asanka, Mike and Phil](https://gluu.co/ioh-wiki-8) | [Phil Windley](https://www.linkedin.com/in/windley/) | [Asanka Abeysinghe](https://www.linkedin.com/in/asankaabeysinghe/) |
+| 7 | [RADIUS in 2024](https://gluu.co/ioh-wiki-7) 
+| 6 | [Live from IIW: Open ID 4 VP OpenID4VP over Browser API ](https://gluu.co/ioh-wiki-6) | [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/) | [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/) |[Joseph Heenan](https://www.linkedin.com/in/josephheenan/) |[Tobias Looker](https://www.linkedin.com/in/tplooker/) |
+| 5 | [Best Practices for Client Authn](https://gluu.co/ioh-wiki-5) | [Nat Sakimura](https://www.linkedin.com/in/natsakimura/)
+| 4 | [Authz Renaissance: Why now](https://gluu.co/ioh-wiki-4) | [David Brossard](https://www.linkedin.com/in/davidbrossard/) | [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/) |
+| 3 | [Token Exchange Discussion with Tyk, Gluu, and Curity](https://gluu.co/ioh-wiki-3) | [Jacob Ideskog](https://www.linkedin.com/in/ideskog/) | [Ahmet Soormally](https://www.linkedin.com/in/ahmet-soormally/) |
+| 2 | [Why the US needs a trust framework for privacy](https://gluu.co/ioh-wiki-2 ) | [Ross Foard](https://www.linkedin.com/in/ross-foard/) | [David Kelts](https://www.linkedin.com/in/dkelts/) |
+| 1 | [Compare‐‐Contrast: India Aadhaar v. United States SSN](https://gluu.co/ioh-wiki-1 ) | [Kaliya Young](https://www.linkedin.com/in/kaliya/) | [Matt Vogel ](https://www.linkedin.com/in/portlandwebdev/) |
