@@ -23,3 +23,14 @@ Welcome to the Identerati Office Hours Wiki!
 | 53 | [ID Transformer Okta to Ping in 45 Days](https://gluu.co/ioh-wiki-53) | [Steve Giovannetti](https://www.linkedin.com/in/stevegiovannetti/) | 
 | 52 | [Canada's 103‐1 Digital Trust and Identity](https://gluu.co/ioh-wiki-52) | [Tim Bouma](https://www.linkedin.com/in/trbouma/) | [Bonnie Yau](https://www.linkedin.com/in/bonnieyau/) | 
 | 51 | [NIST Digital Identity Assurance Levels](https://gluu.co/ioh-wiki-51) | [Kenneth Myers](https://www.linkedin.com/in/idmken/) | [Tom Clancy](https://www.linkedin.com/in/tom-clancy-jr/) | 
+| 50 | [Universal Online Identification](https://gluu.co/ioh-wiki-50) | [Lisa LeVasseur](https://www.linkedin.com/in/lisalevasseur/) | [Pernille Tranberg](https://www.linkedin.com/in/pernilletranberg/) | 
+| 49 | [Latest News on EU Wallet Initiatives](https://gluu.co/ioh-wiki-49) | [Annet Steenbergen](https://www.linkedin.com/in/annet-steenbergen-150072b/) | [Teemu Kääriäinen](https://www.linkedin.com/in/teemu-k%C3%A4%C3%A4ri%C3%A4inen-72a05725/) | 
+| 48 | [Apache Fortress ANSI RBAC with OpenLDAP](https://gluu.co/ioh-wiki-48) | [Shawn McKinney](https://www.linkedin.com/in/shawn-mckinney-5238672/) | [Nate Klingenstein](https://www.linkedin.com/in/nklingenstein/) |  
+| 47 | [IAM asleep at the wheel](https://gluu.co/ioh-wiki-47) | [Lasse Andresen](https://www.linkedin.com/in/lasseandresen/) | [Moushmi Banerjee](https://www.linkedin.com/in/moushmi-banerjee-7935351/) |  
+| 46 | [Yes please to multi‐layer authz](https://gluu.co/ioh-wiki-46) | [Omri Gazitt](https://www.linkedin.com/in/ogazitt/) | [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/) | 
+| 45 | [Intro to the Cedarling](https://gluu.co/ioh-wiki-45) | [Kevin Kampman](https://www.linkedin.com/in/kkampman/)
+| 44 | [Securing identity and context in microservices](https://gluu.co/ioh-wiki-44) | [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi/) | 
+| 43 | [Intersection of IAM](https://gluu.co/ioh-wiki-43) | [Alexandre Sieira](https://www.linkedin.com/in/sieira/) | [Marc Boorshtein](https://www.linkedin.com/in/marc-boorshtein-5979a82/) | 
+| 42 | [Strata Identity Continuity](https://gluu.co/ioh-wiki-42) | [Granville Schmidt](https://www.linkedin.com/in/granvilleschmidt/) | [Mark Callahan](https://www.linkedin.com/in/contentmatters/) | 
+| 41 | [National ID Challenges](https://gluu.co/ioh-wiki-41) | [Hosni Dubu](https://www.linkedin.com/in/hosni-dubu-852261222/) | [Joni Brennan](https://www.linkedin.com/in/jonibrennan/) | 
+| 40 | [You got the JWT... now what](https://gluu.co/ioh-wiki-40) | [Gabriel Manor - Liechtman](https://www.linkedin.com/in/gemanor/) | [Alexandre Babeanu](https://www.linkedin.com/in/ababeanu/) | 
