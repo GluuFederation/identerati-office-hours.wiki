@@ -64,7 +64,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 10 | [Cerbos Deep Dive](https://gluu.co/ioh-wiki-10) | [Brad Tumy](https://www.linkedin.com/in/bradtumy/) | [Emre Baran](https://www.linkedin.com/in/emrebaran/) |
 | 9 | [Zero Standing Priviledge](https://gluu.co/ioh-wiki-9) | [Ian Glazer](https://www.linkedin.com/in/iglazer/) | [Vladislav Shapiro](https://www.linkedin.com/in/vladislav-shapiro-0392902/) |
 | 8 | ["Digital Double" with Asanka, Mike and Phil](https://gluu.co/ioh-wiki-8) | [Phil Windley](https://www.linkedin.com/in/windley/) | [Asanka Abeysinghe](https://www.linkedin.com/in/asankaabeysinghe/) |
-| 7 | [RADIUS in 2024](https://gluu.co/ioh-wiki-7) 
+| 7 | [BlastRADIUS: Time to Upgrade](https://github.com/GluuFederation/identerati-office-hours/wiki/Episode-007:--07%E2%80%9010%E2%80%902024-RADIUS-in-2024) | [Alan Dekok](https://www.linkedin.com/in/alandekok/) |
 | 6 | [Live from IIW: Open ID 4 VP OpenID4VP over Browser API ](https://gluu.co/ioh-wiki-6) | [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/) | [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/) |[Joseph Heenan](https://www.linkedin.com/in/josephheenan/) |[Tobias Looker](https://www.linkedin.com/in/tplooker/) |
 | 5 | [Best Practices for Client Authn](https://gluu.co/ioh-wiki-5) | [Nat Sakimura](https://www.linkedin.com/in/natsakimura/)
 | 4 | [Authz Renaissance: Why now](https://gluu.co/ioh-wiki-4) | [David Brossard](https://www.linkedin.com/in/davidbrossard/) | [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/) |
