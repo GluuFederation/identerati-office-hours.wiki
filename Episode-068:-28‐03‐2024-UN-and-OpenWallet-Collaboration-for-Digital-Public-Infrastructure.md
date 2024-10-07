@@ -8,7 +8,7 @@
 
 ## Description 
 
-
+The UN sees public sector adoption of open source software as playing a key role in governments’ digital transformation. The OpenWallet Forum, building on the success of the [OpenWallet Foundation](http://openwallet.foundation), will offer a platform for multistakeholder cooperation to integrate wide-ranging requirements from governments and companies into coordinated policies and technical standards for digital wallets. The forum will also be supported by the [UN International Computing Centre (UNICC)](https://www.unicc.org/) and the Government of Switzerland. 
 
 ## Homework 
 
