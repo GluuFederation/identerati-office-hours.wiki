@@ -2,11 +2,12 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Ryan Bradley](https://www.linkedin.com/in/ryankbradley/), Head of Product at [Natoma](https://www.natoma.id/)
-* Co-Host: [?](.)
+* Co-Host: [Karl McGuiness](https://www.linkedin.com/in/karlmcguinness/), ex-Okta Chief Product Architect
 
 [TBD RSVP Linkedin Event](.)
 
 ## Description 
+
 In today’s digital landscape, the rise of Cloud, SaaS, Generative AI, and data-driven automation has led to the proliferation of Non-Human Identities (NHIs) within organizations. These digital entities—such as service accounts, access keys, and API tokens—play a crucial role in driving business operations, but also introduce a growing attack vector. Mismanaged NHIs have contributed to 85% of security breaches, including ransomware attacks, where weak NHIs are exploited to access critical data. Organizations need an enterprise-wide Non-Human Identity strategy, without which they risk exposing themselves to security breaches or outages originating from inefficient administration of NHIs. Join the conversation to discuss best practices for discovering, securing, and managing the Non-Human Identities in your environment.
 
 ## Homework 
