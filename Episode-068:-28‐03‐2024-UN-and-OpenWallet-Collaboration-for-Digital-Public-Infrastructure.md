@@ -14,7 +14,7 @@
 
 * [Press Release](https://www.itu.int/hub/2024/05/itu-and-linux-foundation-join-forces-to-create-openwallet-forum/)
 * [Video](https://youtu.be/lzQR1K-u0ag?si=xBtGgII-LbwvTph2): DPGs Decoded, < 3min
-* [White Paper](https://openaccess-api.cms-conferences.org/articles/download/978-1-958651-73-5_13) Legal Readiness for Open Source Software Adoption in Public Sector, 6 pages.
+* [White Paper](https://openaccess-api.cms-conferences.org/articles/download/978-1-958651-73-5_13) "Legal Readiness for Open Source Software Adoption in Public Sector", 6 pages.
 
 ## Takeaways 
 
