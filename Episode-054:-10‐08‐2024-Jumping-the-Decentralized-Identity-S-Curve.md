@@ -4,7 +4,7 @@
 * Guest:  [Tina Srivastava](https://www.linkedin.com/in/tina-s-8291438a), Co-Founder, [Badge](https://www.badgeinc.com/)
 * Co-Host: [Rew Islam](https://www.linkedin.com/in/rewislam/), [FIDO Alliance](https://fidoalliance.org/) Co-Chair, [Dashlane](https://www.dashlane.com/) Director of Engineering and Innovation
 
-[RSVP on Linkedin Event](https://www.linkedin.com/events/episode54-jumpingthedecentraliz7235405534034608128/)
+[YouTube Video](https://www.youtube.com/live/bS3zaS41pJA?si=pCgdROKYHCzU7pUW/)
 
 ## Description 
 
@@ -15,10 +15,21 @@ There are a lot of promises in the market around decentralized identities with e
 • [Liminal](https://liminal.co/) Report: The Market Opportunity for Reusable Identity and How to Get There, Feb-2022 [pdf](https://liminal.co/wp-content/uploads/2022/03/Reusable-Identity-Report_Feb-2022-1.pdf?trk=public_post_comment-text)
 • [Identiverse Video](https://identiverse.com/video/jumping-the-identity-s-curve-achieving-privacy-preserving-identity-verification-and-federation-while/): Jumping the Identity S Curve Achieving Privacy Preserving Identity Verification and Federation While
 
+
+## Graphic from Episode 
+
+![episode-54-s-curve](https://github.com/user-attachments/assets/007aada3-0c73-4bce-8c17-22f7c873c957)
+
 ## Takeaways 
 
-TBD
+* Badge (https://badgeinc.com) uses a combination of biometric, knowlege and contextual authentication factors to derive a key pair and certificate, from which it serves as both an identification and authentication technology. This certificate can be used for any X.509 authentication workflow. 
+
+* Server-side biometric authentication has excellent accessibility properties, supporting even shared workstations at a call center, or a shared device used by all family members. One has to wonder if this technology would be useful for national identity projects whose biggest challenge is uniquely identifying a human. 
+
+* The decentralization lies in the idea that without the biometric inputs, none of the data is correlatable to a human. So the secrets are decentralized, not the platform--the badge server itself may be a hosted SaaS or self-hosted.
+
+* Server side biometric authentication is a moving target. AI is getting better at tricking systems designed to identify humans. Companies like Badge will need to continually innovate to stay ahead of that curve.  
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/11d1Wbwsk9-__KfUIyYY3jolDq_hvLTi4/view?usp=drive_link)
