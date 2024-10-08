@@ -24,11 +24,11 @@ There are a lot of promises in the market around decentralized identities with e
 
 * Badge (https://badgeinc.com) uses a combination of biometric, knowlege and contextual authentication factors to derive a key pair and certificate for authentication. This certificate can be used for any X.509 authentication workflow. 
 
-* Server-side biometric authentication has excellent accessibility properties, supporting even shared workstations at a call center, or a shared device used by all family members. One has to wonder if this technology would be useful for national identity projects whose biggest challenge is uniquely identifying a human. 
+* Because the public key is stored on the server (without any biometric templates or derivatives), Badge has has excellent accessibility properties, supporting even shared workstations at a call center, or a shared device used by all family members. One has to wonder if this technology would be useful for national identity projects whose biggest challenge is uniquely identifying a human. 
 
 * The decentralization lies in the idea that without the biometric inputs, none of the data is correlatable to a human. So the secrets are decentralized, not the platform--the badge server itself may be a hosted SaaS or self-hosted.
 
-* Server side biometric authentication is a moving target. AI is getting better at tricking systems designed to identify humans. Companies like Badge will need to continually innovate to stay ahead of that curve.  
+* Biometric authentication is a moving target. AI is getting better at tricking systems designed to identify humans. Companies like Badge will need to continually innovate to stay ahead of that curve.  
 
 ## Livestream Audio Archive
 
