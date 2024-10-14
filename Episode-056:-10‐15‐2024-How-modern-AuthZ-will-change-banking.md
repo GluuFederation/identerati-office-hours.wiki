@@ -12,7 +12,7 @@ Banking has many security challenges: privacy, regulatory compliance, MFA, third
 
 ## Homework 
 
-?
+* [5 steps to building NSA-level access control for your app](https://www.permit.io/blog/nsa)
 
 ## Takeaways 
 
