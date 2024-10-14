@@ -12,9 +12,9 @@ Banking has many security challenges: privacy, regulatory compliance, MFA, third
 
 ## Homework 
 
-* [5 steps to building NSA-level access control for your app](https://www.permit.io/blog/nsa)
-* [What’s new in banking API programs](https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/tech-forward/whats-new-in-banking-api-programs)
-* [Top 10 Banking APIs: Make Your App Transactions More Secure in 2019](https://dzone.com/articles/top-10-banking-apis-how-to-make-your-app-and-trans)
+* Permit.io blog [5 steps to building NSA-level access control for your app](https://www.permit.io/blog/nsa)
+* McKinsey Digital blog: [What’s new in banking API programs](https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/tech-forward/whats-new-in-banking-api-programs)
+* DZone Article [Top 10 Banking APIs: Make Your App Transactions More Secure in 2019](https://dzone.com/articles/top-10-banking-apis-how-to-make-your-app-and-trans)
 
 
 ## Takeaways 
