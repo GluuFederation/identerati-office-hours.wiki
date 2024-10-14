@@ -8,7 +8,9 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode       | Title         | Guest | Co-Host |
 | ------------- |--------------| ------| --------|
-| 65            | [Improving bank mobile security](https://gluu.co/ioh-wiki-65) | [Anders Rundgren](https://www.linkedin.com/in/andersrundgren/) | [Michael Buckland](https://www.linkedin.com/in/michael-buckland-270724181/) |
+| 67 | [Unraveling the 6Ws of Identity Security with ObserveID](https://gluu.co/ioh-wiki-67) | [Axay Desai](https://www.linkedin.com/in/axay-desai/) | [Richard A Weeks](https://www.linkedin.com/in/ricweeks/) |
+| 66 | [Demystifying Non‐Human Identity Management](https://gluu.co/ioh-wiki-66) | [Ryan Bradley](https://www.linkedin.com/in/ryankbradley/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) |
+| 65 | [Improving bank mobile security](https://gluu.co/ioh-wiki-65) | [Anders Rundgren](https://www.linkedin.com/in/andersrundgren/) | [Michael Buckland](https://www.linkedin.com/in/michael-buckland-270724181/) |
 | 64 | [Amazon's Cedar Open Source Strategy](https://gluu.co/ioh-wiki-64) | [Ricardo Sueiras](https://www.linkedin.com/in/ricardosueiras/) | [Julian Lovelock](https://www.linkedin.com/in/julian-lovelock/overlay/about-this-profile/) | 
 | 63 | [Beyond Whack‐a‐Mole: Future‐Proof Against Tomorrow's Threats](https://gluu.co/ioh-wiki-63) | [Heather Vescent](https://www.linkedin.com/in/heathervescent/) | [Eric Leach](https://www.linkedin.com/in/carlericleach/) |
 | 62 | [Reflecting on FIDO's evolution to passkeys](https://gluu.co/ioh-wiki-62) | [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann/overlay/about-this-profile/)| [[Jari Takkala](https://www.linkedin.com/in/jaritakkala/overlay/about-this-profile/) |
