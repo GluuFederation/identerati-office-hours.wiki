@@ -8,6 +8,7 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode       | Title         | Guest | Co-Host |
 | ------------- |--------------| ------| --------|
+| 68 | [UN and OpenWallet Collaboration for Digital Public Infrastructure](https://gluu.co/ioh-wiki-68) | [Daniel Goldscheider](https://www.linkedin.com/in/goldscheider/) | [Venkatesen (Vijay) Mauree](https://www.linkedin.com/in/vijaymauree/) |
 | 67 | [Unraveling the 6Ws of Identity Security with ObserveID](https://gluu.co/ioh-wiki-67) | [Axay Desai](https://www.linkedin.com/in/axay-desai/) | [Richard A Weeks](https://www.linkedin.com/in/ricweeks/) |
 | 66 | [Demystifying Non‐Human Identity Management](https://gluu.co/ioh-wiki-66) | [Ryan Bradley](https://www.linkedin.com/in/ryankbradley/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) |
 | 65 | [Improving bank mobile security](https://gluu.co/ioh-wiki-65) | [Anders Rundgren](https://www.linkedin.com/in/andersrundgren/) | [Michael Buckland](https://www.linkedin.com/in/michael-buckland-270724181/) |
