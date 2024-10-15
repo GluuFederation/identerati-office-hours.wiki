@@ -4,7 +4,7 @@
 * Guest:  [Or Weis](https://www.linkedin.com/in/orweis), Co-Founder / CEO at Permit.io
 * Co-Host: [Dave Hyland](https://www.linkedin.com/in/dphhyland/), Founder at [ID Partners](https://www.idpartners.com.au/)
 
-[Linkedin Event](.)
+[Youtube Video](https://www.youtube.com/live/DwlwCk1eOxA?si=RRaqTmamb6Vcc9tf)
 
 ## Description 
 
@@ -23,4 +23,4 @@ TBD
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/17QB4Z4wAWueAeqqa2Qwmwmf1W0QZAvZ7/view?usp=drive_link)
