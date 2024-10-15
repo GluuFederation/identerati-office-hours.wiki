@@ -19,7 +19,13 @@ Banking has many security challenges: privacy, regulatory compliance, MFA, third
 
 ## Takeaways 
 
-TBD
+* Authz is not just a technical problem, it's a people problem. There are differnt authz solutions and approaches, and its hard for companies to process it into an actionable rollout plan. 
+
+* Front-end security is powerful: e.g. policies that run inside the mobile application or web page. Of course you still need security in the API layer and backend.
+
+* Or predicts workload identity will become more important as consumer adoption of AI agents increases.
+
+* Consent is an important authz use case in Australian banking, especially with regard to new open banking use cases for external fintechs. Banks are excited about graph based authorization solutions for modeling these complex consent relationships. 
 
 ## Livestream Audio Archive
 
