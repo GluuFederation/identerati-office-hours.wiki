@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Product Manager & Software Architect • Simplifying Security
-* Co-Host: [.](.)
+* Co-Host: [Alex Olivier](https://www.linkedin.com/in/alexolivier/), Co-founder & CPO @ Cerbos
 
 [LinkedIn Event](.)
 
