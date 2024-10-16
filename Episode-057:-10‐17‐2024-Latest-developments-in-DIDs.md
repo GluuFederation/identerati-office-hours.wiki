@@ -4,7 +4,7 @@
 * Guest:  [Markus Sabadello](https://www.linkedin.com/in/markus-sabadello-353a0821), Founder Danube Technologies
 * Co-Host: [Drummond Reed](https://www.linkedin.com/in/drummondreed/), Director, Trust Services at [Gen Digital](https://www.gendigital.com/us/en/)
 
-[Linkedin Event](.)
+[Linkedin Event](https://www.linkedin.com/events/episode57-latestdevelopmentsind7241191136269062144/)
 
 ## Description 
 
