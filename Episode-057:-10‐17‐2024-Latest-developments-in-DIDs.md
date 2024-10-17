@@ -2,9 +2,8 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Markus Sabadello](https://www.linkedin.com/in/markus-sabadello-353a0821), Founder Danube Technologies
-* Co-Host: [Drummond Reed](https://www.linkedin.com/in/drummondreed/), Director, Trust Services at [Gen Digital](https://www.gendigital.com/us/en/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode57-latestdevelopmentsind7241191136269062144/)
+[Youtube Video](https://www.youtube.com/live/qAC1uxtBI98?si=L29nndPj88D_abw3)
 
 ## Description 
 
@@ -26,4 +25,4 @@ TBD
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1KEJ0eRpN1qkSu0CXuoKyWKOuYuKSEVGC/view?usp=drive_link)
