@@ -21,7 +21,13 @@ Extra Credit:
 
 ## Takeaways 
 
-TBD
+* An application may need DID resolution if it supports credentials issued by several differen issuers, each with that requires a different DID method. 
+
+* DIDs make a lot of sense for referencing stuff on the blockchain, which has no traditional internet address. But DID methods that rely on the Web are also common. A web address may be part of the DID identifier.
+
+* A new area of DID resolution is to potentially include paths or parameters in the request, enabling more complex business rules for resolution. 
+
+* Using DIDs for identification of credentials stored in wallets supports a lot of flexibility with regard to the best way to deliver that credential--blockchain, web, pigeon, etc. 
 
 ## Livestream Audio Archive
 
