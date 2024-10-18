@@ -13,7 +13,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 73 | [The Future of AuthZ, from A to Z](https://gluu.co/ioh-wiki-73) | [Rohit Khare] (https://www.linkedin.com/in/rohitkhare/) | [Alex Olivier](https://www.linkedin.com/in/alexolivier/) |
 | 72 | [Intro to MOSIP for foundational national identity](https://gluu.co/ioh-wiki-72) | [SasiKumar Ganesan] (https://www.linkedin.com/in/sasikumarganesan/) | [Yodahe Zemichael](https://www.linkedin.com/in/yodahezemichael/) |
 | 71 | [Connect.id TBD](https://gluu.co/ioh-wiki-71) | [Andrew Black] (https://www.linkedin.com/in/andrew-black-a5118239/) | [Dima Postnikov](https://www.linkedin.com/in/dimapostnikov/) |
-| 70 | [Removing Cloud Providers From the Zero Trust Equation](https://gluu.co/ioh-wiki-70) | [Fabian Kammel] (https://www.linkedin.com/in/fabian-kammel-7781b7173/) | 
+| 70 | [UN and OpenWallet Collaboration for Digital Public Infrastructure](https://gluu.co/ioh-wiki-70) | [Fabian Kammel](https://www.linkedin.com/in/fabian-kammel-7781b7173/) | 
 | 69 | [THANKSGIVING]
 | 68 | [UN and OpenWallet Collaboration for Digital Public Infrastructure](https://gluu.co/ioh-wiki-68) | [Daniel Goldscheider](https://www.linkedin.com/in/goldscheider/) | [Venkatesen (Vijay) Mauree](https://www.linkedin.com/in/vijaymauree/) |
 | 67 | [Unraveling the 6Ws of Identity Security with ObserveID](https://gluu.co/ioh-wiki-67) | [Axay Desai](https://www.linkedin.com/in/axay-desai/) | [Richard A Weeks](https://www.linkedin.com/in/ricweeks/) |
