@@ -1,7 +1,7 @@
 ## Title: Trinsic's pivot from SSI to identity acceptance
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Riley Hughes](https://www.linkedin.com/in/rileyparkerhughes/), Head of Engineering. MOSIP
+* Guest: [Riley Hughes](https://www.linkedin.com/in/rileyparkerhughes/), Founder / CEO, Trinsic
 
 [Linkedin Event](.)
 
