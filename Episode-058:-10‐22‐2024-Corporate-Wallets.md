@@ -4,7 +4,7 @@
 * Guest:  [Alen Horvat](https://www.linkedin.com/in/alen-horvat-0418b551), Lead Architect, [European Blockchain Services Infrastructure](https://ec.europa.eu/digital-building-blocks/sites/display/EBSI/Home)
 * Co-Host: [Nuttawut Kongsuwan](https://www.linkedin.com/in/nuttawut-kongsuwan-682661169/), Engineer at [Finema](https://finema.co/)
 
-[Linkedin Event](.)
+[Youtube Video](https://www.youtube.com/live/fm5P7Aa2qpU?si=37Xn2X9yAeuSmL3j)
 
 ## Description 
 
@@ -24,7 +24,13 @@ Extra credit
 
 ## Takeaways 
 
-TBD
+* A "Corporate Wallet" is a cryptographic mechanism for a company (i.e. a "legal entity") to assert its authority and digitally sign. Not a wallet issued by your company...
+
+* ISO standard LEI numbers, issued under the governance of GLEIF, are a hierachical registry of cross-border legal entity identifiers. You must pay to get an LEI but it's free to lookup info. DUNS numbers are the opposite--it's free to register, but you must pay to get detailed access to the data.
+
+* Certificate transparency offers a decentralized model of trust. The Certificate transparency ledger enables companies to monitor if bad actors register fake certificates. This enables us to make trusted TLS connections to domains, without the overhead of a huge global organization registry. 
+
+* Both approaches are useful. LEI might be better for mapping the complex web of organizational ownership interests. An approach like certificate transparency might be more scalable for high transaction volume ecosystems.
 
 ## Livestream Audio Archive
 
