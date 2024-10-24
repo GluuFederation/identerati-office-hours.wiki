@@ -13,6 +13,7 @@ The Gates Foundation and other donors are funding the open source MOSIP platform
 ## Homework 
 
 * [White Paper](https://dial.global/wp-content/uploads/2024/03/MOSIP-Lessons-Learned.pdf) Lessons Learned: Reflecting on MOSIP’s Journey to Scale, 10 pages
+* [Recent Biometric Update Article on Ethiopia Nat'l ID](https://www.biometricupdate.com/202410/ethiopia-to-streamline-public-procurement-system-with-fayda-digital-id)
 * [MOSIP Modules](https://mosip.io/mosip_modules)
 
 ## Takeaways 
