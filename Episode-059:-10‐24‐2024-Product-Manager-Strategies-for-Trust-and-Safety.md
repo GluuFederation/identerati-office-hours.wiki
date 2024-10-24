@@ -25,9 +25,9 @@ Extra Credit
 
 * Bad actors are both intentional and un-intentional. But there is no question that bad actors are getting more sophisticated and more prolific with the advent of AI. The job of an inverted project manager is not getting any eaiser...
 
-* Measuring success is both essential and uniquely challenging. Ideally you know your "invisible line" of existing bad outcomes and try to lower it. But like all data analytics, it can be hard to definitively isolate the causes for a change. When talking with stakeholders, you present your numbers and try to build a story to make sense of it. 
+* For inverted prodcuts, measuring success is both essential and uniquely challenging. Ideally you know your "invisible line" of existing bad outcomes and try to lower it. But like all data analytics, it is hard to definitively isolate the cause for a change. When talking with stakeholders, present your numbers and try to build a story to make sense of it. 
 
-* There are possible ethical considerations that may impede your ability to have a control group. But if the harm is high, you may just rollout a change widely to prevent this harm to even one person.
+* Ethical considerations may impede your ability to set aside a control group. But if the harm is high, you may rollout a change widely to prevent this harm to even one person.
 
 ## Livestream Audio Archive
 
