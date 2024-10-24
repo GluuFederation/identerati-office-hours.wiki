@@ -4,7 +4,7 @@
 * Guest:  [Dario Salice](https://www.linkedin.com/in/dasali/), Founder ProtectYour.Business
 * Co-Host: [Jeroen Kemperman](https://www.linkedin.com/in/kempermanjjr)
 
-[RSVP on Linkedin](https://www.linkedin.com/events/episode59-productmanagerstrateg7238673677062488064/)
+[Youtube Video](https://www.youtube.com/live/lJUjgQmAHB8?si=POtN3c8EISsUT8hF)
 
 ## Description 
 
@@ -21,8 +21,14 @@ Extra Credit
 
 ## Takeaways 
 
-TBD
+* Inverted product managers focus on preventing bad things from happening--more then making good things happen. 
+
+* Bad actors are both intentional and un-intentional. But there is no question that bad actors are getting more sophisticated and more prolific with the advent of AI. The job of an inverted project manager is not getting any eaiser...
+
+* Measuring success is both essential and uniquely challenging. Ideally you know your "invisible line" of existing bad outcomes and try to lower it. But like all data analytics, it can be hard to definitively isolate the causes for a change. When talking with stakeholders, you present your numbers and try to build a story to make sense of it. 
+
+* There are possible ethical considerations that may impede your ability to have a control group. But if the harm is high, you may just rollout a change widely to prevent this harm to even one person.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1ri75iyDYKFvLvSce9_uu0xSkJS4TYDW1/view?usp=drive_link)
