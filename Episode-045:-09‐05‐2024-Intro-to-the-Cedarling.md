@@ -12,7 +12,7 @@
 
 ## Homework 
 
-* [Cedar Policy Engine Design](https://www.youtube.com/watch?v=k6pPcnLuOXY&t=1779s) - 23 min video
+* AWS ReInvent Talk by [Emina Torlak](https://www.linkedin.com/in/emina-torlak-00451013/) [The Science behind the Cedar Policy Engine Design](https://www.youtube.com/watch?v=k6pPcnLuOXY&t=1779s) - 23 min video
 
 Extra Credit: 
 * [Cedarling Docs](https://docs.jans.io/head/cedarling/cedarling-overview/)
