@@ -4,7 +4,7 @@
 * Guest:  [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann), FIDO Guru
 * Co-Host: [Jari Takkala](https://www.linkedin.com/in/jaritakkala), Engineer
 
-[Linkedin Event](https://www.linkedin.com/events/episode62-reflectingonfido-sevo7241178842759884802/theater/?lipi=urn%3Ali%3Apage%3Ad_flagship3_event%3BeIr28cJDSvSeJW6Jqt24og%3D%3D)
+[Youtube Video](https://www.youtube.com/live/E7o4QA5RGs8?si=p01-Re_jzmYB4VB2)
 
 ## Description 
 
