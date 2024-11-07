@@ -17,7 +17,14 @@ Heather Vescent takes us beyond the endless game of reactive cybersecurity—wha
 
 ## Takeaways 
 
-TBD
+* Yogi Berra famously said, "It's tough to make predictions, especially about the future." But futurists don't make predictions, they build strategic foresight by rigorously examining the variables that impact the future (e.g. "attacker cost"), and imagine scenarios where the variables change. For example, what would happen if attacker cost falls precipitously? 
+
+* For tech product companies, at a tactical level, what do you work on Monday? After you imagine the future, how do you tactically change your behavior to avoid the potential negative outcome, being "proactive, not reactive", while not impeding development of the business?
+
+* Even if you identify the variable, you may miss how important it becomes in the future. In 2018, AI didn't seem like the biggest risk. Five years later, it clearly is--especially because it got so much cheaper. 
+
+* Imaging alternate futures can help us see potential new markets. We can potentially solve some of the worlds most intractible challenges.
+
 
 ## Livestream Audio Archive
 
