@@ -23,7 +23,7 @@ Heather Vescent takes us beyond the endless game of reactive cybersecurity—wha
 
 ⚡ Even if you identify the variable, you may miss how important it becomes in the future. In 2018, AI didn't seem like the biggest risk. Five years later, it clearly is--especially because it got so much cheaper. 
 
-⚡ Imaging alternate futures can help us see potential new markets. We can potentially solve some of the worlds most intractible challenges.
+⚡ Imagining alternate futures sheds light on new market opportunities. We can potentially solve some of the worlds most intractible challenges by more accurately analyzing possible futures.
 
 
 ## Livestream Audio Archive
