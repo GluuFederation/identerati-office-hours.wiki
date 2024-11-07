@@ -28,4 +28,4 @@ Heather Vescent takes us beyond the endless game of reactive cybersecurity—wha
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1U5vInf_2s92Vw4rN8TQ9bP09s7MKgBMZ/view?usp=drive_link)
