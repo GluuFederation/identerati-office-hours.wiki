@@ -4,7 +4,7 @@
 * Guest: [Anders Rundgren](https://www.linkedin.com/in/andersrundgren) Digital Banking Expert
 * Co-Host: [Michael Buckland](https://www.linkedin.com/in/michael-buckland-270724181), Head of Digital Identity Technologies Department, [Cybernetica](https://cyber.ee/)
 
-[Linkedin Event](.)
+[Linkedin Event](https://www.linkedin.com/events/7241209738389053441/)
 
 ## Description 
 
