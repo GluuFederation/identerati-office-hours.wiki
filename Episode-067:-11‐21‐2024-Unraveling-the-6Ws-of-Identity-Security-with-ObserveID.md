@@ -4,7 +4,7 @@
 * Guest: [Axay Desai](https://www.linkedin.com/in/axay-desai/), Founder & CEO at ObserveID
 * Co-Host: [Ric Weeks](https://www.linkedin.com/in/ricweeks/), Head of Channel Sales & Alliance Operations at ObserveID
 
-[TBD RSVP Linkedin Event](.)
+[TBD RSVP Linkedin Event](https://www.linkedin.com/events/7255298286687789056/)
 
 ## Description 
 
