@@ -4,7 +4,7 @@
 * Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Product Manager & Software Architect • Simplifying Security
 * Co-Host: [Alex Olivier](https://www.linkedin.com/in/alexolivier/), Co-founder & CPO @ Cerbos
 
-[LinkedIn Event](.)
+[LinkedIn Event](https://www.linkedin.com/events/7255316512087920640/)
 
 ## Description 
 
