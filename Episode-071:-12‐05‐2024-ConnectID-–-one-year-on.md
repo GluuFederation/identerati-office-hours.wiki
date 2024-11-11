@@ -4,7 +4,7 @@
 * Guest: [Andrew Black](https://www.linkedin.com/in/andrew-black-a5118239/), Managing Director, ConnectID
 * Co-Host: [Dima Postnikov](https://www.linkedin.com/in/dimapostnikov/), Head of Identity Strategy and Architecture, ConnectID
 
-[Linkedin Event](.)
+[Linkedin Event](https://www.linkedin.com/events/7255310329507688449/)
 
 ## Description 
 
