@@ -4,7 +4,7 @@
 * Guest: [Daniel Goldscheider](https://www.linkedin.com/in/goldscheider), Founder of the OpenWallet Foundation
 * Co-Host: [Vijay Mauree](https://www.linkedin.com/in/vijaymauree/), Programme Coordinator, Study Groups Department, Standardization Bureau, ITU
 
-[TBD RSVP Linkedin Event](.)
+[TBD RSVP Linkedin Event](https://www.linkedin.com/events/7255304387143598080/)
 
 ## Description 
 
