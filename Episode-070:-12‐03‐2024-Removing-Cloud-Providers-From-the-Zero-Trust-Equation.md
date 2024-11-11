@@ -4,7 +4,7 @@
 * Guest: [Fabian Kammel](https://www.linkedin.com/in/fabian-kammel-7781b7173/), Senior Security Consultant at [ControlPlane](https://controlplane.com/)
 * Co-Host: [Torin van den Bulk](https://www.linkedin.com/in/torin-v-56631812b/), Cloud Native Security Engineer at [ControlPlane](https://controlplane.com/)
 
-[Linkedin Event](.)
+[Linkedin Event](https://www.linkedin.com/events/7255304387143598080/)
 
 ## Description 
 
