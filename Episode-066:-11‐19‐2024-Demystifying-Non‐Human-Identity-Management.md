@@ -4,7 +4,7 @@
 * Guest: [Ryan Bradley](https://www.linkedin.com/in/ryankbradley/), Head of Product at [Natoma](https://www.natoma.id/)
 * Co-Host: [Karl McGuiness](https://www.linkedin.com/in/karlmcguinness/), ex-Okta Chief Product Architect
 
-[TBD RSVP Linkedin Event](.)
+[TBD RSVP Linkedin Event](https://www.linkedin.com/events/7255294074767712256/)
 
 ## Description 
 
