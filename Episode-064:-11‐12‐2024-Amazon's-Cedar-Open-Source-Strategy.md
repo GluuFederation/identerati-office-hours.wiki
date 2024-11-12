@@ -17,6 +17,7 @@ Amazon released Cedar as an open source project on May 10, 2023. Why? The open s
 ### Extra Credit
 
 * [How Amazon Web Services uses formal methods](https://www.amazon.science/publications/how-amazon-web-services-uses-formal-methods)
+* The AWS Developers Podcast [Twilio & Amazon Verified Permissions](https://developers.podcast.go-aws.com/web/podcasts/episode_138/index.html)
 
 ## Takeaways 
 
