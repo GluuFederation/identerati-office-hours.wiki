@@ -20,14 +20,14 @@ Amazon released Cedar as an open source project on May 10, 2023. Why? The open s
 
 ## Takeaways 
 
-⚡ The Cedar policy syntax and Engines are not tightly bundled to Amazon's cloud. Companies can use Cedar anywhere they need to externalize policies where safety, expressability and performance are needed. Yes AWS Verified Permissions is a cloud service for enterprises who want to build a globally distributed hosted authorization service. But other ecosystem members are using Cedar to build embedded and cloud products.
+⚡ The Cedar policy syntax and engines ARE NOT tightly bundled to Amazon's cloud! Companies can use Cedar anywhere they need to externalize policies where safety, expressability and performance are needed. AWS Verified Permissions is a cloud service for enterprises who want to build a globally distributed hosted authorization service. But other ecosystem members are using Cedar to build embedded and cloud products.
 
-⚡ Amazon sees open source as part of a long term strategy to foster adoption of Cedar and as necessary to catalyze an ecosystem. Anyone can propose an "RFC" for an enhancement to the Cedar policy language, which is reviewed by a technical committee of core contributors, and then prioritized. As Cedar develops, Amazon will review whether its current governance structure makes sense.
+⚡ Amazon sees open source as part of a long term strategy to foster adoption of Cedar and to catalyze an ecosystem. Anyone can propose an "RFC" for an enhancement to the Cedar policy language, which is reviewed by a technical committee of core contributors, and then prioritized. As Cedar develops, Amazon will review whether its current governance structure makes sense.
 
-⚡ Developers are looking for new ideas to improve application authorizatio. Even though "authz" has been a challenge since the inception of software, it's still not "solved". What's clear now is that building your own authz service is not a good idea, and that externalizing policies is a good idea. 
+⚡ Developers are looking for new ideas to improve application authorization. Even though "authz" has been a challenge since the inception of software, it's still not "solved". What's clear now is that building your own authz service is not a good idea, and that externalizing policies is a good idea. 
 
-⚡ Amazon uses formal methods to help solve difficult design problems in critical systems. Authz was a good fit for this approach because "safety" is a key requirement to build trust with developers. It took scientists and mathemeticians to provide evidence that Cedar was safe.
+⚡ Amazon uses formal methods to help solve difficult design problems in critical systems. Authz was a good fit for this approach because "safety" is a key requirement to build trust with developers. AWS scientists and mathemeticians provided evidence that Cedar was safe! 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1gMcH2TAzrdrSVcnN4_DlRMfwrfvwkIVj/view?usp=drive_link)
