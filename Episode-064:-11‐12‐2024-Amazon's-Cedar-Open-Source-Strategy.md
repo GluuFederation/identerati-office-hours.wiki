@@ -26,7 +26,7 @@ Amazon released Cedar as an open source project on May 10, 2023. Why? The open s
 
 ⚡ Developers are looking for new ideas to improve application authorizatio. Even though "authz" has been a challenge since the inception of software, it's still not "solved". What's clear now is that building your own authz service is not a good idea, and that externalizing policies is a good idea. 
 
-⚡ Amazon uses formal methods to help solve difficult design problems in critical systems. Authz was a good fit for this approach because "safety" is a key requirement to build trust with developers. 
+⚡ Amazon uses formal methods to help solve difficult design problems in critical systems. Authz was a good fit for this approach because "safety" is a key requirement to build trust with developers. It took scientists and mathemeticians to provide evidence that Cedar was safe.
 
 ## Livestream Audio Archive
 
