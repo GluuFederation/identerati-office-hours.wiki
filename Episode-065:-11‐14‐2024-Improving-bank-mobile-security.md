@@ -2,9 +2,8 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Anders Rundgren](https://www.linkedin.com/in/andersrundgren) Digital Banking Expert
-* Co-Host: [Michael Buckland](https://www.linkedin.com/in/michael-buckland-270724181), Head of Digital Identity Technologies Department, [Cybernetica](https://cyber.ee/)
 
-[Linkedin Event](https://www.linkedin.com/events/7241209738389053441/)
+[Youtube Video](https://www.youtube.com/live/xq8H0FDqqGE?si=x5JrWQnjdYqigHI0)
 
 ## Description 
 
@@ -15,11 +14,20 @@ Identerati are excited about the potential for EU identity wallets.  But less ob
 ## Homework 
 
 * [Idea: Saturn - Payment Authorization Wallet](https://cyberphone.github.io/wallet-core/doc/)
+* [Wallet Wars: The Battle for Your Digital Life](https://www.fintechbrainfood.com/p/wallet-wars)
+* [Wallet Strategy Part 3: The Three-Wallet Problem](https://blog.productintuition.com/p/wallet-strategy-pt-3-decentralized-identity-ssi)
 
 ## Takeaways 
 
-TBD
+* There is an opportunity to move to open standards to implement payment authorization that integrate with existing payment processors like Mastercard and Visa. 
+
+* Payment transaction privacy is desirable but implementing a way for processors, issuers, regulators, and law enforcement to decrypt would require new rules and agreements--it's not just a technical challenge. 
+
+* With an improved protocol, especially with an enhanced payment authorization request, it's possible to address more complex payment use cases, for example, subscriptions (periodic payment) or max payments (e.g. authorize up to $100). 
+
+* The conversation around identity in wallets should be distinct from payments--especially given the current overly optimistic view about how quickly the usability, security and trust issues raised by wallets will take to get settled. 
+
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1_bWnmzmk2y1q-4DC7wGDTiyaSPOtMfxW/view?usp=drive_link)
