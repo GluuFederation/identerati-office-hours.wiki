@@ -4,7 +4,7 @@
 * Guest: [Ryan Bradley](https://www.linkedin.com/in/ryankbradley/), Head of Product at [Natoma](https://www.natoma.id/)
 * Co-Host: [Karl McGuiness](https://www.linkedin.com/in/karlmcguinness/), ex-Okta Chief Product Architect
 
-[TBD RSVP Linkedin Event](https://www.linkedin.com/events/7255294074767712256/)
+[RSVP Linkedin Event](https://www.linkedin.com/events/7255294074767712256/)
 
 ## Description 
 
@@ -12,7 +12,10 @@ In today’s digital landscape, the rise of Cloud, SaaS, Generative AI, and data
 
 ## Homework 
 
-* https://www.natoma.id/blog/demystifying-non-human-identities
+Two Natoma Blogs: 
+
+* [Top 5 Questions About Non-Human Identities](https://www.natoma.id/blog/top-5-questions-about-nhi)
+* [What are Non-Human Identities?](https://www.natoma.id/blog/what-are-non-human-identities)
 
 ## Takeaways 
 
