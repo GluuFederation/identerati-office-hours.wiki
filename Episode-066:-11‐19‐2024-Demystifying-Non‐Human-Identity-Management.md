@@ -16,6 +16,8 @@ Two Natoma Blogs:
 
 * [Top 5 Questions About Non-Human Identities](https://www.natoma.id/blog/top-5-questions-about-nhi)
 * [What are Non-Human Identities?](https://www.natoma.id/blog/what-are-non-human-identities)
+* [Whitepaper: Machine-to-Machine Identity Maturity: 
+A Model for Securing Non-Human Actors](https://www.natoma.id/machine-to-machine-identity-maturity)
 
 ## Takeaways 
 
