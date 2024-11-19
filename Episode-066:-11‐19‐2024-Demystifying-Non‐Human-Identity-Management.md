@@ -21,7 +21,13 @@ A Model for Securing Non-Human Actors](https://www.natoma.id/machine-to-machine-
 
 ## Takeaways 
 
-TBD
+⚡ IDM is an enterprise business process around managing access for a person (employee, contractor, etc). But no equivalent process exists for managing access for entities that have access, but are not human. And many of these "non-humans" are also "privileged". A large number of cybersecurity exploits involve a compromised non-human identity.
+
+⚡ Natoma's maturity model does a nice job classifying where businesses are on this NHI management journey. Sharing account credentials in Skype? That's level 0. Using dynamic client registration, asymmetic authentication, and a spiffie_id in your MTLS certificate: level 4, be proud--your enterprise is a "Visionary". 
+
+⚡ It's important to rotate secrets--especially if you shared your NHI credentials with a third party but failed to revoke them when the relationship ended. 
+
+⚡ Identity Management includes technical details like how to identify an NHI (i.e. what identifier to use) and what kind of credentials the NHI uses to authenticate. But NHI management also includes how to govern use of the NHI and how to manage risk. Just like we need new tools to manage NHI, we also need new rules to limit the blast radius of a potential compromise. 
 
 ## Livestream Audio Archive
 
