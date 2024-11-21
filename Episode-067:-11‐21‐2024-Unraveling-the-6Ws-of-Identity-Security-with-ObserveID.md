@@ -12,7 +12,7 @@ Traditionally, identity security has primarily focused on addressing three of th
 
 ## Homework 
 
-* [Unraveling the 6Ws of Identity Security with ObserveID](https://observeid.com/unraveling-the-6ws-of-identity-security-with-observeid-blog/)
+* [Unraveling the 6Ws of Identity Security with ObserveID](https://observeid.com/unraveling-the-6ws-of-identity-security-with-observeid/)
 
 ## Takeaways 
 
