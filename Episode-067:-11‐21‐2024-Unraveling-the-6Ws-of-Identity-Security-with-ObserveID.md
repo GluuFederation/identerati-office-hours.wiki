@@ -22,7 +22,7 @@ Traditionally, identity security has primarily focused on addressing three of th
 
 * While for years Sailpoint has positioned themselves as a one-stop shop for enterprise identity, it's so expensive and hard to implement that they only end up serving the largest organizations, which leaves a gap in the mid-market. SaaS services can bring these more advanced identity solutions into the price range of smaller companies.
 
-* From both a technical and busienss perspective, a new authorization model is emerging. RBAC is still important, but companies need to more comprehensively manage security policies for both people and "non-human" identities. It's still early, but it will be interesting to see the tools that companies like ObserveID build to help optimize authorization 2.0. 
+* From both a technical and business perspective, a new authorization model is emerging. RBAC is still important, but companies need to more comprehensively manage security policies for both people and "non-human" identities. It's still early, but it will be interesting to see the tools that companies like ObserveID build to help optimize authorization 2.0. 
 
 ## Livestream Audio Archive
 
