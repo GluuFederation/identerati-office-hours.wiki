@@ -18,13 +18,13 @@ The UN sees public sector adoption of open source software as playing a key role
 
 ## Takeaways 
 
-* The Open Wallet Foundation was founded to advance a "plurality of interoperable wallets". After almost two years, there are now a plethora of repositories in the OWF Github, in various stages of development.
+⚡ The Open Wallet Foundation was founded to advance a "plurality of interoperable wallets". After almost two years, there are now a plethora of repositories in the OWF Github, in various stages of development.  
 
-* For an open source effort, the OWF has an impressive amount of government participation. The Open Wallet Forum seeks to make the output of the OWF more consumable by governments. 
+⚡ For an open source effort, the OWF has an impressive amount of government participation. This new effort with the UN seeks to make the output of the OWF more consumable by governments, and reduce reliance on a single company or domain. 
 
-* It's anticipated that Wallet technology will play an important part in solving foundational identity challenges. Countries are hoping wallets will help them "leap frog" over paper-based systems like birth-certificates. 
+⚡ It's anticipated that Wallet technology will play an important part in solving foundational identity challenges. Countries are hoping wallets will help them "leap frog" over paper-based systems like birth-certificates. 
 
-* Federations are needed to handle the more complex trust requirements that Wallets require. These federations can outline requirements that even require the use of certain standard OWF components. So perhaps we're not leaping over existing federated identity, but we're significantly complicating existing federations with all sorts of new considerations. 
+⚡ Wallets require more complex trust relationships. Federations can make interdomain trust more efficient--e.g. even allow a domain to require the use of OWF components. We're not "leap-frogging" over existing federated identity... we're complicating existing federations with all sorts of new considerations. 
 
 ## Livestream Audio Archive
 
