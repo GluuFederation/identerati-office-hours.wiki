@@ -4,7 +4,7 @@
 * Guest: [Daniel Goldscheider](https://www.linkedin.com/in/goldscheider), Founder of the OpenWallet Foundation
 * Co-Host: [Vijay Mauree](https://www.linkedin.com/in/vijaymauree/), Programme Coordinator, Study Groups Department, Standardization Bureau, ITU
 
-[RSVP Linkedin Event](https://www.linkedin.com/events/episode68-unandopenwalletdigita7255300799835095040/)
+[Youtube Video](https://www.youtube.com/live/bsLBsAfm5oU?si=SlXSzQ7vsQNx9VXC)
 
 ## Description 
 
@@ -22,4 +22,4 @@ TBD
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1zluVvpstCN4JjmYkrdHNdjt5lFbqIBnT/view?usp=drive_link)
