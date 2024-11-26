@@ -18,7 +18,7 @@ The UN sees public sector adoption of open source software as playing a key role
 
 ## Takeaways 
 
-* The Open Wallet Foundation was founded to advance a "plurality of interoperable wallets". After almost two years, there are now a plethora of repositories in the OWF Github, in various stages of development. But a way forward to achieve the goal of interoperable wallets still isn't 100% clear.  
+* The Open Wallet Foundation was founded to advance a "plurality of interoperable wallets". After almost two years, there are now a plethora of repositories in the OWF Github, in various stages of development.
 
 * For an open source effort, the OWF has an impressive amount of government participation. The Open Wallet Forum seeks to make the output of the OWF more consumable by governments. 
 
