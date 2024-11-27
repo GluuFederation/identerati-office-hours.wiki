@@ -2,7 +2,6 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Daniel Goldscheider](https://www.linkedin.com/in/goldscheider), Founder of the OpenWallet Foundation
-* Co-Host: [Vijay Mauree](https://www.linkedin.com/in/vijaymauree/), Programme Coordinator, Study Groups Department, Standardization Bureau, ITU
 
 [Youtube Video](https://www.youtube.com/live/bsLBsAfm5oU?si=SlXSzQ7vsQNx9VXC)
 
