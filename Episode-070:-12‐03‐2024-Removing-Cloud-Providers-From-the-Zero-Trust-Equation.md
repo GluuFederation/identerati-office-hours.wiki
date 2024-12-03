@@ -16,7 +16,15 @@ SPIFFE is a framework to generate identities for software systems in dynamic and
 
 ## Takeaways 
 
-TBD
+* SPIFFIE agents are similar in some ways to OAuth clients--they dynamically register, can provide attestation, and obtain a credential--an X.509 certificate in the case of SPIFFIE instead of OAuth credentials. SPIFFIE's use of X.509 makes it really useful for MTLS automation.
+
+* SPIFFIE is normally used in the cloud for server identity, and frequently within a trusted domain. For use outside a trusted domain, SPIFFIE credentials could be contained in a JWT token. But at that point, perhaps OAuth would be more appropriate? 
+
+* Confidential Virtual Machines ("CVM") are a game changer for cloud computing. Before CVM, workloads were potentially visible to the host and VM hypervisor. During registration, a SPIFFIE agent can provide an attestation from the CVM asserting. This kind of technology makes it easier for enterprises to safely deploy across multiple cloud providers. 
+
+* CVM attestation enables cloud computing to implement trust models similar to pre-virtualization TPM-based solutions. It's also worth comparing this attestation to the Google Integrity API attestation, which can be presented during OAuth Dynamic Client registration to assert the app has not been modified and the security state of the device (e.g. has it been "rooted"). 
+
+* One thing SPIFFIE seems to be missing is the equivalent of the OAuth Software Statement. Is there a way to issue a registration token to SPIFFIE agents, without which, they cannot register (even with the right attestations)? 
 
 ## Livestream Audio Archive
 
