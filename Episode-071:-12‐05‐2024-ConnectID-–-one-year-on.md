@@ -8,7 +8,7 @@
 
 ## Description 
 
-Building a new ecosystem is not for a faint hearted but it is possible if you work with the industry, international standards bodies, and global identity community. The conversation will cover what worked and what didn’t; what is next for ConnectID?
+[ConnectID](https://www.linkedin.com/feed/#)  has gradually rolled out across Australian institutions and businesses to simplify identity verification.  But building a new ecosystem is not for the faint hearted!  The conversation will cover what worked and what didn’t, and what is next for ConnectID?
 
 ## Homework 
 
