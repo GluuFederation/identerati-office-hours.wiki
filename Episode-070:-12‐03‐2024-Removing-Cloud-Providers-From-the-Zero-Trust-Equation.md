@@ -3,8 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Fabian Kammel](https://www.linkedin.com/in/fabian-kammel-7781b7173/), Senior Security Consultant at [ControlPlane](https://controlplane.com/)
 
-
-[Linkedin Event](https://www.linkedin.com/events/7255304387143598080/)
+[YouTube Video](https://www.youtube.com/live/JaTsXhi3e6s?si=5wDcWf2594hsY-PN)
 
 ## Description 
 
@@ -28,4 +27,4 @@ SPIFFE is a framework to generate identities for software systems in dynamic and
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1AG-f9C9HNt0isB-o0skpkvUq5mzoMpe4/view?usp=drive_link)
