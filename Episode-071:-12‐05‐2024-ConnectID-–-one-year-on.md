@@ -8,7 +8,7 @@
 
 ## Description 
 
-[ConnectID](https://www.linkedin.com/feed/#)  has gradually rolled out across Australian institutions and businesses to simplify identity verification.  But building a new ecosystem is not for the faint hearted!  The conversation will cover what worked and what didn’t, and what is next for ConnectID?
+[ConnectID](https://www.linkedin.com/feed/#)  has gradually rolled out across Australian institutions and businesses to simplify identity verification.  But building a new ecosystem is not for the faint hearted!  The conversation will cover what worked, what didn’t, and what's next for ConnectID?
 
 ## Homework 
 
