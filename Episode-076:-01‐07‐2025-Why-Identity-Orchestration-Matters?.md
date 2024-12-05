@@ -1,17 +1,17 @@
 ## Title: Why Identity Orchestration Matters? 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [?](Linkedin details), Cofounder, CEO at [company name ?](company website ?)
+* Guest: [Eric Olden](https://www.linkedin.com/in/boughtnotsold/), Cofounder, CEO at [Strata Identity](https://www.strata.io/)
 
 [Linkedin Event](?)
 
 ## Description 
 
-?
+.
 
 ## Homework 
 
-* [?](https://trinsic.id/first-identity-acceptance-network/)
+* [.](.)
 
 ## Takeaways 
 
