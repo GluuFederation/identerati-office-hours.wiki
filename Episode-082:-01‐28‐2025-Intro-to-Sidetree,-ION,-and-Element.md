@@ -1,17 +1,17 @@
 ## Title: Intro to Sidetree, ION, and Element
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [?](Linkedin details), Cofounder, CEO at [company name ?](company website ?)
+* Guest: [Daniel Buchner](https://www.linkedin.com/in/dbuchner/), Director of Identity at [Block](https://block.xyz/)
 
-[Linkedin Event](?)
+[Linkedin Event](.)
 
 ## Description 
 
-?
+.
 
 ## Homework 
 
-* [?](https://trinsic.id/first-identity-acceptance-network/)
+* [.](.)
 
 ## Takeaways 
 
