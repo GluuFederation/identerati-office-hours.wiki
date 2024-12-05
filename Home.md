@@ -8,6 +8,10 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode       | Title         | Guest | Co-Host |
 | ------------- |--------------| ------| --------|
+| 79 | [Authorization for the Modern Enterprise? ](https://gluu.co/ioh-wiki-79) | [Mike Schwartz](https://www.linkedin.com/in/nynymike) | [Gal Helemski](https://www.linkedin.com/in/gal-helemski-b9542231/) |
+| 78 | [The 2025 NHI Cybersecurity Landscape](https://gluu.co/ioh-wiki-78) | [Mike Schwartz](https://www.linkedin.com/in/nynymike) | [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/) |
+| 77 | [How Cedar Simplies Authz for Developers](https://gluu.co/ioh-wiki-77) | [Mike Schwartz](https://www.linkedin.com/in/nynymike) | [Dinesh Rajasekharan](https://www.linkedin.com/in/dineshrajasekharan/) |
+| 76 | [Why Identity Orchestration Matters? ](https://gluu.co/ioh-wiki-76) | [Mike Schwartz](https://www.linkedin.com/in/nynymike) | [Eric Olden](https://www.linkedin.com/in/boughtnotsold/) |
 | 75 | [Trinsic's pivot from SSI to identity acceptance](https://gluu.co/ioh-wiki-75) | [Mike Schwartz](https://www.linkedin.com/in/nynymike) | [Riley Hughes](https://www.linkedin.com/in/rileyparkerhughes/) |
 | 74 | [Cedarling Launch](https://gluu.co/ioh-wiki-74) | [Mike Schwartz](https://www.linkedin.com/in/nynymike) | [Mike Neuenschwander](https://www.linkedin.com/in/mike-neuenschwander-975630/) |
 | 73 | [The Future of AuthZ, from A to Z](https://gluu.co/ioh-wiki-73) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | [Alex Olivier](https://www.linkedin.com/in/alexolivier/) |
