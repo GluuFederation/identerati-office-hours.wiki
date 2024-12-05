@@ -7,12 +7,12 @@
 
 ## Description 
 
-📂 An Overview on NHIs
-🛡️ Why the Urgency Now
-🔍 Immediate Steps to Secure NHIs
-🔐 Zero Standing Privileges
-❄️ Governance, Challenges with Legacy Tools
-⚡ Measuring ROI 
+* 📂 An Overview on NHIs
+* 🛡️ Why the Urgency Now
+* 🔍 Immediate Steps to Secure NHIs
+* 🔐 Zero Standing Privileges
+* ❄️ Governance, Challenges with Legacy Tools
+* ⚡ Measuring ROI 
 
 ## Homework 
 
