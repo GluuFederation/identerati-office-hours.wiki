@@ -11,7 +11,8 @@ Multiple clouds and multiple identity providers companies have new kinds of prob
 
 ## Homework 
 
-* [.](.)
+* [Connecting identity silos across multiple clouds](https://www.strata.io/blog/identity-fabric/identity-orchestrations-the-recipe-to-tearing-down-identity-silos/)
+* [How Identity Orchestration Enhances Amazon Verified Permissions](https://www.strata.io/blog/identity-fabric/amazon-verified-permissions-strata/)
 
 ## Takeaways 
 
