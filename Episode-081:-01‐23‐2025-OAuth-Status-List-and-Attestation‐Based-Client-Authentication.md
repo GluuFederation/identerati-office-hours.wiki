@@ -1,17 +1,17 @@
 ## Title: OAuth Status List and Attestation-Based Client Authentication
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [?](Linkedin details), Cofounder, CEO at [company name ?](company website ?)
+* Guest: [Paul Bastian](https://www.linkedin.com/in/paul-bastian-1970b1195/), Senior Innovation Developer at [Bundesdruckerei-Gruppe](https://www.bundesdruckerei.de/de)
 
-[Linkedin Event](?)
+[Linkedin Event](.)
 
 ## Description 
 
-?
+.
 
 ## Homework 
 
-* [?](https://trinsic.id/first-identity-acceptance-network/)
+* [.](.)
 
 ## Takeaways 
 
