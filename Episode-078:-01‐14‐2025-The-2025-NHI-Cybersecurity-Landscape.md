@@ -11,7 +11,7 @@
 
 ## Homework 
 
-* [.](https://trinsic.id/first-identity-acceptance-network/)
+* Podcast: [Non-Human Identities - The Silent Risk in Cloud Security | Access Granted: Episode 6](https://youtu.be/8n9kKjjjdDw?si=49EuMBqN6f0pImji)
 
 ## Takeaways 
 
