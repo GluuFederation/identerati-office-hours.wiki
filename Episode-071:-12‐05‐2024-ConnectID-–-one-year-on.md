@@ -12,7 +12,7 @@
 ## Homework 
 
 * [One Year On - great shifts in the Digital ID landscape, but where’s the alignment?](https://connectid.com.au/one-year-on-great-shifts-in-the-digital-id-landscape-but-wheres-the-alignment)
-* [UK marks progress on creating digital ID for businesses](https://www.finextra.com/newsarticle/45150/uk-marks-progress-on-creating-digital-id-for-businesses)
+* [UK Centre for Finance and Innovation Technology (CFIT) marks progress on creating digital ID for businesses](https://www.finextra.com/newsarticle/45150/uk-marks-progress-on-creating-digital-id-for-businesses)
 
 ## Takeaways 
 
