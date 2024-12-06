@@ -16,7 +16,13 @@
 
 ## Takeaways 
 
-TBD
+⚡ ConnectID is probably the most advanced OpenID federation specifically addressing identity. The open banking federations see identity as a means to an end--banking. But ConnectID is specifically designed to enable people to use their bank identity to access private sector services. 
+
+⚡ Founded through a payments collaboration anchored by the four largest banks that account for >70% of Australian citizens, ConnectID can offer eKYC onboarding, authentication, privacy protecting age verification, and even signing. The business model is that RPs will pay per transaction to offset the cost of the federation. 
+
+⚡ ConnectID is one of several identity initiatives in Australia. There are also national and state identity platforms. This may create confusion among businesses and consumers. Ultimately it would be nice if these federations could federate with each other, like an attribute exchange. 
+
+⚡ Wallets and new verifiable credentials will impact federations like ConnectID, but it's not 100% clear how both the tools and rules will need to adopt. Wallets introduce a new third party into the trust equation. 
 
 ## Livestream Audio Archive
 
