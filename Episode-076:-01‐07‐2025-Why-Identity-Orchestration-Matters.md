@@ -7,7 +7,7 @@
 
 ## Description 
 
-Multiple clouds and multiple identity providers companies have new kinds of problems which didn't exist before. Identity Orchestration abstracts identity away from the identity providers so that you don't have to think about if you're running on Okta, or Azure or HYPR--you now have this way to make all of those different systems work together. Identity orchestration is like the virtualization of identity. 
+Navigating the complex world of enterprise identity is more challenging than ever in an era of multiple clouds and diverse identity providers. For architects tasked with building secure, scalable solutions, traditional approaches often fall short. Enter Identity Orchestration which abstracts and unifies your identity topology, enabling you to seamlessly integrate and model whatever identity providers and authentication solutions your organization relies on—whether it’s Okta, Entra, Google, Duo, Hypr, or some other disparate conglomeration of vendors and technologies. Identity Orchestration virtualizes your identity aggregate into a coherent, adaptable strategy. It’s a methodology designed to help enterprises stay agile, secure, and future-proof in a fast-changing landscape.
 
 ## Homework 
 
