@@ -18,7 +18,9 @@ The Gates Foundation and other donors are funding the open source MOSIP platform
 
 ## Takeaways 
 
-TBD
+* MOSIP's three part registration system is based on the experience gained rolling out Aadhaar at scale. The first part is for citizens to schedule an appointment (if possible). The second part is to safely collect registration details even when disconnected. 
+
+
 
 ## Livestream Audio Archive
 
