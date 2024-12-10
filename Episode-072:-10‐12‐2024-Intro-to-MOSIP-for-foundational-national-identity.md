@@ -18,10 +18,18 @@ The Gates Foundation and other donors are funding the open source MOSIP platform
 
 ## Takeaways 
 
-* MOSIP's three part registration system is based on the experience gained rolling out Aadhaar at scale. The first part is for citizens to schedule an appointment (if possible). The second part is to safely collect registration details even when disconnected. 
+* MOSIP's three part registration system is based on the experience gained rolling out Aadhaar at scale. The first part is for citizens to schedule an appointment (if possible). The second part is to safely collect registration details even when disconnected. The third part is to process and verify uniqueness of the data, and upload to the IDP. 
 
+* With foundational id programs in motion, the next logical area to focus on is web identity federation--making the national id usable at government and private sector websites. This is the low hanging fruit with the highest ROI. 
 
+* Yodahe's main challenge is accessability--how to reach the approximately 80M people who don't use the Internet in Ethiopia. Digital wallets on smart phones is not the answer. Out of the box thinking is needed. 
+
+* By providing an open platform for registration, MOSIP has fostered a more competitive ecosystem among the national id vendors like Idemia and Thales, who now offer their services ala carte, reducing lock-in for commoditized biometric and eKYC services.
+
+* MOSIP provides mostly backend APIs. They provide some sample web applications, but these must be customized by the country. With the support of the MOSIP team (weekly meetings), Yodahe's team was able to design and deploy MOSIP into production. Operation continues to be a challenge. MOSIP had 30+ releases across their components this year--each component has its own release cycle. So customers need to batch these releases, train their staff on the changes, QA and rollout to production. On top of this, they need to operate their own cloud native infrastructure, or even their own hypervisor. Kudos to team Ethiopia National ID!  
+
+* Read the white paper in the homework for an interesting discussion on the privacy considerations of MOSIP--for both third parties and the government operator.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1-WfM8fznJx-f4JKiF_xVCzS-mhUBRknb/view?usp=drive_link)
