@@ -37,4 +37,4 @@ Summarizing lessons learned from a year of editing the free weekly [AuthZ.substa
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/12wunfYYnyd29Ws4Durpjr4wXhtCGA8_n/view?usp=drive_link)
