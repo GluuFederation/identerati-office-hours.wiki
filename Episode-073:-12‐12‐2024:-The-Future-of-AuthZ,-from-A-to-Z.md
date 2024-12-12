@@ -27,7 +27,13 @@ Summarizing lessons learned from a year of editing the free weekly [AuthZ.substa
 
 ## Takeaways 
 
-TBD
+⚡ Authz is now possible at scale because authn is standardized.
+
+⚡ Most PDP vendors focus on low latency results for "Can User access Resource X?" But domains need governance tools to answer many of the inverse questions, like: "Which Users can modify Resource X?", "Which Resources can User X modify?" and why. 
+
+⚡ The use of formal reasoning empowers authz solutions to move beyond ad hoc checks to systematic, provable answers. Domains can verify consistency--that policies do not conflict with each other.  Automated reasoning tools can evaluate large policy sets and complex conditions far more quickly than manual review.
+
+⚡ AI is already colliding with authorization models--Alex from Cerbos reports that they are using authorization to insure that LLM responses filter input based on what your authorized to see. But a new wave of agents are being developed to act on our behalf. How will we delegate permissions to AI agents? Maybe I want an AI agent to book an airline flight if the cost drops below $250. Can I also delegate access to my email inbox to view only airline reservation emails? If we don't get control of this, we're going to end up oversharing priviledged access. 
 
 ## Livestream Audio Archive
 
