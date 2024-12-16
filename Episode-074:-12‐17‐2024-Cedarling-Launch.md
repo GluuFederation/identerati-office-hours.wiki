@@ -7,7 +7,7 @@
 
 ## Description 
 
-Join [Gluu](https://gluu.org) founder [Mike Schwartz](https://www.linkedin.com/in/nynymike) and identerati [Mike Neuenschwander](https://www.linkedin.com/feed/#) for an update on the [Janssen Project](https://jans.io) 🔥Cedarling🔥, a new embeddable PDP powered by the Amazon open source Rust Cedar Engine.
+Join [Gluu](https://gluu.org) founder [Mike Schwartz](https://www.linkedin.com/in/nynymike) and identerati [Mike Neuenschwander](https://www.linkedin.com/in/mike-neuenschwander-975630/) for an update on the [Janssen Project](https://jans.io) 🔥Cedarling🔥, a new embeddable PDP powered by the Amazon open source Rust Cedar Engine.
 
 In this episode we'll discuss: 
  * ⭐ Why an embedded PDP is essential--even if you don't trust the frontend
