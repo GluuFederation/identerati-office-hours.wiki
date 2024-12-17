@@ -18,7 +18,8 @@ In this episode we'll discuss:
 
 ## Homework 
 
-* [Cedarling Docs](https://docs.jans.io/head/cedarling/cedarling-overview/)
+* [Cedarling Sidecar Docs](https://docs.jans.io/head/cedarling/python/sidecar/)
+* [Agama Lab](https://cloud.gluu.org/agama-lab). `<-- use your Github id to login` 
 
 ## Takeaways 
 
