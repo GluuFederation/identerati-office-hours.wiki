@@ -19,7 +19,8 @@ In this episode we'll discuss:
 ## Homework 
 
 * [Cedarling Sidecar Docs](https://docs.jans.io/head/cedarling/python/sidecar/)
-* [Agama Lab](https://cloud.gluu.org/agama-lab). `<-- use your Github id to login` 
+* [Agama Lab](https://cloud.gluu.org/agama-lab) `<-- use your Github id to login` 
+* [Cedarling Bootstrap Properties](https://github.com/JanssenProject/jans/wiki/Cedarling-Nativity-Plan#bootstrap-properties) _(not all implemented yet--e.g. the whole Lock Server section)_
 
 ## Takeaways 
 
