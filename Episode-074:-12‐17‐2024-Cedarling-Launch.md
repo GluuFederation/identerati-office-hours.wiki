@@ -3,7 +3,7 @@
 * Presenter: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest Host: [Mike Neuenschwander ](https://www.linkedin.com/in/mike-neuenschwander-975630/), Identity Analyst
 
-[LinkedIn Event](https://www.linkedin.com/events/7255321805005959169/)
+[Youtube Video](https://www.youtube.com/live/k0deA-6XqJA?si=P281P-yRSF1OHljZ)
 
 ## Description 
 
@@ -34,5 +34,5 @@ In this episode we'll discuss:
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1qSI9E3qgHRyuD5aBAHGAcH8psSCnXRoH/view?usp=drive_link)
 
