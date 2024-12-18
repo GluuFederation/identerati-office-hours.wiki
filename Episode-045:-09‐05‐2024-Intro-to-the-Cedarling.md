@@ -29,7 +29,7 @@ Extra Credit:
 
 * The Cedarling can perform JWT signature validation and other esoteric OAuth hygiene, like checking the status of a JWT. The Cedarling also creates an "Decision Log" for every authorization request. 
 
-* Enterprise featuers: If every browser and mobile application has a Cedarling component running, enterprises need a way to centralize log collection and reporting. Gluu's commercial offering will offer some of these reports which enable organizations to identify attackers and mitigate a security compromise. 
+* Enterprise features: If every browser and mobile application has a Cedarling component running, enterprises need a way to centralize log collection and reporting. Gluu's commercial offering will offer some of these reports which enable organizations to identify attackers and mitigate a security compromise. 
 
 ## Livestream Audio Archive
 
