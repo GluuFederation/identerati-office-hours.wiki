@@ -18,7 +18,7 @@ SSI adoption has been slow for years. Trinsic has iterated a great deal in the s
 
 ⚡ Trinsic wants to be the "Janrain" of re-usable identity--providing websites with one API and user experience to connect websites to multiple eKYC platforms, like Clear, Yoti and Dentity. They reduce the legal and technical burden on websites, who might otherwise support one-off support each eKYC provider. 
 
-⚡ The eKYC market will not be "winner take all". The US is encouraging competition. While ID.me is doing a great job, they will not be the only option in the US. And Trinsic is looking at a global market, e.g. accepting EIDAS credentials and other regional resusable identity credentials presented from a digital wallet.
+⚡ The eKYC market will not be "winner take all". The US is encouraging competition. While ID-me is doing a great job, they will not be the only option in the US. And Trinsic is looking at a global market, e.g. accepting EIDAS credentials and other regional resusable identity credentials presented from a digital wallet.
 
 ⚡ Trinsic is proxying, so they do see PII in transit. But PII is never persisted or logged. 
 
