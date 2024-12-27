@@ -30,7 +30,6 @@ The Gates Foundation and other donors are funding the open source MOSIP platform
 
 ⚡  Read the white paper in the homework for an interesting discussion on the privacy considerations of MOSIP--for both third parties and the government operator.
 
-* Read the white paper in the homework for an interesting discussion on the privacy considerations of MOSIP--for both third parties and the government operator.
 
 ## Livestream Audio Archive
 
