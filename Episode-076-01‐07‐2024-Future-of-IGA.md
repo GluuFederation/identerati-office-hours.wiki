@@ -9,7 +9,7 @@
 
 ## Description 
 
-🚀 Join us for the first Identerati Office Hours Livestream of 2025, as we dive into the Future of Identity Governance and Administration (IGA)! 🌐 We're thrilled to host identerati Radovan Semancik, Slávek Licehammer and Andree Koot for discussions on the IGA trends shaping the industry, and strategies to future-proof your identity governance program. 
+🚀 Join us for the first Identerati Office Hours Livestream of 2025, as we dive into the Future of Identity Governance and Administration (IGA)! 🌐 We're thrilled to host identerati Radovan Semancik, Slávek Licehammer and André Koot for discussions on the IGA trends shaping the industry, and strategies to future-proof your identity governance program. 
 
 📅  Date: Tuesday, January 7 
 
