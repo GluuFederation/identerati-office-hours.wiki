@@ -1,9 +1,9 @@
 ## Title: Access Certifications v. New Authz Paradigms
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Guest: [Radovan Semančík](https://www.linkedin.com/in/semancik), Co-founder and Software Architect at [Evolveum](https://evolveum.com/)
 * Guest: [Slávek Licehammer](https://www.linkedin.com/in/slavek-licehammer/), Head of Engineering at [Evolveum](https://evolveum.com/)
 * Guest: [André Koot](https://www.linkedin.com/in/meneer/), IAM Strategist at [SonicBee](https://www.sonicbee.eu/)
-* Guest: [Radovan Semančík](https://www.linkedin.com/in/semancik), Co-founder and Software Architect at [Evolveum](https://evolveum.com/)
 
 [RSVP on Linkedin](https://www.linkedin.com/events/episode76-whyidentityorchestrat7271023269644767232/)
 
