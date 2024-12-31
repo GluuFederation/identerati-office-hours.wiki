@@ -5,19 +5,18 @@
 * Guest: [André Koot](https://www.linkedin.com/in/meneer/), IAM Strategist at [SonicBee](https://www.sonicbee.eu/)
 * Guest: [Radovan Semančík](https://www.linkedin.com/in/semancik), Co-founder and Software Architect at [Evolveum](https://evolveum.com/)
 
-[Linkedin Event](.)
+[RSVP on Linkedin](https://www.linkedin.com/events/episode76-whyidentityorchestrat7271023269644767232/)
 
 ## Description 
 
-🚀 Join us for the first Identerati Office Hours Livestream of 2025, as we dive into the Future of Identity Governance and Administration (IGA)! 🌐 We're thrilled to host identerati Radovan Semancik, Slávek Licehammer and André Koot for discussions on the IGA trends shaping the industry, and strategies to future-proof your identity governance program. 
+🚀 Join us for the first Identerati Office Hours Livestream of 2025 🎆 , as we dive into the Future of Identity Governance and Administration (IGA)! 
 
-📅  Date: Tuesday, January 7 
+We're thrilled to host identerati [Radovan Semančík](https://www.linkedin.com/in/semancik/) , [Slávek Licehammer](https://www.linkedin.com/in/slavek-licehammer/) of [Evolveum](https://www.linkedin.com/company/evolveum/) and [André Koot](https://www.linkedin.com/in/meneer/) of [SonicBee](https://www.linkedin.com/company/sonicbee/) for discussions on the IGA trends shaping the industry, and strategies to future-proof your identity governance program. 
 
-⏰  Time: 16:00 CET / 10:00am EST
+📅 Date: Tuesday, January 7
+⏰ Time: 16:00 CET / 10:00am EST
+🔔  RSVP https://lnkd.in/gPyNrpDb 
 
-💻  Where: _Insert Platform Link_
-
-Don’t miss this opportunity to engage with the experts! #IGA #IdentityGovernance #IdentityManagement
 
 ## Homework 
 
