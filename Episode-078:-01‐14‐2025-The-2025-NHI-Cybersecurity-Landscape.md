@@ -2,6 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/), Founder of [Non-Human Identity Mgmt Group](https://nhimg.org/)
+* Guest [Healther Flanagan](https://www.linkedin.com/in/hlflanagan/)
 
 [Linkedin Event](?)
 
