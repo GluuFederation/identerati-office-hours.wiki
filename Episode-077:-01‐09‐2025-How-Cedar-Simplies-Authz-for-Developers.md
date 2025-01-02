@@ -11,7 +11,7 @@
 
 ## Homework 
 
-* [?](.)
+* Linkedin Post: [Cedar Learning Path](https://www.linkedin.com/posts/nynymike_cedar-learning-path-activity-7274538949555994625-KebH?utm_source=share&utm_medium=member_desktop)
 
 ## Takeaways 
 
