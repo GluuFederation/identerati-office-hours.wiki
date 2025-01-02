@@ -8,12 +8,13 @@
 
 ## Description 
 
-* 📂 An Overview on NHIs
-* 🛡️ Why the Urgency Now
-* 🔍 Immediate Steps to Secure NHIs
-* 🔐 Zero Standing Privileges
-* ❄️ Governance, Challenges with Legacy Tools
-* ⚡ Measuring ROI 
+* 🧑‍💻  What are Non-Human Identities
+* ⏰ Why Now – Why Should You Be Concerned
+* ♻️ Key Lifecycles Processes for managing NHI Risks
+* ⚖️ Regulatory Perspective
+* 📏 Standards e..g SPIFFE/SPIRE, WIMSE ...
+* 📊  The NHI Market
+* 🔮 2025 Outlook and Predictions
 
 ## Homework 
 
