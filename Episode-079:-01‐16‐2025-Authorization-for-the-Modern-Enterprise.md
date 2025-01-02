@@ -1,4 +1,4 @@
-## Title: Authorization for the Modern Enterprise? 
+## Title: Authorization for the Modern Enterprise
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Gal Helemski](https://www.linkedin.com/in/gal-helemski-b9542231/), Co-Founder & CTO/CPO at [PlainID](https://www.plainid.com/)
