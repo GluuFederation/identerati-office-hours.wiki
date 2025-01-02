@@ -19,7 +19,7 @@ New architectural approaches to identity management are emerging: notably, a wal
 
 ## Homework 
 
-* [.](.)
+* No homework today! 
 
 ## Takeaways 
 
