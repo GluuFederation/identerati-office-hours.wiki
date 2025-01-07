@@ -41,7 +41,7 @@ We're thrilled to host identerati [Radovan Semančík](https://www.linkedin.com/
 
 ⚡ Workforce SaaS IDP ubiquity (Entra, Google, Otka) means that the IDP is the target for all modern IGA worklows--the data must end up in the IDP. Thus, the JWTs issued from the IDP provide data from the authorative source for human identity (and soon software identity?). So one could say that the JWTs are the new "policy information point" (or "PIP"). 
 
-⚡ There is still a shit-ton of non-federated apps out there. Hello RACF! And for some time, IGA tools are briding the mountain of existing IT technical debt. 
+⚡ There are still many non-federated apps out there. Hello RACF! And for some time, IGA tools are bridging the mountain of existing IT technical debt. 
 
 ## Livestream Audio Archive
 
