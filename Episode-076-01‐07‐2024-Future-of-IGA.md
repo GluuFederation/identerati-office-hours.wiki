@@ -28,19 +28,20 @@ We're thrilled to host identerati [Radovan Semančík](https://www.linkedin.com/
 
 ## Takeaways 
 
-* Enterprises implement IGA not just to control who has access, but to understand WHY.
 
-* Are enterprises still satisifed with their IGA system? It depends who you ask... IGA is an "IT" practice. But many recently aquired cloud applications fall outside IT's purview. 
+⚡ Enterprises implement IGA not just to control who has access, but to understand WHY.
 
-* Many businesses are struggling to implement basic security, especially given shortages and turnover in cybersecurity teams and the need for more expertise. 
+⚡ Are enterprises still satisifed with their IGA system? It depends who you ask... IGA is an "IT" practice. But many recently aquired cloud applications fall outside IT's purview. 
 
-* Enterprises want to see more efficiency in the IGA tools and processes. AI promises at least a palliative solution--suggestions for similar roles for example.  
+⚡ Many businesses are struggling to implement basic security, especially given shortages and turnover in cybersecurity teams and the need for more expertise. 
 
-* Authority has to be delegated, and ultimately this is still about the accountability of people within an organization. Maybe there is no difference between governing person and software entities? If you abstract how we express policies (Cedar, Rego, RBAC etc.) and how we describe the entities (human, software, etc.), govenance hasn't changed. 
+⚡ Enterprises want to see more efficiency in the IGA tools and processes. AI promises at least a palliative solution--suggestions for similar roles for example.  
 
-* Workforce SaaS IDP ubiquity (Entra, Google, Otka) means that the IDP is the target for all modern IGA worklows--the data must end up in the IDP. Thus, the JWTs issues from the IDP provide date from the authorative source for human identity (and soon software identity?). So one could say that the JWTs are the new "policy information point" (or "PIP"). 
+⚡ Authority has to be delegated, and ultimately this is still about the accountability of people within an organization. Maybe there is no difference between governing person and software entities? If you abstract how we express policies (Cedar, Rego, RBAC etc.) and how we describe the entities (human, software, etc.), govenance hasn't changed. 
 
-* There is still a shit-ton of non-federated apps out there. Hello RACF! And for some time, IGA tools are briding the mountain of existing IT technical debt. 
+⚡ Workforce SaaS IDP ubiquity (Entra, Google, Otka) means that the IDP is the target for all modern IGA worklows--the data must end up in the IDP. Thus, the JWTs issues from the IDP provide date from the authorative source for human identity (and soon software identity?). So one could say that the JWTs are the new "policy information point" (or "PIP"). 
+
+⚡ There is still a shit-ton of non-federated apps out there. Hello RACF! And for some time, IGA tools are briding the mountain of existing IT technical debt. 
 
 ## Livestream Audio Archive
 
