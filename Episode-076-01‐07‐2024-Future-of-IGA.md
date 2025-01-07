@@ -20,9 +20,9 @@ We're thrilled to host identerati [Radovan Semančík](https://www.linkedin.com/
 
 ## Homework 
 
-* Linkedin Post[IAM Traps and Pitfalls: Technical Flexibility and Adaptability ](https://www.linkedin.com/posts/sonicbee_4-iamtrapspitfalls-technical-flexibility-activity-7282292880038084609-ENv7)
+* Linkedin Post: [IAM Traps and Pitfalls: Technical Flexibility and Adaptability ](https://www.linkedin.com/posts/sonicbee_4-iamtrapspitfalls-technical-flexibility-activity-7282292880038084609-ENv7)
 
-* ID-Pro Article [Non-Human Account Management](https://bok.idpro.org/article/52/galley/180/view/)
+* ID-Pro Article: [Non-Human Account Management](https://bok.idpro.org/article/52/galley/180/view/)
 
 * [Midpoint Docs: IGA Capability: Access Certification](https://docs.evolveum.com/iam/iga/certification/)
 
