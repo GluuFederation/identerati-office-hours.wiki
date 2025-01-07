@@ -18,6 +18,8 @@
 
 ## Homework 
 
+* ID-Pro article [Revisiting Non-Human Identity](https://idpro.org/revisiting-non-human-identity/)
+
 * Podcast: [Non-Human Identities - The Silent Risk in Cloud Security | Access Granted: Episode 6](https://youtu.be/8n9kKjjjdDw?si=49EuMBqN6f0pImji)
 
 ## Takeaways 
