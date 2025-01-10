@@ -1,6 +1,6 @@
 ## Title: 2025 FOSDEM Special: DPG Product Owners Livestream
 
-* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), [Gluu](https://gluu.org)
 * Guest: [Edward Duffus](https://www.linkedin.com/in/eduffus/), [OpenCRVS](https://www.opencrvs.org/)
 * Guest: [akansha saklani](https://www.linkedin.com/in/akansha-saklani), [World Resources Institute](https://www.wri.org/)
 * Guest: [David Higgins](https://www.linkedin.com/in/david-higgins-b70a10), [Mifos](https://mifos.org/)
