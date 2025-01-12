@@ -8,7 +8,7 @@
 - 📅 Date: Wednesday, January 15
 - ⏰ Time: 15:00 GMT / 10:00am EST
 
-[YouTube](.)
+[YouTube](https://www.youtube.com/live/TwwUwZWbveM?si=MhRltEwgcD7f5Xkt)
 
 ## Description
 
