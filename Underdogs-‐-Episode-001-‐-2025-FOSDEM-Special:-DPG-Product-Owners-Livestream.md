@@ -6,8 +6,8 @@
 * Guest: [David Higgins](https://www.linkedin.com/in/david-higgins-b70a10), [Mifos](https://mifos.org/)
 
 Date: Weds 1/15 at 15:00 GMT
-📅 Date: Wednesday, January 15
-⏰ Time: 15:00 GMT / 10:00am EST
+- 📅 Date: Wednesday, January 15
+- ⏰ Time: 15:00 GMT / 10:00am EST
 
 [YouTube](.)
 
