@@ -9,6 +9,8 @@
 
 ## Description 
 
+Beware the threat of unmanaged Non-Human Identity! Join us for a discussion on what you need to know to survive the coming apocolyptic reckoning of unconstrained machine access!
+
 * 🧑‍💻  What are Non-Human Identities
 * ⏰ Why Now – Why Should You Be Concerned
 * ♻️ Key Lifecycles Processes for managing NHI Risks
