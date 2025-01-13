@@ -22,6 +22,8 @@
 
 * Podcast: [Non-Human Identities - The Silent Risk in Cloud Security | Access Granted: Episode 6](https://youtu.be/8n9kKjjjdDw?si=49EuMBqN6f0pImji)
 
+* [The Ultimate Guide To Non-Human Identities](https://nhimg.org/the-ultimate-guide-to-non-human-identities) by Lalit Choda, NHI Mgmt Group
+
 ## Takeaways 
 
 TBD
