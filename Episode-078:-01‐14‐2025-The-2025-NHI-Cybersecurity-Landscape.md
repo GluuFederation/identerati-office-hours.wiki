@@ -19,11 +19,13 @@
 
 ## Homework 
 
-* ID-Pro article [Revisiting Non-Human Identity](https://idpro.org/revisiting-non-human-identity/)
+* ID-Pro article [Revisiting Non-Human Identity](https://idpro.org/revisiting-non-human-identity/) by Heather Flanagan
 
-* Podcast: [Non-Human Identities - The Silent Risk in Cloud Security | Access Granted: Episode 6](https://youtu.be/8n9kKjjjdDw?si=49EuMBqN6f0pImji)
+* [Understanding NHIs: Key Differences Between Human and Non-Human Identities](https://sphericalcowconsulting.com/2025/01/13/understanding-nhis-key-differences-between-human-and-non-human-identities/) by Heather Flanagan
 
 * [The Ultimate Guide To Non-Human Identities](https://nhimg.org/the-ultimate-guide-to-non-human-identities) by Lalit Choda, NHI Mgmt Group
+
+* Podcast: [Non-Human Identities - The Silent Risk in Cloud Security | Access Granted: Episode 6](https://youtu.be/8n9kKjjjdDw?si=49EuMBqN6f0pImji)
 
 ## Takeaways 
 
