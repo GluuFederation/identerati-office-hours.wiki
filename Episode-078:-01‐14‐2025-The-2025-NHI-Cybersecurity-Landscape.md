@@ -5,7 +5,7 @@
 * Guest [Healther Flanagan](https://www.linkedin.com/in/hlflanagan/)
 
 [Linkedin Live](https://www.linkedin.com/events/episode78-the2025nhicybersecuri7280694659239092225/theater/)
-[Youtube Live](https://www.youtube.com/live/kXeqYARVRJ0?si=hzGBzMs5jgAHr-IL)
+[Youtube Live](https://www.youtube.com/live/kXeqYARVRJ0?si=cl4M2prFtS-RHlYL)
 
 ## Description 
 
