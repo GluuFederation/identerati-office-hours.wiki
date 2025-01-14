@@ -31,7 +31,15 @@ Beware the threat of unmanaged Non-Human Identity! Join us for a discussion on w
 
 ## Takeaways 
 
-TBD
+* Naming is unclear: the industry likes NHI--because it conveys the gravity and everyone sort of knows what you mean; but we also say "workload", "software", "ai agent", and other terms. 
+
+* Size of the challenge is unclear: no one has done a census of workload identities. If each app on each device is unique, the numbers start to add up quickly. Even more identities act on behalf of an enterprise versus a person.
+
+* Like for humans, non-human identity requires proofing ("has the software been changed and should I trust it to interact?"), authentication ("is this the same piece of software I proofed", authorization ("what is the privilege level of this authenticated entity") and governance ("why does this NHI need this level of access"). There is little enterprise tooling to address these NHI challenge, but a number of cybersecurity startups and encumbents are coming to the rescue! 
+
+* Assuming we properly proof and authenticate an NHI, it’s a real challenge for enterprises to understand what that NHI is entited to do, **and why**. Mike worries that there is a disconnect between what the company leadership expects and assumes about its cybersecurity posture, and the reality of the challenges faced by the IT team.
+
+* Standards are just evolving to address this challenge. OpenID Connect does a great job mapping person identity. 
 
 ## Livestream Audio Archive
 
