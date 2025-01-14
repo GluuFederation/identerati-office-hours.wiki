@@ -39,7 +39,7 @@ Beware the threat of unmanaged Non-Human Identity! Join us for a discussion on w
 
 * Assuming we properly proof and authenticate an NHI, it’s a real challenge for enterprises to understand what that NHI is entited to do, **and why**. Mike worries that there is a disconnect between what the company leadership expects and assumes about its cybersecurity posture, and the reality of the challenges faced by the IT team.
 
-* Standards are just evolving to address this challenge. OpenID Connect does a great job mapping person identity. 
+* Standards are just evolving to address this challenge. OpenID Connect does a great job mapping person identity. OpenID is built on OAuth. But the OAuth WG can't address all the issues raised by software identity. So other entire workgroups are forming at the IETF to address workload identity (WIMSE), provenance (SCITT)and even how identity systems themselves should interoperate (SPICE). 
 
 ## Livestream Audio Archive
 
