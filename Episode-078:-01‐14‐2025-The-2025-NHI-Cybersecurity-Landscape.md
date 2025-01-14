@@ -41,6 +41,12 @@ Beware the threat of unmanaged Non-Human Identity! Join us for a discussion on w
 
 * Standards are just evolving to address this challenge. OpenID Connect does a great job mapping person identity. OpenID is built on OAuth. But the OAuth WG can't address all the issues raised by software identity. So other entire workgroups are forming at the IETF to address workload identity (WIMSE), provenance (SCITT)and even how identity systems themselves should interoperate (SPICE). 
 
+* Yes, AI adds a new existential dimension to NHI management. How will enteprises and people set the boundaries in which the AIs acting on their behalf may transact? This will put stress on all the joints of the NHI ecosystem--proofing, authentication, authorization and goverance. 
+
+* Mike says "attestation" is the esoteric word of the year in 2024. "Attestations" enable a workload to assert what's true about themselves: I'm this kind of workload, running on this hardware, presenting these JWTs that represent certain authorizations and information. And the attestation may also include a public key that allows me to authenticate if I return.
+
+* What is an identity? The derivation of the word is from the late "idem" meaning "same". So it's interesting that in the IT space, we use identity to mean uniqueness, when the rest of the world associates it with things that we share. And having an identifier does not mean you have an identity--my house has a unique address, but it doesn't have agency. So an identity is something that has a unique identifier, that transacts? 
+
 ## Livestream Audio Archive
 
 [Will be Here](.)
