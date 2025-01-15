@@ -18,7 +18,7 @@ In this discussion we'll learn about the projects people are working on and how 
 
 ## Homework 
 
-* [The Future of Public Infrastructure is Digita](https://www.linkedin.com/pulse/future-public-infrastructure-digital-bill-gates-lb6hc)" by Bill Gates on Linkedin
+* [The Future of Public Infrastructure is Digital](https://www.linkedin.com/pulse/future-public-infrastructure-digital-bill-gates-lb6hc)" by Bill Gates on Linkedin
 
 * [Reflections on Digital Public Infrastructure (DPI)](https://www.linkedin.com/pulse/reflections-digital-public-infrastructure-dpi-hilda-barasa-m8lqf/) by Hilda Barasa on Linkedin
 
