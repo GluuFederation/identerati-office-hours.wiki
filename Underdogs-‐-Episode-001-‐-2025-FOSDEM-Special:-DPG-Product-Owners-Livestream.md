@@ -28,7 +28,15 @@ In this discussion we'll learn about the projects people are working on and how 
 
 ## Takeaways 
 
-TBD
+* ⚡ Get to any rooms early if you're attending FOSDEM and you really want to get in! 
+
+* ⚡ Meet up with the DPGA Product Onwers and evangelists at the Stand in Building H
+
+* ⚡ DPGA is serving a useful role helping to increase adoption of open source software, and creating more competiive technology landscape. 
+
+* ⚡ It's still not clear how to sustain the innovation, security, training and outreach needed to maintain a world class open source project, relied on for crtiical infrastructure.
+
+* ⚡ Deploying DPGs into production is a constant challenge. The business, legal, technical and sometimes political challenges are still formidable. 
 
 ## Livestream Audio Archive
 
