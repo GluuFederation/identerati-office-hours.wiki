@@ -17,7 +17,7 @@ PlainID’s strengths lie in its ability to centralize and simplify policy manag
 
 ⚡ From an enterprise IT architecture standpoint, "Policy" extends to RBAC, ABAC, ReBAC and other access control mechanisms. Using "policy" as the common denominator enables an organization to have a more wholistic look at security in their organization.
 
-⚡ As the authz market has evolved in the last ten years, companies are increasingly focusing on specific market segments. There are specialized startups for access control, policy authoring, orchestration, governance, audit, lifecycle management, etc. 
+⚡ As the authz market has evolved in the last ten years, authz startups are increasingly focusing on specific market segments. There are specialized startups for access control, policy authoring, orchestration, governance, audit, lifecycle management, etc. 
 
 ⚡ Data is next frontier of access management. Platforms like Snowflake and Google BigQuery are creating an opportunity to call an external PDP to grant access to data. This is essential for an end-to-end zero trust architecture. 
 
