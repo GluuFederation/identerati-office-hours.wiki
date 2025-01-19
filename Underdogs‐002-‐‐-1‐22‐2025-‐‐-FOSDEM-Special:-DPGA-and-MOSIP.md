@@ -15,7 +15,7 @@
 
 This 30 minute discussion is hosted by Mike Schwartz, founder of Gluu and BD of the Janssen Project. 
 
-When should open source product owners should register their product as a DPG? What even is a DPG? What's the current state of the DPG ecosystem, and what advantages may thus ensue? These are some of the jumping off questions for the discussion.
+When should open source product owners register their product as a DPG? What even is a DPG? What's the current state of the DPG ecosystem, and what advantages may thus ensue? These are some of the jumping off questions for the discussion.
 
 ## Homework 
 
