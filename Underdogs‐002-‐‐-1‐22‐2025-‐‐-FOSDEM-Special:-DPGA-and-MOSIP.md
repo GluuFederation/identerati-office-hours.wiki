@@ -5,7 +5,7 @@
 * Guest: [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan), CTO, [MOSIP](https://www.mosip.io/)
 
 - 📅 Date: Wednesday, January 22
-- ⏰ Time: 16:00 GMT / 11:00am EST
+- ⏰ Time: 11:00am EST / 16:00 GMT / 21:30 IST
 
 [YouTube](.)
 
