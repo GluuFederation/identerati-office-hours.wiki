@@ -11,7 +11,11 @@
 
 ## Description
 
-Why should open source product owners register their product as a DPG? What even is a DPG? In this discussion we'll discuss some of the advantages of becoming a DPG and the current state of the ecosystem. 
+🕊️ FOSDEM is next week and the Digital Public Goods Alliance will have a stand in Building H.  Before the big weekend, meet tech evangelist Bolaji Ayodeji from the Digital Public Goods Alliance and Ramesh Narayanan, CTO of Modular Open Source Identity Platform (MOSIP. 
+
+This 30 minute discussion is hosted by Mike Schwartz, founder of Gluu and BD of the Janssen Project. 
+
+When should open source product owners should register their product as a DPG? What even is a DPG? What's the current state of the DPG ecosystem, and what advantages may thus ensue? These are some of the jumping off questions for the discussion.
 
 ## Homework 
 
