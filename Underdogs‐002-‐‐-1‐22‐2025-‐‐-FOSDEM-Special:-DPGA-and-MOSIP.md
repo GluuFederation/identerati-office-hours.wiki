@@ -7,7 +7,7 @@
 - 📅 Date: Wednesday, January 22
 - ⏰ Time: 11:00am EST / 16:00 GMT / 21:30 IST
 
-[YouTube](.)
+[YouTube Live Link](https://www.youtube.com/live/yHpLA-7gHNA?si=OlnQsrqZz6mLv7lS)
 
 ## Description
 
