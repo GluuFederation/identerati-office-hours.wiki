@@ -3,7 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Gal Helemski](https://www.linkedin.com/in/gal-helemski-b9542231/), Co-Founder & CTO/CPO at [PlainID](https://www.plainid.com/)
 
-[Linkedin Event](?)
+* [Linkedin](https://www.linkedin.com/events/episode79-authorizationforthemo7286078521351774211/theater/)
+* [Yuotube Video](https://www.youtube.com/live/EyzL1p8Cgjg?si=64dgd0OJx03u5Y5r)
 
 ## Description 
 
@@ -27,4 +28,4 @@ PlainID’s strengths lie in its ability to centralize and simplify policy manag
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/15XyEfcMuursBKlrhtIMvK7_AiaSnjTA9/view?usp=drive_link)
