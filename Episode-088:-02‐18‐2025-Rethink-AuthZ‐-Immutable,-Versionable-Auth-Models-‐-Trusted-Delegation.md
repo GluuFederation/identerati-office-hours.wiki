@@ -11,7 +11,9 @@ Watch on:
 
 ## Description 
 
-[Permguard](https://github.com/permguard/permguard) is an Zero-Trust Auth* Provider for cloud-native, edge, and multi-tenant apps, decoupled from application code and leveraging Policy-as-Code for centralized, scalable permission management. Permguard allows to specify who or what can access resources by the means of fine-grained permissions:
+ZTAuth* redefines authentication, authorization, and trusted delegation to address the challenges of disconnected systems in edge and IoT environments. By leveraging transferable, versionable, and resilient models, it aligns with Zero Trust principles while embracing CAP theorem constraints and eventual consistency. PermGuard is actively implementing this architecture to deliver scalable and secure policy-driven solutions for distributed systems.
+
+The [Permguard](https://github.com/permguard/permguard) Auth* Provider allows enterprises to specify who or what can access resources by the means of fine-grained permissions:
 * Who: Identities (Users and Actors) authenticated in the application
 * Can Access: Permissions granted by attaching policies
 * Resources: Resources targeted by permissions
@@ -22,7 +24,7 @@ To enforce the access control process, the application implements the Policy Enf
 3. Side-Channel Attack on Authorization
 4. Privilege Escalation
 
-Passing the token JWT in the authorization request can avoid sharing information with the PEP, adding a mechanism for trusted delegation.
+Passing the token JWT in the PDP authorization request can avoid sharing information with the PEP, adding a mechanism for trusted delegation.
 
 ## Homework 
 
