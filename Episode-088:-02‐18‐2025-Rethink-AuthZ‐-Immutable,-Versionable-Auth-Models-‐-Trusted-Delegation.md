@@ -18,7 +18,7 @@ The [Permguard](https://github.com/permguard/permguard) Auth* Provider allows en
 * Can Access: Permissions granted by attaching policies
 * Resources: Resources targeted by permissions
 
-To enforce the access control process, the application implements the Policy Enforcement Point using the available SDKs. Developers calling the PermGuard Authorization API send the principal with its JWT token--to protect against types of attacks such as:
+Developers use implement the Permguard Policy Enforcement Point using available SDKs, and call the PermGuard Authorization API, sending the principal with its JWT token--to protect against types of attacks such as:
 1. Authorization Inference Attack
 2. Excessive Data Exposure
 3. Side-Channel Attack on Authorization
@@ -26,10 +26,15 @@ To enforce the access control process, the application implements the Policy Enf
 
 Passing the token JWT in the PDP authorization request can avoid sharing information with the PEP, adding a mechanism for trusted delegation.
 
+The Permguard PDP can run as a "remote service" or a "proximity service", the latter of which achieves low network latency by operating on an eventual consistent basis for policies. 
+
+In this livestream, we'll discuss PermGuard and how why systems like this are causing enterprises to re-think authorization. 
+
 ## Homework 
 
-* [Connecting identity silos across multiple clouds](https://www.strata.io/blog/identity-fabric/identity-orchestrations-the-recipe-to-tearing-down-identity-silos/)
-* [How Identity Orchestration Enhances Amazon Verified Permissions](https://www.strata.io/blog/identity-fabric/amazon-verified-permissions-strata/)
+* [ZTAuth*: Solving the Confused Deputy Problem with the Identity Actor Model](https://www.researchdisclosure.com/database/RD729114)
+* [Perguard Authz API Docs](https://www.permguard.com/docs/0.1/core-stack/policy-engines/authorization-api/)
+* [Permguard Github Project](https://github.com/permguard/permguard) 
 
 ## Takeaways 
 
