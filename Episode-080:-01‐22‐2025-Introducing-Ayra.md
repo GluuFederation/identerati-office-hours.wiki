@@ -16,14 +16,13 @@ The Ayra Association is a new Swiss nonprofit association that will serve as the
 
 ## Takeaways 
 
-* To unlock most of the value of the new verifiable credential infrastructure, RP's must trust them. Ayra lowers the transaction costs for RP's to trust these new credentials by providing a way to understand their provenance and risk.
+* ⚡ To unlock most of the value of the new verifiable credential infrastructure, RP's must trust them. Ayra lowers the transaction costs for RP's to trust these new credentials by providing a way to understand their provenance and risk.
 
-* "Trust Clusters" are a group of organizations who want to connect with each other to exchange and verify digital credentials. The initial trust clusters Ayra is working to faciliate include financial service, workforce credentials, AI agents, supply chain, organization id, and personhood credentials. 
+* ⚡ "Trust Clusters" are a group of organizations who want to connect with each other to exchange and verify digital credentials. The initial trust clusters Ayra is working to faciliate include financial service, workforce credentials, AI agents, supply chain, organization id, and personhood credentials. 
 
-* One area Ayra could be useful is to enable re-use of verifiable credentials in the EU Wallet ecosystem. For example, can the Swiss government trust a French credential issued to authorize a person to drive a truck? 
+* ⚡ One area Ayra could be useful is to enable re-use of verifiable credentials in the EU Wallet ecosystem. For example, can the Swiss government trust a French credential issued to authorize a person to drive a truck? 
 
-* You could think of Ayra as a clearinghouse for artifacts minted by the issuers of various federations. While issuers in a federation make the final call on when to issue a credential, the federation vets the issuers, defines how issuers disclose their security policies and practices, and may also define common schema and values. These processes would put the federation in a good place to join Ayra to enhace re-use of the credentials of their partipant issuers. 
-
+* ⚡ You could think of Ayra as a clearinghouse for artifacts minted by the issuers of various federations. While issuers in a federation make the final call on when to issue a credential, the federation vets the issuers, defines how issuers disclose their security policies and practices, and may also define common schema and values. These processes would put the federation in a good place to join Ayra to enhace re-use of the credentials of their partipant issuers. 
 
 ## Livestream Audio Archive
 
