@@ -29,7 +29,13 @@ When should open source product owners register their product as a DPG? What eve
 
 ## Takeaways 
 
-* ⚡ None yet! 
+* ⚡ Top three reasons open source product owners should submit to the DPGA Registry: 1. Validation that your software is safe for governments to use from an IP and goverance standpoint; 2. Discoverability -- help governments find your project and benefit from the network of DPGA alliances; 3. Community -- connect with other product owners and open source enthusiasts (and even drink a beer with them at FOSDEM!) 
+
+* ⚡ MOSIP helps countries issue foundational identity to citizens. This involves the collection of biometrics, checking that they are unique, storing the information in citizen registries, and issuing re-usable credentials--something people can hold in their hands and present for access to private and public sector services. 
+
+* ⚡ DPGs can provide a check on the market when innovation falters and can protect governments from monopolist pricing for essential infrastructure.
+
+* ⚡ Software is not static--daily there are new "critical vulnerabilities" in the software supply chain that need to be patched. Just like you need to paint your bridge to prevent rust and decay, you need to patch your digital infrastructure. Can the DPGA catalyze a transparent ecosystem of sustainably funded Products, that governments can rely on to both patch the old and develop the new? 
 
 ## Livestream Audio Archive
 
