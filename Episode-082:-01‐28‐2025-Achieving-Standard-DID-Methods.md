@@ -19,7 +19,13 @@ We'll discuss the technical and organizational hurdles to interoperability, and 
 
 ## Takeaways 
 
-TBD
+* Fundamentally, a global decentralized identity infrastructure needs a way to identify an entity, and a way for that entity to prove it controls that identifier. The simplest mechanism would use a public key as the identifier, and the entity could prove control by decrypting a challenge.
+
+* One of the big technical challenges is chaning the public key identifier: key sizes increase over time as older algorithms and key strengths become vulnerable. So there needs to be a way for people to record that they were using this old key, but now they are using this new key. 
+
+* Daniel posits that the current 200+ DID methods need to come down to around three or four. A simple DID method that uses the public key as the identifier; a DID method that uses DNS (or Web), where the root of trust is the TLD registrar. One that uses a distributed hash table or "DHT", like Bittorrent. And finally, maybe one DID that uses a sidechain that writes to Bitcoin -- although that sidechain must have no monetary value. 
+
+* The DID community advocating for DIDs is also hindering its adoption by not combining forces to make a compelling case to browser vendors. If the DID community is divided, it will never be able to overcome an even more reluctant Apple, who has very little interest in portable identity.
 
 ## Livestream Audio Archive
 
