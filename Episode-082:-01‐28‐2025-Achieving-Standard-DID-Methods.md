@@ -3,8 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Daniel Buchner](https://www.linkedin.com/in/dbuchner/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode82-achievingstandarddidm7290070078748868608/theater/)
-[Youtube Live](https://www.youtube.com/live/TVG7CLK41cU?si=a6BJiFq09PJu_GRX)
+* [Linkedin Event](https://www.linkedin.com/events/episode82-achievingstandarddidm7290070078748868608/theater/)
+* [Youtube Live](https://www.youtube.com/live/TVG7CLK41cU?si=a6BJiFq09PJu_GRX)
 
 ## Description 
 
