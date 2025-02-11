@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/), Identity Architect at [SPRIND - Bundesagentur für Sprunginnovationen](https://www.sprind.org/de/)
-* Co-Host: [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/), Digital Identity Architect at [SPRIND - Bundesagentur für Sprunginnovationen](https://www.sprind.org/de/)
+* Guest: [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/), Digital Identity Architect at [SPRIND - Bundesagentur für Sprunginnovationen](https://www.sprind.org/de/)
 
 [Linkedin Event](https://www.linkedin.com/events/episode86-openidforverifiablecr7280711347556753411/theater/)
 [Youtube Video](https://www.youtube.com/live/swhhz-YP-XI?si=dso08heqWS319zHo)
@@ -13,19 +13,21 @@ OpenID for Verifiable Presentations (OpenID4VP) is an implementers draft specifi
 
 ## Homework 
 
-* [OpenID for Verifiable Presentations - draft 23](https://openid.net/specs/openid-4-verifiable-presentations-1_0.html)
+* [OpenID for Verifiable Presentations - Editor's Draft](https://openid.github.io/OpenID4VP/openid-4-verifiable-presentations-wg-draft.html)
+* [OpenID for Verifiable Credential Issuance - Editor's draft](https://openid.github.io/OpenID4VCI/openid-4-verifiable-credential-issuance-wg-draft.html)
+* [All OpenID4VC Drafts](https://openid.net/sg/openid4vc/specifications/)
 
 ## Takeaways 
 
-* Draft 24 is upon us, and the plan is for a stable 1.0 OpenID4VP release in June 2025! After that, no breaking changes -- just enhancements. 
+* ⚡ OpenID4 VC Editor Drafts are now upon us (aka version 24), and the plan is for a stable 1.0 OpenID4VP release in June 2025! After that, no breaking changes -- just enhancements. 
 
-* Hopefully there will be a myriad of RPs, many issuers and a few wallets. People having many wallets on their device is not ideal--they will need to select a wallet, and then select a credential to present. 
+* ⚡ Hopefully there will be a myriad of RPs, many issuers and a few wallets. People having many wallets on their device is not ideal--they will need to select a wallet, and then select a credential to present. 
 
-* All sorts of credentials will be presented from wallets--not just identity credentials. For example, no identity data is needed to make a payment or access a kiosk.  
+* ⚡ All sorts of credentials will be presented from wallets--not just identity credentials. OpenID4VC has always been credential-format-neutral. An example of a non-identity credential presentation is a payment: the credential may contain only a transaction id.    
 
-* Once a person authenticates, the IDP may have certain requirements around the security of the wallet's private key. If some wallets don't meet these security requirements, the IDP may not want to issue the credential. You could say that the IDP needs to trust the wallet not to lose this credential. To address this, the IDP may require the wallet to produce an "attestation" about the security of the platform. 
+* ⚡ Once a person authenticates, the IDP may have certain requirements around the security of the wallet's private key. If some wallets don't meet these security requirements, the IDP may not want to issue the credential. You could say that the IDP needs to trust the wallet not to lose this credential. To address this, the IDP may require the wallet to produce an "attestation" about the security of the platform. 
 
-* OpenID4VP is only a small portion of the total wallet ecosystem needed for success. The tools and rules we still need as a society to move from federation to a Holder, Verifier, Issuer identity ecosystem are significant. OpenID4VP may be final in June, but this wallet ecosystem is going to take more work.  
+* ⚡ OpenID4VP is only a small portion of the total wallet ecosystem needed for success. The tools and rules we still need as a society to move from federated identity (IDP-SP) to wallet-based identity (Holder-Verifier-Issuer) are significant. OpenID4VP credential issuance and presentation may be final in June, but this new global wallet ecosystem is going to take more work.  
 
 ## Livestream Audio Archive
 
