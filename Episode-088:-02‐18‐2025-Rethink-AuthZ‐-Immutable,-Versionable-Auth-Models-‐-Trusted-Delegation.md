@@ -1,5 +1,5 @@
 
-## Title: Rethink AuthZ: Immutable, Versionable Auth* Models & Trusted Delegation
+## Title: : Rethink AuthZ: Immutable, Versionable Auth* Models & Trusted Statements
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83), Co-founder / CTO at [Nitro Agility](https://www.nitroagility.com/) 
