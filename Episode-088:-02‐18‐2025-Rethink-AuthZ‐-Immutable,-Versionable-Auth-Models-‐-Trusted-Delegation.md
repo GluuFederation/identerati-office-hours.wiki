@@ -16,15 +16,14 @@ ZTAuth* rethinks authorization onboarding with Immutable, Versionable, and Trans
 ZTAuth* also provides a way to rethink the solution to the Confused Deputy Problem and enables a new approach to risk management, based on immutable authorization contexts. It works in cases where an authentication token is missing, relying on implied trust, such as
 REM (Registered Electronic Mail). 
 
-In this livestream, we will talk about ZTAuth* and how it is implemented in [Permguard](https://github.com/permguard/permguard). We will also see why systems like this make enterprises think again about authorization. The goal is to start a discussion on how this broader approach can help other solutions and, hopefully, create interest in taking key ideas and working on a common standard.
+In this livestream, we will talk about ZTAuth* and how it is implemented in Permguard. We will also see why systems like this make enterprises think again about authorization. The goal is to start a discussion on how this broader approach can help other solutions and, hopefully, create interest in taking key ideas and working on a common standard.
 
 ## Homework 
 
-* [ZTAuth*: Solving the Confused Deputy Problem with the Identity Actor Model](https://www.researchdisclosure.com/database/RD729114)
-* [Perguard Authz API Docs](https://www.permguard.com/docs/0.1/core-stack/policy-engines/authorization-api/)
-* [Permguard Github Project](https://github.com/permguard/permguard) 
-
-
+* [ZTAuth* Identity Actor Model Specification](https://github.com/ztauthstar/ztauthstar-specs/blob/main/identity-actor-mode-spec/01/identity_actor_model_spec_01.md)
+* [ZTAuth Medium Page](https://medium.com/ztauth)
+* [Permguard Authz API Docs](https://www.permguard.com/docs/0.1/authorization-api/authorization-api/)
+* [Permguard Github Page](https://github.com/permguard/permguard)
 
 ## Takeaways 
 
