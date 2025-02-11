@@ -3,7 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Mark Batchelor](https://www.linkedin.com/in/batchelormark/), Identity Leader, CTO at [Verosint](https://verosint.com/)
 
-[Linkedin Event](?)
+* [Linkedin Event](.)
+* [Youtube Video](.)
 
 ## Description 
 
