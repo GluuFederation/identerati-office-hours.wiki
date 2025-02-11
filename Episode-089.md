@@ -1,8 +1,9 @@
 
-## Title: Identity in Action
+## Title: Detecting and Correcting API Drift
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Mayur Upadhyaya](https://www.linkedin.com/in/mayurupadhyaya/), CEO at [APIContext](https://apicontext.com/) 
+* Guest: [Mayur Upadhyaya](https://www.linkedin.com/in/mayurupadhyaya/), CEO at [APIContext](https://apicontext.com/)
+* Guest: [Jamie Beckland](https://www.linkedin.com/in/beckland/overlay), Product and Growth at APIContext
 
 Watch on: 
 * [Linkedin Live](.) 
