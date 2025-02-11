@@ -6,8 +6,8 @@
 * Guest: [Antonio Radesca](https://www.linkedin.com/in/antonioradesca/), CTO at [Nitro Agility](https://www.nitroagility.com/)
 
 Watch on: 
-* [Linkedin Live](.) 
-* [Youtube Live](.)
+* [Linkedin Live](https://www.linkedin.com/events/episode88-authz-immutable-versi7286903454273355776/theater/) 
+* [Youtube Live](https://www.youtube.com/live/k6DZQ_GzWmg?si=466VxYYsUHMSHLZ0)
 
 ## Description 
 
