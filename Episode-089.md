@@ -10,7 +10,7 @@ Watch on:
 
 ## Description 
 
-Episode Description: APIs are the lifeblood of modern digital ecosystems, driving 80% of internet traffic and enabling seamless integration between applications, services, and devices. Yet, as Mayur Upadhyaya, CEO of APIContext, highlights in this session, the gap between API specifications and production behavior—known as "API drift"—is a major source of inefficiency and friction in the API ecosystem. Drawing insights from APIContext's recent white paper, this discussion will explore the state of API specifications, their critical role in ensuring interoperability, and why keeping them up-to-date and accurate is essential for robust API governance.
+APIs are the lifeblood of modern digital ecosystems, driving 80% of internet traffic and enabling seamless integration between applications, services, and devices. Yet, as Mayur Upadhyaya, CEO of APIContext, highlights in this session, the gap between API specifications and production behavior—known as "API drift"—is a major source of inefficiency and friction in the API ecosystem. Drawing insights from APIContext's recent white paper, this discussion will explore the state of API specifications, their critical role in ensuring interoperability, and why keeping them up-to-date and accurate is essential for robust API governance.
 
 Join us for Identerati Office Hours to uncover insights on:
 
