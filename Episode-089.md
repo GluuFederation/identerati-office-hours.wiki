@@ -10,7 +10,14 @@ Watch on:
 
 ## Description 
 
-Identity is central to every digital interaction, enabling secure authentication, authorization, and data sharing. However, identity doesn’t work in isolation—-it’s part of a broader delivery chain that includes applications, smart contracts, non-human identities, and emerging technologies like decentralized identity and data portability frameworks. Seamless and trustworthy experiences depend on getting identity right, with real-world examples like Open Banking and healthcare highlight the critical interplay between identity, privacy, and interoperability. 
+Episode Description: APIs are the lifeblood of modern digital ecosystems, driving 80% of internet traffic and enabling seamless integration between applications, services, and devices. Yet, as Mayur Upadhyaya, CEO of APIContext, highlights in this session, the gap between API specifications and production behavior—known as "API drift"—is a major source of inefficiency and friction in the API ecosystem. Drawing insights from APIContext's recent white paper, this discussion will explore the state of API specifications, their critical role in ensuring interoperability, and why keeping them up-to-date and accurate is essential for robust API governance.
+
+Join us for Identerati Office Hours to uncover insights on:
+
+* 🚀 The Role of APIs: Discover how APIs power 80% of all internet traffic and are the backbone of modern digital applications.
+* 📉 The Problem of API Drift: Learn why 25% of APIs don't conform to their specifications and how this impacts performance and reliability.
+* 🛠️ Best Practices for API Governance: Explore actionable strategies to mitigate API drift, from publishing clear OpenAPI Specifications to proactive monitoring.
+* 🤖 Leveraging Emerging Tools: See how AI and automation can simplify API management and improve documentation accuracy.
 
 ## Homework 
 
