@@ -17,7 +17,7 @@ OpenID for Verifiable Presentations (OpenID4VP) is an implementers draft specifi
 
 ## Takeaways 
 
-* Plan is for a stable 1.0 OpenID4VP release in June 2025! After that, no breaking changes -- just enhancements. 
+* Draft 24 is upon us, and the plan is for a stable 1.0 OpenID4VP release in June 2025! After that, no breaking changes -- just enhancements. 
 
 * Hopefully there will be a myriad of RPs, many issuers and a few wallets. People having many wallets on their device is not ideal--they will need to select a wallet, and then select a credential to present. 
 
