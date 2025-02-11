@@ -4,8 +4,8 @@
 * Guest: [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/), Identity Architect at [SPRIND - Bundesagentur für Sprunginnovationen](https://www.sprind.org/de/)
 * Guest: [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/), Digital Identity Architect at [SPRIND - Bundesagentur für Sprunginnovationen](https://www.sprind.org/de/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode86-openidforverifiablecr7280711347556753411/theater/)
-[Youtube Video](https://www.youtube.com/live/swhhz-YP-XI?si=dso08heqWS319zHo)
+* [Linkedin Event](https://www.linkedin.com/events/episode86-openidforverifiablecr7280711347556753411/theater/)
+* [Youtube Video](https://www.youtube.com/live/swhhz-YP-XI?si=dso08heqWS319zHo)
 
 ## Description 
 
