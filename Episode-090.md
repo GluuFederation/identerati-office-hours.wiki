@@ -17,9 +17,9 @@ We'll also discuss how this collaborative approach positions nations to expand M
 
 ## Homework 
 
-* [Country Partners](https://www.mosip.io/country_partners)
-* [Technology Partners](https://www.mosip.io/technology_partners)
-* [Research Partners](https://www.mosip.io/research_partners)
+* [MOSIP Country Partners](https://www.mosip.io/country_partners)
+* [MOSIP Technology Partners](https://www.mosip.io/technology_partners)
+* [MOSIP Research Partners](https://www.mosip.io/research_partners)
 
 ## Takeaways 
 
