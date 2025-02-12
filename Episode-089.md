@@ -18,7 +18,7 @@ Join us for Identerati Office Hours to uncover insights on:
 * 🚀 The Role of APIs: Powering 80% of all internet traffic, APIs are the backbone of modern digital applications.
 * 📉 The Problem of API Drift: 25% of APIs don't conform to their specifications. What is the impact to performance and reliability?
 * 🛠️ Best Practices for API Governance: Explore actionable strategies to mitigate API drift, from publishing clear OpenAPI Specifications to proactive monitoring.
-* 🤖 Leveraging Emerging Tools: See how AI and automation can simplify API management and improve documentation accuracy.
+* 🤖 Agentic AI: Amplifying API Drift: The rise of autonomous AI agents adds a new layer of complexity to the existing challenge of API drift. Managing agent interactions and ensuring they adhere to evolving API specifications makes maintaining accuracy and preventing drift even more critical.
 
 ## Homework 
 
