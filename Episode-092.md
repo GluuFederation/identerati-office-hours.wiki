@@ -1,14 +1,15 @@
-## Title: (?)
+## Title: Tracking Identity Threats Before They Track You
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Mark Batchelor](https://www.linkedin.com/in/batchelormark/), Identity Leader, CTO at [Verosint](https://verosint.com/)
+* Guest: [?](.)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
- ITDR (Identity Threat Detection and Response).  Why just getting someone access isn't enough and IAM platforms can do more
+As identity-based attacks grow more sophisticated, traditional IAM solutions need a boost. In this episode of Identerati Office Hours, we dive into Identity Threat Detection & Response (ITDR)—a critical enhancement for modern IAM strategies. How can ITDR go beyond access management to detect, mitigate, and respond to identity threats in real-time? Will a ITDR become essential for security teams to stay ahead of evolving threats? Tune into this IOH episode to learn more! 
 
 ## Homework 
 
