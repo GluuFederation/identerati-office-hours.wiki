@@ -4,8 +4,8 @@
 * Guest: [Mark Batchelor](https://www.linkedin.com/in/batchelormark/), Identity Leader, CTO at [Verosint](https://verosint.com/)
 * Guest: [Amie Dsouza](https://www.linkedin.com/in/amie-amrita-dsouza-48b6537/), Cybersecurity Program Manager, Southwest Airlines
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode92-trackingidentitythrea7295571847637520384/theater/)
+* [Youtube Video](https://www.youtube.com/live/Y2739dmHCVg?si=KkNcS2g2toXnujIE)
 
 ## Description 
 
