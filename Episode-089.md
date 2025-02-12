@@ -6,8 +6,8 @@
 * Guest: [Jamie Beckland](https://www.linkedin.com/in/beckland/overlay), Product and Growth at APIContext
 
 Watch on: 
-* [Linkedin Live](.) 
-* [Youtube Live](.)
+* [Linkedin Live](https://www.linkedin.com/events/episode89-detectingandcorrectin7295516007698247681/theater/) 
+* [Youtube Live](https://www.youtube.com/live/vqIM55unAEs?si=m0ctfl2iT5z9xGts)
 
 ## Description 
 
