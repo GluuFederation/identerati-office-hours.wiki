@@ -6,8 +6,8 @@
 * Guest: [Sanjith Sundaram](https://www.linkedin.com/in/sanjithsundaram/), Head - Partner Ecosystem at [Modular Open Source Identity Platform](https://www.mosip.io)
 
 Watch on: 
-* [Linkedin Live](.) 
-* [Youtube Live](.)
+* [Linkedin Live](https://www.linkedin.com/events/episode90-theecosystemdrivingmo7295520977281499138/theater/) 
+* [Youtube Live](https://www.youtube.com/live/IX5AsTWchgw?si=zZDO8jlx79AhJBO8)
 
 ## Description 
 
