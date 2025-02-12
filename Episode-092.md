@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Mark Batchelor](https://www.linkedin.com/in/batchelormark/), Identity Leader, CTO at [Verosint](https://verosint.com/)
-* Guest: [?](.)
+* Guest: [Amie Dsouza](https://www.linkedin.com/in/amie-amrita-dsouza-48b6537/), Cybersecurity Program Manager, Southwest Airlines
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
