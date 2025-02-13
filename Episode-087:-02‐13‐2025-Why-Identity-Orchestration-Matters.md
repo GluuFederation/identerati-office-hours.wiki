@@ -17,7 +17,13 @@ Navigating the complex world of enterprise identity is more challenging than eve
 
 ## Takeaways 
 
-TBD
+* Identity Orchestration helps enterprises abstract identity across multiple IDPs: Entra, Google, Okta, Amazon... if you have more than one of the above, you need it! Identity orchestration is really good at abstracting utility IDP platforms, whether public or private. Do enterprises really need to care about the differences between an Entra and Google IDP? 
+
+* In fact, there are some differences in how IDP platforms express policies. For AWS, you may use Cedar policies stored in Amazon Verified Permissions ("AVP") to protect resources. But in Okta, you may need OpenFGA policies. IDQL and Hexa were open sourced by Strata to enable enterprises to abstact policies across cloud providers. For example, it could be used with the Amazon API Gateway to control access to APIs or with the Azure App Services to ensure consistent access control across applications.
+
+* Watch out Radiant Logic! Strata has an LDAP interface, and can consolidate multiple Active Directory forrests. 
+
+* Workload identity (i.e. non-human) is increasingly important. The tokens issued to workloads frequently need enrichment by the enterprise, which may happen in an identity orchestration layer. 
 
 ## Livestream Audio Archive
 
