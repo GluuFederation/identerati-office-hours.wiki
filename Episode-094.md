@@ -9,7 +9,7 @@
 
 ## Description 
 
-IPSIE (pronounced "ip-see") stands for Identity Policy Standard for Interoperable Environments, and its mission is to standardize how identity policies are defined, shared, and enforced across diverse platforms and ecosystems. From bridging the gap between policy evaluation engines to enabling seamless multi-cloud identity governance, we explore how IPSIE is set to redefine interoperability and accelerate innovation in decentralized identity management.
+IPSIE (pronounced "ip-see") stands for Identity Policy Standard for Interoperable Environments, and its mission is to standardize how identity policies are defined, shared, and enforced across diverse platforms and ecosystems. From bridging the gap between policy evaluation engines to enabling seamless multi-cloud identity governance, we explore how IPSIE is set to redefine interoperability and accelerate innovation in next generation identity management.
 
 ## Homework 
 
