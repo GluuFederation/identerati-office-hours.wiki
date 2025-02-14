@@ -9,7 +9,7 @@
 
 ## Description 
 
-IPSIE (pronounced "ip-see") stands for Interoperability Profiling for Secure Identity in the Enterprise. Its mission is to develop interoperability and security profiles of existing specifications. The current situation is that the enterprise deployments of OpenID, OAuth, passkeys and other identity technologies are so varied, two implementations are NOT guaranteed to work together. For example, is it `acr` or `amr` that shows how the user was authenticated? Depends who you ask... Can re-usable IPSIE profiles enable much sought after IT consolidation? In this epsiode with working group contributors... we'll see!
+IPSIE (pronounced "ip-see") stands for Interoperability Profiling for Secure Identity in the Enterprise. Its mission is to develop interoperability and security profiles of existing specifications. The current situation is that the enterprise deployments of OpenID, OAuth, passkeys and other identity technologies are so varied, two implementations are NOT guaranteed to work together. For example, is it `acr` or `amr` that shows how the user was authenticated? Can re-usable IPSIE profiles enable much sought after IT consolidation? In this epsiode with working group contributors... we'll see!
 
 ## Homework 
 
