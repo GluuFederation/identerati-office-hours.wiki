@@ -29,8 +29,11 @@ In this livestream, we will talk about ZTAuth* and how it is implemented in Perm
 
 * ![slide-1](https://github.com/user-attachments/assets/d6e926aa-23dc-4755-a388-eb3f85ed3297)
 
+**Diagram 1**
+
 * ![slide-2](https://github.com/user-attachments/assets/df247314-5067-4a3f-a6f8-bb972eb06db1)
 
+**Diagram 2**
 
 ## Takeaways 
 
