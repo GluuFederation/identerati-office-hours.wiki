@@ -38,7 +38,7 @@ In this livestream, we will talk about ZTAuth* and how it is implemented in Perm
 
 ## Takeaways 
 
-* ⚡ Written in Go, Permguard is a new cloud native PDP that can run as a standalone container. It uses a git-like protocol to get eventual consistency in its policy store. 
+* ⚡ Written in Go, Permguard is a new cloud native authorization infrastructure that can even run as a standalone, disconnected container. It uses a git-like protocol to get eventual consistency in its policy store.  
 
 * ⚡ The ZTAuth* approach tries to solve some of the complexity around delegation, which is very hard if you have a series of delegation rules that enable someone to do something on someone else's behalf. 
 
