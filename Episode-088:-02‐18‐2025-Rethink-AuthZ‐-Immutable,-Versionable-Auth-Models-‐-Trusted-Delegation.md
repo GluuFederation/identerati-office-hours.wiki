@@ -48,4 +48,4 @@ In this livestream, we will talk about ZTAuth* and how it is implemented in Perm
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1ITom81blTpL_8Jal2A8Y1vcxVgNODPfi/view?usp=drive_link)
