@@ -1,4 +1,3 @@
-
 ## Title: : Rethink AuthZ: Immutable, Versionable Auth* Models & Trusted Statements
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
@@ -39,7 +38,13 @@ In this livestream, we will talk about ZTAuth* and how it is implemented in Perm
 
 ## Takeaways 
 
-TBD
+* Written in Go, Permguard is a new cloud native PDP that can run as a standalone container. It uses a git-like protocol to get eventual consistency in its policy store. 
+
+* The ZTAuth* approach tries to solve some of the complexity around delegation, which is very hard if you have a series of delegation rules that enable someone to do something on someone else's behalf. 
+
+* LLMs can help to analyze authz policies and authz decision data, and the application of this ML technology has a lot of potential commercial value, especially with regard to risk management. 
+
+* Permguard has an innovative design around policy integrity. The product uses a git-like replication mechanism for polcies, which can produce imporant information about "what changed". 
 
 ## Livestream Audio Archive
 
