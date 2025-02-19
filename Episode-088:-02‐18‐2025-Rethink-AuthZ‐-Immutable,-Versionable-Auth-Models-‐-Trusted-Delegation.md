@@ -44,7 +44,7 @@ In this livestream, we will talk about ZTAuth* and how it is implemented in Perm
 
 * ⚡ LLMs can help to analyze authz policies and authz decision data, and the application of this ML technology has a lot of potential commercial value, especially with regard to risk management. 
 
-* ⚡ Permguard has an innovative design around policy integrity. The product uses a git-like replication mechanism for polcies, which can produce imporant information about "what changed". 
+* ⚡ Permguard has an innovative design around policy integrity. The product uses a git-like replication mechanism for policies, which can produce important information about "what changed". 
 
 ## Livestream Audio Archive
 
