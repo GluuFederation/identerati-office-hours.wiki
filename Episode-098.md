@@ -1,14 +1,15 @@
 ## Title: Eclipse Decentralized Claims Protocol
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [?](.)
+* Guest: [Peter Koen](https://www.linkedin.com/in/pkoen/), Principal Cloud Standards Architect at Microsoft
+* Guest: 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
-TBAC is very similar, if not the same idea to what we are building in the Eclipse Decentralized Claims Protocol. Our tokens are represented as Verifiable Credentials but those can represent any "token" to match a requirement of the counterparty.
+The Eclipse Decentralized Claims specification defines "Dataspaces" which enable participants to secure data access using credentials associated with an identity. The specification defines a set of protocols for asserting participant identities, issuing verifiable credentials, and presenting verifiable credentials using a decentralized architecture for verification and trust. Is this an example of TBAC? Join the discussion to find out! 
 
 ## Homework 
 
