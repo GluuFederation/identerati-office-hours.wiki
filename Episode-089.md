@@ -29,7 +29,13 @@ Join us for Identerati Office Hours to uncover insights on:
 
 ## Takeaways 
 
-TBD
+* ⚡ Make sure all your internal and external facing APIs have OpenAPI specifications. Reject any PR's for changes to an API without OpenAPI updates. You can't monitor API drift if you don't even have a spec for your API, or if the spec is old.
+
+* ⚡ Use conformance testing to compare the OpenAPI spec to the APIs that are actually running in production. Discuss the delta with the API team. UK Open Banking is a great example of defining a spec, and using conformance testing to assure 100% alignment. 
+
+* ⚡ The impact of API Drift could have significant business impact for the enterprise--outages may ensue. Additional security risk may also result from unknown or forgotten about API functionality. 
+
+* ⚡ APIContext is your eyes on the outside. They can help enteprises understand how developer see their APIs, which may be different then how they look from the internal network. 
 
 ## Livestream Audio Archive
 
