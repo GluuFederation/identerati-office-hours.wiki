@@ -12,8 +12,9 @@ TBAC is very similar, if not the same idea to what we are building in the Eclips
 
 ## Homework 
 
-* [TBD](.)
-
+* [Dataspaces](https://docs.internationaldataspaces.org/ids-knowledgebase/idsa-rulebook/idsa-rulebook/3_functional_requirements), skip the intro--the functional requirements are the interesting part.
+* [Decentralized Claims Protocol Latest Draft](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0-RC1)
+* [Decentralized Claims ProtocolGithub Home](https://github.com/eclipse-dataspace-dcp/decentralized-claims-protocol)
 
 ## Takeaways 
 
