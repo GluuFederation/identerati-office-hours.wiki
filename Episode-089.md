@@ -23,6 +23,9 @@ Join us for Identerati Office Hours to uncover insights on:
 ## Homework 
 
 * [APIContext Drift Report](https://drive.google.com/file/d/1enLAlvM91Oh36BmtkHTUXf8s49nQ3Y-I/view?usp=drive_link)
+* [A CI-based Auditing Framework for Data Collection Practices](https://arxiv.org/abs/2303.17740) by Athina Markopoulou, Rahmadi Trimananda, and Hao Cui
+* [Privacy as Contextual Integrity](https://digitalcommons.law.uw.edu/cgi/viewcontent.cgi?article=4450&context=wlr) by [Helen Nissenbaum](https://digitalcommons.law.uw.edu/do/search/?q=author%3A%22Helen%20Nissenbaum%22&start=0&context=9601723)
+
 
 ## Takeaways 
 
