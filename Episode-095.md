@@ -1,4 +1,4 @@
-## Title: JWT Bloat: How Too Many Claims Can Take Down Your System
+## Title: Think twice about JWTs and Authz
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Eli Nesterov](https://www.linkedin.com/in/elinesterov), Co-founder and CTO of [SPIRL](https://www.spirl.com/)
