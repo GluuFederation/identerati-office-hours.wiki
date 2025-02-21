@@ -13,7 +13,7 @@ IPSIE (pronounced "ip-see") stands for Interoperability Profiling for Secure Ide
 
 ## Homework 
 
-* [TBD](.)
+* [Working Group Charter](https://openid.net/wg/ipsie/ipsie-charter/)
 
 ## Takeaways 
 
