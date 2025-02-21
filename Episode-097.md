@@ -2,6 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Rainer Hörbe](https://www.linkedin.com/in/rainerhoerbe), Sr. Manager, KPMG
+* Guest [Martin Sandren](https://www.linkedin.com/in/martinsandren), Product leader IAM IKEA
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
@@ -20,7 +21,7 @@ Join us for a deep dive into the do’s and don’ts of PAM with one of the indu
 
 ## Homework 
 
-* [TBD](.)
+* [Rainer's EIC Talk on this very topic!](https://www.kuppingercole.com/watch/pam-design-patterns-eic24?utm_source=chatgpt.com)
 
 
 ## Takeaways 
