@@ -3,6 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Dean Saxe](https://www.linkedin.com/in/deanhsaxe/), Principal Engineer, Office of the CTO, [Beyond Identity](https://www.beyondidentity.com/)
 * Guest: [Mark Maguire](https://www.linkedin.com/in/mark-maguire-90946714b/), Associate Director - IAM, [Aujas Cybersecurity](https://www.aujas.com/)
+* Guest: [Travis Tripp](https://www.linkedin.com/in/travistripp/)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
