@@ -2,6 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Eli Nesterov](https://www.linkedin.com/in/elinesterov), Co-founder and CTO of [SPIRL](https://www.spirl.com/)
+* Guest: [Daniel Bass](https://www.linkedin.com/in/daniel-bass-8b2bb81ab/), Product Marketing [Permit.io](https://permit.io)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
@@ -12,8 +13,8 @@ Relying on data in token claims for authorization is a slippery slope that can l
 
 ## Homework 
 
-* [TBD](.)
-
+* Cerbos Blog: [The Case Against Token-Based Authorization](https://www.cerbos.dev/blog/the-case-against-token-based-authorization)
+* Permit.IO Blog: [JWTs Aren’t Made for Authorization](https://www.permit.io/blog/jwts-arent-made-for-authorization)
 
 ## Takeaways 
 
