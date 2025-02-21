@@ -13,7 +13,7 @@ The Eclipse Decentralized Claims specification defines "Dataspaces" which enable
 
 ## Homework 
 
-* [Dataspaces](https://docs.internationaldataspaces.org/ids-knowledgebase/idsa-rulebook/idsa-rulebook/3_functional_requirements), skip the intro--the functional requirements are the interesting part.
+* [Dataspaces](https://docs.internationaldataspaces.org/ids-knowledgebase/idsa-rulebook/idsa-rulebook/3_functional_requirements) Peter recommends to skip the intro and peruse the functional requirements.
 * [Decentralized Claims Protocol Latest Draft](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0-RC1)
 * [Decentralized Claims Protocol Github Home](https://github.com/eclipse-dataspace-dcp/decentralized-claims-protocol)
 
