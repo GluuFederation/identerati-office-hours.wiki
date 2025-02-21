@@ -1,19 +1,25 @@
-## Title: (?)
+## Title: Is TBAC the Future? Gluu, SGNL & Strata Weigh In
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [?](.)
+* Guest: [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi/), Co_Founder, CTO [SGNL](https://sgnl.ai)
+* Guest: [Gerry Gebel](), VP Product & Standards at [Strata Identity](https://strata.io)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
-TBD
+TBAC is a new access control model that leverages the rich context encoded in tokens, such as JWTs, to make dynamic, fine-grained access decisions. Unlike existing models like RBAC, ABAC, or ReBAC, which rely on roles, attributes, or relationships, TBAC evaluates access based on the information embedded in a bundle of tokens, providing unparalleled flexibility and contextual awareness. 
+
+But is a new access control model needed? Is TBAC a re-hashing of other access control models, like ABAC or PBAC? Can tokens contain the context necessary to make decisions without access to other data sources? Could enterprises implement "Zero Standing Priviledge" using a TBAC approach? 
+
+In this episode of Identerati Office Hours, three of the leaders in modern enterprise identity will discuss the merits of TBAC and the arguments for and against the approach.
 
 ## Homework 
 
-* [TBD](.)
+* [Introducing Token-Based Access Control (TBAC)](https://www.linkedin.com/pulse/introducing-token-based-access-control-tbac-mike-schwartz-c2h3c/?trackingId=W0YVwRqhT%2FOHmeiF7gE7cw%3D%3D)
 
+* [Token Based Acces Control: Part II](https://www.linkedin.com/pulse/part-two-tbac-token-based-access-control-how-mike-schwartz-dkjec/?trackingId=nJfBRlO%2FRteJsImdU3VheQ%3D%3D)
 
 ## Takeaways 
 
