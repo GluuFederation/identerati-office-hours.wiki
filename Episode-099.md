@@ -19,7 +19,7 @@
 * ❌ Delete an account
 * 🚫 Unauthorize an account
 
-In this episode we'll hear from the authors why they think this new protocol is needed, and why their solution is ideal.
+In this episode we'll hear from the authors why they think this new protocol is needed, and why their solution is the right design for the Internet.
 
 ## Homework 
 
