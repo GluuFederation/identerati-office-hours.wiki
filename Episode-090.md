@@ -11,7 +11,7 @@ Watch on:
 
 ## Description 
 
-No one company or firm can deploy robust digital public infrastructure for a nation. This is especially true for MOSIP, an identity platform which enables nations to register citizens and issue credentials. MOSIP requires a foundation of complementary technologies and human expertise. In this episode, we'll explore how MOSIP is building an ecosystem of software vendors, infrastructure providers, IT integrators, custom development firms, and other domain experts who provide the business, legal and cloud technology capable of delivering their solution to diverse markets.  
+MOSIP requires a foundation of complementary technologies and human expertise--no one company or firm can deploy robust digital public infrastructure for a nation. In this episode, we'll explore how MOSIP is building an ecosystem of software vendors, infrastructure providers, IT integrators, custom development firms, and other domain experts who provide the business, legal and cloud technology capable of delivering their solution to diverse markets.
 
 We'll also discuss how this collaborative approach positions nations to expand MOSIP’s reach by linking identity credentials to critical public and private services.
 
