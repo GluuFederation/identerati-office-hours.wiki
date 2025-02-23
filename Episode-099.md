@@ -1,4 +1,4 @@
-## Title: (?)
+## Title: OpenID Provider Commands: New JWT Tokens for RP Account Management
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * [Dick Hardt](https://www.linkedin.com/in/dickhardt), Founder/CEO [Hellō](https://www.hello.coop/)
