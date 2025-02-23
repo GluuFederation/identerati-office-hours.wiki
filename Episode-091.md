@@ -1,7 +1,7 @@
 ## Title: Powering Continuous Identity with Shared Signals
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Sean O'Dell](https://www.linkedin.com/in/seanodentity/), Identerati 
+* Guest: [Sean O'Dell](https://www.linkedin.com/in/seanodentity/), esteemed Identerati
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
@@ -12,25 +12,14 @@ Continuous identity requires new enterprise infrastructure to publish the data a
 
 ## Homework 
 
-* [TBD](.)
-
-
-## Takeaways 
-
-TBD
-
-## Livestream Audio Archive
-
-[Will be Here](.)
-
-## Homework 
-
-* [TBD](.)
-
+* [OpenID CAEP Draft](https://openid.net/specs/openid-caep-1_0-ID2.html)
+* [OpenID SSF Draft](https://openid.net/specs/openid-sharedsignals-framework-1_0-ID3.html)
+* [OAuth Status List Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-status-list/)
+* [OAuth Global Token Revocation Draft](https://datatracker.ietf.org/doc/draft-parecki-oauth-global-token-revocation/)
 
 ## Takeaways 
 
-TBD
+* TBD
 
 ## Livestream Audio Archive
 
