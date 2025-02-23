@@ -19,6 +19,8 @@
 * ❌ Delete an account
 * 🚫 Unauthorize an account
 
+In this episode we'll hear from the authors why they think this new protocol is needed, and why their solution is ideal.
+
 ## Homework 
 
 * Here is a link to a [very early draft](https://dickhardt.github.io/openid-provider-commands/openid-provider-commands-1_0-00.html)
