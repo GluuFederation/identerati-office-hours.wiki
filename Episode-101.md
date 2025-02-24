@@ -5,8 +5,8 @@
 * Guest: [Dmitri Zagidulin](https://www.linkedin.com/in/dzagidulin/overlay), Senior Software Engineer/Team Lead in decentralized systems, identity, authentication
 
 #### Channels
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin](.)
+* [Youtube](.)
 
 ## Description 
 
