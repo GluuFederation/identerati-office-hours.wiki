@@ -4,6 +4,7 @@
 * Guest: [Kerri Lemoie, PhD](https://www.linkedin.com/in/kerrilemoie), Director - MIT, Digital Credentials Consortium
 * Guest: [Dmitri Zagidulin](https://www.linkedin.com/in/dzagidulin/overlay), Senior Software Engineer/Team Lead in decentralized systems, identity, authentication
 
+#### Channels
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
