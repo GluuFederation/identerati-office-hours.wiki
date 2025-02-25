@@ -17,6 +17,8 @@ We'll also discuss how this collaborative approach positions nations to expand M
 
 ## Homework 
 
+* [Understanding the new Biometric Device Certification with MOSIP and BixeLab](https://www.biometricupdate.com/202502/understanding-the-new-biometric-device-certification-with-mosip-and-bixelab) via [BioMetric Update](https://www.biometricupdate.com/)
+
 * [MOSIP Country Partners](https://www.mosip.io/country_partners)
 * [MOSIP Technology Partners](https://www.mosip.io/technology_partners)
 * [MOSIP Research Partners](https://www.mosip.io/research_partners)
