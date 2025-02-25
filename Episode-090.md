@@ -28,7 +28,7 @@ We'll also discuss how this collaborative approach positions nations to expand M
 
 * ⚡ To install MOSIP into production requires a web of complex partnerships: a government team to lead the effort, IT services companies to provide supplemental expertise, hardware vendors who interface with MOSIP biometric collection and uniqueness APIs, standards bodies working on credential formats and protocols, a growing MOSIP open source community, and even other open source projects, some of which are Digital Public Goods (DPGs). 
 
-* ⚡ Not only does MOSIP have formalized training for partners, but they requires a partner to deploy a test instance so the MOSIP team can kick the tires, to make sure it's up to snuff. 
+* ⚡ Not only does MOSIP have formalized training for partners, but they require a partner to deploy a test instance so the MOSIP team can kick the tires, to make sure it's up to snuff. 
 
 * ⚡ APAC Alert: MOSIP Connect 2025 Manila, Philippines, Mar 11-13. Even better then livestreams are meeting in person! A one day unconference means you can propose a session about what is important to your organization!  How about MOSIP Connect 2026 in República Dominicana?  
 
