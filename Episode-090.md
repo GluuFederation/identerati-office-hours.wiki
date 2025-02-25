@@ -30,7 +30,7 @@ We'll also discuss how this collaborative approach positions nations to expand M
 
 * ⚡ Not only does MOSIP have formalized training for partners, but they requires a partner to deploy a test instance so the MOSIP team can kick the tires, to make sure it's up to snuff. 
 
-* ⚡ APAC Listeners: "MOSIP Connect" 2025 Manila, Philippines, Mar 11-13. Even better then livestreams are meeting in person! MOSIP unconference means you can propose a session about what is important to you or your organization. How about MOSIP Connect 2026 in República Dominicana? 
+* ⚡ APAC Alert: MOSIP Connect 2025 Manila, Philippines, Mar 11-13. Even better then livestreams are meeting in person! A one day unconference means you can propose a session about what is important to your organization!  How about MOSIP Connect 2026 in República Dominicana?  
 
 ## Livestream Audio Archive
 
