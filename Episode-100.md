@@ -14,8 +14,7 @@ In this 100th episode, we'll discuss if a new solution has presented itself: tok
 
 ## Homework 
 
-* [TBD](.)
-
+* [Part Two: TBAC or Token Based Access Control -- how is it different?](https://www.linkedin.com/pulse/part-two-tbac-token-based-access-control-how-mike-schwartz-dkjec/)
 
 ## Takeaways 
 
