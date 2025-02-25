@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Peter Koen](https://www.linkedin.com/in/pkoen/), Principal Cloud Standards Architect at Microsoft
-* Guest: [Jim Marino](https://www.linkedin.com/in/jfmarino/), Founder at Portfolio Insight
+* Guest: [Jim Marino](https://www.linkedin.com/in/jfmarino/), founder of [Metaform Systems](https://www.metaformsystems.com/)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
