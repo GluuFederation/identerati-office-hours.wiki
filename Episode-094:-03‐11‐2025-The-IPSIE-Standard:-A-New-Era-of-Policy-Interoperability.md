@@ -5,7 +5,7 @@
 * Guest: [Mark Maguire](https://www.linkedin.com/in/mark-maguire-90946714b/), Associate Director - IAM, [Aujas Cybersecurity](https://www.aujas.com/)
 * Guest: [Travis Tripp](https://www.linkedin.com/in/travistripp/), HPE Senior Distinguished Technologist | Senior Platform Architect, HPE Office of the CTO
 
-* [Linkedin Event](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode94-theipsiestandard-anew7298772335241609216/theater/)
 * [Youtube Video](.)
 
 ## Description 
