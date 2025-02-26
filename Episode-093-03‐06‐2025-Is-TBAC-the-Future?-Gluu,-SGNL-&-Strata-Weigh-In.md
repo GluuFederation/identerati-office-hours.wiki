@@ -4,7 +4,7 @@
 * Guest: [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi/), Co_Founder, CTO [SGNL](https://sgnl.ai)
 * Guest: [Gerry Gebel](), VP Product & Standards at [Strata Identity](https://strata.io)
 
-* [Linkedin Event](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode93-istbacthefuture-gluu-7298771437576691712/theater/)
 * [Youtube Video](.)
 
 ## Description 
