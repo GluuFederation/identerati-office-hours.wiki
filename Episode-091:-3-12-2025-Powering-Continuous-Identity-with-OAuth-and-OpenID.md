@@ -3,7 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Sean O'Dell](https://www.linkedin.com/in/seanodentity/), esteemed Identerati
 
-* [Linkedin Event](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode91-poweringcontinuouside7299572449145143296/theater/)
 * [Youtube Video](.)
 
 ## Description 
