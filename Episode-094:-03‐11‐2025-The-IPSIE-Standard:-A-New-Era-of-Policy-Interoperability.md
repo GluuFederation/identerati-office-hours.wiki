@@ -6,7 +6,7 @@
 * Guest: [Travis Tripp](https://www.linkedin.com/in/travistripp/), HPE Senior Distinguished Technologist | Senior Platform Architect, HPE Office of the CTO
 
 * [Linkedin Event](https://www.linkedin.com/events/episode94-theipsiestandard-anew7298772335241609216/theater/)
-* [Youtube Video](.)
+* [Youtube Video](https://www.youtube.com/live/VxbGBqhf3qY?feature=shared)
 
 ## Description 
 
