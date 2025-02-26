@@ -5,7 +5,7 @@
 * Guest: [Gerry Gebel](), VP Product & Standards at [Strata Identity](https://strata.io)
 
 * [Linkedin Event](https://www.linkedin.com/events/episode93-istbacthefuture-gluu-7298771437576691712/theater/)
-* [Youtube Video](.)
+* [Youtube Video](https://www.youtube.com/live/b0wQn1A4ytU?feature=shared)
 
 ## Description 
 
