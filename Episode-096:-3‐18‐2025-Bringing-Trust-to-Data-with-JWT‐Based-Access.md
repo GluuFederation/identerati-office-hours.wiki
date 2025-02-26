@@ -4,7 +4,7 @@
 * Guest: [Rajiv Rajani](https://www.linkedin.com/in/rajiv-rajani/), CTO iSHARE Foundation
 
 * [Linkedin Event](https://www.linkedin.com/events/episode96-ishare-bringingtrustt7298773874190520321/theater/)
-* [Youtube Video](.)
+* [Youtube Video](https://www.youtube.com/live/Om_TmbEldjU?feature=shared)
 
 ## Description 
 
