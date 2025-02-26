@@ -3,7 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Rajiv Rajani](https://www.linkedin.com/in/rajiv-rajani/), CTO iSHARE Foundation
 
-* [Linkedin Event](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode96-ishare-bringingtrustt7298773874190520321/theater/)
 * [Youtube Video](.)
 
 ## Description 
