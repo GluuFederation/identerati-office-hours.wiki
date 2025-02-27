@@ -4,8 +4,8 @@
 * Guest: [Peter Koen](https://www.linkedin.com/in/pkoen/), Principal Cloud Standards Architect at Microsoft
 * Guest: [Jim Marino](https://www.linkedin.com/in/jfmarino/), founder of [Metaform Systems](https://www.metaformsystems.com/)
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7298776129748799488/)
+* [Youtube Video](https://www.youtube.com/watch?v=yWvU4fobnCc)
 
 ## Description 
 
