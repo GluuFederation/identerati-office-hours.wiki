@@ -4,8 +4,8 @@
 * [Dick Hardt](https://www.linkedin.com/in/dickhardt), Founder/CEO [Hellō](https://www.hello.coop/)
 * Guest: [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/), Identerati at large
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7299543612244008961/)
+* [Youtube Video](https://www.youtube.com/watch?v=Cq9_YiBP_co)
 
 ## Description 
 
