@@ -4,7 +4,7 @@
 * Guest: [Sean O'Dell](https://www.linkedin.com/in/seanodentity/), esteemed Identerati
 
 * [Linkedin Event](https://www.linkedin.com/events/episode91-poweringcontinuouside7299572449145143296/theater/)
-* [Youtube Video](.)
+* [Youtube Video](https://www.youtube.com/watch?v=OaK5Ww5R-qQ)
 
 ## Description 
 
