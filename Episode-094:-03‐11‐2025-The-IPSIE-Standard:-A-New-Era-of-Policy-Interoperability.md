@@ -15,6 +15,7 @@ IPSIE (pronounced "ip-see") stands for Interoperability Profiling for Secure Ide
 ## Homework 
 
 * [Working Group Charter](https://openid.net/wg/ipsie/ipsie-charter/)
+* [Securing the Future of Identity with IPSIE – A New Industry Standard](https://www.brighttalk.com/webcast/18458/636068), Webinar May 5 12pm EST with Jeff Reich, IDSA | Dean H. Saxe, Beyond Identity | Aaron Parecki, Okta | Gail Hodges, OpenID Foundation | George Fletcher
 
 ## Takeaways 
 
