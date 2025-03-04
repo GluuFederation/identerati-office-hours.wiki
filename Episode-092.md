@@ -16,6 +16,21 @@ As identity-based attacks grow more sophisticated, traditional IAM solutions nee
 * [Why ITDR is a Critical Enhancement for Traditional IAM Vendors](https://verosint.com/post/why-itdr-is-a-critical-enhancement-for-traditional-iam-vendors)
 * [What is Identity Threat Detection & Response (ITDR)](https://www.beyondtrust.com/blog/entry/what-is-identity-threat-detection-response-itdr-and-why-is-it-important)
 
+| Feature                                      | SOAR (Security Orchestration, Automation, and Response) | SIEM (Security Information and Event Management) | ITDR (Identity Threat Detection and Response) |
+|----------------------------------------------|------------------------------------------------------|-------------------------------------------------|-----------------------------------------------|
+| **Primary Purpose**                          | Automate and orchestrate security operations       | Collect, aggregate, and analyze security logs  | Detect and respond to identity-based attacks  |
+| **Focus Area**                               | Incident response, playbooks, automation          | Log management, event correlation, compliance  | Identity security, continuous monitoring, anomaly detection |
+| **Data Sources**                             | SIEM, threat intelligence, security tools         | System logs, network logs, IAM logs           | IAM logs, authentication logs, behavioral analytics |
+| **Real-Time Threat Detection**               | No, relies on alerts from SIEM/EDR                | Yes, but primarily based on rule-based alerts | Yes, monitors user behavior in real-time |
+| **Behavioral Analysis**                      | No, relies on predefined rules                    | Limited, rule-based correlation               | Yes, detects anomalies in identity usage |
+| **Identity Graphs**                          | No                                               | No                                            | Yes, builds user identity graphs |
+| **Automated Response**                       | Yes, automates playbooks                         | No, alerts need manual response or SOAR integration | Yes, can enforce step-up authentication, session revocation |
+| **Correlation of Identity-Based Attacks**    | No, needs external identity context              | No, lacks identity behavioral monitoring      | Yes, detects and mitigates identity-based attacks |
+| **Use Cases**                                | Automating response actions, reducing analyst workload | Threat detection, log analysis, forensic investigations | Protecting against credential stuffing, MFA bypass, session hijacking |
+| **Limitations**                              | Requires well-defined playbooks, lacks deep identity analytics | Generates high false positives, lacks identity correlation | Requires integration with IAM systems, relatively new market segment |
+
+
+
 ## Takeaways 
 
 TBD
