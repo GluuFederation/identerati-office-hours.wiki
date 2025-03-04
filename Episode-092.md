@@ -31,11 +31,15 @@ As identity-based attacks grow more sophisticated, traditional IAM solutions nee
 | **Use Cases**                                | Automating response actions, reducing analyst workload | Threat detection, log analysis, forensic investigations | Protecting against credential stuffing, MFA bypass, session hijacking |
 | **Limitations**                              | Requires well-defined playbooks, lacks deep identity analytics | Generates high false positives, lacks identity correlation | Requires integration with IAM systems, relatively new market segment |
 
-
-
 ## Takeaways 
 
-TBD
+* ⚡ Hackers don't break in... they login. Enterprises need to do more to detect these malicious logins. But it's not easy... because it's hard to figure out if a particular login is really suspicious, especially if we want to avoid over-reacting to a false positive. 
+
+* ⚡ Making sense of the logs is hard. ITDR recognizes that we need special tools and algorithms to make information out of all this data. Traditional SIEM and SOAR tools aren't getting the job done, especially as they have trouble correlating identities across the enterprise application stack. 
+
+* ⚡ Enteprises have many tools... using them all effectively and integrating them into business processes is a challenge. ITDR is new, so it's not clear exactly how enterprises will utlize it to its maximum utility. 
+
+* ⚡ Detecting is nice, but responding is more valuable. But how to respond is easier said then done. In a federated topology, terminating the session at the IDP won't necessarily kill sessions in the RPs. Revoking tokens won't work if applications don't check for token revocation (and just wait for the tokens to expire). Enterprises need to buy and build applications that support more advanced authorization tools that to most effectively take advantage of ITDR. 
 
 ## Livestream Audio Archive
 
