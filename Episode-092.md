@@ -16,6 +16,8 @@ As identity-based attacks grow more sophisticated, traditional IAM solutions nee
 * [Why ITDR is a Critical Enhancement for Traditional IAM Vendors](https://verosint.com/post/why-itdr-is-a-critical-enhancement-for-traditional-iam-vendors)
 * [What is Identity Threat Detection & Response (ITDR)](https://www.beyondtrust.com/blog/entry/what-is-identity-threat-detection-response-itdr-and-why-is-it-important)
 
+### Comparison of SOAR, SIEM and ITDR compliements of ChatGPT
+
 | Feature                                      | SOAR (Security Orchestration, Automation, and Response) | SIEM (Security Information and Event Management) | ITDR (Identity Threat Detection and Response) |
 |----------------------------------------------|------------------------------------------------------|-------------------------------------------------|-----------------------------------------------|
 | **Primary Purpose**                          | Automate and orchestrate security operations       | Collect, aggregate, and analyze security logs  | Detect and respond to identity-based attacks  |
