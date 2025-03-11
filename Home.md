@@ -7,6 +7,12 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 109     | Intelligent Vehicle Experience                                          | [Shashank Dhariwal](https://www.linkedin.com/in/shashankdhariwal/) | [.](.) |  |
+| 108     | Title TBD                                                               | [Alex Tweeddale](https://www.linkedin.com/in/alex-tweeddale/) | [.](.) |  |
+| 107     | Truth vs. Disinformation in the Age of Generative AI                    | [Harrison Tang](https://www.linkedin.com/in/tangtalks/) | [.](.) |  |
+| 106     | Zero Trust TBD ?                                                        | [Andre Priebe](https://www.linkedin.com/in/andre-priebe/) | [.](.) |  |
+| 105     | Web Passkey solution                                                    | [Vincent Delitz](https://www.linkedin.com/in/vincent-delitz/) | [.](.) |  |
+| 104     | TThe Rise of the Embeddable PDPs                                        | [Alex Olivier](https://www.linkedin.com/in/alexolivier/) | [.](.) |  |
 | 101     | The Future of Education & Workforce Credentials                         | [Kerri Lemoie, PhD](https://www.linkedin.com/in/kerri-lemoie/) | [Dmitri Zagidulin](https://www.linkedin.com/in/dmitrizagidulin/) |  |
 | 100     | Is TBAC the Next Big Thing?                                             | [Eve Maler](https://www.linkedin.com/in/evemaler) |  |  |
 | 99      | OpenID Provider Commands: New JWT Tokens for RP Acct Mgt                | [Dick Hardt](https://www.linkedin.com/in/dickhardt/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) |  |
@@ -23,7 +29,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 88      | Rethink AuthZ: Immutable, Versionable Auth* Models & Trusted Delegation | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) | Antonio Radesca |  |
 | 87      | Why Identity Orchestration Matters?                                     | [Eric Olden](https://www.linkedin.com/in/boughtnotsold/) |  |  |
 | 86      | OpenID for Verifiable Credentials Update | [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/) | [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/) |  |
-| 83 | [OpenID Verifiable Credential Update](https://gluu.co/ioh-wiki-83) | [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/) | [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/)
+| 86 | [OpenID Verifiable Credential Update](https://gluu.co/ioh-wiki-83) | [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/) | [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/)
 | 82 | [Achieving Standard DID Methods](https://gluu.co/ioh-wiki-82) | [Daniel Buchner](https://www.linkedin.com/in/dbuchner/) |
 | 81 | [OAuth Status List and Attestation-Based Client Authentication](https://gluu.co/ioh-wiki-81) | [Paul Bastian](https://www.linkedin.com/in/paul-bastian-1970b1195/) | [Christian Bormann](https://www.linkedin.com/in/christian-bormann/) |
 | 80 | [The intersection of federated identity, web 3, and self sovereignty](https://gluu.co/ioh-wiki-80) | [Nat Sakimura](https://www.linkedin.com/in/natsakimura/) |
