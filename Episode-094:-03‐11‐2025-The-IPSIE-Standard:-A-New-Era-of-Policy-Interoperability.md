@@ -20,15 +20,15 @@ IPSIE (pronounced "ip-see") stands for Interoperability Profiling for Secure Ide
 
 ## Takeaways 
 
-* IPSIE seeks to profile a higherarch of levels, like "SL1/SL2/SL3" or "IL1/IL2/IL3" (SL stands for Session Lifecycle, and IL for Identity Lifecycle). Other profiles are possible.
+* ⚡ IPSIE seeks to profile a higherarch of levels, like "SL1/SL2/SL3" or "IL1/IL2/IL3" (SL stands for Session Lifecycle, and IL for Identity Lifecycle). Other profiles are possible.
 
-* The idea is that IPSIE will make it easier for enterprises to convey the sufficiency of their identity controls. However, does the broadness of these categories also decrease their utility for risk management? 
+* ⚡ The idea is that IPSIE will make it easier for enterprises to convey the sufficiency of their identity controls. However, does the broadness of these categories also decrease their utility for risk management? 
  
-* If an enterprise is "SL3", does it have to implement those controls for all resources, regardless of value? The logical goal is for SL3 policies only for transactions or resources that warrant that level of security. 
+* ⚡ If an enterprise is "SL3", does it have to implement those controls for all resources, regardless of value? The logical goal is for SL3 policies only for transactions or resources that warrant that level of security. 
 
-* Enterprises always have a ton of legacy. What percentage of RPs need to comply with an IPSIE policy for an enterpise to assert a certain level? 
+* ⚡ Enterprises always have a ton of legacy. What percentage of RPs need to comply with an IPSIE policy for an enterpise to assert a certain level? 
 
-* People and workloads both have identities. How will IPSIE evolve to address the non-human identity challenge? 
+* ⚡ People and workloads both have identities. How will IPSIE evolve to address the non-human identity challenge? 
 
 
 ## Livestream Audio Archive
