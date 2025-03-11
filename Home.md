@@ -7,12 +7,6 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
-| 109     | Intelligent Vehicle Experience                                          | [Shashank Dhariwal](https://www.linkedin.com/in/shashankdhariwal/) | [.](.) |  |
-| 108     | Title TBD                                                               | [Alex Tweeddale](https://www.linkedin.com/in/alex-tweeddale/) | [.](.) |  |
-| 107     | Truth vs. Disinformation in the Age of Generative AI                    | [Harrison Tang](https://www.linkedin.com/in/tangtalks/) | [.](.) |  |
-| 106     | Zero Trust TBD ?                                                        | [Andre Priebe](https://www.linkedin.com/in/andre-priebe/) | [.](.) |  |
-| 105     | Web Passkey solution                                                    | [Vincent Delitz](https://www.linkedin.com/in/vincent-delitz/) | [.](.) |  |
-| 104     | TThe Rise of the Embeddable PDPs                                        | [Alex Olivier](https://www.linkedin.com/in/alexolivier/) | [.](.) |  |
 | 101     | The Future of Education & Workforce Credentials                         | [Kerri Lemoie, PhD](https://www.linkedin.com/in/kerri-lemoie/) | [Dmitri Zagidulin](https://www.linkedin.com/in/dmitrizagidulin/) |  |
 | 100     | Is TBAC the Next Big Thing?                                             | [Eve Maler](https://www.linkedin.com/in/evemaler) |  |  |
 | 99      | OpenID Provider Commands: New JWT Tokens for RP Acct Mgt                | [Dick Hardt](https://www.linkedin.com/in/dickhardt/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) |  |
