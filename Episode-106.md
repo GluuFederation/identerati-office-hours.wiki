@@ -1,4 +1,4 @@
-## Title: (?)
+## Title: Zero Trust TBD ? 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [?](.)
