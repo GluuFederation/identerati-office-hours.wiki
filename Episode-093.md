@@ -28,11 +28,12 @@ In this episode of Identerati Office Hours, three of the leaders in modern enter
 
 ## Takeaways 
 
-* ⚡ TBAC is not new per se... we've been making policies based on the contents of tokens in many existing ecosystems. 
-* ⚡ Are tokens input to policy? It's a little circular, because you also need policies to issue the tokens in the first place. 
-* ⚡ There are many types of tokens, and transaction tokens perhaps just increase the heavy cognitive load already on developers. Transaction tokens are just one of many tokens that might be input to policy. And a developer might need to handle a bunch of transaction tokens to grant access to a resource. 
-* ⚡ From a governance perspective we want to manage and report on who can do what. But a bundle of tokens implicitly identifies a number of different entities--person, workload, organization. Isn't "who can do what" always a subset of the larger policies an enterprise must define and manage? 
-* ⚡ Authzen defines how you can send a PARC request (principal, action, resource, context). But it doesn't provide any guidance on what goes in that request. In TBAC, we send a bundle of tokens as the Princiipal--if you want to know who is requesting access, see the signed assertions by a trusted issuer. 
+* ⚡ TBAC is not new per se... we've been making policies based on the contents of tokens in many existing ecosystems.
+* ⚡ Are tokens input to policy? It's a little circular, because you also need policies to issue the tokens in the first place.
+* ⚡ Could transaction tokens--one more new type of special JWT--perhaps just increase the heavy cognitive load already on developers? Is one transaction token even enough for an authorization decision in the backend? 
+* ⚡ A bundle of tokens implicitly identifies a number of different entities--person, workload, or even organization(s). A PDP that implements Token based access control can reduce the cognitive load on developers by handling the mapping of tokens to users and workloads. 
+* ⚡ Older access control systems that answer "who can do what" are just a subset policies to control access to resources. Enterprises will need new ways to govern the breadth of policies required for TBAC.
+* ⚡ Authzen defines how you can send a PARC request (Principal, Action, Resource, Context). But it doesn't provide any guidance on what goes in that request. For example in the Cedarling, you can send an AuthZen request with a bundle of tokens as the Principal. That would break any AuthZen PDP that is expecting an email address as the Principal.
 
 ## Livestream Audio Archive
 
