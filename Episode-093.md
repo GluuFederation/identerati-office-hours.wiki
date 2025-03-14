@@ -28,7 +28,7 @@ In this episode of Identerati Office Hours, three of the leaders in modern enter
 
 ## Takeaways 
 
-* ⚡ TBAC is not new per se... we've been making policies based on the contents of tokens in many existing ecosystems.
+* ⚡ TBAC is not new per se... we've been making policies based on the contents of tokens in many existing ecosystems. But within the enterprise IAM space, making policies less person-centric, and more token-centric, does seem like a change.
 * ⚡ Are tokens input to policy? It's a little circular, because you also need policies to issue the tokens in the first place.
 * ⚡ Could transaction tokens--one more new type of special JWT--perhaps just increase the heavy cognitive load already on developers? Is one transaction token even enough for an authorization decision in the backend? 
 * ⚡ A bundle of tokens implicitly identifies a number of different entities--person, workload, or even organization(s). A PDP that implements Token based access control can reduce the cognitive load on developers by handling the mapping of tokens to users and workloads. 
