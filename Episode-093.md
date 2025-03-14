@@ -21,6 +21,11 @@ In this episode of Identerati Office Hours, three of the leaders in modern enter
 
 * [Token Based Acces Control: Part II](https://www.linkedin.com/pulse/part-two-tbac-token-based-access-control-how-mike-schwartz-dkjec/?trackingId=nJfBRlO%2FRteJsImdU3VheQ%3D%3D)
 
+### Past Episodes 
+
+* Episode 4 with Gerry Gebel and David Brossard : [Authz Renaissance: Why now](https://github.com/GluuFederation/identerati-office-hours/wiki/Episode-004:-04%E2%80%9009%E2%80%902024-Authz-Renaissance:-Why-now)
+* Episode 44 with Atul Tulshibagwale: [Securing identity and context in microservices](https://github.com/GluuFederation/identerati-office-hours/wiki/Episode-044:-09%E2%80%9003%E2%80%902024-Securing-identity-and-context-in-microservices)
+
 ## Takeaways 
 
 TBD
