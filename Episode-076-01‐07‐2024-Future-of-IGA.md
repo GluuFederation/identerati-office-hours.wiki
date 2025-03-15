@@ -5,7 +5,8 @@
 * Guest: [Slávek Licehammer](https://www.linkedin.com/in/slavek-licehammer/), Head of Engineering at [Evolveum](https://evolveum.com/)
 * Guest: [André Koot](https://www.linkedin.com/in/meneer/), IAM Strategist at [SonicBee](https://www.sonicbee.eu/)
 
-[YouTube Video](https://www.youtube.com/live/RsXjAagg9Ho?si=nTwswRel1XEuy5Qb)
+* [YouTube Video](https://www.youtube.com/live/RsXjAagg9Ho?si=nTwswRel1XEuy5Qb)
+* [Linkedin](https://www.linkedin.com/events/episode76-whyidentityorchestrat7271023269644767232/)
 
 ## Description 
 
