@@ -8,7 +8,7 @@
 ### Channels
 
 * [YouTube Video](https://www.youtube.com/live/RsXjAagg9Ho?si=nTwswRel1XEuy5Qb)
-* [Linkedin](https://www.linkedin.com/events/episode76-whyidentityorchestrat7271023269644767232/)
+* [Linkedin](https://www.linkedin.com/events/episode76-thefutureofiag7279951627761934336/theater/)
 
 ## Description 
 
