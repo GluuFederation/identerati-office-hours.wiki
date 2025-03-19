@@ -19,13 +19,13 @@ Continuous identity requires new enterprise infrastructure to publish events rel
 
 ## Takeaways 
 
-* Security Event Token: a new token, without expiration, which is a record of a security event based on an agreed profile.
+* ⚡ Security Event Token: a new token, without expiration, which is a record of a security event based on an agreed profile.
 
-* SSF Transmitter is hard: you have to mint a signed SET token with the right info. SSF Receiver is easier -- validate the tokens, and use the contents as input to policy. 
+* ⚡ SSF Transmitter is hard: you have to mint a signed SET token with the right info. SSF Receiver is easier -- validate the tokens, and use the contents as input to policy. 
 
-* An SSF Receiver endpoint works for cloud, but it doesn't extend as easily to browser-based clients and mobile applications (although there are non-standard ways to push notifications to Apple and Google devices). However, mobile and browser-based applications can check in real time for JWT revocation via the OAuth Status List endpoint.
+* ⚡ An SSF Receiver endpoint works for cloud, but it doesn't extend as easily to browser-based clients and mobile applications (although there are non-standard ways to push notifications to Apple and Google devices). However, mobile and browser-based applications can check in real time for JWT revocation via the OAuth Status List endpoint.
 
-* The ITDR needs to "Respond"--Verosint has a button to "Revoke All Sessions" and to "Suspend Account". Different IDPs might handle these events differently. Can Verosint just "transmit" a CAEP SET Token to the IDP, who in this case is the Receiver? The IDP kills the session, and then transmits to RPs? See Verosint screenshot below (from their public website).
+* ⚡ The ITDR needs to "Respond"--Verosint has a button to "Revoke All Sessions" and to "Suspend Account". Different IDPs might handle these events differently. Can Verosint just "transmit" a CAEP SET Token to the IDP, who in this case is the Receiver? The IDP kills the session, and then transmits to RPs? See Verosint screenshot below (from their public website).
 
 ![Screenshot 2025-03-19 at 4 29 54 PM](https://github.com/user-attachments/assets/26738ee9-c9c2-4d39-baf7-ae7249401647)
 
