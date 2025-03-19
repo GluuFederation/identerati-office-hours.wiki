@@ -19,7 +19,7 @@ Continuous identity requires new enterprise infrastructure to publish events rel
 
 ## Takeaways 
 
-* ⚡ Security Event Token: a new token, without expiration, which is a record of a security event based on an agreed profile.
+* ⚡ Security Event Token: a new token, without expiration, which is a record of a security event with schema based on an agreed profile.
 
 * ⚡ SSF Transmitter is hard: you have to mint a signed SET token with the right info. SSF Receiver is easier -- validate the tokens, and use the contents as input to policy. 
 
