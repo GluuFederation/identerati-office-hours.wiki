@@ -4,7 +4,7 @@
 * Guest: [Rainer Hörbe](https://www.linkedin.com/in/rainerhoerbe), Sr. Manager, KPMG
 * Guest [Martin Sandren](https://www.linkedin.com/in/martinsandren), Product leader IAM IKEA
 
-* [Linkedin Event](https://www.linkedin.com/events/7298774387606855680/)
+* [Linkedin Event](https://www.linkedin.com/events/episode97-patternsandanti-patte7298774387606855680/theater/)
 * [Youtube Video](https://www.youtube.com/watch?v=EIiyFmFCccs)
 
 ## Description 
