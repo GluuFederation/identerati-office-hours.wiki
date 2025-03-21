@@ -5,7 +5,8 @@
 * Guest: [Mayur Upadhyaya](https://www.linkedin.com/in/mayurupadhyaya/), CEO at [APIContext](https://apicontext.com/)
 * Guest: [Jamie Beckland](https://www.linkedin.com/in/beckland/overlay), Product and Growth at APIContext
 
-Watch on: 
+### Channels
+
 * [Linkedin Live](https://www.linkedin.com/events/episode89-detectingandcorrectin7295516007698247681/theater/) 
 * [Youtube Live](https://www.youtube.com/live/vqIM55unAEs?si=m0ctfl2iT5z9xGts)
 
