@@ -4,7 +4,9 @@
 * Guest: [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/), Founder of [Non-Human Identity Mgmt Group](https://nhimg.org/)
 * Guest [Healther Flanagan](https://www.linkedin.com/in/hlflanagan/)
 
-* [Linkedin Live](https://www.linkedin.com/events/episode78-the2025nhicybersecuri7280694659239092225/theater/)
+### Channels
+
+* [Linkedin](https://www.linkedin.com/events/episode78-the2025nhicybersecuri7280694659239092225/theater/)
 * [Youtube Live](https://www.youtube.com/live/kXeqYARVRJ0?si=cl4M2prFtS-RHlYL)
 
 ## Description 
