@@ -3,7 +3,10 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Co-Host: [Dima Postnikov](https://www.linkedin.com/in/dimapostnikov/), Head of Identity Strategy and Architecture, ConnectID
 
-[Youtube Video](https://www.youtube.com/live/9UQF0rthKL0?si=iMU_e7O-RnGNXkek)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode71-connectid-oneyearon7255310329507688449/)
+* [Youtube Video](https://www.youtube.com/live/9UQF0rthKL0?si=iMU_e7O-RnGNXkek)
 
 ## Description 
 
