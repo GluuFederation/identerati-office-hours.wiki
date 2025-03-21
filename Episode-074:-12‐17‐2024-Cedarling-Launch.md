@@ -3,7 +3,10 @@
 * Presenter: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest Host: [Mike Neuenschwander ](https://www.linkedin.com/in/mike-neuenschwander-975630/), Identity Analyst
 
-[Youtube Video](https://www.youtube.com/live/k0deA-6XqJA?si=P281P-yRSF1OHljZ)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode74-cedarlinglaunch7254252166016614400/theater/)
+* [Youtube Video](https://www.youtube.com/live/k0deA-6XqJA?si=P281P-yRSF1OHljZ)
 
 ## Description 
 
