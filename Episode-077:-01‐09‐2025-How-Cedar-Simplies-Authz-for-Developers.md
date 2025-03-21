@@ -3,8 +3,9 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Dinesh Rajasekharan](https://www.linkedin.com/in/dineshrajasekharan/), Director of Product Management at [Amazon](https://www.aboutamazon.com/)
 
-🌐 [Linkedin Event](https://www.linkedin.com/events/episode77-howcedarsimpliesauthz7280693238468898818/theater/)
+### Channels
 
+🌐 [Linkedin Event](https://www.linkedin.com/events/episode77-howcedarsimpliesauthz7280693238468898818/theater/)
 ▶️ [Youtube Video](https://www.youtube.com/live/ptNWUn8DVZQ?si=cTeot1pnGptM6KcV)
 
 ## Description 
