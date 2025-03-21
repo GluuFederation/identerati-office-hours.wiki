@@ -3,8 +3,10 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Eric Olden](https://www.linkedin.com/in/boughtnotsold/), Cofounder, CEO at [Strata Identity](https://www.strata.io/)
 
-* [Linkedin Live](https://www.linkedin.com/events/episode87-whyidentityorchestrat7280712386934644737/theater/)
-* [YouTube Live](https://www.youtube.com/live/QjlKol1NmEg?si=fMem7D6x1aAJzHpa)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode87-whyidentityorchestrat7280712386934644737/theater/)
+* [Youtube Video](https://www.youtube.com/live/QjlKol1NmEg?si=fMem7D6x1aAJzHpa)
 
 ## Description 
 
