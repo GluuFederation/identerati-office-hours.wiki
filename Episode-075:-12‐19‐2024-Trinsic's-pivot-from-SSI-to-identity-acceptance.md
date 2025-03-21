@@ -3,7 +3,10 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Riley Hughes](https://www.linkedin.com/in/rileyparkerhughes/), Cofounder, CEO at [Trinsic](www.trinsic.id)
 
-[Youtube Video](https://www.youtube.com/live/1xWUBRhX-lw?si=BoPUW3nthoAClp_y)
+### Channels
+
+* [Linkedin](https://www.linkedin.com/events/episode75-trinsic-spivotfromssi7255323286023127040/)
+* [Youtube Video](https://www.youtube.com/live/1xWUBRhX-lw?si=BoPUW3nthoAClp_y)
 
 ## Description 
 
