@@ -4,7 +4,10 @@
 * Guest: [SasiKumar Ganesan](https://www.linkedin.com/in/sasikumarganesan), Head of Engineering. MOSIP
 * Co-Host: [Yodahe (ዮዳ) Zemichael](https://www.linkedin.com/in/yodahezemichael), Executive Director, National ID Ethiopia
 
-[Yourtube Video](https://www.youtube.com/live/KhJt_8Xlr7E?si=kAMpHFT-r3vYcd9O)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode72-introtomosipforfounda7254246089279590400/theater/)
+* [Youtube Video](https://www.youtube.com/live/KhJt_8Xlr7E?si=qNF2NS3RG3QaIaxF)
 
 ## Description 
 
