@@ -3,6 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Eli Nesterov](https://www.linkedin.com/in/elinesterov), Co-founder and CTO of [SPIRL](https://www.spirl.com/)
 
+### Channels
+
 * [Linkedin Event](https://www.linkedin.com/events/episode95-arejwtsbadforauthz7298773435164278784/theater/)
 * [Youtube Video](https://www.youtube.com/live/_rwlySLcpy4?feature=shared)
 
