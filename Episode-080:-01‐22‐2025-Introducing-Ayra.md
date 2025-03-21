@@ -3,7 +3,10 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Drummond Reed](https://www.linkedin.com/in/drummondreed), Director, Trust Services at [Gen Digital](https://www.gendigital.com/)
 
-[Linkedin Event](.)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode80-fromfederationtoconti7280698599104040961/theater/)
+* [Youtube Video](https://www.youtube.com/live/7OAS9pB1dh0?si=cYqRYRdblQu78jzH)
 
 ## Description 
 
