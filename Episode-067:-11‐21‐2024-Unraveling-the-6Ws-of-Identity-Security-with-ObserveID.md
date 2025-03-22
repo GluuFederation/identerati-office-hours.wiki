@@ -4,7 +4,10 @@
 * Guest: [Axay Desai](https://www.linkedin.com/in/axay-desai/), Founder & CEO at ObserveID
 * Co-Host: [Ric Weeks](https://www.linkedin.com/in/ricweeks/), Head of Channel Sales & Alliance Operations at ObserveID
 
-[Youtube Video](https://www.youtube.com/live/344vEDhaIYY?si=11RzM9M8srhwnxYD)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode67-unravelingthe6wsofide7254219881896652800/theater/)
+* [Youtube Video](https://www.youtube.com/live/344vEDhaIYY?si=11RzM9M8srhwnxYD)
 
 ## Description 
 
