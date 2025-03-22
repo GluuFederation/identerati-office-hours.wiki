@@ -3,7 +3,10 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Anders Rundgren](https://www.linkedin.com/in/andersrundgren) Digital Banking Expert
 
-[Youtube Video](https://www.youtube.com/live/xq8H0FDqqGE?si=x5JrWQnjdYqigHI0)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode65-improvingbankmobilese7241181595905220608/theater/)
+* [Youtube Video](https://www.youtube.com/live/xq8H0FDqqGE?si=x5JrWQnjdYqigHI0)
 
 ## Description 
 
