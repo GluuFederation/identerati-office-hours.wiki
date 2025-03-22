@@ -3,7 +3,10 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Daniel Goldscheider](https://www.linkedin.com/in/goldscheider), Founder of the OpenWallet Foundation
 
-[Youtube Video](https://www.youtube.com/live/bsLBsAfm5oU?si=SlXSzQ7vsQNx9VXC)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode68-unandopenwalletdigita7254224042629476354/theater/)
+* [Youtube Video](https://www.youtube.com/live/bsLBsAfm5oU?si=SlXSzQ7vsQNx9VXC)
 
 ## Description 
 
