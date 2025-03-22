@@ -4,7 +4,10 @@
 * Guest:  [Ricardo Sueiras](https://www.linkedin.com/in/ricardosueiras/), Principal Developer Advocate] [AWS](https://www.linkedin.com/company/2382910/)
 * Co-Host: [Julian Lovelock ](https://www.linkedin.com/in/julian-lovelock/), Technical Product Manager at AWS
 
-[Youtube Video](https://www.youtube.com/live/FIIiAcRUe5o?si=IdCEuVqqRcbGfcdJ)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode64-amazon-scedaropensour7241179666152087553/theater/)
+* [Youtube Video](https://www.youtube.com/live/FIIiAcRUe5o?si=IdCEuVqqRcbGfcdJ)
 
 ## Description 
 
