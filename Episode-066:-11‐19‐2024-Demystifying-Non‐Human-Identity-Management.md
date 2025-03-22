@@ -4,7 +4,10 @@
 * Guest: [Ryan Bradley](https://www.linkedin.com/in/ryankbradley/), Head of Product at [Natoma](https://www.natoma.id/)
 * Co-Host: [Karl McGuiness](https://www.linkedin.com/in/karlmcguinness/), ex-Okta Chief Product Architect
 
-[Youtube Video](https://www.youtube.com/live/jvm7MIO3XF8?si=DMJTbeS2O7XqNxt9)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/feed/update/urn:li:ugcPost:7254217750267506688/)
+* [Youtube Video](https://www.youtube.com/live/jvm7MIO3XF8?si=DMJTbeS2O7XqNxt9)
 
 ## Description 
 
