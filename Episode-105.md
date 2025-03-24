@@ -3,7 +3,6 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Vincent Delitz](https://www.linkedin.com/in/vincent-delitz), Co_Founder of [Corbato](https://www.corbado.com/)
 
-
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
