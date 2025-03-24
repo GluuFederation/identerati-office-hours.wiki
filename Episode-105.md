@@ -1,19 +1,18 @@
-## Title: Web Passkey solution
+## Title: Passkey implementation != passkey adoption
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [?](.)
+* Guest: [Vincent Delitz](https://www.linkedin.com/in/vincent-delitz), 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
-TBD
+Many passkey deployments fail to achieve the results initially expected. While passkeys are often implemented correctly from a technical standpoint, user adoption remains low. As a result, phishing risks persist, security is not improved, UX remains unchanged, and operational costs are not saved. In this episode, we’ll discuss why a shift in mindset is needed - where adoption is given as much attention as implementation - and explore strategies to drive adoption for large-scale B2C deployments.
 
 ## Homework 
 
-* [TBD](.)
-
+* Slides: [Insights from Large-Scale B2C Passkey Deployments](https://www.slideshare.net/slideshow/insights-from-large-scale-b2c-passkey-deployments-pptx/275528406)
 
 ## Takeaways 
 
