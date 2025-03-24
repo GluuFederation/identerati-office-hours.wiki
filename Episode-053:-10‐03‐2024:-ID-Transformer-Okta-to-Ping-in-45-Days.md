@@ -4,7 +4,10 @@
 * Guest:  [Steve Giovannetti](https://www.linkedin.com/in/stevegiovannetti), CTO and Founder, [Hub City Media](https://www.hubcitymedia.com/)
 * Co-Host: [Ramses Moya](https://www.linkedin.com/in/ramsesm)
 
-[Youtube Video](https://www.youtube.com/live/28aPTUz6q2A?si=jMxgF57riw3gqWAn)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode53-idtransformer-oktatop7236485118175952896/theater/)
+* [Youtube Video](https://www.youtube.com/live/28aPTUz6q2A?si=jMxgF57riw3gqWAn)
 
 ## Description 
 
