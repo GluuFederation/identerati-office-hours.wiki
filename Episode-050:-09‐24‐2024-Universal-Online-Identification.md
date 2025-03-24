@@ -4,7 +4,10 @@
 * Guest:  [Lisa LeVasseur](https://www.linkedin.com/in/lisalevasseur/), Founder of Internet [Safety Labs](https://internetsafetylabs.org/about-us/)
 * [Pernille Tranberg](https://www.linkedin.com/in/pernilletranberg), Independent advisor in data and AI Ethics. Data Democracy and individual data control.
 
-[YouTube Video of Livestream](https://www.youtube.com/live/cxrigc6ZkNU?si=lG4WnHOLMDOvKz_Q)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode50-universalonlineidenti7235384994716602368/theater/)
+* [Youtube Video](https://www.youtube.com/live/cxrigc6ZkNU?si=lG4WnHOLMDOvKz_Q)
 
 ## Description 
 
