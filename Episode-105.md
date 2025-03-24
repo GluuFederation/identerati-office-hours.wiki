@@ -20,6 +20,9 @@ strategies to drive adoption for large-scale B2C deployments.
 
 * Slides: [Insights from Large-Scale B2C Passkey Deployments](https://www.slideshare.net/slideshow/insights-from-large-scale-b2c-passkey-deployments-pptx/275528406)
 * EIC Session: [Passkeys for CIAM – Pain & Gain](https://www.kuppingercole.com/sessions/5853/1)
+
+### Andre's EIC 2025 Session Summary
+
 ```
 As digital interactions continue to grow, the security and usability of authentication 
 methods are under increasing evaluation. Passkeys, the most current evolution of the 
