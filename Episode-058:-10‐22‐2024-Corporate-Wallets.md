@@ -4,7 +4,10 @@
 * Guest:  [Alen Horvat](https://www.linkedin.com/in/alen-horvat-0418b551), Lead Architect, [European Blockchain Services Infrastructure](https://ec.europa.eu/digital-building-blocks/sites/display/EBSI/Home)
 * Co-Host: [Nuttawut Kongsuwan](https://www.linkedin.com/in/nuttawut-kongsuwan-682661169/), Engineer at [Finema](https://finema.co/)
 
-[Youtube Video](https://www.youtube.com/live/fm5P7Aa2qpU?si=37Xn2X9yAeuSmL3j)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode58-corporatewallets7241178383328403456/theater/)
+* [Youtube Video](https://www.youtube.com/live/fm5P7Aa2qpU?si=37Xn2X9yAeuSmL3j)
 
 ## Description 
 
