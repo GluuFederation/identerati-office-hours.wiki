@@ -4,7 +4,10 @@
 * Guest:  [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann), FIDO Guru
 * Co-Host: [Jari Takkala](https://www.linkedin.com/in/jaritakkala), Engineer
 
-[Youtube Video](https://www.youtube.com/live/E7o4QA5RGs8?si=p01-Re_jzmYB4VB2)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode96-ishare-bringingtrustt7298773874190520321/theater/)
+* [Youtube Video](https://www.youtube.com/live/E7o4QA5RGs8?si=p01-Re_jzmYB4VB2)
 
 ## Description 
 
