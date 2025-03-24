@@ -3,6 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Vincent Delitz](https://www.linkedin.com/in/vincent-delitz), Co_Founder of [Corbato](https://www.corbado.com/)
 
+
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
@@ -13,6 +14,7 @@ Many passkey deployments fail to achieve the results initially expected. While p
 ## Homework 
 
 * Slides: [Insights from Large-Scale B2C Passkey Deployments](https://www.slideshare.net/slideshow/insights-from-large-scale-b2c-passkey-deployments-pptx/275528406)
+* EIC Session: [Passkeys for CIAM – Pain & Gain](https://www.kuppingercole.com/sessions/5853/1)
 
 ## Takeaways 
 
