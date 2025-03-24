@@ -4,7 +4,11 @@
 * Guest:  [Kenneth Myers](https://www.linkedin.com/in/idmken), Dr. Identity Nerd
 * Co-Host: [Tom Clancy, CIDPRO](https://www.linkedin.com/in/tom-clancy-jr), Principal Identity, Credential, and Access Management (ICAM) Engineer at [MITRE](https://www.mitre.org/)
 
-[YouTube Video](https://www.youtube.com/live/4aTyaaD6HKU?si=qaJyfLCr4-jXw-I3)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode51-digitalinsanity-nisti7235391688158953472/theater/)
+* [YouTube Video](https://www.youtube.com/live/4aTyaaD6HKU?si=qaJyfLCr4-jXw-I3)
+
 
 ## Description 
 
