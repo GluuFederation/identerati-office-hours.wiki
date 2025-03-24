@@ -8,12 +8,14 @@
 
 ## Description 
 
-TBD
+The intelligent vehicle showcases a leap forward in mobility with AI and sensor fusion, allowing the vehicle to recognize and interpret users' intentions even before they enter. Whether it’s unlocking doors or proactively opening the tailgate when approaching with your latest shopping, the car is more intuitive than ever.
+Links: 
+
 
 ## Homework 
 
-* [TBD](.)
-
+* [Continental to present intelligent demo car at CES 2025](https://www.continental-automotive.com/en/news/2024/12-13-continental-intelligent-demo-car-at-ces-2025.html)
+* [The vehicle opens when it sees its owner](https://www.bfmtv.com/tech/intelligence-artificielle/ce-vehicule-s-ouvre-quand-il-voit-son-proprietaire_VN-202501100803.html)
 
 ## Takeaways 
 
