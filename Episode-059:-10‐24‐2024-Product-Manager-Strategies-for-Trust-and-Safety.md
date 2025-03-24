@@ -4,6 +4,8 @@
 * Guest:  [Dario Salice](https://www.linkedin.com/in/dasali/), Founder ProtectYour.Business
 * Co-Host: [Jeroen Kemperman](https://www.linkedin.com/in/kempermanjjr)
 
+### Channels
+
 * [Linkedin Event](https://www.linkedin.com/events/episode59-productmanagerstrateg7238671102904877056/theater/)
 * [Youtube Video](https://www.youtube.com/live/lJUjgQmAHB8?si=POtN3c8EISsUT8hF)
 
