@@ -4,7 +4,10 @@
 * Guest:  [Tina Srivastava](https://www.linkedin.com/in/tina-s-8291438a), Co-Founder, [Badge](https://www.badgeinc.com/)
 * Co-Host: [Rew Islam](https://www.linkedin.com/in/rewislam/), [FIDO Alliance](https://fidoalliance.org/) Co-Chair, [Dashlane](https://www.dashlane.com/) Director of Engineering and Innovation
 
-[YouTube Video](https://www.youtube.com/live/bS3zaS41pJA?si=pCgdROKYHCzU7pUW/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode52-jumpingthedecentraliz7235402727529312256/theater/)
+* [YouTube Video](https://www.youtube.com/live/bS3zaS41pJA?si=pCgdROKYHCzU7pUW/)
 
 ## Description 
 
@@ -14,7 +17,6 @@ There are a lot of promises in the market around decentralized identities with e
 
 • [Liminal](https://liminal.co/) Report: The Market Opportunity for Reusable Identity and How to Get There, Feb-2022 [pdf](https://liminal.co/wp-content/uploads/2022/03/Reusable-Identity-Report_Feb-2022-1.pdf?trk=public_post_comment-text)
 • [Identiverse Video](https://identiverse.com/video/jumping-the-identity-s-curve-achieving-privacy-preserving-identity-verification-and-federation-while/): Jumping the Identity S Curve Achieving Privacy Preserving Identity Verification and Federation While
-
 
 ## Graphic from Episode 
 
