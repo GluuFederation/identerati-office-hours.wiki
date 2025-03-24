@@ -4,7 +4,10 @@
 * Guest:  [Tim Bouma](https://www.linkedin.com/in/trbouma), Special Advisor, Canada Digital Governance Council
 * Co-Host: [Bonnie Yau](https://www.linkedin.com/in/bonnieyau), Acting Chief Operating Officer, [Digital Trust Laboratory of Canada](https://dtlab-labcn.org/)
 
-[Youtube Video](https://www.youtube.com/live/xG4eBuVpsqg?si=A1_8avXRYUNRAP12)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode52-canada-s103-1digitalt7235396992175120384/theater/)
+* [Youtube Video](https://www.youtube.com/live/xG4eBuVpsqg?si=EF9Csf_E12xyLa8a)
 
 ## Description 
 
