@@ -4,7 +4,10 @@
 * Guest:  [Or Weis](https://www.linkedin.com/in/orweis), Co-Founder / CEO at Permit.io
 * Co-Host: [Dave Hyland](https://www.linkedin.com/in/dphhyland/), Founder at [ID Partners](https://www.idpartners.com.au/)
 
-[Youtube Video](https://www.youtube.com/live/DwlwCk1eOxA?si=RRaqTmamb6Vcc9tf)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode56-howmodernauthzwillcha7241177935750053888/theater/)
+* [Youtube Video](https://www.youtube.com/live/344vEDhaIYY?si=11RzM9M8srhwnxYD)
 
 ## Description 
 
