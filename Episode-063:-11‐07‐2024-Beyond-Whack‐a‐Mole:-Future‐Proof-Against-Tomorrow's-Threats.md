@@ -4,7 +4,10 @@
 * Guest: [Heather Vescent](https://www.linkedin.com/in/heathervescent/), Keynote Speaker at [Cybersecurity Futurist](https://thepurpletornado.com/)
 * Co-Host: [Eric Leach ](https://www.linkedin.com/in/carlericleach/), Senior Identerati
 
-[Youtube Video](https://www.youtube.com/live/oYb1R2g8x3U?si=hYab0vu_y2jiRhFl)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode63-beyondwhack-a-mole-fu7241179289105096704/theater/)
+* [Youtube Video](https://www.youtube.com/live/oYb1R2g8x3U?si=hYab0vu_y2jiRhFl)
 
 ## Description 
 
