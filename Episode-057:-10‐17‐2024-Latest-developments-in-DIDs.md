@@ -3,7 +3,10 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest:  [Markus Sabadello](https://www.linkedin.com/in/markus-sabadello-353a0821), Founder Danube Technologies
 
-[Youtube Video](https://www.youtube.com/live/qAC1uxtBI98?si=L29nndPj88D_abw3)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode57-latestdevelopmentsind7241188070841049088/theater/)
+* [Youtube Video](https://www.youtube.com/live/qAC1uxtBI98?si=lJAdAdPwcL8OXmpC)
 
 ## Description 
 
