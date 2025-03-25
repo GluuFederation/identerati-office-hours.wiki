@@ -2,7 +2,10 @@
 * Guest: [Ian Glazer](https://www.linkedin.com/in/iglazer/), Founder Weave Identity
 * Co-Host: [Vlad Shapiro](https://www.linkedin.com/in/vladislav-shapiro-0392902/), Vice President, Infrastructure Security Technologies Brown Brothers Harriman
 
-[Linkedin Event](.)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode009-zerostandingpriviled7183931866863792128/theater/)
+* [Youtube Video](https://www.youtube.com/live/9SJYkuylz4k?si=9WBA6i8IltMPDOnX)
 
 ## Description
 
