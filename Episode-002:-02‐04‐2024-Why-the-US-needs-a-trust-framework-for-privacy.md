@@ -5,7 +5,10 @@
 
   *Tuesday April 2, 12:00 CST [Linkedin Event](https://www.linkedin.com/events/7178599106620108801/comments/)
 
-[Linkedin Discussion](https://www.linkedin.com/posts/nynymike_identerati-office-hours-us-needs-a-trust-activity-7181034547692679168-4k-E?utm_source=share&utm_medium=member_desktop)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/identeratiofficehours-usneedsat7178595199718158336/theater/)
+* [Youtube Video](https://www.youtube.com/live/jIlkt3zmiZA?si=dcCxZyYuGdPlFlYU)
 
 
 ## Description
