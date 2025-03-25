@@ -3,7 +3,10 @@
 * Guest: [Alexandre Gomes](https://www.linkedin.com/in/oalegomes/)
 * Co-Host: [Edgar Silva](https://www.linkedin.com/in/jedgarsilva/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode012-ssibeyondidentities7190814907779411968/theater/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode012-ssibeyondidentities7190814907779411968/theater/)
+* [Youtube Video](https://www.youtube.com/live/SE36olFg2i8?si=lPZj7DYUmzMnQ_Lq)
 
 ## Description
 
