@@ -4,7 +4,10 @@
 * Guest:  [Mark Lizar](https://www.linkedin.com/in/marklizar/), Digital Transparency & Consent Expert
 * Co-Host: [Salvatore (Sal) D'Agostino](https://www.linkedin.com/in/idmachines), Consented Surveillance Expert
 
-[Linkedin Event](https://www.linkedin.com/events/transparencyperformanceschemafo7211809989756080128/theater/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/transparencyperformanceschemafo7211809989756080128/theater/)
+* [Youtube Video](https://www.youtube.com/live/-jU9E60ssdM?si=vPR6V6XHsD_hPseZ)
 
 ## Description
 
