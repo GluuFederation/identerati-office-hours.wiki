@@ -4,7 +4,10 @@
 * Co-Host: [Kevin Kampman](https://www.linkedin.com/in/kkampman), Senior Consulting AnalystSenior Consulting Analyst
 [TechVision Research](https://techvisionresearch.com/)
 
-[Watch YouTube](https://www.youtube.com/live/eAexoiMlBQQ?si=Zm8PlmqsNUylZguK)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode45-introtothecedarling7225912811887939584/theater/)
+* [Youtube Video](https://www.youtube.com/live/eAexoiMlBQQ?si=Zm8PlmqsNUylZguK)
 
 ## Description
 
