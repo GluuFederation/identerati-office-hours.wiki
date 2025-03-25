@@ -4,7 +4,10 @@
 * Guest:  [Rolf Lindemann](https://www.linkedin.com/in/rolf-lindemann-a0678248/), VP Products at [Nok Nok Labs](https://noknok.com/)
 * Co-Host: [John Bradley](https://www.linkedin.com/in/ve7jtb/), Distinguished Architect at [Yubico](https://yubico.com)
 
-[Linkedin Event](https://www.linkedin.com/events/episode29-deployingpasskeysforh7211822992723517441/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode29-deployingpasskeysforh7211820322612764672/theater/)
+* [Youtube Video](https://www.youtube.com/live/gp3Y56Gsffw?si=QX9BqgckoE7UxtOh)
 
 ## Description
 
