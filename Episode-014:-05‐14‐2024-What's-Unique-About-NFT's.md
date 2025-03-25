@@ -3,7 +3,10 @@
 * Guest: [Stephen Wilson](https://www.linkedin.com/in/lockstep/), Principal Analyst [Constellation Research](https://www.constellationr.com/)
 * Co-Host: [Otto Mora](https://www.linkedin.com/in/otto-mora/), Tech. Product Manager - [Polygon ID](https://www.polygonid.com/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode014-what-suniqueaboutnft7190833786236932096/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode014-what-suniqueaboutnft7190816151617048576/theater/)
+* [Youtube Video](https://www.youtube.com/live/f5C-J34von8?si=NrtPRoro3OZj2qEp)
 
 ## Description
 
