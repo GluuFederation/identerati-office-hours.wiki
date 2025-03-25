@@ -17,16 +17,18 @@ The Eclipse Decentralized Claims specification defines "Dataspaces" which enable
 * [Decentralized Claims Protocol Latest Draft](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0-RC1)
 * [Decentralized Claims Protocol Github Home](https://github.com/eclipse-dataspace-dcp/decentralized-claims-protocol)
 
-## SAMPLE DAT
-
-![DAT_JWT](https://github.com/user-attachments/assets/5fc3b311-83cf-41b9-900e-b0c263206f31)
-
-* Screenshot from [here](https://docs.internationaldataspaces.org/ids-knowledgebase/ids-g/components/identityprovider/daps/requests/root_post)
-
 
 ## Takeaways 
 
-TBD
+* ⚡ The Eclipse Decentralized Claims Protocol will specify a format for organizations to request credentials from an issuer, and to create derivative self-issued identity tokens, presented as Verifiable Credentials. Note: these are organizational credentials -- not human-person credentials. The use of Verifiable Credentials enables the Holder to present a token to any number of Verifiers without disclosing the relationship to the issuer.
+
+* ⚡ Previous identity federations (e.g. Higher Ed, Open Banking) are two party: issuer and verifier. The federations conceived by the Eclipse Decentralized Claims Protocol will be the first federations to address a three party issuer-verifier-holder trust model. The holder is the org that wants data; the verifier is the org that holds the data; the issuer is verifying the trust-worthiness of the holder.
+
+* ⚡ People have digital wallets on their phone. But what is an "organization wallet"? Isn't that an IDP? For example, an IDP already mints signed JWTs based on protected private keys. 
+
+* ⚡ Peter equates JWTs with "evidence." TBAC seems to align with their security model, because they envision complex policy evaluations based on a bunch of evidence. 
+
+* ⚡ This wasn't in the livestream, but this ecosystem is inclined to use the ORDL policy syntax, which is not safe, because it cannot be verified by static analysis like Cedar. Too bad in an ecosystem where secure data sharing is the goal, they are using an insecure policy syntax.  
 
 ## Livestream Audio Archive
 
