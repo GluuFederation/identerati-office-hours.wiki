@@ -9,8 +9,6 @@
 * [Linkedin Event](https://www.linkedin.com/events/episode25-empoweringauthorizati7204942811723476994/theater/)
 * [Youtube Video](https://www.youtube.com/live/5rq_2XHxLJU?si=TuVBUYh3REdNnSFc)
 
-[Linkedin Event](https://www.linkedin.com/events/episode025-empoweringauthorizat7204947965499568128/)
-
 ## Description
 
 Authorization decisions are only as good as the data used to make them. An identity data fabric, identity data lake, or master user record pulls data from many sources, which it prioritizes by authoritative ranking by data element. It means that the enterprise has a single, intuitive location to go for data associated with any enterprise "belly button". 
