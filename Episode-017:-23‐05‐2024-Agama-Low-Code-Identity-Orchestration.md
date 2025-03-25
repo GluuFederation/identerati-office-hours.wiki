@@ -3,7 +3,10 @@
 * Guest: [Prabath Siriwardena](https://www.linkedin.com/in/prabathsiriwardena/), Senior Developer at [DevRev](https://devrev.ai/)
 * Co-Host: [Dhaval Desai](https://www.linkedin.com/in/dhavaltdesai/), Gluu Community Manager
 
-[Linkedin Event](https://www.linkedin.com/events/episode017-23-05-2024agamalowco7194507375649730560/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode017-agamalowcodeidentity7194495147680702465/theater/)
+* [Youtube Video](https://www.youtube.com/live/E3bNJioYWXw?si=ROhNPGDpExuCs29p)
 
 ## Description
 
