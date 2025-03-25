@@ -3,7 +3,10 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi), CTO [SGNL](https://sgnl.ai)
 
-[YouTube](https://www.youtube.com/live/OgAFxtJE76A?si=Bi_CxPCE7LkuFw4g)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode44-securingidentityandco7224522509461643265/theater/)
+* [Youtube Video](https://www.youtube.com/live/OgAFxtJE76A?si=Bi_CxPCE7LkuFw4g)
 
 ## Description
 
