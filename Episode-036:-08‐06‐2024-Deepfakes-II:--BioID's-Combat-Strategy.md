@@ -4,7 +4,10 @@
 * Guest: [Ann-Kathrin Freiberg](https://www.linkedin.com/in/ann-kathrin-freiberg/), VP Business Development, [BioID](https://bioid.com)
 * Co-Host: [Pavel Balashov](https://www.linkedin.com/in/pollinked/overlay/about-this-profile/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode036-deepfakesii-bioid-sc7211855992760807425/theater/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode036-deepfakesii-bioid-sc7211855992760807425/theater/)
+* [Youtube Video](https://www.youtube.com/live/LlEZTBG4KN8?si=W3F5Eps979d4SEg2)
 
 ## Description
 
