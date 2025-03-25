@@ -17,6 +17,13 @@ The Eclipse Decentralized Claims specification defines "Dataspaces" which enable
 * [Decentralized Claims Protocol Latest Draft](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0-RC1)
 * [Decentralized Claims Protocol Github Home](https://github.com/eclipse-dataspace-dcp/decentralized-claims-protocol)
 
+## SAMPLE DAT
+
+![DAT_JWT](https://github.com/user-attachments/assets/5fc3b311-83cf-41b9-900e-b0c263206f31)
+
+* Screenshot from [here](https://docs.internationaldataspaces.org/ids-knowledgebase/ids-g/components/identityprovider/daps/requests/root_post)
+
+
 ## Takeaways 
 
 TBD
