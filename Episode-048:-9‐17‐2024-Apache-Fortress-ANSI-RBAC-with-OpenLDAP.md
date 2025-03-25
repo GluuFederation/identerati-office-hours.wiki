@@ -4,7 +4,10 @@
 * Guest:  [Shawn McKinney](https://www.linkedin.com/in/shawn-mckinney-5238672), Software Architect at [Symas Corporation](https://symas.com)
 * Co-Host: [Nate Klingenstein](https://www.linkedin.com/in/nklingenstein/), Sr. Systems Engineer at The Johns Hopkins University
 
-[Youtube Video](https://www.youtube.com/live/6r2zvN7BTlQ?si=5rZhZKrT6QGcMDPB)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode48-apachefortress-ansirb7234777975236263937/theater/)
+* [Youtube Video](https://www.youtube.com/live/6r2zvN7BTlQ?si=5rZhZKrT6QGcMDPB)
 
 ## Description 
 
