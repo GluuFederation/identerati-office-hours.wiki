@@ -4,7 +4,10 @@
 * Guest: [Gabriel Manor - Liechtman](https://www.linkedin.com/in/gemanor/), Engineering Leader at [Permit.io](https://www.permit.io/)
 * Co-Host: [Alexandre Babeanu](https://www.linkedin.com/in/ababeanu/), CTO [3Edges](https://www.3edges.com/)
 
-[YouTube](https://www.youtube.com/live/UzrotkXYVfA?si=0uxaAKRtljAszfKI)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode42-strataidentitycontinu7229884496228052993/)
+* [Youtube Video](https://www.linkedin.com/events/episode40-yougotthejwt-nowwhat7224508989055676416/theater/)
 
 ## Description 
 
