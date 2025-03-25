@@ -6,7 +6,10 @@
 * Guest: [Asanka Abeysinghe](https://www.linkedin.com/in/asankaabeysinghe), CTO WSO2
 * Co-Host: [Phil Windley](https://www.linkedin.com/in/windley), Digital identity expert
 
-[YouTube Video](https://www.youtube.com/live/0P53gEc9B-o?si=1JCuMyHpZEZ7LFKQ)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/digitaldouble-discussionws02-gl7183912518812147712/theater/)
+* [Youtube Video](https://www.youtube.com/live/0P53gEc9B-o?si=1JCuMyHpZEZ7LFKQ)
 
 ## Description
 
