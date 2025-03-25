@@ -3,7 +3,10 @@
 * Guest: [David Brossard](https://www.linkedin.com/in/davidbrossard/), CTO Axiomatics
 * Co-Host: [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/), VP Product & Standards at Strata Identity
 
-[Linkedin Event](https://www.linkedin.com/events/episode004-authzrenaissance-why7181768103146504193/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/authzrenaissance-whynow7181758415038267392/theater/)
+* [Youtube Video](https://www.youtube.com/live/AC8uBGkIGxM?si=YFPOV5mV77jNEHNe)
 
 ## Short Title < 50 Char
 
