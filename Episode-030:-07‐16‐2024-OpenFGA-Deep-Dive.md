@@ -4,7 +4,10 @@
 * Guest:  [Andres Aguiar](https://www.linkedin.com/in/aaguiar), Product & Engineering Leader [Okta](https://okta.com)
 * Co-Host: [Damian Schenkelman](https://www.linkedin.com/in/damianschenkelman/), Principal Architect [Okta](https://okta.com)
 
-[Linkedin Event](https://www.linkedin.com/events/openfgadeepdive7211827881461628929/theater/?lipi=urn%3Ali%3Apage%3Ad_flagship3_event%3B5deYd5cgSFijI3FPa8dnJw%3D%3D)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/openfgadeepdive7211827881461628929/theater/)
+* [Youtube Video](https://www.youtube.com/live/Ups1FFxK3VE?si=GF_hrRirhGfnQ9Rg)
 
 ## Description
 
