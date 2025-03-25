@@ -4,7 +4,10 @@
 * Guest:  [Mike Baker](https://www.linkedin.com/in/mikebaker1/), Dir. of Channel Sales [Sentry](https://sentryenterprises.com/)
 * Guest: [Darren Wieder](https://www.linkedin.com/in/darren-wieder-5a02011/), VP Sales [Sentry](https://sentryenterprises.com/)
 
-[Linkedin Event](https://www.linkedin.com/events/holygrail-aphysicalandlogicalac7204963440136769537/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/holygrail-aphysicalandlogicalac7204957623199105024/theater/)
+* [Youtube Video](https://www.youtube.com/live/y8_QbIXCmzo?si=-DAnNyMMB3zCXUo7)
 
 ## Description
 
