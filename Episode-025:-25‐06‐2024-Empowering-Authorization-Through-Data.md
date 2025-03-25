@@ -4,6 +4,11 @@
 * Guest: [Eric Anderson](https://www.linkedin.com/in/identityalchemist/), Identity Alchemist
 * Co-Host: [Dr. Rogério Rondini](https://www.linkedin.com/in/rrondini/), Senior Manager Digital Identity at [PwC](https://www.pwc.com/) Cybersecurity Forensics & Privacy
 
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode25-empoweringauthorizati7204942811723476994/theater/)
+* [Youtube Video](https://www.youtube.com/live/5rq_2XHxLJU?si=TuVBUYh3REdNnSFc)
+
 [Linkedin Event](https://www.linkedin.com/events/episode025-empoweringauthorizat7204947965499568128/)
 
 ## Description
