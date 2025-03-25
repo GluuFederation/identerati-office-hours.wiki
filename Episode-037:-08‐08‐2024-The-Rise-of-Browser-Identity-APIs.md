@@ -2,7 +2,10 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Sam Goto](https://www.linkedin.com/in/samuelgoto/), Senior Staff Software Engineer - Google Chrome
 
-[Linkedin Event](https://www.linkedin.com/events/episode037-theriseofbrowseriden7211860895654690816/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/theriseofbrowseridentityapis7211859387143872513/theater/)
+* [Youtube Video](https://www.youtube.com/live/4vjgK2oFlGY?si=YspBBy7gL3OvsmuZ)
 
 ## Description
 
