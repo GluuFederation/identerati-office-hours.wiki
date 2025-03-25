@@ -4,7 +4,10 @@
 * Guest:  [André Koot](https://www.linkedin.com/in/meneer), IAM Strategist, [SonicBee](https://www.sonicbee.eu/)
 * Co-Host: [Senthil Chandrasekaran](https://www.linkedin.com/in/techproductmanagement/), Salesforce Senior Manager--Security Engineering / Product Management
 
-[Linkedin Event](https://www.linkedin.com/events/episode32-nothingsiniga7211833102048841730/theater/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode32-nothingsiniga7211833102048841730/theater/)
+* [Youtube Video](https://www.youtube.com/live/S6-cddbziT0?si=1l9w2Elg18bqA6w0)
 
 ## Description
 
