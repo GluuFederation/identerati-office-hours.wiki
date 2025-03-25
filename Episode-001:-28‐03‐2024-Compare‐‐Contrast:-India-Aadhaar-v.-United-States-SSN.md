@@ -2,6 +2,11 @@
 * Co-Host: [Matt Vogel](https://www.linkedin.com/in/portlandwebdev/), Founder of Center Identity
 * Guest: [Kaliya Young](https://www.linkedin.com/in/kaliya/), Leader in the emerging technology of Self-Sovereign Identity or Decentralized Identity
 
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/identeratiofficehours-aadhaarv-7178571772055707649/theater/)
+* [Youtube Video](https://www.youtube.com/live/RDzbVu-VV7o?si=EXn0Ugi5FuEM_cEv)
+
 ## Description
 
 Kaliya researched Aadhaar in India and wrote this interesting analysis of the differences and similarities between the U.S. Social Security Number or "SSN" and Aadhaar technologies.
