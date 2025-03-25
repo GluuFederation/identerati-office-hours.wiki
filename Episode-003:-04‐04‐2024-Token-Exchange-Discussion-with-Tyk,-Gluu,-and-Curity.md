@@ -3,7 +3,10 @@
 * Co-Host: [Jacob Ideskog](https://www.linkedin.com/in/ideskog/), CTO Curity
 * Guest: [Ahmet Soormally](https://www.linkedin.com/in/ahmet-soormally/), Head of R&D, Tyk
 
-[Linkedin Event](https://www.linkedin.com/events/episode003ofidentityofthings-io7179441362772111362/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/identeratiofficehours-kubeconto7178595539410722816/theater/)
+* [Youtube Video](https://www.youtube.com/live/bTrH2FznaJ8?si=L7h4ZoBtA3t4cYjb)
 
 ## Description
 
