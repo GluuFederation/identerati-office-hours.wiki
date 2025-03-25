@@ -4,7 +4,10 @@
 * Guest: [Patrick Parker](https://www.linkedin.com/in/patrickparker/), Founder / CEO [EmpowerID](https://empowerid.com/)
 * Co-Host: [Paul Figura](https://www.linkedin.com/in/paulfigura/), Chief Architect at [Indigo Consulting Canada](https://www.indigoconsulting.ca/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode011-rethinkingtherushtop7189034477837324288/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode011-rethinkingtherushtop7189031206972207105/theater/)
+* [Youtube Video](https://www.youtube.com/live/d5haL74nZEk?si=MqF9R73cjuDtCKhu)
 
 ## Description
 
