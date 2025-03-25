@@ -4,7 +4,10 @@
 * Guest: [Alexandre Sieira](https://www.linkedin.com/in/sieira/), Information Security Entrepreneur , [Tenchi Security](https://www.tenchisecurity.com/)
 * Co-Host: [Marc Boorshtein](https://www.linkedin.com/in/marc-boorshtein-5979a82/), CTO [Tremolo Security](https://www.tremolosecurity.com/)
 
-[Youtube](https://www.youtube.com/live/1lhedOtfb1o?si=D8B8XwirD0JlLd37)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode43-intersectionofiamwith7224518979753500672/)
+* [Youtube Video](https://www.youtube.com/live/1lhedOtfb1o?si=D8B8XwirD0JlLd37)
 
 ## Description
 
