@@ -5,8 +5,7 @@
 * Co-Host: [Teemu Kääriäinen](https://www.linkedin.com/in/teemu-k%C3%A4%C3%A4ri%C3%A4inen-72a05725), Senior Advisor at the Finnish Ministry of Finance
 
 ### Channels
-
-* [Linkedin Event](https://www.linkedin.com/events/episode67-unravelingthe6wsofide7254219881896652800/theater/]
+* [Linkedin Event](https://www.linkedin.com/events/episode49-latestnewsoneuwalleti7235379100033413120/theater/)
 * [YouTube](https://www.youtube.com/live/a8X0_lsSotQ?si=tKA3zzKLqXr2AOi7)
 
 ## Description
