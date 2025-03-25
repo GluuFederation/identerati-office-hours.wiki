@@ -4,7 +4,10 @@
 * Guest:  [Lee Tschetter](https://www.linkedin.com/in/leets/), Sr. Product Manager at [Cerby](https://www.cerby.com/)
 * Co-Host: [Gautam Dev](https://www.linkedin.com/in/securityguru/), Security Guru
 
-[Linkedin Event](https://www.linkedin.com/events/episode38-immortalpasswordsvers7224501063909789696/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode38-immortalpasswordsvers7224499407482707969/theater/)
+* [Youtube Video](https://www.youtube.com/live/Wms0W8BTQdA?si=Ga4K1ADp_WBNrBvd)
 
 ## Description 
 
