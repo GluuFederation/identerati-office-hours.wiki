@@ -20,7 +20,7 @@ The Eclipse Decentralized Claims specification defines "Dataspaces" which enable
 
 ## Takeaways 
 
-* ⚡ The Eclipse Decentralized Claims Protocol will specify a format for organizations to request credentials from an issuer, and to create derivative self-issued identity tokens, presented as Verifiable Credentials. Note: these are organizational credentials -- not human-person credentials. The use of Verifiable Credentials enables the Holder to present a token to any number of Verifiers without disclosing the relationship to the issuer.
+* ⚡ The Eclipse Decentralized Claims Protocol will help organizations share data by specifing a protocol for organizations to request credentials from an issuer, and to create derivative self-issued identity tokens, presented as Verifiable Credentials. Note: these are organizational credentials -- not human-person credentials. The use of Verifiable Credentials enables the Holder to present a token to any number of Verifiers without disclosing the relationship to the issuer.
 
 * ⚡ Previous identity federations (e.g. Higher Ed, Open Banking) are two party: issuer and verifier. The federations conceived by the Eclipse Decentralized Claims Protocol will be the first federations to address a three party issuer-verifier-holder trust model. The holder is the org that wants data; the verifier is the org that holds the data; the issuer is verifying the trust-worthiness of the holder.
 
