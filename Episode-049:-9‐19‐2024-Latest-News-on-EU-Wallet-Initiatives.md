@@ -6,7 +6,7 @@
 
 ### Channels
 
-* [[Linkedin Event](https://www.linkedin.com/events/episode67-unravelingthe6wsofide7254219881896652800/theater/]
+* [Linkedin Event](https://www.linkedin.com/events/episode67-unravelingthe6wsofide7254219881896652800/theater/]
 * [YouTube](https://www.youtube.com/live/a8X0_lsSotQ?si=tKA3zzKLqXr2AOi7)
 
 ## Description
