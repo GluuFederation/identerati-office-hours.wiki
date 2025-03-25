@@ -5,7 +5,10 @@
 
 **Note:** guest who proposed the session, [Jeffery Stollman](https://www.linkedin.com/in/jeffstollman/), did not show. 
 
-[Youtube Video](https://www.youtube.com/live/T9jpkPHMoP4?si=sSVLV2t29eFKI01x)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode39-blockchainvs-theright7224503487445753856/theater/)
+* [Youtube Video](https://www.youtube.com/live/T9jpkPHMoP4?si=sSVLV2t29eFKI01x)
 
 ## Description
 
