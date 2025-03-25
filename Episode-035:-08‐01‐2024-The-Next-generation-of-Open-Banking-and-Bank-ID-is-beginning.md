@@ -4,7 +4,10 @@
 * Guest: [Darrell Geusz](https://www.linkedin.com/in/darrell-geusz-72a8324/), Product Lead, PingOne Neo 
 * Co-Host: [Adrian Doerk](https://www.linkedin.com/in/adrian-doerk/), Co-founder [Lissi](https://www.lissi.id/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode35-nextgenopenbankingand7211850185570680834/theater/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode35-nextgenopenbankingand7211850185570680834/theater/)
+* [Youtube Video](https://www.youtube.com/live/qouhketA_fM?si=PEvCmO2OAfY-FBhD)
 
 ## Description
 
