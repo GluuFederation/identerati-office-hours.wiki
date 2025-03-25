@@ -4,7 +4,10 @@
 * Panelist: [Armando Peña](https://www.linkedin.com/in/ajmanzueta/) Digital Transformation Director at the Ministry of Economy, Planning and Development, Dominican Republic
 * Panelist: [Jacques von Benecke](https://www.linkedin.com/in/jacquesvonbenecke/overlay/about-this-profile/) CTO Druk Holding and Investment
 
-[Linkedin Event](https://www.linkedin.com/events/episode018-bestroifornationalid7194510433456693248/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/bestroifornationalid7194495871214915584/theater/)
+* [Youtube Video](https://www.youtube.com/live/XKBSo3zR8WY?si=rpbUmDNL_bW-q0by)
 
 ## Description
 
