@@ -5,7 +5,10 @@
 * Guest: [Ofer Friedman](https://www.linkedin.com/in/ofriedman/), Chief Business Development Officer, [AU10TIX](https://www.au10tix.com/)
 * Co-Host: [David Mahdi](https://www.linkedin.com/in/dmahdi/), CIO [Transmit Security](https://transmitsecurity.com/)
 
-[Linkedin Event](https://www.linkedin.com/events/episode016-postdeep-fake-canide7194502753220538368/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/postdeep-fake-canidentityfraude7194494073854914560/theater/)
+* [Youtube Video](https://www.youtube.com/live/WuCUVrvxJIQ?si=CSddaj3ZiFec5V-g)
 
 ## Description
 
