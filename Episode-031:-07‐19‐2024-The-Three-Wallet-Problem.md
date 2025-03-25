@@ -3,7 +3,10 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Dan Robertson](https://www.linkedin.com/in/danrxn/), Founder & Author [Product Intuition](https://productintuition.com/)
 
-[here](https://www.linkedin.com/events/episode31-thethreewalletproblem7216548686250590208/)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/thethreewalletproblem7216546336999919616/theater/)
+* [Youtube Video](https://www.youtube.com/live/1GzfUP6JUb8?si=SEBdhsXrLPVc8u6z)
 
 ## Description
 
