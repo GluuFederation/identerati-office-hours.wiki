@@ -6,7 +6,7 @@
 
 ### Channels
 
-* [Linkedin Event](https://www.linkedin.com/events/episode44-securingidentityandco7224522509461643265/theater/)
+* [Linkedin Event](https://www.linkedin.com/events/episode67-unravelingthe6wsofide7254219881896652800/theater/)
 * [Youtube Video](https://www.youtube.com/live/344vEDhaIYY?si=11RzM9M8srhwnxYD)
 
 ## Description 
