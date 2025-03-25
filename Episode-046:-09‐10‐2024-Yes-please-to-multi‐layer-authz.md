@@ -4,7 +4,10 @@
 * Guest: [Omri Gazitt](https://www.linkedin.com/in/ogazitt), Co-founder / CEO at [Aserto](https://www.aserto.com/)
 * Co-Host: [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/), Founder / Chief Identity Officer at [HatSec](https://www.hatsec.com/)
 
-[Youtube Video](https://www.youtube.com/live/DFNTdU5GscE?si=eMmTDGb-JU27JU8c)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/multi-layerauthz-yesplease7227046187084750850/theater/)
+* [Youtube Video](https://www.youtube.com/live/DFNTdU5GscE?si=eMmTDGb-JU27JU8c)
 
 ## Description
 
@@ -30,8 +33,6 @@ There are four common scenarios and enforcement points for a defense-in-depth st
 * A "stateful" PDP retains some form of memory or state between policy evaluations. A "stateless" PDP evaluates based on the current input, without reference to past decisions or data. The former is better for large cloud PDPs, the latter is better to embed in a web or mobile application. 
 
 * The PDP audit log is a gold mine for forensic analysis. Without it, most application developers don't consistently log security decisions. And given that 94% have broken access control accord to OWASP, that makes it hard to respond to a breach.
-
-
 
 ## Livestream Audio Archive
 
