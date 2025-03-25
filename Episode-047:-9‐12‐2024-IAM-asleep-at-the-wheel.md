@@ -5,7 +5,10 @@
 Founder & CEO [IndyKite](https://www.indykite.com/)
 * Co-Host: [Moushmi Banerjee](https://www.linkedin.com/in/moushmi-banerjee-7935351/), Senior Software Architect AI, [Okta](https://okta.com)
 
-[Youtube](https://www.youtube.com/live/beQORxhowiI?si=UkZZt79Qfwg9HuvZ)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/isiamasleepatthewheel7228504553304813568/theater/)
+* [Youtube Video](https://www.youtube.com/live/beQORxhowiI?si=UkZZt79Qfwg9HuvZ)
 
 ## Description
 
