@@ -4,7 +4,10 @@
 * Guest: [Pieter Kasselman](https://www.linkedin.com/in/pieter-kasselman-0259862), Principal Program Manager [Microsoft](https://microsoft.com)
 * Co-Host: [Evan Gilman](https://www.linkedin.com/in/evan2645/), Co-founder of [SPIRL](https://spirl.com)
 
-[Youtube Video](https://www.youtube.com/live/OwCilbqYJF4?si=Sy5pwYsLi_Ja4xgI)
+### Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/episode34-fearnottheriseofthema7211844959417556993/theater/)
+* [Youtube Video](https://www.youtube.com/live/OwCilbqYJF4?si=Sy5pwYsLi_Ja4xgI)
 
 ## Description
 
