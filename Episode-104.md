@@ -1,7 +1,7 @@
 ## Title: The Rise of the Embeddable PDPs
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Alex Olivier](https://www.linkedin.com/in/alexolivier/)
+* Guest: [Alex Olivier](https://www.linkedin.com/in/alexolivier/), Co-founder & CPO @ , [Cerbos](http://cerbos.dev/)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
