@@ -1,7 +1,7 @@
 ## Title: IAM : Lessons from Failure and a Path Forward
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Ankit Gupta](https://www.linkedin.com/in/argupta/), Cyber Security Advisory, Co-founder  @ [Identicum](https://identicum.com/)
+* Guest: [Ankit Gupta](https://www.linkedin.com/in/argupta/), Cyber Security Advisory, Co-founder 
 * Guest: [Gustavo J Gallardo](https://www.linkedin.com/in/ggallard/), Founder @ [Identicum](https://identicum.com/)
 
 * [Linkedin Event](.)
