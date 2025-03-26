@@ -1,7 +1,7 @@
 ## Title: Federation challenges of BlueSky and Mastadon
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [?](.)
+* Guest: [Aaron Parecki](https://www.linkedin.com/in/aaronparecki)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
