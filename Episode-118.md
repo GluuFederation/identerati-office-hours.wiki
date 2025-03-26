@@ -12,12 +12,6 @@ IDV
 
 ## Homework 
 
-**Britive Blogs:**
-
-* [IAM Modernization](https://www.britive.com/resource/blog/identity-access-management-modernization)
-* [Just in Time Zero Standing Privileges](https://www.britive.com/resource/blog/jit-zero-standing-privileges)
-
-
 ## Takeaways 
 
 TBD
