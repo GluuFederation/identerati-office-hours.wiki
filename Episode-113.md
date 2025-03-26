@@ -8,14 +8,7 @@
 
 ## Description 
 
-In this episode, we dive into the world of OAuth Client Implementation for the atproto ecosystem. Whether you're an early adopter, SDK maintainer, or a developer with advanced OAuth needs, this guide offers essential insights.
-
-We break down:
-🔹 Key differences between Web Services, Browser Apps, and Mobile/Desktop Apps
-🔹 Understanding OAuth concepts like authorization_code and refresh_token
-🔹 How to make authorized requests to user PDS servers and write records to atproto repositories
-
-Tune in for practical insights and expert tips on implementing OAuth securely and effectively in your applications.
+Federated social networks are trying to solve some interesting dynamic trust challenges. On a monolithic social network, re-posting a person's message is easy--both the author and re-poster have identities on one central system. But how do I re-post a message on to my feed, if the author's account resides on another federated node? Dynamic client registration presents a part of the solution. But how can we avoid duplicate client registrations? 
 
 ## Homework 
 
