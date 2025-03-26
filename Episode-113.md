@@ -31,8 +31,6 @@ https://datatracker.ietf.org/meeting/122/materials/slides-122-oauth-sessa-oauth-
 
 Here's the big mastodon thread about the problem with dynamic client registration https://github.com/mastodon/mastodon/issues/27740
 
-TBD
-
 ## Livestream Audio Archive
 
 [Will be Here](.)
