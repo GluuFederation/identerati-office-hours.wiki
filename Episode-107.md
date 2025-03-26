@@ -12,7 +12,9 @@ The rise use of generative AI raises significant challenges around disinformatio
 
 ## Homework 
 
-* [TBD](.)
+* Opinion Disinformation 2.0 in the Age of AI: A Cybersecurity Perspective--Why disinformation is a cyber threat. [pdf](https://dl.acm.org/doi/pdf/10.1145/3624721)
+
+* [Navigating Truth in a Post-GenAI World with Self-Sovereign Identity](https://www.linkedin.com/pulse/navigating-truth-post-genai-world-self-sovereign-identity-nordivo-wi79f)
 
 
 ## Takeaways 
