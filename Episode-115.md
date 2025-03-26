@@ -2,6 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Ankit Gupta ](https://www.linkedin.com/in/argupta/)
+* Guest: [Gustavo J Gallardo](https://www.linkedin.com/in/ggallard/), Founder @ [Identicum](https://identicum.com/)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
@@ -13,7 +14,6 @@ In this episode, we’ll dive into the hard-earned truths behind identity and ac
 ## Homework 
 
 * No homework this week!
-
 
 ## Takeaways 
 
