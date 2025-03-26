@@ -1,7 +1,7 @@
 ## Title: Intelligent Vehicle Experience
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [?](.)
+* Guest: [Roland Baum](https://www.linkedin.com/in/roland-baum/), Founder, [Umbrella Associates](https://www.umbrella.associates/)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
@@ -9,8 +9,6 @@
 ## Description 
 
 The intelligent vehicle showcases a leap forward in mobility with AI and sensor fusion, allowing the vehicle to recognize and interpret users' intentions even before they enter. Whether it’s unlocking doors or proactively opening the tailgate when approaching with your latest shopping, the car is more intuitive than ever.
-Links: 
-
 
 ## Homework 
 
