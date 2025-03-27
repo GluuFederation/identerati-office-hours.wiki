@@ -28,8 +28,19 @@ In this episode we'll hear from the authors why they think this new protocol is 
 
 ## Takeaways 
 
-TBD
+* ⚡  There are a large swath of B2B apps that support social login, but not a whole lot more. This spec will set the bar for what features an RP can support to be a good federated RP. 
+
+* ⚡  The OpenID Provider COMMANDS -- doesn't just "notify" RPs. This implies more urgency is needed by the RP to comply with the action, and models current enterprise worklows for RP management. 
+
+* ⚡  The spec addresses both Account and Tenant commands. There is no "tenant" concept in OpenID Connect at the moment. But in practice, IDPs like Google and Auth0 with a single identity domain need some kind of organization identfier, like "o" in inetOrgPerson :-)
+
+* ⚡  Server Sent Events (defined by the HTML Living Standard) are used to stream large results from the RP to the OP. For example, if audit_accounts returns millions of accounts, you'd need some kind of paged results--SSE is used as a short-lived streaming session for this purpose. 
+
+* ⚡  The use of JWTs for "commands" supports the need for Token Based Access Control. Each command is an "action". The principal is the OP. The resource is the account or tenant in question. The RP needs to validate this new kind of token (JWT Command Token) and make a decision if it should obey the command. 
+
+* ⚡  Also addressed in this spec are "groups"--how does the OP convey which accounts should have certain privileges in the RP. This is important to audit entitlements. Join us at IIW for a deeper dive on this. 
+
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1rKZP5Rt02X6qvUNysCnChqLZYdFC3peo/view?usp=drive_link)
