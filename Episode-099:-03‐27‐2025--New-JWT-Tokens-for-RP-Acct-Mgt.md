@@ -1,8 +1,8 @@
 ## Title: OpenID Provider Commands: New JWT Tokens for RP Acct Mgt
 
-* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* [Dick Hardt](https://www.linkedin.com/in/dickhardt), Founder/CEO [Hellō](https://www.hello.coop/)
-* Guest: [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/), Identerati at large
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org) 
+* [Dick Hardt](https://www.linkedin.com/in/dickhardt), Founder/CEO [Hellō](https://www.hello.coop/), Previous guest on [Episode 5](https://gluu.co/ioh-5)
+* Guest: [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/), Identerati at large - Previous guest on [Episode 66](https://gluu.co/ioh-wiki-66)
 
 * [Linkedin Event](https://www.linkedin.com/events/7299543612244008961/)
 * [Youtube Video](https://www.youtube.com/watch?v=Cq9_YiBP_co)
