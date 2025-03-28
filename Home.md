@@ -7,9 +7,9 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
-| 101 | [The Future of Education & Workforce Credentials](https://gluu.co/ioh-wiki-101) | [Kerri Lemoie, PhD](https://www.linkedin.com/in/kerri-lemoie/) | [Dmitri Zagidulin](https://www.linkedin.com/in/dmitrizagidulin/) | 
-| 100 | [Is TBAC the Next Big Thing?](https://gluu.co/ioh-wiki-100)  | [Eve Maler](https://www.linkedin.com/in/evemaler) |  
-| 99 | [OpenID Provider Commands: New JWT Tokens for RP Acct Mgt](https://gluu.co/ioh-wiki-99) | [Dick Hardt](https://www.linkedin.com/in/dickhardt/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) | 
+| 101 | [The Future of Education & Workforce Credentials](https://gluu.co/ioh-101) | [Kerri Lemoie, PhD](https://www.linkedin.com/in/kerri-lemoie/) | [Dmitri Zagidulin](https://www.linkedin.com/in/dmitrizagidulin/) | 
+| 100 | [Is TBAC the Next Big Thing?](https://gluu.co/ioh-100)  | [Eve Maler](https://www.linkedin.com/in/evemaler) |  
+| 99 | [OpenID Provider Commands: New JWT Tokens for RP Acct Mgt](https://gluu.co/ioh-99) | [Dick Hardt](https://www.linkedin.com/in/dickhardt/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) | 
 | 98 | [Eclipse Decentralized Claims Protocol](https://gluu.co/ioh-wiki-98) | [Peter Koen](https://www.linkedin.com/in/peterkoen/) | [Jim Marino](https://www.linkedin.com/in/jfmarino/) | 
 | 97 | [Patterns and Anti-patterns in Privileged Access Management (PAM)](https://gluu.co/ioh-wiki-97) | [Rainer Hörbe](https://www.linkedin.com/in/rainerhoerbe/) | [Martin Sandren](https://www.linkedin.com/in/martinsandren/) | 
 | 96 | [iShare: Bringing Trust to Data with JWT-Based Access](https://gluu.co/ioh-wiki-96) | [Rajiv Rajani](https://www.linkedin.com/in/rajiv-rajani/) |  |  
