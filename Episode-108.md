@@ -1,24 +1,32 @@
-## Title: Title TBD
+## Title: The many faces of Delegated Authorization
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Alex Tweeddale](https://www.linkedin.com/in/alex-tweeddale/overlay/about-this-profile/), Product Manager & Identity Standards Architect [cheqd](https://www.cheqd.io/)
+* Guest: [George Fletcher](https://www.linkedin.com/in/gffletch/), Identerati at Large
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
-In this episode, we explore key strategies and innovations within the cheqd ecosystem. Join us as we discuss:
+Delegated Authorization has been around for a long time. 
 
-🔹 Credentials: Understanding their role in secure identity management
-🔹 Trust Registries: How cheqd’s unique approach ensures verified and trusted interactions
-🔹 Credential Payments: Exploring cheqd’s model for streamlining secure transactions
+🔑 OAuth is about one entity (usually a human) delegating authority to another entity (usually software) regarding resources owned by the first entity.  However, there are other delegated authorization use cases—
 
-Whether you're interested in digital identity, blockchain, or secure payments, this episode offers valuable insights into building trust in a decentralized world.
+🤝 User Managed Access (UMA) addressed what became known as “Alice to Bob sharing.”  
+
+But with the rise of AI agents, another key use case has come to the forefront: the “on-behalf-of” model, where one entity delegates the authority for another entity to act as a fiduciary of the first. ⚠️ Much less work has been done within the industry to address this pattern. 
+
+In an world where the AI agents (🤖, 🤖 , 🤖 ...) might outnumber the humans, what models will we need to enable trusted delegation? 
 
 ## Homework 
 
-* [TBD](.)
+* Linkedin Post (Feb-2024): [𝗔𝗿𝗲 𝗗𝗲𝗹𝗲𝗴𝗮𝘁𝗶𝗼𝗻 𝗮𝗻𝗱 𝗢𝗻-𝗯𝗲𝗵𝗮𝗹𝗳-𝗼𝗳 𝘁𝘄𝗼 𝘀𝗶𝗱𝗲𝘀 𝗼𝗳 𝘁𝗵𝗲 𝘀𝗮𝗺𝗲 𝘂𝘀𝗲 𝗰𝗮𝘀𝗲?](https://www.linkedin.com/posts/gffletch_delegation-oauth-onbehalfof-activity-7296621439502200833-XRTz?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAArUy4Bb5Ha4b5n1mmyBhevew7nxXkSV14)
+
+* Linkedin Thread (Feb-2024): [Some thoughts on how to obtain an on-behalf-of token.](https://www.linkedin.com/posts/gffletch_onbehalfof-oauth-delegation-activity-7300155778294845441-qAkr?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAArUy4Bb5Ha4b5n1mmyBhevew7nxXkSV14)
+
+* Linkedin Article (Mar-2024): [What Might an On-Behalf Of Token Look Like](https://www.linkedin.com/posts/gffletch_delegatedauthorization-authorization-onbehalfof-activity-7310722987354193920-Zxk4?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAArUy4Bb5Ha4b5n1mmyBhevew7nxXkSV14)
+
+* Early Slides [Delegated Authorization](https://github.com/user-attachments/files/19523425/2025.OSW.Delegated.Authorization.pdf)
 
 ## Takeaways 
 
