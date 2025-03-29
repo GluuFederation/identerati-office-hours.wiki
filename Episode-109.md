@@ -12,17 +12,19 @@ Federated social networks are trying to solve some interesting dynamic trust cha
 
 ## Homework 
 
-* [https://docs.bsky.app/docs/advanced-guides/oauth-client]
+* [BlueSky OAuth Client Implementation](https://docs.bsky.app/docs/advanced-guides/oauth-client)
 
-Here's the IETF draft they based it on [https://datatracker.ietf.org/doc/draft-parecki-oauth-client-id-metadata-document/]
+* [Mastadon Thread about DCR challenges](https://github.com/mastodon/mastodon/issues/27740)
 
-https://datatracker.ietf.org/meeting/121/materials/slides-121-oauth-sessc-client-id-metadata-document-00
+* [OAuth Client ID Metadata Document Draft](https://datatracker.ietf.org/doc/draft-parecki-oauth-client-id-metadata-document/)
 
-https://datatracker.ietf.org/meeting/122/materials/slides-122-oauth-sessa-oauth-client-id-scheme-01
+* [IETF 121 Slides](https://datatracker.ietf.org/meeting/121/materials/slides-121-oauth-sessc-client-id-metadata-document-00)
+
+* [IETF 122 Slides](https://datatracker.ietf.org/meeting/122/materials/slides-122-oauth-sessa-oauth-client-id-scheme-01)
 
 ## Takeaways 
 
-Here's the big mastodon thread about the problem with dynamic client registration https://github.com/mastodon/mastodon/issues/27740
+* TBD 
 
 ## Livestream Audio Archive
 
