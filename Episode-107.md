@@ -1,8 +1,8 @@
 ## Title: Intelligent Vehicle Experience
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Roland Baum](https://www.linkedin.com/in/roland-baum/), Founder, [Umbrella Associates](https://www.umbrella.associates/)
 * Guest: [Shashank Dhariwal](https://www.linkedin.com/in/shashankdhariwal/), Biometrics | Artificial Intelligence | Thought Leader, [Continental](http://www.continental-careers.com/)
+* Guest: [Roland Baum](https://www.linkedin.com/in/roland-baum/), Founder, [Umbrella Associates](https://www.umbrella.associates/)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
