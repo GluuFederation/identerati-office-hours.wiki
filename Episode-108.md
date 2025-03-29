@@ -10,7 +10,7 @@
 
 Delegated Authorization has been around for a long time. 
 
-🔑 OAuth is about one entity (usually a human) delegating authority to another entity (usually software) regarding resources owned by the first entity.  However, there are other delegated authorization use cases—
+🔑 OAuth is about one entity (usually a human) delegating authority to another entity (usually software) regarding resources owned by the first entity.  
 
 🤝 User Managed Access (UMA) addressed what became known as “Alice to Bob sharing.”  
 
