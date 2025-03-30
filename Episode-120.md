@@ -1,24 +1,16 @@
-## Title: ODRL in the AI era
+## Title: 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Joshua Cornejo](https://www.linkedin.com/in/joshuacornejo/overlay/about-this-profile/), Founder @, [Stealth Security / Authorisation / AI Startup]
+* Guest: [.](.), 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
-Reducing persistent attack surfaces caused by standing privileges. ZSP ensures no identity has access beyond what's needed in the moment.
-Extending Zero Trust security beyond authentication to authorization and enforcing least privileged access upon request.
-ZSP ensures that even in the event of a compromise, the blast radius will be limited if there are no high-risk privileges attached.
+TBD
 
 ## Homework 
-
-**Britive Blogs:**
-
-* [IAM Modernization](https://www.britive.com/resource/blog/identity-access-management-modernization)
-* [Just in Time Zero Standing Privileges](https://www.britive.com/resource/blog/jit-zero-standing-privileges)
-
 
 ## Takeaways 
 
