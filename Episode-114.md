@@ -12,9 +12,9 @@ The Open Digital Rights Language plays a crucial role in managing digital rights
 
 ## Homework 
 
-* [Standard] (https://www.w3.org/TR/odrl-model/)
-* [Dataspaces] (https://docs.internationaldataspaces.org/ids-knowledgebase/dataspace-protocol/overview/model)
-* [Blog] (https://fair-impact.eu/use-cases/advancing-access-interoperability-odrl)
+* [Standard](https://www.w3.org/TR/odrl-model/)
+* [Dataspaces](https://docs.internationaldataspaces.org/ids-knowledgebase/dataspace-protocol/overview/model)
+* [Blog](https://fair-impact.eu/use-cases/advancing-access-interoperability-odrl)
 
 ## Takeaways 
 
