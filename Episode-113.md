@@ -1,4 +1,4 @@
-## Title: MOSIP - Verifiable Credentials
+## Title: MOSIP - Verifiable Credentials Update
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/), CTO [MOSIP](https://mosip.io/)
