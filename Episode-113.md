@@ -9,7 +9,7 @@
 
 ## Description 
 
-MOSIP’s innovative use of verifiable credentials and Bluetooth Low Energy (BLE) will potentially enable citizens to securely share their government identity with verifiers even in environments with no Internet connectivity, which is critical in remote or underserved areas.  Wallet-based credentials like this promise to drive down the cost of national citizen identity credentials for citizens with smart phones. But the standards, technologies, and user expectations are changing fast.  Join us in this episode for a deep dive on how MOSIP sees the current environment for verifiable credentials, and where they are heading. 
+MOSIP’s innovative use of OpenID for Verifiable Presentations over BLE will potentially enable citizens to securely share their government identity with verifiers even in environments with no Internet connectivity, which is critical in remote or underserved areas.  Wallet-based credentials like this promise to decrease cost and improve the security of credentials for citizens with smart phones. But the standards, technologies, user expectations and business models are changing fast. Join us in this episode for a deep dive on how MOSIP sees the current environment for verifiable credentials, and where they are steering their project. 
 
 ## Homework 
 
