@@ -1,7 +1,7 @@
 ## Title: The Many Faces of Delegated Authorization
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [George Fletcher](https://www.linkedin.com/in/gffletch/), Identerati at[Capital One](http://www.capitalone.com/)
+* Guest: [George Fletcher](https://www.linkedin.com/in/gffletch/), Identerati at [Capital One](http://www.capitalone.com/)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
