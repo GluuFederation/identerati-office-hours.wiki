@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Harrison Tang](https://www.linkedin.com/in/tangtalks), Co-Founder / CEO [Spokeo](https://www.spokeo.com/)
-* Guest: [Joe Andrieu](https://www.linkedin.com/in/joe-andrieu-a0528/), Board of Directors [Rebooting the Web of Trust] (https://weboftrust.info/) 
+* Guest: [Joe Andrieu](https://www.linkedin.com/in/joe-andrieu-a0528/), Board of Directors [Rebooting the Web of Trust](https://weboftrust.info/) 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
