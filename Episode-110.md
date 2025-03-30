@@ -1,18 +1,20 @@
-## Title: W3C Credentials?
+## Title: W3C Digital Credentials API: Hero or Hype?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Dr. Daniel Fett](https://www.linkedin.com/in/dr-fett/overlay/about-this-profile/), Security and standardization expert 
+* Guest: [Alen Horvat](https://www.linkedin.com/in/alen-horvat-0418b551/)? 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
-TBD
+There's been a lot of noise recently around the potential adoption of the W3C Digital Credentials API for the EUDI Wallet. While some of the issues addressed by this API can be solved in other ways, it is the only option Dr. Daniel Fett sees for solving the cross-device session fixation vulnerability. Join us on the episode to hear why. 
 
 ## Homework 
 
-* [TBD](.)
+* [Cross-Device Session Fixation and how the DC API solves it](https://danielfett.de/2025/03/10/cross-device-session-fixation/)
+* Linkedin [discussion](https://www.linkedin.com/posts/dr-fett_cross-device-session-fixation-and-how-the-activity-7304788902593089536-8pjd)
 
 
 ## Takeaways 
