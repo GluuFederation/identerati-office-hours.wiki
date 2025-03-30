@@ -1,4 +1,4 @@
-## Title: Token-Based Access Control Demo with ServiceNow 
+## Title: On-Demand Access with TBAC + ServiceNow
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Co-Host: [Vlad Shapiro](https://www.linkedin.com/in/vladislav-shapiro-0392902/), Vice President, Infrastructure Security Technologies Brown Brothers Harriman
