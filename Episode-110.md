@@ -1,4 +1,4 @@
-## Title: W3C Digital Credentials API: Hero or Hype?
+## Title: Is W3C's Credentials API the Future?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Dr. Daniel Fett](https://www.linkedin.com/in/dr-fett/overlay/about-this-profile/), Security and standardization expert 
