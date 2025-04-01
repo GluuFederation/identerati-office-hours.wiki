@@ -15,6 +15,7 @@ In this 100th episode, we'll discuss if a new solution has presented itself: Tok
 ## Homework 
 
 * [Part Two: TBAC or Token Based Access Control -- how is it different?](https://www.linkedin.com/pulse/part-two-tbac-token-based-access-control-how-mike-schwartz-dkjec/)
+* [Slides](https://gluu.co/tbac-top10)
 
 ## Takeaways 
 
