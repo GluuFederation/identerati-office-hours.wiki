@@ -1,7 +1,7 @@
 ## Title: Is TBAC is the Next Big Thing?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Eve Maler](https://www.linkedin.com/in/evemaler/), President, Founder Venn Factory
+* Guest: [Eve Maler](https://www.linkedin.com/in/evemaler/), President, Founder Venn Factory (First appeared [Episode 33](https://github.com/GluuFederation/identerati-office-hours/wiki/Episode-033:-07%E2%80%9025%E2%80%902024-Consent-Is-Dead:-How-Bad-Is-It-Really))
 
 * [Linkedin Event](https://www.linkedin.com/events/7300219451168194562/)
 * [Youtube Video](https://www.youtube.com/watch?v=bVaCB57we-Q)
