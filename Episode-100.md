@@ -21,15 +21,15 @@ In this 100th episode, we'll discuss if a new solution has presented itself: Tok
 
 * ⚡ TBAC resonates with Eve as something that's been there in the background.
 
-* ⚡ Regarding token types... X.509 certificates aren't as easily extendible as JWTs. So although X.509 certificates (or even SAML assertions) are also tokens, JWT's are just a nice convenient (and secure) container for whatever data is needed. 
+* ⚡ Regarding token types... X.509 certificates aren't as easily extendible as JWTs (thanks audience for pointing that out). So although X.509 certificates (or even SAML assertions) are also tokens, JWT's are just a nice convenient (and secure) container for whatever data is needed.
 
-* ⚡ The Venn Factory Founder agreed with the venn diagram (in the slides) showing Workload authorization use cases outnumbering Person and Organization authorization.
+* ⚡ The Venn Factory Founder agreed with Mike's venn diagram (in the slides) showing Workload authorization use cases outnumbering Person and Organization authorization.
 
-* ⚡ If JWTs are the PIP, what does this mean for the architecture? Is there backend data needed? What about revocation? Can the application assemble this data and send it as "unsigned" as a plain JSON payload, i.e. application-asserted data. 
+* ⚡ If JWTs are the PIP, what does this mean for the architecture? What about revocation? Can the application assemble this data and send it as "unsigned" plain JSON payload, i.e. application-asserted data.
 
 * ⚡ If a bundle of tokens (and not the person) is the subject of the authorization request, other questions remain about how TBAC would work: Governance? Policy Lifecycle? Threat Detection capabilities? Reporting/Dashboard? Developer outreach? Intersection with Zero Trust?
 
-* ⚡ Remember "The Fedlet"?
+* ⚡ Sun history question of the month: Remember "The Fedlet"? Why did it have a "The" before the product name?
 
 ## Livestream Audio Archive
 
