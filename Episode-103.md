@@ -1,7 +1,7 @@
 ## Title: Passkey implementation != passkey adoption
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Vincent Delitz](https://www.linkedin.com/in/vincent-delitz), CoFounder of [Corbato](https://www.corbado.com/)
+* Guest: [Vincent Delitz](https://www.linkedin.com/in/vincent-delitz), CoFounder of [Corbado](https://www.corbado.com/)
 * Guest: [Andre Priebe](https://www.linkedin.com/in/andre-priebe/), CTO [iC Consult](http://www.ic-consult.com/)
 
 * [Linkedin Event](.)
