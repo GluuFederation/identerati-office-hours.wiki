@@ -17,6 +17,16 @@ In this 100th episode, we'll discuss if a new solution has presented itself: Tok
 * [Part Two: TBAC or Token Based Access Control -- how is it different?](https://www.linkedin.com/pulse/part-two-tbac-token-based-access-control-how-mike-schwartz-dkjec/)
 * [Slides](https://gluu.co/tbac-top10)
 
+#### Eve Mentioned: 
+
+* David Birch Article [The “Sailing Ship Effect” In Financial Services](https://www.forbes.com/sites/davidbirch/2021/10/05/the-sailing-ship-effect-in-financial-services/)
+
+* CSA Article [Agentic AI Identity Management Approach](https://cloudsecurityalliance.org/blog/2025/03/11/agentic-ai-identity-management-approach)
+
+* Justin Richer Federation Bubble [Webinar](https://carahsoft.zoom.us/rec/play/tH3mbGk5QjWD9XPzSvZYtUBKVvazmy_QUQn9QI9BJAo7Vej7KG-cdYFp_j8bZmeGCXeKiisuPCEzq71H.8JVxZ7R8jMvwSKz5?autoplay=true&startTime=1731610810000)
+
+* [Epiphenomenon](https://en.wikipedia.org/wiki/Epiphenomenon) Wikipedia page 
+
 ## Takeaways 
 
 * ⚡ TBAC resonates with Eve as something that's been there in the background.
