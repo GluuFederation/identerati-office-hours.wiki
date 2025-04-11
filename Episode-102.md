@@ -3,7 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Alex Olivier](https://www.linkedin.com/in/alexolivier/), Co-founder & CPO @ , [Cerbos](http://cerbos.dev/)
 
-* [Linkedin Event](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode102-theriseoftheembeddab7312592393311002625/theater/)
 * [Youtube Video](.)
 
 ## Description 
