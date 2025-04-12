@@ -13,7 +13,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 98 | [Eclipse Decentralized Claims Protocol](https://gluu.co/ioh-wiki-98) | [Peter Koen](https://www.linkedin.com/in/peterkoen/) | [Jim Marino](https://www.linkedin.com/in/jfmarino/) | 
 | 97 | [Patterns and Anti-patterns in Privileged Access Management (PAM)](https://gluu.co/ioh-wiki-97) | [Rainer Hörbe](https://www.linkedin.com/in/rainerhoerbe/) | [Martin Sandren](https://www.linkedin.com/in/martinsandren/) | 
 | 96 | [iShare: Bringing Trust to Data with JWT-Based Access](https://gluu.co/ioh-wiki-96) | [Rajiv Rajani](https://www.linkedin.com/in/rajiv-rajani/) |  |  
-| 95 | [Are JWTs bad for authz?](https://gluu.co/ioh-wiki-95) | [Eli Nestorov](https://www.linkedin.com/in/eli-nestorov/) |  |  |
+| 95 | [Are JWTs bad for authz?](https://github.com/GluuFederation/identerati-office-hours/wiki/Episode-095:-3%E2%80%9013%E2%80%902025-Are-JWTs-bad-for-authz%3F) | [Eli Nestorov](https://www.linkedin.com/in/eli-nestorov/) |  |  |
 | 94 | [The IPSIE Standard: A New Era of Policy Interoperability](https://gluu.co/ioh-wiki-94) | [Travis Tripp](https://www.linkedin.com/in/travis-tripp/) | [Mark Maguire](https://www.linkedin.com/in/mark-maguire-90946714b/) | [Dean Saxe](https://www.linkedin.com/in/deansaxe/) |
 | 93 | [Is TBAC the Future? Gluu, SGNL & Strata Weigh In](https://gluu.co/ioh-wiki-93) | [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/) | [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi/) | 
 | 92 | [Tracking Identity Threats Before They Track You](https://gluu.co/ioh-wiki-92) | [Mark Batchelor](https://www.linkedin.com/in/batchelormark/) | [Amie Dsouza](https://www.linkedin.com/in/amie-amrita-dsouza-48b6537/) |  
