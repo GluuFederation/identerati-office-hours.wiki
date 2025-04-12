@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Dr. Daniel Fett](https://www.linkedin.com/in/dr-fett/overlay/about-this-profile/), Security and standardization expert 
-* Guest: [Alen Horvat](https://www.linkedin.com/in/alen-horvat-0418b551/) ???
+* Guest: 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
