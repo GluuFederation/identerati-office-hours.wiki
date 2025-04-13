@@ -10,7 +10,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 114 | [ ODRL in the AI era](https://gluu.co/ioh-114) | [Joshua Cornejo](https://www.linkedin.com/in/joshuacornejo/) | 
 | 113 | [ Verifiable Credentials Update](https://gluu.co/ioh-113) | [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/) | [SasiKumar Ganesan](https://www.linkedin.com/in/sasikumarganesan/) | 
 | 112 | [Introduce ZSP to support Zero Trust inititatives](https://gluu.co/ioh-112) | [Palak Chheda](https://www.linkedin.com/in/palakchheda/) | [Anuj Sharma](https://www.linkedin.com/in/1anuj/) | 
-| 111 | [Lessons from Failure and a Path Forward](https://gluu.co/ioh-111) | [[Ankit Gupta](https://www.linkedin.com/in/argupta/) | [Gustavo J Gallardo](https://www.linkedin.com/in/ggallard/) | 
+| 111 | [Lessons from Failure and a Path Forward](https://gluu.co/ioh-111) | [Ankit Gupta](https://www.linkedin.com/in/argupta/) | [Gustavo J Gallardo](https://www.linkedin.com/in/ggallard/) | 
 | 110 | [Is W3C's Credentials API the Future?](https://gluu.co/ioh-110) |[Dr. Daniel Fett](https://www.linkedin.com/in/dr-fett/overlay/about-this-profile/) | 
 | 109 | [Federation Challenges of BlueSky and Mastadon](https://gluu.co/ioh-109) | [Aaron Parecki](https://www.linkedin.com/in/aaronparecki) | 
 | 108 | [The Many Faces of Delegated Authorization](https://gluu.co/ioh-108) | [George Fletcher](https://www.linkedin.com/in/gffletch/) | 
