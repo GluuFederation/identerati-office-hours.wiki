@@ -7,6 +7,19 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 114 | [ ODRL in the AI era](https://gluu.co/ioh-114) | [Joshua Cornejo](https://www.linkedin.com/in/joshuacornejo/) | 
+| 113 | [ Verifiable Credentials Update](https://gluu.co/ioh-113) | [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/) | [SasiKumar Ganesan](https://www.linkedin.com/in/sasikumarganesan/) | 
+| 112 | [Introduce ZSP to support Zero Trust inititatives](https://gluu.co/ioh-112) | [Palak Chheda](https://www.linkedin.com/in/palakchheda/) | [Anuj Sharma](https://www.linkedin.com/in/1anuj/) | 
+| 111 | [Lessons from Failure and a Path Forward](https://gluu.co/ioh-111) | [[Ankit Gupta](https://www.linkedin.com/in/argupta/) | [Gustavo J Gallardo](https://www.linkedin.com/in/ggallard/) | 
+| 110 | [Is W3C's Credentials API the Future?](https://gluu.co/ioh-110) |[Dr. Daniel Fett](https://www.linkedin.com/in/dr-fett/overlay/about-this-profile/) | 
+| 109 | [Federation Challenges of BlueSky and Mastadon](https://gluu.co/ioh-109) | [Aaron Parecki](https://www.linkedin.com/in/aaronparecki) | 
+| 108 | [The Many Faces of Delegated Authorization](https://gluu.co/ioh-108) | [George Fletcher](https://www.linkedin.com/in/gffletch/) | 
+| 107 | [Intelligent Vehicle Experience](https://gluu.co/ioh-107) | [Shashank Dhariwal](https://www.linkedin.com/in/shashankdhariwal/) | [Roland Baum](https://www.linkedin.com/in/roland-baum/) | 
+| 106 | [On-Demand Access with TBAC + ServiceNow](https://gluu.co/ioh-106) | [Vlad Shapiro](https://www.linkedin.com/in/vladislav-shapiro-0392902/) | 
+| 105 | [Truth vs. Disinformation in the Age of Generative AI](https://gluu.co/ioh-105) | [Harrison Tang](https://www.linkedin.com/in/tangtalks) | [Joe Andrieu](https://www.linkedin.com/in/joe-andrieu-a0528/) | 
+| 104 | [PAM 101](https://gluu.co/ioh-104) | [Rainer Hörbe](https://www.linkedin.com/in/rainerhoerbe/overlay/about-this-profile/) | 
+| 103 | [Passkey implementation != passkey adoption](https://gluu.co/ioh-103) | [Vincent Delitz](https://www.linkedin.com/in/vincent-delitz) | [Andre Priebe](https://www.linkedin.com/in/andre-priebe/) | 
+| 102 | [Bringing Trust to Data with JWT‐Based Access](https://gluu.co/ioh-102) | [Mike Schwartz](https://www.linkedin.com/in/nynymike/) | [Rajiv Rajani](https://www.linkedin.com/in/rajiv-rajani/) | 
 | 101 | [The Future of Education & Workforce Credentials](https://gluu.co/ioh-101) | [Kerri Lemoie, PhD](https://www.linkedin.com/in/kerri-lemoie/) | [Dmitri Zagidulin](https://www.linkedin.com/in/dmitrizagidulin/) | 
 | 100 | [Is TBAC the Next Big Thing?](https://gluu.co/ioh-100)  | [Eve Maler](https://www.linkedin.com/in/evemaler) |  
 | 99 | [OpenID Provider Commands: New JWT Tokens for RP Acct Mgt](https://gluu.co/ioh-99) | [Dick Hardt](https://www.linkedin.com/in/dickhardt/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) | 
