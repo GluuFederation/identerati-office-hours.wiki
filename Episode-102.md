@@ -21,7 +21,19 @@ Whether you're a CISO focused on governance, a developer optimizing externalized
 
 ## Takeaways 
 
-TBD
+* ⚡ CON: the PDP must have a connection to backend data to make decisions. But it isn't a problem for many policies that don't need access to external data, for example in the front-end. 
+
+* ⚡ CON: its hard to customize IDP tokens. But it wouldn't be if you used Gluu Flex... or some other IDP that is good at orchestrating identity flows and enriching tokens. 
+
+* ⚡ CON: with distributed PDPs its hard to deliver updated policies and collect audit logs? But it wouldn't be if your organization uses enterprise tools purpose built for this challenge.
+
+* ⚡ PRO: Speed / Latency - embeddable PDPs offer sub millisecond response to authorization requests. Network round trip delays are not acceptable for front end web or mobile developers. 
+
+* ⚡ PRO: With the introduction of WASM, we finally can run a PDP in the browser. These PDPs are relatively small in size: Cerbos ePDP is < 1M. The Cedarling is < 2M. 
+
+* ⚡ PRO: Less infrastructure. These PDPs don't require a Linux container running with a JSON/REST interface. 
+
+* ⚡ PRO: Developer friendly--use native language import, and call PDP functions like authorize. For example, import the PDP using NPM, like any other Javascript library. 
 
 ## Livestream Audio Archive
 
