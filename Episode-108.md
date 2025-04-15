@@ -3,8 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [George Fletcher](https://www.linkedin.com/in/gffletch/), Identerati at [Capital One](http://www.capitalone.com/)
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/feed/update/urn:li:ugcPost:7312595394616598529/)
+* [Youtube Video](https://www.youtube.com/watch?v=F2BUjjhwQCc)
 
 ## Description 
 
@@ -21,6 +21,8 @@ In an world where the AI agents (🤖, 🤖 , 🤖 ...) might outnumber the huma
 ## Homework 
 
 * Linkedin Post (Feb-2024): [𝗔𝗿𝗲 𝗗𝗲𝗹𝗲𝗴𝗮𝘁𝗶𝗼𝗻 𝗮𝗻𝗱 𝗢𝗻-𝗯𝗲𝗵𝗮𝗹𝗳-𝗼𝗳 𝘁𝘄𝗼 𝘀𝗶𝗱𝗲𝘀 𝗼𝗳 𝘁𝗵𝗲 𝘀𝗮𝗺𝗲 𝘂𝘀𝗲 𝗰𝗮𝘀𝗲?](https://www.linkedin.com/posts/gffletch_delegation-oauth-onbehalfof-activity-7296621439502200833-XRTz?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAArUy4Bb5Ha4b5n1mmyBhevew7nxXkSV14)
+
+* Linkedin Article (Apr-2025): [Delegating Your Personas: As-Known-As Delegation](https://www.linkedin.com/pulse/delegating-your-personas-as-known-as-delegation-jen-schreiber-59ubc)
 
 * Linkedin Thread (Feb-2024): [Some thoughts on how to obtain an on-behalf-of token.](https://www.linkedin.com/posts/gffletch_onbehalfof-oauth-delegation-activity-7300155778294845441-qAkr?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAArUy4Bb5Ha4b5n1mmyBhevew7nxXkSV14)
 
