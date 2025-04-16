@@ -4,8 +4,9 @@
 * Guest: [Harrison Tang](https://www.linkedin.com/in/tangtalks), Co-Founder / CEO [Spokeo](https://www.spokeo.com/)
 * Guest: [Joe Andrieu](https://www.linkedin.com/in/joe-andrieu-a0528/), Board of Directors [Rebooting the Web of Trust](https://weboftrust.info/) 
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+#### Channels
+* [Linkedin Event](https://www.linkedin.com/events/episode105-truthvs-disinformati7312593718652346368/theater/)
+* [Youtube Video](https://www.youtube.com/live/O1U_xRlwIqI?si=pw1fg3RsE88_GMOF)
 
 ## Description 
 
