@@ -3,6 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Joshua Cornejo](https://www.linkedin.com/in/joshuacornejo/), Enterprise Knowledge Graph Consultant [agnos.ai](https://agnos.ai/)
 
+#### Channels
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
