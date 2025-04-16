@@ -5,8 +5,8 @@
 * Guest: [Andre Priebe](https://www.linkedin.com/in/andre-priebe/), CTO [iC Consult](http://www.ic-consult.com/)
 
 #### Channels
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode103-passkeyimplementatio7312592859948322816/theater/)
+* [Youtube Video](https://www.youtube.com/live/OEBPvMwIS0w?si=-DKevtk6_hkgLrMH)
 
 ## Description 
 
