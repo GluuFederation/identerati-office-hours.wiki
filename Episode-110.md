@@ -4,8 +4,9 @@
 * Guest: [Dr. Daniel Fett](https://www.linkedin.com/in/dr-fett/overlay/about-this-profile/), Security and standardization expert 
 * Guest: 
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+#### Channels
+* [Linkedin Event](https://www.linkedin.com/events/episode110-isw3c-scredentialsap7312596305124499457/theater/)
+* [Youtube Video](https://www.youtube.com/live/XDVzrGm2LB0?si=YpppZl6J07JhMy8K)
 
 ## Description 
 
