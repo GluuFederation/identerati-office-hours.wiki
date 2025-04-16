@@ -3,7 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Co-Host: [Vlad Shapiro](https://www.linkedin.com/in/vladislav-shapiro-0392902/), Vice President, Infrastructure Security Technologies Brown Brothers Harriman
 
-* [Linkedin Event](.)
+#### Channels
+* [Linkedin Event](https://www.linkedin.com/events/episode106-on-demandaccesswitht7312594228046413824/theater/)
 * [Youtube Video](.)
 
 ## Description 
