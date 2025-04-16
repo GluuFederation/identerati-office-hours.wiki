@@ -4,8 +4,9 @@
 * Guest: [Ankit Gupta](https://www.linkedin.com/in/argupta/), Cyber Security Advisory, Co-founder 
 * Guest: [Gustavo J Gallardo](https://www.linkedin.com/in/ggallard/), Founder @ [Identicum](https://identicum.com/)
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+#### Channels
+* [Linkedin Event](https://www.linkedin.com/events/episode111-iam-lessonsfromfailu7312596761938653185/theater/)
+* [Youtube Video](https://www.youtube.com/live/9PAY1VsIBIg?si=Bnzv8Kumfag36679)
 
 ## Description 
 
