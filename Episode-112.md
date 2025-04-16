@@ -4,8 +4,9 @@
 * Guest: [Palak Chheda](https://www.linkedin.com/in/palakchheda/), Identity | Cloud Access | Security [Britive](https://www.britive.com/)
 * Guest: [Anuj Sharma](https://www.linkedin.com/in/1anuj/), Director [ProIdentity](https://proidentity.com.au/)
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+#### Channels
+* [Linkedin Event](https://www.linkedin.com/events/episode112-introducezsptosuppor7312597250935795712/theater/)
+* [Youtube Video](https://www.youtube.com/live/eGOODC_1qtU?si=zoXkDcg_-HJh4p-Y)
 
 ## Description 
 
