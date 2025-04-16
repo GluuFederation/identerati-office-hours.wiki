@@ -4,8 +4,9 @@
 * Guest: [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/), CTO [MOSIP](https://mosip.io/)
 * Guest: [SasiKumar Ganesan](https://www.linkedin.com/in/sasikumarganesan/), Head of Engineering [MOSIP](https://mosip.io/)
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+#### Channels
+* [Linkedin Event](https://www.linkedin.com/events/episode113-mosip-verifiablecred7312597875945783297/theater/)
+* [Youtube Video](https://www.youtube.com/live/y5q1D6wxI9Y?si=MWtDswmx7deiLOjY)
 
 ## Description 
 
