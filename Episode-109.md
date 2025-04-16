@@ -3,8 +3,9 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Aaron Parecki](https://www.linkedin.com/in/aaronparecki), Director of Identity Standards at Okta
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+#### Channels
+* [Linkedin Event](https://www.linkedin.com/events/episode109-federationchallenges7312595857357357056/theater/)
+* [Youtube Video](https://www.youtube.com/live/qjW67eIIHPg?si=PX3_cArMmK_GKsf8)
 
 ## Description 
 
