@@ -3,6 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [George Fletcher](https://www.linkedin.com/in/gffletch/), Identerati at [Capital One](http://www.capitalone.com/)
 
+#### Channels
 * [Linkedin Event](https://www.linkedin.com/feed/update/urn:li:ugcPost:7312595394616598529/)
 * [Youtube Video](https://www.youtube.com/watch?v=F2BUjjhwQCc)
 
