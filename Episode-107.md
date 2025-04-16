@@ -4,8 +4,9 @@
 * Guest: [Shashank Dhariwal](https://www.linkedin.com/in/shashankdhariwal/), Biometrics | Artificial Intelligence | Thought Leader, [Continental](http://www.continental-careers.com/)
 * Guest: [Roland Baum](https://www.linkedin.com/in/roland-baum/), Founder, [Umbrella Associates](https://www.umbrella.associates/)
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+#### Channels
+* [Linkedin Event](https://www.linkedin.com/events/107-intelligentvehicleexperienc7312594914217730048/theater/)
+* [Youtube Video](https://www.youtube.com/live/yekg9vLKbNQ?si=UJtFes8OojcKhJcM)
 
 ## Description 
 
