@@ -2,6 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [George Fletcher](https://www.linkedin.com/in/gffletch/), Identerati at [Capital One](http://www.capitalone.com/)
+* Co-Guest: [Jen Schreiber](https://www.linkedin.com/in/jischr), Sr Software Engineer, Identity at Workday
 
 #### Channels
 * [Linkedin Event](https://www.linkedin.com/feed/update/urn:li:ugcPost:7312595394616598529/)
