@@ -52,3 +52,7 @@ With the increasing demand for secure, seamless digital experiences, passkeys, g
 ## Livestream Audio Archive
 
 [here](https://drive.google.com/file/d/1BPOLh9G9PPVtGTETFGtziEr8NbVG4zo4/view?usp=drive_link)
+
+## Token of the week
+
+![OFFPAD](https://github.com/user-attachments/assets/a8c00f28-1cc4-4847-8571-b4a2d6eeef02)
