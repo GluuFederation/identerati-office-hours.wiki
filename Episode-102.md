@@ -38,4 +38,4 @@ Whether you're a CISO focused on governance, a developer optimizing externalized
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/14iNuCYStPqOPm18AthMDCBaxslPyrM2V/view?usp=drive_link)
