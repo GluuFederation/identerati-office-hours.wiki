@@ -4,7 +4,6 @@
 * Guest: [Alex Olivier](https://www.linkedin.com/in/alexolivier/), Co-founder & CPO @ , [Cerbos](http://cerbos.dev/)
 
 #### Channels
-* [Linkedin Event](https://www.linkedin.com/events/episode102-theriseoftheembeddab7312592393311002625/theater/)
 * [Youtube Video](https://www.youtube.com/live/8TRYZJ8VnL4?si=1QLLLwAGvJHVgpoB)
 
 ## Description 
