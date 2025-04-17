@@ -5,7 +5,7 @@
 * Co-Guest: [Jen Schreiber](https://www.linkedin.com/in/jischr), Sr Software Engineer, Identity at Workday
 
 #### Channels
-* [Linkedin Event](https://www.linkedin.com/feed/update/urn:li:ugcPost:7312595394616598529/)
+* [Linkedin Event](https://www.linkedin.com/events/episode108-themanyfacesofdelega7312595393303703552/theater/)
 * [Youtube Video](https://www.youtube.com/watch?v=F2BUjjhwQCc)
 
 ## Description 
