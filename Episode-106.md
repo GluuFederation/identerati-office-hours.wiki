@@ -4,7 +4,7 @@
 * Co-Host: [David Brossard](https://www.linkedin.com/in/davidbrossard), CTO at Axiomatics
 
 #### Channels
-* [Linkedin Event](https://www.linkedin.com/events/7318698094647222272/comments/)
+* [Linkedin Event](https://www.linkedin.com/events/7318698094647222272)
 * [Youtube Video](https://www.youtube.com/live/vrRBXro56DE?si=Ux_-eD753q2TWA2U)
 
 ## Description 
