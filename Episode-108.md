@@ -22,6 +22,8 @@ In an world where the AI agents (🤖, 🤖 , 🤖 ...) might outnumber the huma
 
 ## Homework 
 
+* [What Agentic Software Really Means: It’s Not Autonomy, It’s Delegation](https://gluu.co/agentic-mike), blog
+
 * Linkedin Post (Feb-2024): [𝗔𝗿𝗲 𝗗𝗲𝗹𝗲𝗴𝗮𝘁𝗶𝗼𝗻 𝗮𝗻𝗱 𝗢𝗻-𝗯𝗲𝗵𝗮𝗹𝗳-𝗼𝗳 𝘁𝘄𝗼 𝘀𝗶𝗱𝗲𝘀 𝗼𝗳 𝘁𝗵𝗲 𝘀𝗮𝗺𝗲 𝘂𝘀𝗲 𝗰𝗮𝘀𝗲?](https://www.linkedin.com/posts/gffletch_delegation-oauth-onbehalfof-activity-7296621439502200833-XRTz?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAArUy4Bb5Ha4b5n1mmyBhevew7nxXkSV14)
 
 * Linkedin Article (Apr-2025): [Delegating Your Personas: As-Known-As Delegation](https://www.linkedin.com/pulse/delegating-your-personas-as-known-as-delegation-jen-schreiber-59ubc)
