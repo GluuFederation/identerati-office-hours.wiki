@@ -14,6 +14,8 @@ How does PAM work? When is it helpful? Who are the main vendors? Why is it not g
 
 ## Homework 
 
+* No homework today! Horray! 
+
 ## Takeaways 
 
 TBD
