@@ -10,6 +10,8 @@
 
 How does PAM work? When is it helpful? Who are the main vendors? Why is it not going away? 
 
+[Mike Schwartz](https://www.linkedin.com/company/100973771/admin/page-posts/published/?share=true#) asserts that PAM is proof that we've previously failed at authorization--each PAM solution offers operational improvement over a bunch of one-offs. So while every PAM solution has a ton of actual business value--PAM systems by definition have no incentive to fix our failed authz architecture.  In this episode, Rainer will re-introduce us to PAM, so perhaps with fresh eyes Mike can reassess his cynicism.
+
 ## Homework 
 
 ## Takeaways 
