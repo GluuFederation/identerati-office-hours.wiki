@@ -21,8 +21,14 @@ The rise use of generative AI raises significant challenges around disinformatio
 
 ## Takeaways 
 
-TBD
+* ⚡  Misinformation: false information spread by people who think it's true; Disinformation: false information spread by people who know its false for malicious intent; Malinformation: true information spread with malicious intent (for example publishing an activist's home address)
+
+* ⚡ Trust is built over time through repeated interactions and consistent behavior, to creat a mutually beneficial outcome (i.e. a "win-win") 
+
+* ⚡ While LLMs have defeated liveness detection (the best AI detection tools are only 95% effective), they can't defeat algorithmic protections like cryptography (or solve chess problems).
+
+* ⚡ The benefit of open standards for wallets is the potential for credential diversity. Joe pointed out that the Web was better then AOL and Compuserve because of the unmatchable amount of content. Perhaps with open standards, we'll see a profusion of new credentials to solve problems like disinformation. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1qX0FJInXT6GNbX74A0BxsAG8J5DvdGgS/view?usp=drive_link)
