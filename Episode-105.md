@@ -6,7 +6,7 @@
 
 #### Channels
 * [Linkedin Event](https://www.linkedin.com/events/episode105-truthvs-disinformati7312593718652346368/theater/)
-* [Youtube Video](https://www.youtube.com/live/O1U_xRlwIqI?si=pw1fg3RsE88_GMOF)
+* [Youtube Video](https://www.youtube.com/live/O1U_xRlwIqI?si=8fdLTtbtBojqH-mD)
 
 ## Description 
 
