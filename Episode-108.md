@@ -46,4 +46,4 @@ In an world where the AI agents (🤖, 🤖 , 🤖 ...) might outnumber the huma
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1DsTWCb9s2kl-jGh8_gZJJdMY9fyxb5Lk/view?usp=drive_link)
