@@ -23,6 +23,14 @@ Federated social networks are trying to solve some interesting dynamic trust cha
 
 * [IETF 122 Slides](https://datatracker.ietf.org/meeting/122/materials/slides-122-oauth-sessa-oauth-client-id-scheme-01)
 
+## More links from the show:
+
+Follow aaron on Mastodon: `https://aaronparecki.com/@aaronpk` or BlueSky: `@aaronpk.com`
+
+* [DPoP RFC 9449](https://datatracker.ietf.org/doc/html/rfc9449)
+
+* [OAuth 2.0 for Browser-Based Applications](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-browser-based-apps) (Draft 24)
+
 ## Takeaways 
 
 * TBD 
