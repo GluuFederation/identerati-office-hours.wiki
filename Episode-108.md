@@ -51,8 +51,7 @@ In an world where the AI agents (🤖, 🤖 , 🤖 ...) might outnumber the huma
 
 ### authzen Diagram
 
-![authzen](https://github.com/user-attachments/assets/9d0b1ae7-01c1-467c-8e5b-9ccdceca226a)
-
+![authzen](https://github.com/user-attachments/assets/2eff8eb8-27fd-478a-96ea-7056990c589b)
 
 ## Livestream Audio Archive
 
