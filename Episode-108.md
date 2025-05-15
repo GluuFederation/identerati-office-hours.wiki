@@ -44,6 +44,16 @@ In an world where the AI agents (🤖, 🤖 , 🤖 ...) might outnumber the huma
 
 * ⚡ Bespoke solutions are the typical current workaround. But this leaves gaps in audit logs, inconsistent applications, and difficulty scaling. 
 
+### oauth chaining Diagram
+
+![oauth-identity-chaining](https://github.com/user-attachments/assets/5f2c7aae-d21f-4632-8cd5-ca63345832fc)
+
+
+### authzen Diagram
+
+![authzen](https://github.com/user-attachments/assets/9d0b1ae7-01c1-467c-8e5b-9ccdceca226a)
+
+
 ## Livestream Audio Archive
 
 [here](https://drive.google.com/file/d/1DsTWCb9s2kl-jGh8_gZJJdMY9fyxb5Lk/view?usp=drive_link)
