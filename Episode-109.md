@@ -43,4 +43,4 @@ Follow aaron on Mastodon: `https://aaronparecki.com/@aaronpk` or BlueSky: `@aaro
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1ee52KlFzSOobaZdgh3lItmPIZw8kAhiY/view?usp=drive_link)
