@@ -33,7 +33,13 @@ Follow aaron on Mastodon: `https://aaronparecki.com/@aaronpk` or BlueSky: `@aaro
 
 ## Takeaways 
 
-* TBD 
+* ⚡ It's the mobile and web clients of end users that raise issues for dynamic client registration in Bluesky and Mastodon federations. These are in general untrusted public clients, registering without a software statement (or other token) to convey trust. 
+
+* ⚡ Use of a metadata URI for the purpose of client identity makes sense--this way the client can specify where it stores its keys, and other metadata (what scopes it needs). 
+
+* ⚡ Bluesky uses very advanced OAuth features, like DPoP and asymetric client authentation. 
+
+* ⚡ If these are untrusted clients, they don't have a lot of long term value. Without a software statement presented during registration, there is not any information you can trust. It's hard to map any meaningful policy to client data--so if you never use the client info for security, you should aggressively vaccuum inactive clients. 
 
 ## Livestream Audio Archive
 
