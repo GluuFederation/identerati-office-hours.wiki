@@ -1,7 +1,7 @@
 ## Title: IAM at 2035: A Future Guide to Identity Security
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Simon Moffatt](https://www.linkedin.com/in/simonmoffatt/)
+* Guest: [Simon Moffatt](https://www.linkedin.com/in/simonmoffatt/), Author, Founder of Cyber Hut
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
