@@ -1,4 +1,4 @@
-## Title: ODRL in the AI era
+## Title: Digital Rights in the Age of AI Agents
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Joshua Cornejo](https://www.linkedin.com/in/joshuacornejo/), Enterprise Knowledge Graph Consultant [agnos.ai](https://agnos.ai/)
