@@ -3,6 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Ken Huang](https://www.linkedin.com/in/kenhuang8/), AI and Cybersecurity Expert 
 
+## Channels
+
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
