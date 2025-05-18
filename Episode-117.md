@@ -11,11 +11,11 @@
 ## Description 
 
 The OWASP Agentic AI Protocol provides a protocol for agent identity and discovery:
-✅ DNS-inspired universal registry for AI agents
-✅ PKI-based identity verification (X.509) for trust
-✅ Capability-aware discovery (find agents by what they do!)
-✅ Protocol-agnostic design (A2A, MCP, ACP & more)
-✅ Threat Analysis using MAESTRO Agentic AI Threat Modeling framework
+* ✅ DNS-inspired universal registry for AI agents
+* ✅ PKI-based identity verification (X.509) for trust
+* ✅ Capability-aware discovery (find agents by what they do!)
+* ✅ Protocol-agnostic design (A2A, MCP, ACP & more)
+* ✅ Threat Analysis using MAESTRO Agentic AI Threat Modeling framework
 
 Could a protocol like this provide a path towards building interoperable, trustworthy, and scalable AI ecosystems that can work together seamlessly across platforms and organizations? Join us to find out! 
 
