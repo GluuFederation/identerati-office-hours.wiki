@@ -1,14 +1,25 @@
 ## Title: 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), 
+* Guest: [Ken Huang](https://www.linkedin.com/in/kenhuang8/), AI and Cybersecurity Expert 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
+The OWASP Agentic AI Protocol provides a protocol for agent identity and discovery:
+✅ DNS-inspired universal registry for AI agents
+✅ PKI-based identity verification (X.509) for trust
+✅ Capability-aware discovery (find agents by what they do!)
+✅ Protocol-agnostic design (A2A, MCP, ACP & more)
+✅ Threat Analysis using MAESTRO Agentic AI Threat Modeling framework
+
+Could a protocol like this provide a path towards building interoperable, trustworthy, and scalable AI ecosystems that can work together seamlessly across platforms and organizations? Join us to find out! 
+
 ## Homework 
+
+* White Paper: [Agent Name Service (ANS) for Secure Al Agent Discovery v1.0](https://genai.owasp.org/resource/agent-name-service-ans-for-secure-al-agent-discovery-v1-0/)
 
 ## Takeaways 
 
