@@ -9,12 +9,12 @@
 
 ## Description 
 
-...
+"Identity" is a cybersecurity cottage industry. And while uniquely naming things--like people and software entities--is clearly important for audit records, we shouldn't conflate naming with access control. Alan is a long-time access control expert, who proposed [ZBAC](https://www.researchgate.net/publication/292018749_From_ABAC_to_ZBAC_The_evolution_of_access_control_models) in 2010, which was perhaps before its time. In this episode, we're going to use the context of the recent letter from Chase CISO Patrick Opet to discuss the challenges of modern access control which crosses domain boundaries. Is federation unnecessary? Or are the expectations for the problems it solves too expansive? Prof Karp always has an interesting opinion on these things! Join us to find out! 
 
 ## Homework 
 
-* [?](.)
-* [?](.)
+* [An open letter to third-party suppliers from Patrick Opet, Chase CISO](https://www.jpmorgan.com/technology/technology-blog/open-letter-to-our-suppliers)
+* [Mike Schwartz's response to the above](https://gluu.co/opet-response)
 
 
 ## Takeaways 
