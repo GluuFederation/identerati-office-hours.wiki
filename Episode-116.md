@@ -1,16 +1,20 @@
-## Title: 
+## Title: Replays Rejected: Fortifying Microservices Against Stolen Tokens
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), 
+* Guest: [Mert Coskuner](.), 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
-TBD
+At the OAuth Security Workshop 2025, Mert and [Naveem](https://www.linkedin.com/in/naveencm4u/) co-presented a session titled "Enhancing Security with Transaction Tokens," where they introduced a novel approach to mitigating cookie theft and replay attacks in microservices architectures. This method involves the use of Transaction Tokens (TraTs)—narrowly scoped, time-limited tokens exchanged at the CDN level. These tokens are validated locally and bound to specific services, thereby reducing the risk of replay attacks and minimizing latency associated with centralized session validators. This innovative strategy is currently progressing through the IETF OAuth Working Group. 
+
+If you're attending Identiverse this year, they will also be presenting this topic Wednesday, June 4, Mandalay Bay H at 4:35 pm - 5 pm.
 
 ## Homework 
+
+* No homework this week! 
 
 ## Takeaways 
 
