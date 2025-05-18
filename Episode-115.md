@@ -1,16 +1,20 @@
 ## Title: Something about NHI 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), 
+* Guest: [Paresh Bhaya](https://www.linkedin.com/in/paresh-bhaya/), Co-Founder at [Natoma](https://www.natoma.id/)
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
-TBD
+The true power of AI agents is realized when they’re connected to your internal data and services. But integrating LLMs and agents into enterprise environments introduces significant challenges—particularly around security risks and weak security postures. In this podcast, we’ll take a deep dive into the MCP (Model Context Protocol) and explore how it can be used to safely and efficiently unleash the capabilities of AI agents within an enterprises.
 
 ## Homework 
+
+* [Anthropic MCP announcement](https://www.anthropic.com/news/model-context-protocol)
+* [Why MCP Won](https://www.latent.space/p/why-mcp-won)
+* [MCP Authz](https://developers.cloudflare.com/agents/model-context-protocol/authorization/)
 
 ## Takeaways 
 
