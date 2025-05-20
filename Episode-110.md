@@ -19,7 +19,13 @@
 
 ## Takeaways 
 
-TBD
+* ⚡ A car key is the best example of capabilities based access control--you're car doesn't care who you are. You have the key--it turns on. If you've give someone your key--you've delegated the capability to drive your car. 
+
+* ⚡ If you base access control on identity, people will share credentials. 
+
+* ⚡ JWT tokens are well suited to convey capabilities, especially across domain boundaries. 
+
+* ⚡ Capability based access control is better suited to protect privacy. You may need reference identifiers to track back a transaction to the original domain. But you don't necessarily need the human identity data. 
 
 ## Livestream Audio Archive
 
