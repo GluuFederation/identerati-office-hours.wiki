@@ -4,8 +4,8 @@
 * Guest: [Alan Karp](https://www.linkedin.com/in/alanhkarp/), Distributed Systems Architect 
 
 #### Channels
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode1110-federatingidentityi7329868758703886336/theater/)
+* [Youtube Video](https://www.youtube.com/live/v3TRnN0gHOw?si=SHzBqeHJ2_wcMJ_T)
 
 ## Description 
 
