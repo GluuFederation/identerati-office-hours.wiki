@@ -14,22 +14,18 @@ In this episode, we’ll dive into the hard-earned truths behind identity and ac
 
 ### Working List top 10
 
-1. Lacking executive support 
-2. Lack of governance model to align all stakeholders, also a vision about how it fits together
-3. Over-scoped: not starting from small success--which gives you value to build on
-4. Applying change-management that doesn't apply to IDM -- how to move code from qa to prod?
-5. Building a culture of security -- make sure there is stakeholder engagement support
-6. Bad data 
-7. Lack of management around software identity, service accounts
-8. Lack of competence in secrets management / lifecycle
 
-## Homework 
-
-* No homework this week!
 
 ## Takeaways 
 
-TBD
+* ⚡ Make sure you have leadership fully on-board before you start your big identity project. 
+* ⚡ Lack of governance model to align all stakeholders, also a vision about how it fits together
+* ⚡ Over-scoped: not starting from small success--which gives you value to build on
+* ⚡ Applying change-management that doesn't apply to IDM -- how to move code from qa to prod?
+* ⚡ Building a culture of security -- make sure there is stakeholder engagement support
+* ⚡ Bad data 
+* ⚡ Lack of management around software identity, service accounts
+* ⚡ Lack of competence in secrets management / lifecycle
 
 ## Livestream Audio Archive
 
