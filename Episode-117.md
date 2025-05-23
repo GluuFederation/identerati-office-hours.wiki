@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode117-agentnameservice-ans7329960344192196608/theater/)
+* [Youtube Video](https://www.youtube.com/live/x59V_Wp6AFY?si=DJgkG7kFUT2M0b3C)
 
 ## Description 
 
