@@ -4,8 +4,8 @@
 * Guest: [Joshua Cornejo](https://www.linkedin.com/in/joshuacornejo/), Enterprise Knowledge Graph Consultant [agnos.ai](https://agnos.ai/)
 
 #### Channels
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode114-digitalrightsintheag7329916854846529536/theater/)
+* [Youtube Video](https://www.youtube.com/live/bS6uPiaJUxY?si=0l5rUHwxiu1sLZoE)
 
 ## Description 
 
