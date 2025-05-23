@@ -3,8 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Simon Moffatt](https://www.linkedin.com/in/simonmoffatt/), Author, Founder of Cyber Hut
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode118-iamat2035-afuturegui7329934710011240448/theater/)
+* [Youtube Video](https://www.youtube.com/live/F9gwHKvVgP4?si=Ovd2JCBif4AR-6Fw)
 
 ## Description 
 
