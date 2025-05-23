@@ -19,13 +19,13 @@ In this episode, we’ll dive into the hard-earned truths behind identity and ac
 ## Takeaways 
 
 * ⚡ Make sure you have leadership fully on-board before you start your big identity project. 
-* ⚡ Lack of governance model to align all stakeholders, also a vision about how it fits together
-* ⚡ Over-scoped: not starting from small success--which gives you value to build on
-* ⚡ Applying change-management that doesn't apply to IDM -- how to move code from qa to prod?
-* ⚡ Building a culture of security -- make sure there is stakeholder engagement support
-* ⚡ Bad data 
-* ⚡ Lack of management around software identity, service accounts
-* ⚡ Lack of competence in secrets management / lifecycle
+* ⚡ Define a governance model to align all stakeholders, also a vision about how it fits together.
+* ⚡ Beware of over-scoped projects: start from small success--which gives you value to build on.
+* ⚡ Beware of applying a change-management paradigm that doesn't apply to IDM. For example, do you use prod users in QA? 
+* ⚡ Build a culture of security -- make sure there is stakeholder engagement support
+* ⚡ Understand you underlying data. All identity systems rely on good data. Right Radiant Logic?  
+* ⚡ Don't forget to manage software identity and service accounts, even though that industry is embryonic. 
+* ⚡ Invest in secrets management and lifecycle. For example, how do you manage private keys for signing and MTLS? 
 
 ## Livestream Audio Archive
 
