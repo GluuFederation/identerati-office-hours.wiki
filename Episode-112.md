@@ -32,4 +32,4 @@ ZSP ensures that even in the event of a compromise, the blast radius will be lim
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/drive/folders/1vh5HCMyroCS3QhuNbdTbivYFmotP7GdO?usp=drive_link)
