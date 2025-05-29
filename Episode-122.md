@@ -18,7 +18,7 @@ Cedar’s simple and intuitive syntax supports common authorization use-cases wi
 * White Paper [Cedar: A New Language for Expressive, Fast, Safe, and
 Analyzable Authorization](https://arxiv.org/pdf/2403.04651)
 * Video [Neha Rungta Keynote ICSE2025: Engineering correctness for a domain](https://youtu.be/0NE_oTXoOCE)
-* [A gentle introduction to automated reasoning](https://www.amazon.science/blog/a-gentle-introduction-to-automated-reasoning)
+* Amazon Science Article (Background): [A gentle introduction to automated reasoning](https://www.amazon.science/blog/a-gentle-introduction-to-automated-reasoning)
 
 ## Takeaways 
 
