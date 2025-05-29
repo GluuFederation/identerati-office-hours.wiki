@@ -3,6 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Stan Bounev](https://www.linkedin.com/in/stanbounev), VP Cybersecurity AI @ BlueLabel | Former Founder and CEO @ VeriClouds
 
+## Channels
+
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
