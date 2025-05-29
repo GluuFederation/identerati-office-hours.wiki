@@ -1,7 +1,8 @@
 ## Title: Replays Rejected: Fortifying Microservices Against Stolen Tokens
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Mert Coskuner](.), 
+* Guest: [Mert Coskuner](https://www.linkedin.com/in/mcoskuner/), Principal Product Security Engineer at Yahoo
+* Guest: [Naveen CM](https://www.linkedin.com/in/naveencm4u/), Senior Principal Software Engineer at Yahoo 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
