@@ -1,14 +1,24 @@
-## Title: Auth0 guy
+## Title: Cedar v. Rego v. OpenFGA
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), 
+* Guest: [Neha Rungta](https://www.linkedin.com/in/neharungta/), Applied Science Director, AWS Identity
+* Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Product Manager & Software Architect
+
+## Channels 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
+Cedar’s simple and intuitive syntax supports common authorization use-cases with readable policies, naturally leveraging concepts from role-based, attribute-based, and relation-based access control models. In this episode we'll discuss a paper that compares Cedar to two open-source languages: OpenFGA and Rego. And why the subjective conclusion is that Cedar has equally or more readable policies, and objectively better performance. 
+
 ## Homework 
+
+* White Paper [Cedar: A New Language for Expressive, Fast, Safe, and
+Analyzable Authorization](https://arxiv.org/pdf/2403.04651)
+* Video [Neha Rungta Keynote ICSE2025: Engineering correctness for a domain](https://youtu.be/0NE_oTXoOCE)
+* [A gentle introduction to automated reasoning](https://www.amazon.science/blog/a-gentle-introduction-to-automated-reasoning)
 
 ## Takeaways 
 
