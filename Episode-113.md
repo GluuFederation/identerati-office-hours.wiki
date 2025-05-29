@@ -17,7 +17,7 @@ MOSIP’s innovative use of OpenID for Verifiable Presentations over BLE will po
 * Biometric Update Article: [MOSIP implementation pilot with BioEnable biometrics nears successful completion](https://www.biometricupdate.com/202308/mosip-implementation-pilot-with-bioenable-biometrics-nears-successful-completion)
 * [Sample MOSIP Verifiable Credential](https://github.com/mosip/documentation/blob/1.2.0/docs/verified-credentials.md?utm_source=chatgpt.com)
 * [OpenID for Verifiable Presentations over BLE - draft 00](https://openid.net/specs/openid-4-verifiable-presentations-over-ble-1_0.html)
-* [Inji Wallet Features](https://docs.inji.io/inji-wallet/inji-mobile/functional-overview/features?utm_source=chatgpt.com)
+* [Inji Wallet Features](https://docs.inji.io/inji-wallet/inji-mobile)
 * [Tuvali MOSIP Module](https://docs.inji.io/inji-wallet/inji-mobile/technical-overview/integration-guide/tuvali) 
 
 ## Takeaways 
