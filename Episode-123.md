@@ -1,4 +1,4 @@
-## Title: Outsiders Within: Managing Risk and Access in the Extended Enterprise
+## Title: Outsiders Within: Managing Access in the Extended Enterprise
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Tuhin Banerjee](https://www.linkedin.com/in/tuhinbanerjee01/), Senior Director, Professional Services, Saviynt 
