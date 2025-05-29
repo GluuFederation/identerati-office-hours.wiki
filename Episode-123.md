@@ -15,7 +15,7 @@ In today’s hyper-connected business landscape, the lines between internal and 
 
 This shift has made third-party access governance (TPAG) a board-level concern, especially as high-profile breaches increasingly trace back to compromised vendor accounts. The 2023 IBM Cost of a Data Breach Report revealed that breaches involving third parties cost 25% more on average than those involving internal actors.
 
-The Challenge: High Access, Low Visibility, Managing the extended enterprise introduces complex challenges:
+The Challenge: High Access, Low Visibility--managing the extended enterprise introduces complex challenges:
 
 1. Fragmented Identity Lifecycle: Unlike employees, external users aren't consistently onboarded through HR systems, resulting in inconsistent identity creation and delayed deprovisioning.
 2. Over-Provisioned Access: Vendors often retain access long after contracts end. Studies show that 75% of enterprises lack visibility into third-party access beyond initial onboarding (Ponemon Institute, 2023)
@@ -23,6 +23,7 @@ The Challenge: High Access, Low Visibility, Managing the extended enterprise int
 4. Risk of Compliance Violations: Regulations like GDPR, HIPAA, SOX, and NIST 800-53 require detailed audit trails of “who accessed what and when.” Without centralized access tracking, compliance becomes both expensive and error-prone.
 
 The Solution: Identity-Centric Access Governance
+
 Modern identity platforms are transforming how organizations manage the extended workforce. Leading solutions such as Saviynt, SailPoint, and Okta are tackling the problem head-on by offering:
 
 - Third-Party Identity Lifecycle Management
