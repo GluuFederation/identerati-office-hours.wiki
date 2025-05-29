@@ -2,6 +2,9 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Paresh Bhaya](https://www.linkedin.com/in/paresh-bhaya/), Co-Founder at [Natoma](https://www.natoma.id/)
+* Guest: [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann/overlay), identerati at large
+
+## Channels 
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
