@@ -4,6 +4,8 @@
 * Guest: [Mert Coskuner](https://www.linkedin.com/in/mcoskuner/), Principal Product Security Engineer at Yahoo
 * Guest: [Naveen CM](https://www.linkedin.com/in/naveencm4u/), Senior Principal Software Engineer at Yahoo 
 
+## Channels
+
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
