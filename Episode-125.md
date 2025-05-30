@@ -2,7 +2,6 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Dr. Daniel Fett](https://www.linkedin.com/in/dr-fett/overlay/about-this-profile/), Security and standardization expert 
-* Guest: 
 
 #### Channels
 * [Linkedin Event](https://www.linkedin.com/events/episode110-isw3c-scredentialsap7312596305124499457/theater/)
