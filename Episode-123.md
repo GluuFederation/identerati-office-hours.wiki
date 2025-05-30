@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Tuhin Banerjee](https://www.linkedin.com/in/tuhinbanerjee01/), Senior Director, Professional Services, Saviynt 
-* Guest: [?](.)
+* Guest: [Michael Freeman](https://www.linkedin.com/in/iammichaelfreeman/overlay), IAM Security Architect
 
 ## Channels
 
