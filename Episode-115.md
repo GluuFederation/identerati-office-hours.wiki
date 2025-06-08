@@ -2,12 +2,12 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Paresh Bhaya](https://www.linkedin.com/in/paresh-bhaya/), Co-Founder at [Natoma](https://www.natoma.id/)
-* Guest: [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann/overlay), identerati at large
+* Guest: [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann/), identerati at large
 
 ## Channels 
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode115-thenextbigchallenge-7333916504515612672/theater/)
+* [Youtube Video](https://www.youtube.com/live/k7VttQsuN9w?si=40Rmb6iupZDwZu8m)
 
 ## Description 
 
