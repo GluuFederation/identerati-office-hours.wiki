@@ -6,8 +6,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode116-replaysrejected-fort7333923390191280130/theater/)
+* [Youtube Video](https://www.youtube.com/live/q0E8oMn6X9M?si=CDjxNDKEKzd63ZrY)
 
 ## Description 
 
