@@ -7,6 +7,11 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 120 | [ Adapting Identity Infrastructure to Manage AI Agent Identities](https://gluu.co/ioh-120) | [Stan Bounev](https://www.linkedin.com/in/stanbounev/) | 
+| 118 | [ IAM at 2035: A Future Guide to Identity Security](https://gluu.co/ioh-118) | [Simon Moffat](https://www.linkedin.com/in/simonmoffatt/) | 
+| 117 | [ Agent Name Service (ANS) Protocol](https://gluu.co/ioh-117) | [Ken Huang](https://www.linkedin.com/in/kenhuang8/) | 
+| 116 | [ Replays Rejected: Fortifying Microservices Against Stolen Tokens](https://gluu.co/ioh-116) | [Mert Coskuner](https://www.linkedin.com/in/mcoskuner/) | [Naveen CM](https://www.linkedin.com/in/naveencm4u/) | 
+| 115 | [ The Next Big Challenge of AI Agents – Access and Authentication](https://gluu.co/ioh-115) | [Paresh Bhaya](https://www.linkedin.com/in/paresh-bhaya/) | [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann/) | 
 | 114 | [ ODRL in the AI era](https://gluu.co/ioh-114) | [Joshua Cornejo](https://www.linkedin.com/in/joshuacornejo/) | 
 | 113 | [ Verifiable Credentials Update](https://gluu.co/ioh-113) | [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/) | [SasiKumar Ganesan](https://www.linkedin.com/in/sasikumarganesan/) | 
 | 112 | [Introduce ZSP to support Zero Trust inititatives](https://gluu.co/ioh-112) | [Palak Chheda](https://www.linkedin.com/in/palakchheda/) | [Anuj Sharma](https://www.linkedin.com/in/1anuj/) | 
