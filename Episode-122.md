@@ -6,8 +6,8 @@
 
 ## Channels 
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode122-cedarv-regov-openfga7333949289175371776/theater/)
+* [Youtube Video](https://www.youtube.com/live/nvUcCV8JA6c?si=-QZQ2uQ70mGq4Vfp)
 
 ## Description 
 
