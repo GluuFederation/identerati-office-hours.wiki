@@ -6,8 +6,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode123-outsiderswithin-mana7334264238439284737/theater/)
+* [Youtube Video](https://www.youtube.com/live/kyVT_4SveH4?si=oHMhad727MiOOx-C)
 
 ## Description 
 
