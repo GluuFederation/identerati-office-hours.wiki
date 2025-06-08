@@ -1,7 +1,7 @@
 ## Title: Venn of *BACs
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Co-Host: [David Brossard](https://www.linkedin.com/in/davidbrossard), CTO at Axiomatics
+* Co-Host: [David Brossard](https://www.linkedin.com/in/davidbrossard), CTO at [Axiomatics](https://axiomatics.com/)
 
 #### Channels
 * [Linkedin Event](https://www.linkedin.com/events/7318698094647222272)
