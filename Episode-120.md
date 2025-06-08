@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode120-adaptingidentityinfr7333939025931575299/theater/)
+* [Youtube Video](https://www.youtube.com/live/gIefJJin6eY?si=wK4NHFoipTZOTzuR)
 
 ## Description 
 
