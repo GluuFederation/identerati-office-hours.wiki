@@ -19,7 +19,13 @@ The Open Digital Rights Language plays a crucial role in managing digital rights
 
 ## Takeaways 
 
-TBD
+* ⚡ W3C ODRL is a flushed out schema and policy framework for digital assets. It defines the asset metadata that enables the creation of complex policies. Failure by data aggregators to comply with ODRL obligations can result in millions of dollars in risk, due to audit and fines. Assured compliance with ODRL would greatly reduce enterprise risk. 
+
+* ⚡ ODRL templates are needed to standardize certain asset sharing relationships. For example, a photographer sharing a photo with a media distributor--this should be boilerplate. 
+
+* ⚡ Policies in ODRL are about assets, and the purpopes for which that asset can be used. There are policies about how different people  (or organizations) can use that asset--for example, the owner of the asset has rights, the manager (or custodian) of that asset has rights, and third party auditors may have rights. 
+
+* ⚡ Rather then access control (it's too late, you already have the asset!), ODRL is about purpose control--what can you do with it. 
 
 ## Livestream Audio Archive
 
