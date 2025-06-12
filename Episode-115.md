@@ -18,7 +18,7 @@ The true power of AI agents is realized when they’re connected to your interna
 * [Anthropic MCP announcement](https://www.anthropic.com/news/model-context-protocol)
 * [Why MCP Won](https://www.latent.space/p/why-mcp-won)
 * [MCP Authz](https://developers.cloudflare.com/agents/model-context-protocol/authorization/)
-* [Enterprise Authorization Profile for MCP](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/646) - "extension is designed to facilitate secure and interoperable authorization of MCP clients within corporate environments, leveraging existing enterprise identity infrastructure."
+* Okta-contributed: [Enterprise Authorization Profile for MCP](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/646) - "extension is designed to facilitate secure and interoperable authorization of MCP clients within corporate environments, leveraging existing enterprise identity infrastructure."
 
 ### Example Identity Assertion Authorization Grant JWT ("ID-JAG") payload
 
