@@ -20,7 +20,7 @@ The true power of AI agents is realized when they’re connected to your interna
 * [MCP Authz](https://developers.cloudflare.com/agents/model-context-protocol/authorization/)
 * [Enterprise Authorization Profile for MCP](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/646) - "extension is designed to facilitate secure and interoperable authorization of MCP clients within corporate environments, leveraging existing enterprise identity infrastructure."
 
-### Example ID-JAG payload
+### Example Identity Assertion Authorization Grant JWT ("ID-JAG") payload
 
 ```
 HTTP/1.1 200 OK
