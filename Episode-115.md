@@ -2,7 +2,6 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Paresh Bhaya](https://www.linkedin.com/in/paresh-bhaya/), Co-Founder at [Natoma](https://www.natoma.id/)
-* Guest: [Yuriy Ackermann](https://www.linkedin.com/in/yuriy-ackermann/), identerati at large
 
 ## Channels 
 
@@ -38,8 +37,17 @@ Pragma: no-cache
 
 ## Takeaways 
 
-TBD
+* ⚡ AI agents will need (1) a unique identifier (i.e. URI); (2) unique asymmetric credentials; (3) policies that constrain AI agents to perform only authorized capabilities.
+
+* ⚡ By offering a standard interface for AI agents access external resources, MCP servers make the AI business proposition even more potentially valuable to enterprises.  But any MCP server an enteprise hosts exposes new capabilities and increases its risk. Companies like Natoma will help enteprises manage that risk by providing turnkey MCP hosting options with enhanced security. 
+
+* ⚡ OAuth client metadata pattern matches well with an agentic AI software entity. OAuth Software Statement Assertions (SSA's) may help convey trust from the enterprise to developers writing AI agents. Okta engineers have recently proposed an MCP extension to support a new OAuth token exchange, where a token from Domain A is exchanged for a token from Domain B, to call a Domain B API. So there is a faily complete vision of how OAuth, MCP and Agentic AI could work together--at least initially. 
+
+* ⚡ What URI agents should use for identification is not 100% clear. Registration via the SPIFFIE SPIRE server provides one strategy.  The IETF WIMSE working group also defines a "Workload Identity Token", which contains a proof-of-possession token that contains a workload identifier used for service to service authentication. 
+
+* ⚡ In order to get the delegation people really want, we're going to need more interoperability of policies and audit logs. We're not there yet. 
+
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/12R808ub3_UhKDEZmjdzf3Rc2HvZ_wpCY/view?usp=drive_link)
