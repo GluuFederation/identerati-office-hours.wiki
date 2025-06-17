@@ -53,7 +53,13 @@ Insider threat: what if a misconfigured service logs the cookie. Then it could b
 
 ## Takeaways 
 
-TBD
+* ⚡ Passing the cookie directly from the browser to downstream services created all kinds of risks. Just by swapping the cookie for a JWT token made the backend services a lot more secure. 
+
+* ⚡ Using a token-exchange pattern created all sorts of opportunities to improve security--it was possible to add extra security information into the new token, to filter the identity assertion, or to downscope the token. 
+
+* ⚡ Although the draft IETF transaction token spec has some details, there isn't any agreement over schema beyond the basic claims. It's also interesting how Yahoo is sending an encrypted identity assertion downstream to the APIs. Lots of people say you shouldn't do this, but it just goes to show that it's not that uncommon. It's not that uncommon to even see SAML asssertions passed downsteram to APIs. 
+
+* ⚡ There is no `jti` claim specified in the OAuth transaction token spec. Why not? It's convenient if all issued tokens have a primary key (`jti`). You could still add it... not sure why it's not reserved though. 
 
 ## Livestream Audio Archive
 
