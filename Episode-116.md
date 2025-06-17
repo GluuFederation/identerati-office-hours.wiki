@@ -17,7 +17,7 @@ If you're attending Identiverse this year, they will also be presenting this top
 
 ## Homework 
 
-* No homework this week! 
+* [Identiverse 2025 Slides](https://www.dropbox.com/scl/fi/mcztzfr1zvzlzii92vcdk/How-to-Enhance-Security-with-Transaction-Tokens.pdf?rlkey=ujq39p6bolr2kalrtzb7tndvs&st=75edswol&dl=0) 
 
 ## Takeaways 
 
