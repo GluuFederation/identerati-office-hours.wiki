@@ -10,7 +10,7 @@
 
 ## Description 
 
-The OWASP Agent Name Service (ANS) Protocol  provides a protocol for agent identity and discovery:
+Developed under the OWASP GenAI Security Project – Agentic Security Initiative, the Agent Name Service (ANS) Protocol has some interesting properties for agent identity and discovery:
 * ✅ DNS-inspired universal registry for AI agents
 * ✅ PKI-based identity verification (X.509) for trust
 * ✅ Capability-aware discovery (find agents by what they do!)
