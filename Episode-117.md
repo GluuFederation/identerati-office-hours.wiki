@@ -23,9 +23,20 @@ Could a protocol like this provide a path towards building interoperable, trustw
 
 * White Paper: [Agent Name Service (ANS) for Secure Al Agent Discovery v1.0](https://genai.owasp.org/resource/agent-name-service-ans-for-secure-al-agent-discovery-v1-0/)
 
+* [Capability Attestation Extensions for the Entity Attestation Token (EAT) in Agentic AI Systems](https://datatracker.ietf.org/doc/draft-huang-rats-agentic-eat-cap-attest/)
+
 ## Takeaways 
 
 TBD
+
+### ANSName Screenshot
+
+![ioh-117-ANSName](https://github.com/user-attachments/assets/56030a8f-bf6d-445b-b875-cdb5f111fdf2)
+
+### Sequence Diagram
+
+![ioh-117-sequence](https://github.com/user-attachments/assets/3ab440d4-bb45-4a79-beda-df30edad584b)
+
 
 ## Livestream Audio Archive
 
