@@ -16,10 +16,18 @@ Written on the back of over 200 interviews with leading vendors, practitioners a
 
 ## Homework 
 
+* Buy they book! [IAM at 2035: A Future Guide to Identity Security](https://a.co/d/4mL6FGc) on Amazon or download it on Kindle Unlimited! 
+
 ## Takeaways 
 
-* [Buy they book](https://a.co/d/4mL6FGc) on Amazon or elsewhere! 
+* A 25 year veteran, Simon has a great perspective on the identity / cybersecurity landscape! This new book of his is a great resource for those in the identity industry who want a new lens to reconsider where we are, and where we're going. 
+
+* This new book breaks into three parts: (1) situation, (2) complications, (3) Implication. It doesn't advocate for specific solutions, but on a "strategic initiative that will require a top down focus on identity" to lead to positive business outcomes. 
+
+* New capabilities of enteprise digital transformation result in new risks. Identity systems are strategic enablers. The right security design can lower the risks to offer new capabilities, which is a tangible business benefit. 
+
+* While identifying and authenticating entities is still a big undertaking, many of the challenges also require innovation in authorization. Issuing credentials to people and workloads won't be enough. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1w6l3WIyjCabbstvazYBbFUs0E28YXiSJ/view?usp=drive_link)
