@@ -22,13 +22,13 @@ Written on the back of over 200 interviews with leading vendors, practitioners a
 
 ## Takeaways 
 
-* A 25 year veteran, Simon has a great perspective on the identity / cybersecurity landscape! This new book of his is a great resource for those in the identity industry who want a new lens to reconsider where we are, and where we're going. 
+* ⚡ A 25 year veteran, Simon has a great perspective on the identity / cybersecurity landscape! This new book of his is a great resource for those in the identity industry who want a new lens to reconsider where we are, and where we're going. 
 
-* This new book breaks into three parts: (1) situation, (2) complications, (3) Implication. It doesn't advocate for specific solutions, but on a "strategic initiative that will require a top down focus on identity" to lead to positive business outcomes. 
+* ⚡ This new book breaks into three parts: (1) situation, (2) complications, (3) Implication. It doesn't advocate for specific solutions, but on a "strategic initiative that will require a top down focus on identity" to lead to positive business outcomes. 
 
-* New capabilities of enteprise digital transformation result in new risks. Identity systems are strategic enablers. The right security design can lower the risks to offer new capabilities, which is a tangible business benefit. 
+* ⚡ New capabilities of enteprise digital transformation result in new risks. Identity systems are strategic enablers. The right security design can lower the risks to offer new capabilities, which is a tangible business benefit. 
 
-* While identifying and authenticating entities is still a big undertaking, many of the challenges also require innovation in authorization. Issuing credentials to people and workloads won't be enough. 
+* ⚡ While identifying and authenticating entities is still a big undertaking, many of the challenges also require innovation in authorization. Issuing credentials to people and workloads won't be enough. 
 
 ## Livestream Audio Archive
 
