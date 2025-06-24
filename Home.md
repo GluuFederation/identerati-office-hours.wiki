@@ -41,7 +41,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 91 | [Powering Continuous Identity with OAuth and OpenID](https://gluu.co/ioh-wiki-91) | [Sean O'Dell](https://www.linkedin.com/in/seanodell/) |  
 | 90 | [The Ecosystem Driving MOSIP’s Mission](https://gluu.co/ioh-wiki-90) | [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/) | [Sanjith Sundaram](https://www.linkedin.com/in/sanjithsundaram/) |  
 | 89 | [Detecting and Correcting API Drift](https://gluu.co/ioh-wiki-89) | [Mayur Upadhyaya](https://www.linkedin.com/in/mayurupadhyaya/) | [Jamie Beckland](https://www.linkedin.com/in/beckland/) |
-| 88 | [Rethink AuthZ: Immutable, Versionable Auth* Models & Trusted Delegation](https://gluu.co/ioh-wiki-88) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) | [Antonio Radesca](https://www.linkedin.com/in/antonioradesca/)  |
+| 88 | [Rethink AuthZ: Immutable, Versionable Auth* Models & Trusted Delegation](https://gluu.co/ioh-88) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) | [Antonio Radesca](https://www.linkedin.com/in/antonioradesca/)  |
 | 87 | [Why Identity Orchestration Matters?](https://gluu.co/ioh-wiki-87) | [Eric Olden](https://www.linkedin.com/in/boughtnotsold/) |  
 | 86 | [OpenID Verifiable Credential Update](https://gluu.co/ioh-wiki-86) | [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/) | [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/) |
 | 82 | [Achieving Standard DID Methods](https://gluu.co/ioh-wiki-82) | [Daniel Buchner](https://www.linkedin.com/in/dbuchner/) |
