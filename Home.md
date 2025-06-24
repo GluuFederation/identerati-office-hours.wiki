@@ -46,7 +46,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 86 | [OpenID Verifiable Credential Update](https://gluu.co/ioh-wiki-83) | [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/) | [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/) |
 | 82 | [Achieving Standard DID Methods](https://gluu.co/ioh-wiki-82) | [Daniel Buchner](https://www.linkedin.com/in/dbuchner/) |
 | 81 | [OAuth Status List and Attestation-Based Client Authentication](https://gluu.co/ioh-wiki-81) | [Paul Bastian](https://www.linkedin.com/in/paul-bastian-1970b1195/) | [Christian Bormann](https://www.linkedin.com/in/christian-bormann/) |
-| 80 | [The intersection of federated identity, web 3, and self sovereignty](https://gluu.co/ioh-wiki-80) | [Nat Sakimura](https://www.linkedin.com/in/natsakimura/) |
+| 80 | [The intersection of federated identity, web 3, and self sovereignty](https://gluu.co/ioh-80) | [Nat Sakimura](https://www.linkedin.com/in/natsakimura/) |
 | 79 | [Authorization for the Modern Enterprise? ](https://gluu.co/ioh-wiki-79) | [Gal Helemski](https://www.linkedin.com/in/gal-helemski-b9542231/) |
 | 78 | [The 2025 NHI Cybersecurity Landscape](https://gluu.co/ioh-wiki-78) | [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/) |
 | 77 | [How Cedar Simplies Authz for Developers](https://gluu.co/ioh-wiki-77) | [Dinesh Rajasekharan](https://www.linkedin.com/in/dineshrajasekharan/) |
