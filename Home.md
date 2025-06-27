@@ -36,7 +36,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 96 | [iShare: Bringing Trust to Data with JWT-Based Access](https://gluu.co/ioh-96) | [Rajiv Rajani](https://www.linkedin.com/in/rajiv-rajani/) |  
 | 95 | [Are JWTs bad for authz?](https://gluu.co/ioh-95) | [Travis Tripp](https://www.linkedin.com/in/travis-tripp/) | [Eli Nestorov](https://www.linkedin.com/in/eli-nestorov/) | 
 | 94 | [The IPSIE Standard: A New Era of Policy Interoperability](https://gluu.co/ioh-94) | [Travis Tripp](https://www.linkedin.com/in/travis-tripp/) | [Mark Maguire](https://www.linkedin.com/in/mark-maguire-90946714b/) | [Dean Saxe](https://www.linkedin.com/in/deansaxe/) |
-| 93 | [Is TBAC the Future? Gluu, SGNL & Strata Weigh In](https://gluu.co/ioh-93 | [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/) | [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi/) | 
+| 93 | [Is TBAC the Future? Gluu, SGNL & Strata Weigh In](https://gluu.co/ioh-93) | [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/) | [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi/) | 
 | 92 | [Tracking Identity Threats Before They Track You](https://gluu.co/ioh-92) | [Mark Batchelor](https://www.linkedin.com/in/batchelormark/) | [Amie Dsouza](https://www.linkedin.com/in/amie-amrita-dsouza-48b6537/) |  
 | 91 | [Powering Continuous Identity with OAuth and OpenID](https://gluu.co/ioh-91) | [Sean O'Dell](https://www.linkedin.com/in/seanodell/) |  
 | 90 | [The Ecosystem Driving MOSIP’s Mission](https://gluu.co/ioh-90) | [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/) | [Sanjith Sundaram](https://www.linkedin.com/in/sanjithsundaram/) |  
