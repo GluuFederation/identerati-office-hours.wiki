@@ -40,7 +40,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 92 | [Tracking Identity Threats Before They Track You](https://gluu.co/ioh-wiki-92) | [Mark Batchelor](https://www.linkedin.com/in/batchelormark/) | [Amie Dsouza](https://www.linkedin.com/in/amie-amrita-dsouza-48b6537/) |  
 | 91 | [Powering Continuous Identity with OAuth and OpenID](https://gluu.co/ioh-wiki-91) | [Sean O'Dell](https://www.linkedin.com/in/seanodell/) |  
 | 90 | [The Ecosystem Driving MOSIP’s Mission](https://gluu.co/ioh-wiki-90) | [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/) | [Sanjith Sundaram](https://www.linkedin.com/in/sanjithsundaram/) |  
-| 89 | [Detecting and Correcting API Drift](https://gluu.co/ioh-wiki-89) | [Mayur Upadhyaya](https://www.linkedin.com/in/mayurupadhyaya/) | [Jamie Beckland](https://www.linkedin.com/in/beckland/) |
+| 89 | [Detecting and Correcting API Drift](https://gluu.co/ioh-89) | [Mayur Upadhyaya](https://www.linkedin.com/in/mayurupadhyaya/) | [Jamie Beckland](https://www.linkedin.com/in/beckland/) |
 | 88 | [Rethink AuthZ: Immutable, Versionable Auth* Models & Trusted Delegation](https://gluu.co/ioh-88) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) | [Antonio Radesca](https://www.linkedin.com/in/antonioradesca/)  |
 | 87 | [Why Identity Orchestration Matters?](https://gluu.co/ioh-wiki-87) | [Eric Olden](https://www.linkedin.com/in/boughtnotsold/) |  
 | 86 | [OpenID Verifiable Credential Update](https://gluu.co/ioh-wiki-86) | [Kristina Yasuda](https://www.linkedin.com/in/kristinayasuda/) | [Torsten Lodderstedt](https://www.linkedin.com/in/dr-torsten-lodderstedt/) |
