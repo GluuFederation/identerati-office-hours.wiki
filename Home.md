@@ -31,15 +31,15 @@ Welcome to the Identerati Office Hours Wiki!
 | 101 | [The Future of Education & Workforce Credentials](https://gluu.co/ioh-101) | [Kerri Lemoie, PhD](https://www.linkedin.com/in/kerri-lemoie/) | [Dmitri Zagidulin](https://www.linkedin.com/in/dmitrizagidulin/) | 
 | 100 | [Is TBAC the Next Big Thing?](https://gluu.co/ioh-100)  | [Eve Maler](https://www.linkedin.com/in/evemaler) |  
 | 99 | [OpenID Provider Commands: New JWT Tokens for RP Acct Mgt](https://gluu.co/ioh-99) | [Dick Hardt](https://www.linkedin.com/in/dickhardt/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) | 
-| 98 | [Eclipse Decentralized Claims Protocol](https://gluu.co/ioh-wiki-98) | [Peter Koen](https://www.linkedin.com/in/peterkoen/) | [Jim Marino](https://www.linkedin.com/in/jfmarino/) | 
-| 97 | [Patterns and Anti-patterns in Privileged Access Management (PAM)](https://gluu.co/ioh-wiki-97) | [Rainer Hörbe](https://www.linkedin.com/in/rainerhoerbe/) | [Martin Sandren](https://www.linkedin.com/in/martinsandren/) | 
-| 96 | [iShare: Bringing Trust to Data with JWT-Based Access](https://gluu.co/ioh-wiki-96) | [Rajiv Rajani](https://www.linkedin.com/in/rajiv-rajani/) |  |  
-| 95 | [Are JWTs bad for authz?](https://github.com/GluuFederation/identerati-office-hours/wiki/Episode-095:-3%E2%80%9013%E2%80%902025-Are-JWTs-bad-for-authz%3F) | [Eli Nestorov](https://www.linkedin.com/in/eli-nestorov/) |  |  |
-| 94 | [The IPSIE Standard: A New Era of Policy Interoperability](https://gluu.co/ioh-wiki-94) | [Travis Tripp](https://www.linkedin.com/in/travis-tripp/) | [Mark Maguire](https://www.linkedin.com/in/mark-maguire-90946714b/) | [Dean Saxe](https://www.linkedin.com/in/deansaxe/) |
-| 93 | [Is TBAC the Future? Gluu, SGNL & Strata Weigh In](https://gluu.co/ioh-wiki-93) | [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/) | [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi/) | 
-| 92 | [Tracking Identity Threats Before They Track You](https://gluu.co/ioh-wiki-92) | [Mark Batchelor](https://www.linkedin.com/in/batchelormark/) | [Amie Dsouza](https://www.linkedin.com/in/amie-amrita-dsouza-48b6537/) |  
-| 91 | [Powering Continuous Identity with OAuth and OpenID](https://gluu.co/ioh-wiki-91) | [Sean O'Dell](https://www.linkedin.com/in/seanodell/) |  
-| 90 | [The Ecosystem Driving MOSIP’s Mission](https://gluu.co/ioh-wiki-90) | [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/) | [Sanjith Sundaram](https://www.linkedin.com/in/sanjithsundaram/) |  
+| 98 | [Eclipse Decentralized Claims Protocol](https://gluu.co/ioh-98) | [Peter Koen](https://www.linkedin.com/in/peterkoen/) | [Jim Marino](https://www.linkedin.com/in/jfmarino/) | 
+| 97 | [Patterns and Anti-patterns in Privileged Access Management (PAM)](https://gluu.co/ioh-97) | [Rainer Hörbe](https://www.linkedin.com/in/rainerhoerbe/) | [Martin Sandren](https://www.linkedin.com/in/martinsandren/) | 
+| 96 | [iShare: Bringing Trust to Data with JWT-Based Access](https://gluu.co/ioh-96) | [Rajiv Rajani](https://www.linkedin.com/in/rajiv-rajani/) |  
+| 95 | [Are JWTs bad for authz?](https://gluu.co/ioh-95) | [Travis Tripp](https://www.linkedin.com/in/travis-tripp/) | [Eli Nestorov](https://www.linkedin.com/in/eli-nestorov/) | 
+| 94 | [The IPSIE Standard: A New Era of Policy Interoperability](https://gluu.co/ioh-94) | [Travis Tripp](https://www.linkedin.com/in/travis-tripp/) | [Mark Maguire](https://www.linkedin.com/in/mark-maguire-90946714b/) | [Dean Saxe](https://www.linkedin.com/in/deansaxe/) |
+| 93 | [Is TBAC the Future? Gluu, SGNL & Strata Weigh In](https://gluu.co/ioh-93 | [Gerry Gebel](https://www.linkedin.com/in/gerry-gebel/) | [Atul Tulshibagwale](https://www.linkedin.com/in/tulshi/) | 
+| 92 | [Tracking Identity Threats Before They Track You](https://gluu.co/ioh-92) | [Mark Batchelor](https://www.linkedin.com/in/batchelormark/) | [Amie Dsouza](https://www.linkedin.com/in/amie-amrita-dsouza-48b6537/) |  
+| 91 | [Powering Continuous Identity with OAuth and OpenID](https://gluu.co/ioh-91) | [Sean O'Dell](https://www.linkedin.com/in/seanodell/) |  
+| 90 | [The Ecosystem Driving MOSIP’s Mission](https://gluu.co/ioh-90) | [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/) | [Sanjith Sundaram](https://www.linkedin.com/in/sanjithsundaram/) |  
 | 89 | [Detecting and Correcting API Drift](https://gluu.co/ioh-89) | [Mayur Upadhyaya](https://www.linkedin.com/in/mayurupadhyaya/) | [Jamie Beckland](https://www.linkedin.com/in/beckland/) |
 | 88 | [Rethink AuthZ: Immutable, Versionable Auth* Models & Trusted Delegation](https://gluu.co/ioh-88) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) | [Antonio Radesca](https://www.linkedin.com/in/antonioradesca/)  |
 | 87 | [Why Identity Orchestration Matters?](https://gluu.co/ioh-wiki-87) | [Eric Olden](https://www.linkedin.com/in/boughtnotsold/) |  
