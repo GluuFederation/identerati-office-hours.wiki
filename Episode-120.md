@@ -14,11 +14,10 @@ As AI agents evolve from passive tools to autonomous actors capable of decision-
 
 ## Homework 
 
+
 ## Takeaways 
 
-* [WhitePaper: Agents](https://ppc.land/content/files/2025/01/Newwhitepaper_Agents2.pdf)
-* [WhitePaper: Authenticated Delegation and Authorized AI Agents](https://arxiv.org/pdf/2501.09674)
-* [OpenID Connect for Agent](https://subramanya.ai/2025/04/28/oidc-a-proposal)
+
 
 ## Livestream Audio Archive
 
