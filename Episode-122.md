@@ -13,6 +13,10 @@
 
 Cedar’s simple and intuitive syntax supports common authorization use-cases with readable policies, naturally leveraging concepts from role-based, attribute-based, and relation-based access control models. In this episode we'll discuss a paper that compares Cedar to two open-source languages: OpenFGA and Rego. And why the subjective conclusion is that Cedar has equally or more readable policies, and objectively better performance. 
 
+## Questions
+
+1. "There is no public access to my private photos?" Why is this statement so hard to analyze with a policy engine that uses a traditional compiler versus a symbolic compiler?
+
 ## Homework 
 
 * White Paper [Cedar: A New Language for Expressive, Fast, Safe, and
