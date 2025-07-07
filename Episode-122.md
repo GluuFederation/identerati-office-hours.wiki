@@ -17,6 +17,8 @@ Cedar’s simple and intuitive syntax supports common authorization use-cases wi
 
 1. "There is no public access to my private photos?" Why is this statement so hard to analyze with a policy engine that uses a traditional compiler versus a symbolic compiler?
 
+2. Why did Cedar switch from Dafny to Lean?
+
 ## Homework 
 
 * White Paper [Cedar: A New Language for Expressive, Fast, Safe, and
