@@ -18,12 +18,20 @@ Cedar’s simple and intuitive syntax supports common authorization use-cases wi
 * White Paper [Cedar: A New Language for Expressive, Fast, Safe, and
 Analyzable Authorization](https://arxiv.org/pdf/2403.04651)
 * [Emina Torlak](https://www.linkedin.com/in/emina-torlak-00451013/) presentation at AWS ReInvent  [The Science behind the Cedar Policy Engine Design](https://www.youtube.com/watch?v=k6pPcnLuOXY&t=1779s) - 23 min video
+* [AWS re:Inforce 2025 - How MongoDB uses Cedar policy language for fine-grained authorization](https://youtu.be/Ui7cFy23Y9o?si=CSyMaoAKksBlq379)
 * Video [Neha Rungta Keynote ICSE2025: Engineering correctness for a domain](https://youtu.be/0NE_oTXoOCE)
 * Amazon Science Article (Background): [A gentle introduction to automated reasoning](https://www.amazon.science/blog/a-gentle-introduction-to-automated-reasoning)
 
 ## Takeaways 
 
-TBD
+* ⚡ 2025 is the dawn of the "Golden Age of Automated Reasoning"!!! Cedar creates a bridge to **analyzable security** via some fancy math which implementers don't need to understand!  This means Cedar enables enterprises to “prove” that their policies are secure by evaluating universal statements--even about the future, like "No S3 bucket may ever be public". 
+
+* ⚡
+
+* ⚡
+
+* ⚡
+
 
 ## Livestream Audio Archive
 
