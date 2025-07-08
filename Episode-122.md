@@ -26,12 +26,13 @@ Analyzable Authorization](https://arxiv.org/pdf/2403.04651)
 
 * ⚡ 2025 is the dawn of the "Golden Age of Automated Reasoning"!!! Cedar creates a bridge to **analyzable security** via some fancy math which implementers don't need to understand!  This means Cedar enables enterprises to “prove” that their policies are secure by evaluating universal statements--even about the future, like "No S3 bucket may ever be public". 
 
-* ⚡
+* ⚡ Rego fell into the "Turing tar-pit"--building a Rego analyzer would be difficult, as Datalog program equivalence is undecidable. Zanzibar lacks the search flexibility needed for complex ABAC filters. Cedar was developed to address deficiencies in the respective safety and flexibility of those existing solutions. 
 
-* ⚡
+* ⚡ Automated reasoning scales--not just from a performance, but from a governance perspective. Enterprises can eliminate the risk of a policy delta when upgrading complex systems or databases.
 
-* ⚡
+* ⚡ Schema is Cedar's super power. Enterprises must define the properties of any entity about which there is a Cedar policy. 
 
+* ⚡ Cedar adoption by MongoDB for fine grain authoriation is perhaps the start of a trend by database vendors. Cedar schema maps one-to-one with database models. 
 
 ## Livestream Audio Archive
 
