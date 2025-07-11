@@ -45,7 +45,7 @@ Modern identity platforms are transforming how organizations manage the extended
 
 * ⚡ What's changed since the 1990's when this identity challenge first presented as "extra-net management"? It's "regulation". Big companies are governed by many more data security laws, especially in the 2000s, says Tuhin. 
 
-* ⚡ IGA companies want to create an internal account for each federated user. Like toxic waste, inactive privileged accounts accumulate, and must be culled through access certification campaigns. IGA companies seem to minimize the use of either bi-lateral or multi-party identity federartions, so JWT tokens can't be used as evidence. 
+* ⚡ IGA companies want to create an internal account for each federated user. Like toxic waste, inactive privileged accounts accumulate, and must be culled through access certification campaigns. IGA companies seem to minimize the use of either bi-lateral or multi-party identity federartions, so JWT tokens aren't extensively used as sufficient evidence about the authn event and subject identity. 
 
 * ⚡ Data security is still an elusive goal. This aligns with the contention that we need to move to a capabilties based access control model--and away from an identity centric access control model. Instead of governing "which people have access to the data", a capabilities based approach focuses on "what policies control access to the data"--which can include policies that trust JWT tokens issued by third party domains. If we embed tokens in assets, we can also pass along obligations and restrictions apply to data even after access is granted (e.g. "gov't use only"). 
 
