@@ -43,7 +43,11 @@ Modern identity platforms are transforming how organizations manage the extended
 
 ## Takeaways 
 
-TBD
+* ⚡ 
+* ⚡ 
+* ⚡ 
+* ⚡ 
+
 
 ## Livestream Audio Archive
 
