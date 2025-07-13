@@ -5,8 +5,8 @@
 * Guest: [Andrew Amstrong Musoke](https://www.linkedin.com/in/andrew-musoke/), Senior Research Engineer, Carnegie Mellon University Africa in Kigali, Rwanda.
 
 ## Channels
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode128-youth-poweredsolutio7350274351448870914/theater/)
+* [Youtube Video](https://www.youtube.com/live/aLaBno-S2hY?si=JrD1mrkEmSWx77N4)
 
 ## Description 
 
@@ -20,7 +20,7 @@ While digital identity systems are gaining ground across Africa, true adoption r
 
 ## Takeaways 
 
-TBD
+* ⚡ TBD
 
 ## Livestream Audio Archive
 
