@@ -3,6 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Drummond Reed](https://www.linkedin.com/in/drummondreed), W3C DID Spec Co-Editor, Decentralized Identity Guru
 
+## Channels
+
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
