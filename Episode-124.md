@@ -12,9 +12,9 @@
 
 * [MongoDB Adoption of Cedar](https://youtu.be/Ui7cFy23Y9o?si=dwVQqucjib935T6G&t=1791) Video of [Jim Scharf](https://www.linkedin.com/in/jimscharf/)
 
-* [97% Price Drop in AVP]()
+* [97% Price Drop in AVP](https://aws.amazon.com/about-aws/whats-new/2025/06/amazon-verified-permissions-reduces-price/)
 
-* [Authlete Cedar JWT Idea]()
+* [Authlete Cedar JWT Idea](https://www.linkedin.com/posts/takahikokawasaki_for-those-interested-in-embedding-cedar-policies-activity-7348451868018122752-hkIP)
 
 ## Takeaways 
 
