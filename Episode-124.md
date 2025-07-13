@@ -22,7 +22,7 @@ In this new 60 minute format, Mike and Gabriel will improvise a conversation pro
 
 * [Authlete Cedar JWT Idea](https://www.linkedin.com/posts/takahikokawasaki_for-those-interested-in-embedding-cedar-policies-activity-7348451868018122752-hkIP) -- [10 implications for embedding Cedar policies in JWTs](https://chatgpt.com/share/6873d813-67d8-8012-be88-ff05c371157c)
 
-* _Extra Credit: Permit.io McGateway! _ time allowing...
+* _Extra Credit: Permit.io McGateway!_ time allowing...
 
 
 ## Takeaways 
