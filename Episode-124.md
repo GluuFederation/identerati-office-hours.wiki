@@ -16,6 +16,8 @@
 
 * [Authlete Cedar JWT Idea](https://www.linkedin.com/posts/takahikokawasaki_for-those-interested-in-embedding-cedar-policies-activity-7348451868018122752-hkIP)
 
+* **Your Questions!!!** Post any questions for the identerati on the chat! Today we're taking all questions! 
+
 ## Takeaways 
 
 * ⚡ TBD
