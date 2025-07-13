@@ -10,7 +10,7 @@
 
 ## Description 
 
-
+In this new 60 minute format, Mike and Gabriel will improvise a conversation prompted by some latest industry news. We are also encouraging audience participation in the episode! Audience questions will trump the agenda! 
 
 * [Axiomatics acquired by Leonardo](https://www.linkedin.com/posts/axiomatics_our-mission-at-axiomatics-has-always-been-activity-7348691279259631616-Npn7?utm_source=share) Here are [10 reasons this acquisition makes sense](https://chatgpt.com/share/6873d3b9-c70c-8012-8628-98d0c0c7b351) according to ChatGPT.
 
