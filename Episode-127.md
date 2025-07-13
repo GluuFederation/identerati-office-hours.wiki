@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode127-whatisthefirstperson7350260249380999170/theater/)
+* [Youtube Video](https://www.youtube.com/live/0yMlPZm_WYg?si=5lIS4tejreRiO8Ef)
 
 ## Description 
 
