@@ -10,13 +10,15 @@
 
 ## Description 
 
+
+
 * [Axiomatics acquired by Leonardo](https://www.linkedin.com/posts/axiomatics_our-mission-at-axiomatics-has-always-been-activity-7348691279259631616-Npn7?utm_source=share) Here are [10 reasons this acquisition makes sense](https://chatgpt.com/share/6873d3b9-c70c-8012-8628-98d0c0c7b351) according to ChatGPT.
 
-* [MongoDB Adoption of Cedar](https://youtu.be/Ui7cFy23Y9o?si=dwVQqucjib935T6G&t=1791) Video of [Jim Scharf](https://www.linkedin.com/in/jimscharf/)
+* [MongoDB Adoption of Cedar](https://youtu.be/Ui7cFy23Y9o?si=dwVQqucjib935T6G&t=1791) Video of [Jim Scharf](https://www.linkedin.com/in/jimscharf/). Here are [10 reasons chatgpt thinks this makes sense](https://chatgpt.com/share/6873d6ed-c020-8012-b33e-57b50314f5b7) according to ChatGPT.
 
-* [97% Price Drop in AVP](https://aws.amazon.com/about-aws/whats-new/2025/06/amazon-verified-permissions-reduces-price/)
+* [97% Price Drop in AVP](https://aws.amazon.com/about-aws/whats-new/2025/06/amazon-verified-permissions-reduces-price/) Here are [10 things this price drop may signal to the market](https://chatgpt.com/share/6873d772-51fc-8012-9fa4-80a24eded0cc)
 
-* [Authlete Cedar JWT Idea](https://www.linkedin.com/posts/takahikokawasaki_for-those-interested-in-embedding-cedar-policies-activity-7348451868018122752-hkIP)
+* [Authlete Cedar JWT Idea](https://www.linkedin.com/posts/takahikokawasaki_for-those-interested-in-embedding-cedar-policies-activity-7348451868018122752-hkIP) Here are [10 implications for embedding Cedar policies in JWTs] according to ChatGPT.
 
 * **Your Questions!!!** Post any questions for the identerati on the chat! Today we're taking all questions! 
 
