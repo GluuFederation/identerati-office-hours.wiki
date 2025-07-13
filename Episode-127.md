@@ -1,18 +1,22 @@
-## Title: 
+## Title: What is The First Person Network?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), 
+* Guest: [Drummond Reed](https://www.linkedin.com/in/drummondreed), W3C DID Spec Co-Editor, Decentralized Identity Guru
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
+How can we prove we're real people online without surrendering our biometrics? Join us for a conversation with Drummond Reed, co-organizer of the First Person Project, on building privacy-preserving, trust-based proof of personhood at Internet scale. We'll explore the new governance framework from Ayra and why interoperable, individual-first credentials could transform digital identity.
+
 ## Homework 
+
+* [Announcement](https://ayra.forum/customer-commons-taps-ayra-to-develop-first-person-network-governance-framework/)
 
 ## Takeaways 
 
-TBD
+* ⚡ TBD
 
 ## Livestream Audio Archive
 
