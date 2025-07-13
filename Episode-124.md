@@ -16,7 +16,7 @@ In this new 60 minute format, Mike and Gabriel will improvise a conversation pro
 
 * [Axiomatics acquired by Leonardo](https://www.linkedin.com/posts/axiomatics_our-mission-at-axiomatics-has-always-been-activity-7348691279259631616-Npn7?utm_source=share) -- [10 reasons this acquisition makes sense](https://chatgpt.com/share/6873d3b9-c70c-8012-8628-98d0c0c7b351)
 
-* [MongoDB Adoption of Cedar](https://youtu.be/Ui7cFy23Y9o?si=dwVQqucjib935T6G&t=1791) Video of [Jim Scharf](https://www.linkedin.com/in/jimscharf/). -- [10 reasons this makes sense](https://chatgpt.com/share/6873d6ed-c020-8012-b33e-57b50314f5b7) 
+* [MongoDB Adoption of Cedar](https://youtu.be/Ui7cFy23Y9o?si=dwVQqucjib935T6G&t=1791) Watch 30 min video of [Jim Scharf](https://www.linkedin.com/in/jimscharf/). -- [10 reasons this makes sense](https://chatgpt.com/share/6873d6ed-c020-8012-b33e-57b50314f5b7) 
 
 * [97% Price Drop in AVP](https://aws.amazon.com/about-aws/whats-new/2025/06/amazon-verified-permissions-reduces-price/) -- [10 things this price drop may signal to the market](https://chatgpt.com/share/6873d772-51fc-8012-9fa4-80a24eded0cc)
 
