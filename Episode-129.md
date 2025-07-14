@@ -4,8 +4,11 @@
 * Co-Host: [Kevin Kampman](https://www.linkedin.com/in/kkampman), Senior Consulting AnalystSenior Consulting Analyst
 [TechVision Research](https://techvisionresearch.com/)
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+
+## Channels 
+
+* [Linkedin Event](https://www.linkedin.com/events/episode129-function-basedaccess7350525524668006401/theater/)
+* [Youtube Video](https://www.youtube.com/live/i7-kWxRDCcs?si=cFN49GV5F9xjb6tN)
 
 ## Description 
 
