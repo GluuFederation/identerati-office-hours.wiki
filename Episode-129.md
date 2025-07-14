@@ -1,4 +1,4 @@
-## Title: Function-Based Access Control: A Pragmatic Approach
+## Title: Function-Based Access Control?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Co-Host: [Kevin Kampman](https://www.linkedin.com/in/kkampman), Senior Consulting AnalystSenior Consulting Analyst
