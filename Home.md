@@ -7,6 +7,11 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 131 | [ What is the Janssen Project?](https://gluu.co/ioh-131) | [Dhaval Desai](https://www.linkedin.com/in/dhavaltdesai/) 
+| 130 | [ PAM 101](https://gluu.co/ioh-130) | [Rainer Hörbe](https://www.linkedin.com/in/rainerhoerbe/) | 
+| 129 | [ Function-Based Access Control? ](https://gluu.co/ioh-129) | [Kevin Kampman](https://www.linkedin.com/in/kkampman/) 
+| 128 | [ Youth-Powered Solutions for Africa’s Digital ID Future ](https://gluu.co/ioh-128) | [Elizabeth Garber](https://www.linkedin.com/in/elizabethgarber/) | [Andrew Amstrong Musoke ](https://www.linkedin.com/in/andrew-musoke/) | 
+| 127 | [ What is The First Person Network?](https://gluu.co/ioh-127) | [Drummond Reed](https://www.linkedin.com/in/drummondreed/) 
 | 126 | [ Personas: The Next Security+UX Control We Need for Identity?](https://gluu.co/ioh-126) | [Eve Maler](https://www.linkedin.com/in/evemaler/) | [Jacob Ideji](https://www.linkedin.com/in/jacobideji/) | 
 | 125 | [ Is W3C's Credentials API the Future?](https://gluu.co/ioh-125) | [Daniel Fett](.) |
 | 123 | [ Outsiders Within: Managing Access in the Extended Enterprise](https://gluu.co/ioh-123) | [Tuhin Banerjee](https://www.linkedin.com/in/tuhinbanerjee01/) | [Michael Freeman](https://www.linkedin.com/in/iammichaelfreeman/) | 
