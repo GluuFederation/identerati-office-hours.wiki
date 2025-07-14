@@ -3,6 +3,9 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Subramanya Nagabhushanaradhya](https://www.linkedin.com/in/nsubramanya/), Machine Learning Engineer [Dylog](http://dylog.ai/)
 
+
+## Channels 
+
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
