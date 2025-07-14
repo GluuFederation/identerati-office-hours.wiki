@@ -1,7 +1,7 @@
 ## Title: Function-Based Access Control?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Co-Host: [Kevin Kampman](https://www.linkedin.com/in/kkampman), Senior Consulting AnalystSenior Consulting Analyst
+* Co-Host: [Kevin Kampman](https://www.linkedin.com/in/kkampman), Senior Consulting Analyst
 [TechVision Research](https://techvisionresearch.com/)
 
 
