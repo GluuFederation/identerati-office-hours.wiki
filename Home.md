@@ -7,8 +7,9 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 126 | [ Personas: The Next Security+UX Control We Need for Identity?](https://gluu.co/ioh-126) | [Eve Maler](https://www.linkedin.com/in/evemaler/) | [Jacob Ideji](https://www.linkedin.com/in/jacobideji/) | 
 | 125 | [ Is W3C's Credentials API the Future?](https://gluu.co/ioh-125) | [Daniel Fett](.) |
-| 123 | [ Outsiders Within: Managing Access in the Extended Enterprise](https://gluu.co/ioh-123)) | [Tuhin Banerjee](https://www.linkedin.com/in/tuhinbanerjee01/) | [Michael Freeman](https://www.linkedin.com/in/iammichaelfreeman/) | 
+| 123 | [ Outsiders Within: Managing Access in the Extended Enterprise](https://gluu.co/ioh-123) | [Tuhin Banerjee](https://www.linkedin.com/in/tuhinbanerjee01/) | [Michael Freeman](https://www.linkedin.com/in/iammichaelfreeman/) | 
 | 122 | [ Cedar v. Rego v. OpenFGA](https://gluu.co/ioh-122) | [Neha Rungta](https://www.linkedin.com/in/neharungta/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | 
 | 120 | [ Adapting Identity Infrastructure to Manage AI Agent Identities](https://gluu.co/ioh-120) | [Stan Bounev](https://www.linkedin.com/in/stanbounev/) | 
 | 118 | [ IAM at 2035: A Future Guide to Identity Security](https://gluu.co/ioh-118) | [Simon Moffat](https://www.linkedin.com/in/simonmoffatt/) | 
