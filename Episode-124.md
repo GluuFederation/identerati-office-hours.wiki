@@ -27,7 +27,13 @@ In this new 60 minute format, Mike and Gabriel will improvise a conversation pro
 
 ## Takeaways 
 
-* ⚡ TBD
+* ⚡ The Axiomatics acquisition is historic because they were among the first pure play authz startups. Leonoardo announced Axiomatics adds a key component in their Zero Trust offering, and was the third cybersecurity acquisition in a few months. 
+
+* ⚡ 
+
+* ⚡ 
+
+* ⚡ 
 
 ## Livestream Audio Archive
 
