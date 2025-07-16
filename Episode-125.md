@@ -15,7 +15,7 @@ There's been a lot of noise recently around the potential adoption of the W3C Di
 
 * [Cross-Device Session Fixation and how the DC API solves it](https://danielfett.de/2025/03/10/cross-device-session-fixation/)
 * Linkedin [discussion](https://www.linkedin.com/posts/dr-fett_cross-device-session-fixation-and-how-the-activity-7304788902593089536-8pjd)
-
+* [High-security & interoperable OAuth 2: What’s the latest? | FAPI 2.0 (OSW 2025)](https://youtu.be/jTXKYqg7glI?si=yW8yGOilcsoRdkjx)
 
 ## Takeaways 
 
