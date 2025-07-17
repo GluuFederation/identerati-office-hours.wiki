@@ -29,9 +29,9 @@ There's been a lot of noise recently around the potential adoption of the W3C Di
 
 ## Diagrams from the episode
 
-<img width="1270" height="819" alt="mitm-diagram" src="https://github.com/user-attachments/assets/98a5f96c-4e6b-410c-9684-8f11f0d4c195" />
+<img width="336" height="183" alt="image" src="https://github.com/user-attachments/assets/118f5c48-8f18-4742-b583-657092eee74c" />
 
-![mobile-phone-scanning a qr-code-Optimized](https://github.com/user-attachments/assets/0bdca7f0-3681-4ea6-9b0b-652346ef4a98)
+<img width="1270" height="819" alt="mitm-diagram" src="https://github.com/user-attachments/assets/98a5f96c-4e6b-410c-9684-8f11f0d4c195" />
 
 ## Livestream Audio Archive
 
