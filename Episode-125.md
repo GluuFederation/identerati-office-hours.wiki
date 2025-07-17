@@ -11,6 +11,9 @@
 
 There's been a lot of noise recently around the potential adoption of the W3C Digital Credentials API for the EUDI Wallet. While some of the issues addressed by this API can be solved in other ways, it is the only option Dr. Daniel Fett sees for solving the cross-device session fixation vulnerability. Join us on the episode to hear why. 
 
+<img width="336" height="183" alt="image" src="https://github.com/user-attachments/assets/118f5c48-8f18-4742-b583-657092eee74c" />
+
+
 ## Homework 
 
 * [Cross-Device Session Fixation and how the DC API solves it](https://danielfett.de/2025/03/10/cross-device-session-fixation/)
@@ -28,8 +31,6 @@ There's been a lot of noise recently around the potential adoption of the W3C Di
 * ⚡ Apple only announced support for 18013-7 protocol for DC API with mDOC (and it seems the set of allowed credential types is limited to four: mDL, EU PID, Japan My Number Card, and PhotoID). EUDI Wallet advocates would like to see support for OpenID Verifiable Credentials too. This is a problem, but it can be addressed. The security benefits of browser/operating system integration are too high for to delay due to current limited credential optionality. 
 
 ## Diagrams from the episode
-
-<img width="336" height="183" alt="image" src="https://github.com/user-attachments/assets/118f5c48-8f18-4742-b583-657092eee74c" />
 
 <img width="1270" height="819" alt="mitm-diagram" src="https://github.com/user-attachments/assets/98a5f96c-4e6b-410c-9684-8f11f0d4c195" />
 
