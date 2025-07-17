@@ -27,6 +27,12 @@ There's been a lot of noise recently around the potential adoption of the W3C Di
 
 * ⚡ Apple only announced support for 18013-7 protocol for DC API with mDOC (and it seems the set of allowed credential types is limited to four: mDL, EU PID, Japan My Number Card, and PhotoID). EUDI Wallet advocates would like to see support for OpenID Verifiable Credentials too. This is a problem, but it can be addressed. The security benefits of browser/operating system integration are too high for to delay due to current limited credential optionality. 
 
+## Diagrams from the episode
+
+<img width="1270" height="819" alt="mitm-diagram" src="https://github.com/user-attachments/assets/98a5f96c-4e6b-410c-9684-8f11f0d4c195" />
+
+![mobile-phone-scanning a qr-code-Optimized](https://github.com/user-attachments/assets/0bdca7f0-3681-4ea6-9b0b-652346ef4a98)
+
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[hre](.)
