@@ -15,11 +15,16 @@ There's been a lot of noise recently around the potential adoption of the W3C Di
 
 * [Cross-Device Session Fixation and how the DC API solves it](https://danielfett.de/2025/03/10/cross-device-session-fixation/)
 * Linkedin [discussion](https://www.linkedin.com/posts/dr-fett_cross-device-session-fixation-and-how-the-activity-7304788902593089536-8pjd)
-* [High-security & interoperable OAuth 2: What’s the latest? | FAPI 2.0 (OSW 2025)](https://youtu.be/jTXKYqg7glI?si=yW8yGOilcsoRdkjx)
+* IOH Episode 37: [The Rise of Browser APIs](https://gluu.co/ioh-wiki-37) with [Sam Goto](https://www.linkedin.com/in/samuelgoto/), Senior Staff Software Engineer - Google Chrome
 
 ## Takeaways 
 
-TBD
+* ⚡ The problem is phishing: trick a user to interact with an attacker website, and wallet credential presentation can be proxied. Passkeys prevent phishing--but it's limited to one single browser (or device). But with two different devices, you need to somehow connect them--physically. This would prevent any remote browsers from establishing trust.
+
+* ⚡ The clever use of the latptop bluetooth ("BT") beacon to broadcast part of the content used to generate an ephemeral encryption key enables the browser to prove proximity to a different device. 
+
+* ⚡ Daniel says: focus on the standards so Europe has options to make their own tech stack later. 
+
 
 ## Livestream Audio Archive
 
