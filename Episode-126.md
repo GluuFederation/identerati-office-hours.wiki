@@ -6,8 +6,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode125-personas-thenextsecu7350246252476870656/theater/)
+* [Youtube Video](https://www.youtube.com/live/EZVvbsbMqCM?si=EIkhhpva0q1_DJ2q)
 
 ## Description 
 
@@ -16,6 +16,8 @@ Humans are inherently complex creatures. Eve and Jacob suggest that using login 
 ## Homework 
 
 *  **Persona-Driven Identity** [White Paper](https://learning.vennfactory.com/products/digital_downloads/persona-identity?coupon=IOHpersona): 
+
+* [Personas: financial leaders can't ignore this missing link in identity systems](https://thepaypers.com/fraud-and-fincrime/expert-views/personas-financial-leaders-cant-ignore-this-missing-link-in-identity-systems)
 
 * There is starting to be a lot published on “relational AI” personas, which is not quite the same thing, but makes an interesting counterpoint and could help elucidate needs for AI agent types of use cases. See, for example: https://kaystoner.substack.com/p/open-brainstorming-session
 
