@@ -15,6 +15,11 @@ Join us for this Identerati Office Hours as we dive into the thorny problem of a
 
 ## Homework 
 
+* [Message Signatures are now part of our Verified Bots Program, simplifying bot authentication](https://noise.getoto.net/2025/07/01/message-signatures-are-now-part-of-our-verified-bots-program-simplifying-bot-authentication/)
+* [Github Home for web-bot-auth](https://github.com/cloudflare/web-bot-auth) - a full implementation of the Web Bot Authentication protocol (based on draft-meunier specs), with live deployment examples and test suites
+* [Forget IPs: using cryptography to verify bot and agent traffic](https://blog.cloudflare.com/web-bot-auth/?utm_source=chatgpt.com/) Coudflare blog explains the rationale and technical details behind HTTP Message Signatures and mTLS for bot identity
+* IETF draft [HTTP Message Signatures for automated traffic Architecture](https://datatracker.ietf.org/doc/draft-meunier-web-bot-auth-architecture) Cloudflare blog details developer libraries (Rust/TypeScript) and integration guides for message signatures in their Verified Bots program
+
 ## Takeaways 
 
 TBD
