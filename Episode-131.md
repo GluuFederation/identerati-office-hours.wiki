@@ -1,14 +1,22 @@
-## Title: 
+## Title: What is Janssen Project?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), 
+* Guest: [Dhaval Desei](https://www.linkedin.com/in/dhavaltdesai/), Janssen Project Community Manager
+
+## Channels
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
+Join us for a special Identerati Office Hours featuring Dhaval Desai, Community Manager for the Linux Foundation's Janssen Project. We'll explore how Janssen is advancing open source identity and access management, and what’s next for its growing ecosystem. Whether you're building IAM solutions or just curious about the project’s roadmap, this is your chance to engage with the community behind jans.io.
+
 ## Homework 
+
+* [Janssen Charter](https://github.com/JanssenProject/jans/blob/main/docs/governance/charter.md)
+* [Janssen Project Home Page](https://jans.io)
+* [Janssen Docs](https://docs.jans.io)
 
 ## Takeaways 
 
