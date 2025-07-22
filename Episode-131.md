@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode131-personas-whatisjanss7353545103006683136/theater/)
+* [Youtube Video](https://www.youtube.com/live/lUSES9T8Urw?si=GM-kC4t-04lw3PVi)
 
 ## Description 
 
