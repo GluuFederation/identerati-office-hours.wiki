@@ -10,7 +10,7 @@
 
 ## Description 
 
-Join us for a special Identerati Office Hours featuring Dhaval Desai, Community Manager for the Linux Foundation's Janssen Project. We'll explore how Janssen is advancing open source identity and access management, and what’s next for its growing ecosystem. Whether you're building IAM solutions or just curious about the project’s roadmap, this is your chance to engage with the community behind jans.io.
+Join us for a special Identerati Office Hours featuring Dhaval Desai, Community Manager for the Linux Foundation's Janssen Project. We'll explore how Janssen is advancing open source identity and access management, and what’s next for its growing ecosystem. Whether you're building IAM solutions or just curious about the project’s roadmap, this is your chance to engage with the community behind Janssen.
 
 ## Homework 
 
