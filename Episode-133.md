@@ -6,8 +6,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode133-whogoesthere-webauth7353554113873285122/theater/)
+* [Youtube Video](https://www.youtube.com/live/W4eOqUkWwxM?si=0RgEouqylxRkjaJh)
 
 ## Description 
 
