@@ -18,6 +18,7 @@ As enterprises increasingly deploy AI agents for critical business operations, t
 * [https://subramanya.ai/2025/04/28/oidc-a-proposal/]
 * [https://www.strata.io/blog/agentic-identity/why-agentic-ai-demands-more-from-oauth-6a/]
 * [https://agentictrust.com/blog/openid-connect-for-agents-securing-llm-identity-with-oidc-a]
+* [Authenticated Delegation of Authority for AI Agents](https://youtu.be/993zAAFOXlQ?si=8OgeFgmenSgMnovO&t=7329), video of talk by Andrew Tobin.
 
 ## Takeaways 
 
