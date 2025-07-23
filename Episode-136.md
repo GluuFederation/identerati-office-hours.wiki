@@ -1,14 +1,15 @@
-## Title: 
+## Title: 10 Years of Identiverse
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), 
-
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* Guest: [Andrew Hindle](https://www.linkedin.com/in/ahindle), Identiverse Conference Chair 2015-2025
 
 ## Description 
 
+In this special retrospective episode of Identerati Office Hours, we sit down with Andi Hindle, who served as the conference chair for Identiverse from 2015 to 2025. Andi will shares his reflections on a decade of evolution in identity security. We’ll discuss how the industry has matured, what trends surprised him most, and what he sees on the horizon for the next generation of identity professionals. Join us for a thoughtful look back—and a forward-thinking conversation—with one of identity’s most insightful voices.
+
 ## Homework 
+
+* No homework today! 
 
 ## Takeaways 
 
