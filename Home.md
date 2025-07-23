@@ -113,7 +113,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 19 | [Continuous Authorization](https://gluu.co/ioh-wiki-19) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |
 | 18 | [Best ROI for National ID](https://gluu.co/ioh-wiki-18) | [Jacques von Benecke](https://www.linkedin.com/in/jacquesvonbenecke/) | [Armando J. Manzueta Peña](https://www.linkedin.com/in/ajmanzueta/) | [Kalyan Kulkarni](https://www.linkedin.com/in/kkkulkarni/) |
 | 17 | [Agama Low Code Identity Orchestration](https://gluu.co/ioh-wiki-17) | [Prabath Siriwardena](https://www.linkedin.com/in/prabathsiriwardena/) | [Dhaval Desai](https://www.linkedin.com/in/dhavaltdesai/) |
-| 16 | [Post Deep‐Fake: Can Identity Fraud Even Be Stopped Anymore?](https://gluu.co/ioh-wiki-16) | [Ofer Friedman](https://www.linkedin.com/in/ofriedman/) | [David Mahdi](https://www.linkedin.com/in/dmahdi/) |
+| 16 | [Post Deep‐Fake: Can Identity Fraud Even Be Stopped Anymore?](https://gluu.co/ioh-16) | [Ofer Friedman](https://www.linkedin.com/in/ofriedman/) | [David Mahdi](https://www.linkedin.com/in/dmahdi/) |
 | 15 | [New in OAuth: First Party Native Authn and Global Token Revocation](https://gluu.co/ioh-wiki-15) | [Aaron Parecki](https://www.linkedin.com/in/aaronparecki/) |
 | 14 | [What's Unique About NFT's](https://gluu.co/ioh-wiki-14) | [Stephen Wilson](https://www.linkedin.com/in/lockstep/) | [Otto Mora](https://www.linkedin.com/in/otto-mora/) |
 | 13 | [Big Tech Can't Solve Identity Crisis](https://gluu.co/ioh-wiki-13) | [Rizel (Bobb-Semple) Scarlett](https://www.linkedin.com/in/rizel-bobb-semple/) | [Jeffrey Schwartz](https://www.linkedin.com/in/jeffrey-alan-schwartz/) |
