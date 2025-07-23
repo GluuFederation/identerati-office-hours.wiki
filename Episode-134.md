@@ -20,6 +20,11 @@ As enterprises increasingly deploy AI agents for critical business operations, t
 * [https://agentictrust.com/blog/openid-connect-for-agents-securing-llm-identity-with-oidc-a]
 * [Authenticated Delegation of Authority for AI Agents](https://youtu.be/993zAAFOXlQ?si=8OgeFgmenSgMnovO&t=7329), video of talk by Andrew Tobin.
 
+#### Diagram
+
+<img width="868" height="486" alt="Screenshot 2025-07-23 at 3 51 21 PM" src="https://github.com/user-attachments/assets/3bb7df7b-0aa6-43ec-a566-1f4228980858" />
+
+
 ## Takeaways 
 
 TBD
