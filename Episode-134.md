@@ -6,8 +6,8 @@
 
 ## Channels 
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode134-oidc-a-securingaiage7354280404444434432/theater/)
+* [Youtube Video](https://www.youtube.com/live/Sy-ldP57NoM?si=mpOlaGj4_kK2-sIL)
 
 ## Description 
 
