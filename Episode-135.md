@@ -6,8 +6,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode135-cedaranalysistoolkit7354268471108538369/theater/)
+* [Youtube Video](https://www.youtube.com/live/wtdbLLUKXTw?si=sb5yiDba19STUUY3)
 
 ## Description 
 
