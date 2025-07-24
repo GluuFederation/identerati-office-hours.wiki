@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Subramanya Nagabhushanaradhya](https://www.linkedin.com/in/nsubramanya/), Machine Learning Engineer [Dylog](http://dylog.ai/)
-
+* Guest: [Tobin South](https://www.linkedin.com/in/tobinsouth/), Research Fellow, Stanford University
 
 ## Channels 
 
