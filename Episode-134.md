@@ -1,4 +1,4 @@
-## Title: OIDC-A: Securing AI Agent Identity in the Enterprise Era
+## Title: OIDC-A: Securing AI Agent Identity
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Subramanya Nagabhushanaradhya](https://www.linkedin.com/in/nsubramanya/), Machine Learning Engineer [Dylog](http://dylog.ai/)
