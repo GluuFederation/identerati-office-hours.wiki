@@ -11,7 +11,7 @@
 
 ## Description 
 
-As enterprises increasingly deploy AI agents for critical business operations, traditional OAuth and OpenID Connect protocols prove inadequate for securing autonomous systems that act on behalf of users across complex organizational boundaries. OpenID Connect for Agents (OIDC-A) 1.0 addresses this gap by providing a comprehensive framework for agent identity verification, delegation chain tracking, and fine-grained authorization that enterprises need to safely deploy AI agents at scale. The standard introduces critical capabilities including cryptographic attestation of agent integrity, standardized representation of delegation relationships, and attribute-based authorization that enables organizations to maintain security, compliance, and audit requirements while leveraging the transformative potential of agentic AI. OIDC-A represents a fundamental shift from treating AI agents as simple applications to recognizing them as distinct entities requiring purpose-built identity and access management solutions.
+Traditional OAuth and OpenID Connect protocols are inadequate to secure AI agents acting on behalf of users across complex organizational boundaries. The OpenID Connect for Agents (OIDC-A) draft introduces cryptographic attestation of agent integrity, standardized representation of delegation relationships, and attribute-based authorization. OIDC-A represents a fundamental shift from treating AI agents as simple applications to recognizing them as distinct entities requiring purpose-built identity and access management solutions.
 
 ## Homework 
 
