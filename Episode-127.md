@@ -15,14 +15,27 @@ How can we prove we're real people online without surrendering our biometrics? J
 ## Homework 
 
 * [Announcement](https://ayra.forum/customer-commons-taps-ayra-to-develop-first-person-network-governance-framework/)
+* [Personhood credentials: Artificial intelligence and the value of privacy-preserving tools to distinguish who is real online](Personhood credentials: Artificial intelligence and the value of privacy-preserving tools to distinguish who is real online
+)
+* Wired article [The Mystery of ‘Jia Tan,’ the XZ Backdoor Mastermind](https://www.wired.com/story/jia-tan-xz-backdoor/)
+* BioMetricUpdate.Com Article [First Person Credentials next solution in line to solve proof-of-personhood](https://www.biometricupdate.com/202505/first-person-credentials-next-solution-in-line-to-solve-proof-of-personhoodre)
+* [Sam Altman’s Worldcoin becomes World and shows new iris-scanning Orb to prove your humanity](https://techcrunch.com/2024/10/17/sam-altmans-worldcoin-becomes-world-and-shows-new-iris-scanning-orb-to-prove-your-humanity/)
 
 ## Takeaways 
 
-* ⚡ TBD
+* ⚡ A person should not have to give up a correlatable identifier to transact--giving up my Aadhaar number is oversharing for most transactions. And PII is toxic waste for the RP unless they absolutely need it. 
+
+* ⚡ Sam Altman backed Worldcom is using biometric hashes as the base for its personhood credential. The First Person Network thinks this is a bad design decision. 
+
+* ⚡ The idea is to have multiple issuers of First Person Network credentials, and then to establish some kind of trust network so they can validate each other's tokens. 
+
+* ⚡ In the spirit of VRM, the First Person Network not only envisions person credentials, but also person relationship credentials. These relationship tokens could be factored into authorization decisions. 
+
+* ⚡ It sounds like the First Person Network wants to stay credential format neutral? One day there could be a JWT version? 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/12Z1UNoIl7qIuxozD34J70zrFpCspUQP4/view?usp=drive_link)
 
 ## Photo from IIW 40
 
