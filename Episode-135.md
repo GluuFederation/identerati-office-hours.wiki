@@ -1,4 +1,4 @@
-## Title: Cedar Analysis Toolkit for verifying authz policies
+## Title: Cedar Analysis Toolkit
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Spencer Erickson](https://www.linkedin.com/in/spencer-erickson/), AWS Senior Product Manager Technical
