@@ -15,9 +15,9 @@ Traditional OAuth and OpenID Connect protocols are inadequate to secure AI agent
 
 ## Homework 
 
-* [https://subramanya.ai/2025/04/28/oidc-a-proposal/]
-* [https://www.strata.io/blog/agentic-identity/why-agentic-ai-demands-more-from-oauth-6a/]
-* [https://agentictrust.com/blog/openid-connect-for-agents-securing-llm-identity-with-oidc-a]
+* [OIDC A Proposal](https://subramanya.ai/2025/04/28/oidc-a-proposal/)
+* [Strata Blog on Agentic Identity](https://www.strata.io/blog/agentic-identity/why-agentic-ai-demands-more-from-oauth-6a/)
+* [Blog on OIDC A](https://agentictrust.com/blog/openid-connect-for-agents-securing-llm-identity-with-oidc-a])
 * [Authenticated Delegation of Authority for AI Agents](https://youtu.be/993zAAFOXlQ?si=8OgeFgmenSgMnovO&t=7329), video of talk by [Tobin South](https://www.linkedin.com/in/tobinsouth/).
 
 #### Diagram
