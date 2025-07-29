@@ -18,6 +18,7 @@ While digital identity systems are gaining ground across Africa, true adoption r
 1. Debut presentation at ID4Africa: https://youtu.be/UL93gQl5k1I?t=7332
 2. Hackathon and Upanzi website: https://www.africa.engineering.cmu.edu/research/upanzi/id-hackathon.html
 3. Detailed presentation of the hackathon: https://youtu.be/ks416SWCz_Y?t=91
+4. [BioMetric Daily Hackathon Article](https://www.biometricupdate.com/202505/african-digital-identity-hackathon-winners-present-diverse-ideas-id4africa-2025)
 
 ## Takeaways 
 
