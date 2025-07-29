@@ -1,9 +1,9 @@
 ## Title: 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Elizabeth Garber](https://www.linkedin.com/in/elizabethgarber/), OIDF Director Marketing / Strategy 
 * Guest: [Andrew Amstrong Musoke](https://www.linkedin.com/in/andrew-musoke/), Senior Research Engineer, Carnegie Mellon University Africa in Kigali, Rwanda
 * Guest: [Afsanat Ineza](https://gh.linkedin.com/in/afsanat-ineza-a2602b172), Student, Carnegie Mellon University Africa in Kigali, Rwanda
+* Guest: [Elizabeth Garber](https://www.linkedin.com/in/elizabethgarber/), OIDF Director Marketing / Strategy 
 
 ## Channels
 * [Linkedin Event](https://www.linkedin.com/events/episode128-youth-poweredsolutio7350274351448870914/theater/)
