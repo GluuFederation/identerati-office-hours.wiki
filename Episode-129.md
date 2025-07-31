@@ -23,6 +23,10 @@ In this session, we’ll explore how traditional access control models—RBAC, A
 
 * [Capabilities Are the New Roles — Only They Actually Work](https://gluufederation.medium.com/capabilities-are-the-new-roles-only-they-actually-work-8cb34b9e81f7)
 
+## Quote from Radovan's White Paper
+
+<img width="490" height="331" alt="radovan-access-control" src="https://github.com/user-attachments/assets/620e3b1f-6401-4d3d-9992-0a84840bcc7d" />
+
 ## Takeaways 
 
 * ⚡ TBD
