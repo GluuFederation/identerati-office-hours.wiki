@@ -17,6 +17,8 @@ In this session, we’ll explore how traditional access control models—RBAC, A
 
 * [IGA Has Failed: A Critical Analysis of Identity Governance and Administration](https://techvisionresearch.com/iga-has-failed-a-critical-analysis-of-identity-governance-and-administration/)
 
+* [Dead Ends in Identity Management](https://www.linkedin.com/posts/semancik_dead-ends-in-identity-management-activity-7356662618545172481-KDAW) by [Radovan Semančík](https://www.linkedin.com/in/semancik/)
+
 * [Capabilities = Risk: rethinking modern enterprise access control](https://gluufederation.medium.com/capabilities-risk-rethinking-modern-enterprise-access-control-6ca839a9ed72)
 
 * [Capabilities Are the New Roles — Only They Actually Work](https://gluufederation.medium.com/capabilities-are-the-new-roles-only-they-actually-work-8cb34b9e81f7)
