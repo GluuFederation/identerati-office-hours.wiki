@@ -29,7 +29,14 @@ In this session, we’ll explore how traditional access control models—RBAC, A
 
 ## Takeaways 
 
-* ⚡ TBD
+* ⚡ Updated information about people is still important--"garbage-in... gargbage out" still applies. Our policies won't work if the information about the person who is a subject of the policy is stale. So we still need a human identity management process. 
+
+* ⚡ The part that's broken in governance is the entitlements-to-person mapping excercise. Identity governance has traditionally addressed "why does this person have access" or "who is responsible". The idea is if you can find the right throat to choke when something goes wrong, risk is mitigated because no one wants to get choked. That mindset is falling short at it's task--securing the enterprise. 
+
+* ⚡ In his recent paper "Identity Management Dead Ends", Radovan writes "identity governance is
+concerned with inventorization, ownership and responsibility. If we have the right inventory of people, roles, and capabilities, we can make sure people only have access to the right stuff. But the application of formal reasoning offers another solution: provable "universal" statements offer a more efficient and reliable way to assert and monitor the current state of enterprise security at scale.
+
+* ⚡ Capabilities are atomic units which lend themself to inventorization (to use Radovan's word). But they don't offer a strategy for access control. For example, like ABAC and RBAC offer identity-centric access control strategies, different approaches are fesible for capability-centric access control. For example, TBAC uses trusted tokens (JWTs, verifiable credentials, etc) to provide the evidence that supports granting a capability to an entity, and are essential for establishing trust within and beyond the enterprise. 
 
 ## Livestream Audio Archive
 
