@@ -26,7 +26,7 @@ Join us for a special Identerati Office Hours featuring Dhaval Desai, Community 
 
 * ⚡ It's a lot of work establishing a new brand (Janssen). But Gluu felt it was important to have an open trademark that differentiated from Gluu's commercial trademark.
 
-* ⚡ The Janssen Project believes that open source is an engine for long term innovation. Too often, commercial identity infrastructure vendors start out rapidly innovating and then slow down, just collecting rent for a decade or more. An ecosystem of vendors and companies makes a platform stronger. And for security infrastructure that impacts the integrity of a transaction, transparency is good--nothin builds trust like open source. 
+* ⚡ The Janssen Project believes that open source is an engine for long term innovation. Too often, commercial identity infrastructure vendors start out rapidly innovating and then slow down, just collecting rent for a decade or more. An ecosystem of vendors and companies makes a platform stronger. And for security infrastructure that impacts the integrity of a transaction, transparency is good--nothing builds trust like souce code (and also CVE scanning and a transparent CI/CD build process).
 
 ## Livestream Audio Archive
 
