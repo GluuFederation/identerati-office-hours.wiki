@@ -1,8 +1,7 @@
-## Title: 
+## Title: Governing the Agentic Web
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [](.), 
-* Guest: [](.), 
+* Guest: [Andor Kesselman](https://www.linkedin.com/in/andorsk/), Founder DIF Labs
 
 ## Channels
 
@@ -11,11 +10,13 @@
 
 ## Description 
 
-?
+The agentic web is coming — a world where AI agents act on our behalf, coordinate with one another, and make decisions at scale. But with new autonomy comes new risk: How do we know who or what to trust? In this episode, we’ll explore the foundations of agentic governance: verifiable identity, proof of personhood, and runtime policy enforcement using tools like Open Policy Agent (OPA). We’ll also dive into multi-agent orchestration, where agents must delegate, collaborate, and operate within shared constraints. Drawing on lessons from Project NANDA and decentralized identity work, this conversation will unpack what it takes to build a trustworthy, human-aligned agentic ecosystem — before it builds itself
 
 ## Homework 
 
-* ?
+1. Project NANDA Overview (MIT): [https://nanda.media.mit.edu](https://nanda.media.mit.edu)
+
+2. [The 🤖 AI Agents Identity Landscape](https://www.linkedin.com/posts/andorsk_agentic-landscape-activity-7351611667341856768-X27b) (50 Slides)
 
 ## Takeaways 
 
