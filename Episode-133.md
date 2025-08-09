@@ -16,7 +16,7 @@ The agentic web is coming — a world where AI agents act on our behalf, coordin
 
 1. Project NANDA Overview (MIT): [https://nanda.media.mit.edu](https://nanda.media.mit.edu)
 
-2. Slides for [Global Digital Collaboration](https://globaldigitalcollaboration.org/) meeting: [The 🤖 AI Agents Identity Landscape](https://www.linkedin.com/posts/andorsk_agentic-landscape-activity-7351611667341856768-X27b) (50 Slides)
+2. Presentation for [Global Digital Collaboration](https://globaldigitalcollaboration.org/) meeting: [The 🤖 AI Agents Identity Landscape](https://www.linkedin.com/posts/andorsk_agentic-landscape-activity-7351611667341856768-X27b) (50 Slides)
 
 ## Takeaways 
 
