@@ -10,7 +10,7 @@
 
 ## Description 
 
-The agentic web is coming — a world where AI agents act on our behalf, coordinate with one another, and make decisions at scale. But with new autonomy comes new risk: How do we know who or what to trust? In this episode, we’ll explore the foundations of agentic governance: verifiable identity, proof of personhood, and runtime policy enforcement using tools like Open Policy Agent (OPA). We’ll also dive into multi-agent orchestration, where agents must delegate, collaborate, and operate within shared constraints. Drawing on lessons from Project NANDA and decentralized identity work, this conversation will unpack what it takes to build a trustworthy, human-aligned agentic ecosystem — before it builds itself
+The agentic web is coming — a world where AI agents act on our behalf, coordinate with one another, and make decisions at scale. But with new autonomy comes new risk: How do we know who or what to trust? In this episode, we’ll explore the foundations of agentic governance: verifiable identity, proof of personhood, and runtime policy enforcement using tools like Open Policy Agent (OPA). We’ll also dive into multi-agent orchestration, where agents must delegate, collaborate, and operate within shared constraints. Drawing on lessons from Project NANDA and decentralized identity work, this conversation will unpack what it takes to build a trustworthy, human-aligned agentic ecosystem — before it builds itself.
 
 ## Homework 
 
