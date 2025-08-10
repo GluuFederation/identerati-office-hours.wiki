@@ -7,8 +7,8 @@ FEITIAN Technologies US
 
 ## Channels 
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/feed/update/urn:li:ugcPost:7360069307243880448)
+* [Youtube Video](https://www.youtube.com/watch?v=fid1VzFtLBo)
 
 ## Description 
 
