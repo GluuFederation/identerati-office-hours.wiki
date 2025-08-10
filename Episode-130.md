@@ -14,7 +14,7 @@ How does PAM work? When is it helpful? Who are the main vendors? Why is it not g
 
 ## Homework 
 
-* No homework today! Horray! 
+* Blog [PAM - A reset is overdue](https://medium.com/@manoj.kumar_48658/a-pam-re-wire-is-overdue-8aaaa54e3622) via [Manoj Kumar](https://www.linkedin.com/in/teampax/)
 
 ## Takeaways 
 
