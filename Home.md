@@ -7,7 +7,17 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
-| 131 | [ What is the Janssen Project?](https://gluu.co/ioh-131) | [Dhaval Desai](https://www.linkedin.com/in/dhavaltdesai/) 
+| 141| [OBO OAuth](https://gluu.co/ioh-141) | [Thilina Senarath](https://www.linkedin.com/in/shashimal97/) | [Ayesha Dissanayaka](https://www.linkedin.com/in/ayeshadissanayaka/) | 
+| 140| [Digital identity, sovereignty, and the erosion of foundational principles](https://gluu.co/ioh-140) | [Christopher Allen](https://www.linkedin.com/in/christophera/) | 
+| 139 | [The role of an Event Hub in the modern enterprise IAM stack](https://gluu.co/ioh-139) | [Sean O'Dell](https://www.linkedin.com/in/seanodentity/) 
+| 138 | [Re/Lock](https://gluu.co/ioh-138) | [Prem Cherklevich](https://www.linkedin.com/in/przemek-czerklewicz/) | 
+| 137 | [.](https://gluu.co/ioh-137) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) | 
+| 136 | [10 Years of Identiverse](https://gluu.co/ioh-136) | [Andi Hindle ](https://www.linkedin.com/in/ahindle/) |
+| 135 | [Cedar Analysis Toolkit](https://gluu.co/ioh-135) | [Spencer Erickson ](https://www.linkedin.com/in/spencer-erickson/) | [Liana Hadarean](https://www.linkedin.com/in/liana-h-ab5a7a21/) | 
+| 134 | [OIDC-A: Securing AI Agent Identity](https://gluu.co/ioh-134) | [Subramanya Nagabhushanaradhya](https://www.linkedin.com/in/nsubramanya/) | [Tobin South](https://www.linkedin.com/in/tobinsouth/) | 
+| 133 | [Governing the Agentic Web](https://gluu.co/ioh-133) | [Andor Kesselman](https://www.linkedin.com/in/andorsk/) | 
+| 132 | [Feitian KeyMS: Security Key Mgt Platform](https://gluu.co/ioh-132) | [Ben Brieger](https://www.linkedin.com/in/breegs/) | [Johnathan Phung](https://www.linkedin.com/in/johnathan-phung/) | 
+| 131 | [What is the Janssen Project?](https://gluu.co/ioh-131) | [Dhaval Desai](https://www.linkedin.com/in/dhavaltdesai/) 
 | 130 | [ PAM 101](https://gluu.co/ioh-130) | [Rainer Hörbe](https://www.linkedin.com/in/rainerhoerbe/) | 
 | 129 | [ Function-Based Access Control? ](https://gluu.co/ioh-129) | [Kevin Kampman](https://www.linkedin.com/in/kkampman/) 
 | 128 | [ Youth-Powered Solutions for Africa’s Digital ID Future ](https://gluu.co/ioh-128) | [Elizabeth Garber](https://www.linkedin.com/in/elizabethgarber/) | [Andrew Amstrong Musoke ](https://www.linkedin.com/in/andrew-musoke/) | 
