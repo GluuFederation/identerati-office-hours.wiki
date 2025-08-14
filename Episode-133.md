@@ -27,7 +27,7 @@ TBD
 [Will be Here](.)
 
 
-Kiro Generated Questions: 
+# Kiro Generated Questions: 
 
 ### Foundational Trust & Identity
 1. What are the fundamental differences between trusting a human actor versus an AI agent in digital interactions?
