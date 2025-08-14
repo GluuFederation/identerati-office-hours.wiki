@@ -20,13 +20,13 @@ The agentic web is coming — a world where AI agents act on our behalf, coordin
 
 ## Takeaways 
 
-* ⚡ From a personal level: How do I express the guardrails for my autonomous agents? How can I verify if the agent's behavior?
+* ⚡ From a personal level: How do I define the guardrails for my autonomous agents? How do I know how an agent will act on my behalf with certainty? How can I verify if the agent's behavior to make sure it's within my lines?
 
-* ⚡ From an enterpise level: How do I manage the agents acting on behalf of all the people in my company? 
+* ⚡ From an enterpise level: How do I comply with regulatioins and manage risk for the swarm of agents acting on behalf of all the people in my firm?
 
-* ⚡ Agents need "advanced directives." They need to be able to assert some entitlement even if the subject is dead.
+* ⚡ Agents need "advanced directives." They need to be able to assert the legal authority to do something on behalf of a person, even if the person is dead. For example, "Close all my social media accounts when I die." 
 
-* ⚡ 
+* ⚡ Our current tokens are inadequate, we don't even know how to name them, and we certainly can't make policies that should govern their behavior. 
 
 ## Livestream Audio Archive
 
