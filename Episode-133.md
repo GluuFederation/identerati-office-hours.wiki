@@ -20,7 +20,13 @@ The agentic web is coming — a world where AI agents act on our behalf, coordin
 
 ## Takeaways 
 
-TBD
+* ⚡ From a personal level: How do I express the guardrails for my autonomous agents? How can I verify if the agent's behavior?
+
+* ⚡ From an enterpise level: How do I manage the agents acting on behalf of all the people in my company? 
+
+* ⚡ Agents need "advanced directives." They need to be able to assert some entitlement even if the subject is dead.
+
+* ⚡ 
 
 ## Livestream Audio Archive
 
