@@ -26,15 +26,15 @@ Traditional OAuth and OpenID Connect protocols are inadequate to secure AI agent
 
 ## Takeaways 
 
-* ⚡ Given the chaotic sprawl of the AI identity landscape, the OpenID "Artificial Intelligence Identity Management Community Group" is trying to identify patterns and best practices. Here are a few they'll have to tackle: 
+* ⚡ Given the chaotic sprawl of the AI identity landscape, the OpenID Artificial Intelligence Identity Management Community Group is trying to identify patterns and best practices. Here are a few they'll have to look for:
 
-* ⚡ Agentic Identity: Is an AI agent uniquely identified by a URI, DID, URN or something else? 
+* ⚡ Agentic Identity: Is an AI agent uniquely identified by a URI, DID, URN or something else?
 
-* ⚡ Agentic Authentication: Should agents use Dynamic Client Registration, Attestation Based Client Authentication ("ABC Authn"), or something else--see DCR skeptic Dick Hardt's recent suggestion: https://gluu.co/no-dcr ? 
+* ⚡ Agentic Authentication: Should agents use Dynamic Client Registration, Attestation Based Client Authentication ("ABC Authn"), or something else--see DCR skeptic Dick Hardt's recent suggestion: https://gluu.co/no-dcr ?
 
-* ⚡ Agentic Federation: What will "Delegation Credentials" look like? How can domains encode obligations and restrictions, not just access? 
+* ⚡ Agentic Federation: What will "Delegation Credentials" look like? How can domains encode obligations and restrictions, not just access? What's the trust model to scale not just the tools but the rules? 
 
-* ⚡ Agentic Authorization: JWTs are input to policies which unlock capabilities, e.g. "Given these tokens can I perform action X on resource Y with context Z.  How do you even make policies about tokens in multiple domains? See: https://gluu.co/multi-token-authz 
+* ⚡ Agentic Authorization: JWTs are input to policies which unlock capabilities. But how do you even make policies about tokens in multiple domains? See: https://gluu.co/multi-token-authz
 
 ## Livestream Audio Archive
 
