@@ -20,10 +20,6 @@ Traditional OAuth and OpenID Connect protocols are inadequate to secure AI agent
 * [Blog on OIDC A](https://agentictrust.com/blog/openid-connect-for-agents-securing-llm-identity-with-oidc-a])
 * [Authenticated Delegation of Authority for AI Agents](https://youtu.be/993zAAFOXlQ?si=8OgeFgmenSgMnovO&t=7329), video of talk by [Tobin South](https://www.linkedin.com/in/tobinsouth/).
 
-#### Diagram
-
-<img alt="How this works" src="https://github.com/user-attachments/assets/5db1f82c-a4ad-46ec-a77c-f1e260641216" />
-
 ## Takeaways 
 
 * ⚡ Given the chaotic sprawl of the AI identity landscape, the OpenID Artificial Intelligence Identity Management Community Group is trying to identify patterns and best practices. Here are a few they'll have to look for:
@@ -83,3 +79,7 @@ What are the most significant technical and operational challenges organizations
 - Scalability concerns for large-scale agent deployments
 - Integration with existing identity providers and authorization servers
 - Standards alignment with other emerging AI governance frameworks
+
+#### Diagram
+
+<img alt="How this works" src="https://github.com/user-attachments/assets/5db1f82c-a4ad-46ec-a77c-f1e260641216" />
