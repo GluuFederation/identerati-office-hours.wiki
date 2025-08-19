@@ -36,7 +36,7 @@ Traditional OAuth and OpenID Connect protocols are inadequate to secure AI agent
 
 [here](https://drive.google.com/file/d/1a2WlBnYWGUqWgWdVp8lBm-NPuZPmWtpZ/view?usp=drive_link)
 
-#### Generated Questions 
+## Claude Generated Questions 
 
 ### 1. Fundamental Identity Model
 How should OIDC-A differentiate between AI agents and traditional applications in terms of identity representation? What unique attributes or claims should be included in agent tokens that don't exist in standard OIDC tokens?
