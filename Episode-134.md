@@ -22,7 +22,8 @@ Traditional OAuth and OpenID Connect protocols are inadequate to secure AI agent
 
 #### Diagram
 
-<img width="868" height="486" alt="Screenshot 2025-07-23 at 3 51 21 PM" src="https://github.com/user-attachments/assets/3bb7df7b-0aa6-43ec-a566-1f4228980858" />
+<img width="1736" height="972" alt="image" src="https://github.com/user-attachments/assets/5db1f82c-a4ad-46ec-a77c-f1e260641216" />
+
 
 
 ## Takeaways 
