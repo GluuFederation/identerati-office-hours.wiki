@@ -33,7 +33,7 @@ TBD
 
 [Will be Here](.)
 
-#### Questions 
+#### Generated Questions 
 
 ### 1. Fundamental Identity Model
 How should OIDC-A differentiate between AI agents and traditional applications in terms of identity representation? What unique attributes or claims should be included in agent tokens that don't exist in standard OIDC tokens?
