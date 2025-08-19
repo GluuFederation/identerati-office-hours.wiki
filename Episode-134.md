@@ -24,11 +24,17 @@ Traditional OAuth and OpenID Connect protocols are inadequate to secure AI agent
 
 <img alt="How this works" src="https://github.com/user-attachments/assets/5db1f82c-a4ad-46ec-a77c-f1e260641216" />
 
-
-
 ## Takeaways 
 
-TBD
+* ⚡ Given the chaotic sprawl of the AI identity landscape, the OpenID "Artificial Intelligence Identity Management Community Group" is trying to identify patterns and best practices. Here are a few they'll have to tackle: 
+
+* ⚡ Agentic Identity: Is an AI agent uniquely identified by a URI, DID, URN or something else? 
+
+* ⚡ Agentic Authentication: Should agents use Dynamic Client Registration, Attestation Based Client Authentication ("ABC Authn"), or something else--see DCR skeptic Dick Hardt's recent suggestion: https://gluu.co/no-dcr ? 
+
+* ⚡ Agentic Federation: What will "Delegation Credentials" look like? How can domains encode obligations and restrictions, not just access? 
+
+* ⚡ Agentic Authorization: JWTs are input to policies which unlock capabilities, e.g. "Given these tokens can I perform action X on resource Y with context Z.  How do you even make policies about tokens in multiple domains? See: https://gluu.co/multi-token-authz 
 
 ## Livestream Audio Archive
 
