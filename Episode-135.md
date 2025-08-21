@@ -23,6 +23,8 @@ Dive into **Cedar Analysis**, AWS’s new open-source toolkit designed to give d
 
 * Amazon Science Article (Background): [A gentle introduction to automated reasoning](https://www.amazon.science/blog/a-gentle-introduction-to-automated-reasoning)
 
+* [Cedar Policy Store RFC](https://github.com/cedar-policy/rfcs/blob/e19accc1ef3982e4e594ad57749468af04ef1273/text/0101-policy-store-specification.md)
+
 ## Takeaways 
 
 TBD
