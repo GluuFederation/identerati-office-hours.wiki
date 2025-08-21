@@ -49,7 +49,7 @@ TBD
 
 7. **Universal Policy Statements**: How close are we to being able to express common compliance requirements (like "separation of duties," "least privilege," or "data classification access controls") as verifiable universal statements in Cedar? What percentage of typical SOC 2 Type II controls could be automatically verified today?
 
-8.  Does Cedar make new compliance frameworks possible?
+8.  **Governance Innovation** Does Cedar make new compliance frameworks possible?
 
 9. **Policy Store RFC**: Enterprise compliance requires policy lifecycle management, approval workflows, and change control. Would the current Cedar Policy Store RFC help governance?
 
