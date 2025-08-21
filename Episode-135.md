@@ -35,7 +35,7 @@ TBD
 
 ## Generated questions
 
-1. **Production Deployment Reality**: Is Cedar used at Amazon for compliance requirements (e.g. SOC 2, ISO 27001)? Can you share any concrete examples?
+1. **Production Deployment Reality**: Maybe we could start with an example from the real world, are there any public use cases for Cedar used at Amazon for compliance requirements (e.g. SOC 2, ISO 27001)?
 
 2. **Tooling Gaps Assessment**: The CLI is described as a "reference implementation" representing "a subset of potential analysis capabilities." What are the most critical missing analysis capabilities? How far are we from having production-ready tooling for comprehensive compliance verification?
 
