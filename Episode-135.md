@@ -27,36 +27,16 @@ Dive into **Cedar Analysis**, AWS’s new open-source toolkit designed to give d
 
 ## Takeaways 
 
-TBD
+* ⚡ The Cedar anaylysis toolkit can help provide some guardrails around AI generated policies. Do the policies make sense? For example, is there an action that is never allowed? 
+
+* ⚡ Developers think of security tests, but unfortunately, not always enough of them. A more algorithmic approach to policy analysis will help develop more confidence in the security properties of the security of a system, which means less risk. 
+
+* ⚡ Automated analysis can save auditors a lot of time. The alternative to automated policy analysis might be diving into the code, looking at screenshots, and many other manual tasks that might lead to a less certain result. 
+
+* ⚡ There is still a lot of room for improvement. Most IT departments will need even better tools to really get the most out of this technology. And some of these tools may work in the background, for example helping coding agents identify problematic policies before they are even presented as results. 
+
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1W9jMyFkiLdBkcqw6i_EeCPKNJZOQcT7t/view?usp=drive_link)
 
-## Generated questions
-
-1. **Production Deployment Reality**: Maybe we could start with an example from the real world, are there any public use cases for Cedar used at Amazon for compliance requirements (e.g. SOC 2, ISO 27001)?
-
-2. **Tooling Gaps Assessment**: The CLI is described as a "reference implementation" representing "a subset of potential analysis capabilities." What are the most critical missing analysis capabilities? How far are we from having production-ready tooling for comprehensive compliance verification?
-
-3. **Organizational Readiness**: The formal verification aspects require mathematical sophistication. What level of technical expertise do organizations need in-house to effectively use Cedar Analysis for compliance purposes? Is this realistic for typical enterprise security teams?
-
-4. **Completeness vs. Practicality Trade-offs**: While Cedar Analysis provides mathematical guarantees, real-world authorization often involves external systems, dynamic data, and runtime conditions. How do organizations bridge the gap between Cedar's formal model and the messy reality of enterprise systems for compliance purposes?  
-
-5. **Commercial Tooling Evolution**: Given that this is a research-grade release, what's the timeline for enterprise-ready tooling that compliance officers and security teams can confidently deploy? Are there commercial partners developing production-grade analysis tools?
-
-6. **Scale and Performance Boundaries**: At what scale of policies and complexity do the current SMT solver approaches become impractical? Have you identified performance bottlenecks that would prevent organizations from using Cedar Analysis for large-scale enterprise authorization systems required by compliance frameworks?
-
-### Compliance Framework Integration
-
-7. **Universal Policy Statements**: How close are we to being able to express common compliance requirements (like "separation of duties," "least privilege," or "data classification access controls") as verifiable universal statements in Cedar? What percentage of typical SOC 2 Type II controls could be automatically verified today?
-
-8.  **Governance Innovation** Does Cedar make new compliance frameworks possible?
-
-9. **Policy Store RFC**: Enterprise compliance requires policy lifecycle management, approval workflows, and change control. Would the current Cedar Policy Store RFC help governance?
-
-10. **Legacy System Integration**: Most organizations have existing authorization systems and can't start from scratch. What's the practical path for organizations to adopt Cedar for compliance purposes when they have legacy IAM systems, custom RBAC implementations, or existing policy engines?
-
-11. **Standardization and Certification**: Are there efforts underway to get Cedar Analysis approaches recognized by compliance frameworks or security standards bodies? What would it take for auditors to accept Cedar-based verification as sufficient evidence for security controls?
-
-12. **Risk and Liability Considerations**: When organizations rely on Cedar Analysis for compliance, who bears the liability if the formal verification misses a security issue or if there's a gap between the Cedar model and actual system behavior? How should organizations think about the risk profile of adopting these tools for compliance-critical authorization decisions?
