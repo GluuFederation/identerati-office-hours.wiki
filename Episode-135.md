@@ -39,7 +39,7 @@ TBD
 
 3. **Organizational Readiness**: The formal verification aspects require mathematical sophistication. What level of technical expertise do organizations need in-house to effectively use Cedar Analysis for compliance purposes? Is this realistic for typical enterprise security teams?
 
-4. **Completeness vs. Practicality Trade-offs**: While Cedar Analysis provides mathematical guarantees, real-world authorization often involves external systems, dynamic data, and runtime conditions. How do organizations bridge the gap between Cedar's formal model and the messy reality of enterprise systems for compliance purposes?
+4. **Completeness vs. Practicality Trade-offs**: While Cedar Analysis provides mathematical guarantees, real-world authorization often involves external systems, dynamic data, and runtime conditions. How do organizations bridge the gap between Cedar's formal model and the messy reality of enterprise systems for compliance purposes?  
 
 5. **Commercial Tooling Evolution**: Given that this is a research-grade release, what's the timeline for enterprise-ready tooling that compliance officers and security teams can confidently deploy? Are there commercial partners developing production-grade analysis tools?
 
