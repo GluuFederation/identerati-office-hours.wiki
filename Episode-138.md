@@ -3,6 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Prem Cherklevich](https://www.linkedin.com/in/przemek-czerklewicz), Co-Founder / CEO Relock
 
+## Channels
+
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
