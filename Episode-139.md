@@ -8,7 +8,7 @@
 
 ## Description 
 
-In this episode of Identerati Office Hours, we’ll explore the role of an Event Hub in the modern IAM stack—an orchestration layer highlighted in Sean O’Dell and Andrew Cameron’s Identiverse keynote. More than just a SCIM or SSF receiver for provisioning, the Event Hub could unify asynchronous identity lifecycle events across people, services, and OAuth client registrations. We’ll examine how Security Event Tokens (SETs) might flow through this hub, why leveraging OAuth infrastructure for token issuance is critical, and how Cedar-based policy stores could keep SCIM, SSF, and OAuth logic separate. Beyond provisioning, the Event Hub should also “report,” sending signals into ITDR and SIEM for real-time monitoring and risk management.
+In this episode of Identerati Office Hours, we’ll explore the role of an Event Hub in the modern IAM stack—an orchestration layer highlighted in Sean O’Dell and Andrew Cameron’s Identiverse keynote. More than just a SCIM or SSF receiver for provisioning, the Event Hub could unify asynchronous identity lifecycle events across people and software workloads. We’ll examine how Security Event Tokens (SETs) might flow through this hub, how to manage trust across multiple domains, and the authorization challenges raised by this new component. 
 
 ## Homework 
 
