@@ -12,8 +12,9 @@ In this episode of Identerati Office Hours, we’ll explore the role of an Event
 
 ## Homework 
 
-* [Mike's Post after Identiverse](https://www.linkedin.com/posts/nynymike_identiverse-activity-7337593562999476224-kBHr)
 
+* [Identiverse Keynote](https://identiverse.com/idv25/session/?idvid=2835447)
+* [Mike's Post after Identiverse](https://www.linkedin.com/posts/nynymike_identiverse-activity-7337593562999476224-kBHr)
 
 ## Takeaways 
 
