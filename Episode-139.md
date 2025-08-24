@@ -1,4 +1,4 @@
-## Title: The role of an Event Hub in the modern enterprise IAM stack
+## Title: Do We Really Need an Identity "Event Hub"?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Sean O'Dell](https://www.linkedin.com/in/seanodentity/), Leader, strategist, engineer & architect [OpenID Foundation](https://openid.net/)
@@ -8,7 +8,12 @@
 
 ## Description 
 
+In this episode of Identerati Office Hours, we’ll explore the role of an Event Hub in the modern IAM stack—an orchestration layer highlighted in Sean O’Dell and Andrew Cameron’s Identiverse keynote. More than just a SCIM or SSF receiver for provisioning, the Event Hub could unify asynchronous identity lifecycle events across people, services, and OAuth client registrations. We’ll examine how Security Event Tokens (SETs) might flow through this hub, why leveraging OAuth infrastructure for token issuance is critical, and how Cedar-based policy stores could keep SCIM, SSF, and OAuth logic separate. Beyond provisioning, the Event Hub should also “report,” sending signals into ITDR and SIEM for real-time monitoring and risk management.
+
 ## Homework 
+
+* [Mike's Post after Identiverse](https://www.linkedin.com/posts/nynymike_identiverse-activity-7337593562999476224-kBHr)
+
 
 ## Takeaways 
 
