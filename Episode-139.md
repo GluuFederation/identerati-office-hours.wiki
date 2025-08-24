@@ -14,6 +14,7 @@ In this episode of Identerati Office Hours, we’ll explore the role of an Event
 
 
 * [Identiverse Keynote](https://identiverse.com/idv25/session/?idvid=2835447)
+* [Identity at the Center Episode 361 - Sean O'Dell: Harnessing CAEP Abilities with Event-Driven Identity](https://www.youtube.com/watch?v=0XqukNhyUFs)
 * [Mike's Post after Identiverse](https://www.linkedin.com/posts/nynymike_identiverse-activity-7337593562999476224-kBHr)
 
 ## Takeaways 
