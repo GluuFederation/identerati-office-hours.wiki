@@ -16,12 +16,12 @@ In a Slack thread, Mike Schwartz and Or Weis (Co-Founder / CEO, Permit.io) debat
 
 - [Open Policy Agent: Past, Present, and Future](https://www.cncf.io/blog/2021/05/06/open-policy-agent-past-present-and-future/) — *CNCF Blog*  
 - [Apple and the Ghosts of Companies Past](https://stratechery.com/2025/apple-and-the-ghosts-of-companies-past/) — *Stratechery* (2025)  
-- [Cedar vs. OPA: Two Paths for Policy-as-Code](https://aws.amazon.com/blogs/opensource/introducing-cedar-analysis-open-source-tools-for-
+- [Cedar vs. OPA: Two Paths for Policy-as-Code](https://aws.amazon.com/blogs/opensource/introducing-cedar-analysis-open-source-tools-for-verifying-authorization-policies/) — *AWS Open Source Blog*  
+
 
 #### Open Source Rabbit Hole
 - [The Future of Open Source, or Why Open Core Is Dead](https://thenewstack.io/the-future-of-open-source-or-why-open-core-is-dead/) — *The New Stack* (2022)  
-- [RIP Open Core — Long Live Open Source](https://thenewstack.io/rip-open-core-long-live-open-source/) — *The New Stack* (2024)  
-verifying-authorization-policies/) — *AWS Open Source Blog*  
+- [RIP Open Core — Long Live Open Source](https://thenewstack.io/rip-open-core-long-live-open-source/) *The New Stack* (2024)
 - [Typical Mistakes in Open Source Monetization](https://peterzaitsev.com/typical_mistakes_in_open_source-sales/) — *Peter Zaitsev*  
 - [Open Source Underdogs Podcast](https://opensourceunderdogs.com) — *Mike Schwartz* - 70 episodes of first person interviews with founders, CEOs and other leaders. Particularly relvant is Solomon Hykes [interview](https://opensourceunderdogs.com/episode-68-solomon-hykes-co-founder-ceo-dagger/) as he describes how Docker lost control of their trademark and was finally rescued by an obscure (but licenced component). 
 - [Business of Open Source Podcast](https://www.emilyomier.com/podcast) — *Emily Omier*  250+ episodes with founders--very comprehensive. 
