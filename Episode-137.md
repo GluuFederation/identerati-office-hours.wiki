@@ -10,7 +10,7 @@
 
 ## Description 
 
-In a Slack thread, Mike Schwartz and Or Weis (Co-Founder / CEO, Permit.io) debated Apple’s acquisition of Styra, the commercial backer of Open Policy Agent (OPA). With Styra’s enterprise offerings winding down and its engineers moving to Apple, Or flagged growing customer anxiety and pointed to Permit.io as a support lifeline, while also tying the move to the decline of the open-core business model. Mike, meanwhile, speculated that Apple’s involvement could both stabilize OPA financially, at the price of transparency. Mike raised the bigger unknown of what Apple really plans to do with policy-as-code technology—and what that might mean for Cedar and the wider ecosystem.
+Mike Schwartz and Or Weis (Co-Founder / CEO, Permit.io) debate Apple’s acquisition of Styra, the commercial backer of Open Policy Agent (OPA). With Styra’s enterprise offerings winding down and its engineers moving to Apple, Or flagged growing customer anxiety and pointed to Permit.io as a support lifeline, while also tying the move to the decline of the open-core business model. Mike, meanwhile, speculated that Apple’s involvement could both stabilize OPA financially, at the price of transparency. Mike raised the bigger unknown of what Apple really plans to do with policy-as-code technology—and what that might mean for Cedar and the wider ecosystem.
 
 ## Homework 
 
