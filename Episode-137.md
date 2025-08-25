@@ -16,8 +16,7 @@ In a Slack thread, Mike Schwartz and Or Weis (Co-Founder / CEO, Permit.io) debat
 
 - [Open Policy Agent: Past, Present, and Future](https://www.cncf.io/blog/2021/05/06/open-policy-agent-past-present-and-future/) — *CNCF Blog*  
 - [Apple and the Ghosts of Companies Past](https://stratechery.com/2025/apple-and-the-ghosts-of-companies-past/) — *Stratechery* (2025)  
-- [Cedar vs. OPA: Two Paths for Policy-as-Code](https://aws.amazon.com/blogs/opensource/introducing-cedar-analysis-open-source-tools-for-verifying-authorization-policies/) — *AWS Open Source Blog*  
-
+- [Cedar vs. OPA: Two Paths for Policy-as-Code](https://aws.amazon.com/blogs/opensource/introducing-cedar-analysis-open-source-tools-for-verifying-authorization-policies/) — *AWS Open Source Blog*    
 
 #### Open Source Rabbit Hole
 - [The Future of Open Source, or Why Open Core Is Dead](https://thenewstack.io/the-future-of-open-source-or-why-open-core-is-dead/) — *The New Stack* (2022)  
