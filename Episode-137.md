@@ -1,12 +1,12 @@
 ## Title: iOPA: Styra Gets a Genius Bar Makeover
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest:  [Or Weis](https://www.linkedin.com/in/orweis), Co-Founder / CEO at Permit.io
+* Guest: [Or Weis](https://www.linkedin.com/in/orweis), Co-Founder / CEO at Permit.io
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode137-iopa-styragetsageniu7365825601984790528/theater/)
+* [Youtube Video](https://www.youtube.com/live/k8YF04-wrjY?si=PqXyJzbaVBrEalZN)
 
 ## Description 
 
