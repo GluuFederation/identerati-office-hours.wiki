@@ -14,7 +14,7 @@ In a Slack thread, Mike Schwartz and Or Weis (Co-Founder / CEO, Permit.io) debat
 
 ## Homework 
 
-- [The Future of Open Source, or Why Open Core Is Dead](https://thenewstack.io/the-future-of-open-source-or-why-open-core-is-dead/) – *The New Stack* (2022). Also see Peter Zaitsev's [recent article](https://peterzaitsev.com/typical_mistakes_in_open_source-sales/), Mike's Open Source Underdogs [Podcast](https://opensourceunderdogs.com), or Emily Omier's [Business of Open Source Podcast](https://www.emilyomier.com/podcast) -- Open Source has to be part of your strategy and ignore at your startups peril! 
+- [The Future of Open Source, or Why Open Core Is Dead](https://thenewstack.io/the-future-of-open-source-or-why-open-core-is-dead/) – *The New Stack* (2022). Also see Peter Zaitsev's [recent article](https://peterzaitsev.com/typical_mistakes_in_open_source-sales/), Mike's Open Source Underdogs [Podcast](https://opensourceunderdogs.com), or Emily Omier's [Business of Open Source Podcast](https://www.emilyomier.com/podcast) -- For startups like Styra open source has to be part of your strategy, and adoption != success.  
 - [RIP Open Core — Long Live Open Source](https://thenewstack.io/rip-open-core-long-live-open-source/) – *The New Stack* (2024)  
 - [Open Policy Agent: Past, Present, and Future](https://www.cncf.io/blog/2021/05/06/open-policy-agent-past-present-and-future/) – *CNCF Blog*  
 - [Apple and the Ghosts of Companies Past](https://stratechery.com/2025/apple-and-the-ghosts-of-companies-past/) — *Stratechery* (2025)  
