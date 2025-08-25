@@ -1,14 +1,25 @@
-## Title: 
+## Title: iOPA: Styra Gets a Genius Bar Makeover
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), 
+* Guest:  [Or Weis](https://www.linkedin.com/in/orweis), Co-Founder / CEO at Permit.io
+
+## Channels
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
 
 ## Description 
 
+In a Slack thread, Mike Schwartz and Or Weis (Co-Founder / CEO, Permit.io) debated Apple’s acquisition of Styra, the commercial backer of Open Policy Agent (OPA). With Styra’s enterprise offerings winding down and its engineers moving to Apple, Or flagged growing customer anxiety and pointed to Permit.io as a support lifeline, while also tying the move to the decline of the open-core business model. Mike, meanwhile, speculated that Apple’s involvement could both stabilize OPA financially, at the price of transparency. Mike raised the bigger unknown of what Apple really plans to do with policy-as-code technology—and what that might mean for Cedar and the wider ecosystem.
+
 ## Homework 
+
+- [The Future of Open Source, or Why Open Core Is Dead](https://thenewstack.io/the-future-of-open-source-or-why-open-core-is-dead/) – *The New Stack* (2022)  
+- [RIP Open Core — Long Live Open Source](https://thenewstack.io/rip-open-core-long-live-open-source/) – *The New Stack* (2024)  
+- [Open Policy Agent: Past, Present, and Future](https://www.cncf.io/blog/2021/05/06/open-policy-agent-past-present-and-future/) – *CNCF Blog*  
+- [Apple and the Ghosts of Companies Past](https://stratechery.com/2025/apple-and-the-ghosts-of-companies-past/) — *Stratechery* (2025)  
+- [Cedar vs. OPA: Two Paths for Policy-as-Code](https://aws.amazon.com/blogs/opensource/introducing-cedar-analysis-open-source-tools-for-verifying-authorization-policies/) – *AWS Open Source Blog*  
+
 
 ## Takeaways 
 
