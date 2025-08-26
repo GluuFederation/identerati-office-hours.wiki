@@ -18,7 +18,7 @@ In this special retrospective episode of Identerati Office Hours, we sit down wi
 
 ## Takeaways 
 
-* ⚡ "Identiverse" was re-purposed by Ping... they alraedy had mugs printed! I guess "Cloud Identity Summit" had too much emphasis on "cloud", and Andi describes wanting to expand the scope of the conference to more topics. 
+* ⚡ The "Identiverse" name was re-purposed by Ping... they alraedy had mugs printed! I guess "Cloud Identity Summit" had too much emphasis on "cloud", and Andi describes wanting to expand the scope of the conference to more topics. 
 
 * ⚡ Two things that probably no one saw coming, including Andi: (1) emergence of software identity as a challenger to human identity for importance; (2) the professionalization of identity as a career for thousands of people and the challenges of how identity leaders fit into a corporate culture (e.g. should there be a Chief Identerati Officer that reports to the CEO?)
 
