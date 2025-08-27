@@ -27,7 +27,7 @@ Dive into **Cedar Analysis**, AWS’s new open-source toolkit designed to give d
 
 ## Takeaways 
 
-* ⚡ The Cedar anaylysis toolkit can help provide some guardrails around AI generated policies. Do the policies make sense? For example, is there an action that is never allowed? 
+* ⚡ The Cedar analysis toolkit can help provide some guardrails around AI generated policies. Do the policies make sense? For example, is there an action that is never allowed? 
 
 * ⚡ Developers think of security tests, but unfortunately, not always enough of them. A more algorithmic approach to policy analysis will help develop more confidence in the security properties of the security of a system, which means less risk. 
 
