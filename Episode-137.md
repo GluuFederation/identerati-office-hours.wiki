@@ -28,8 +28,14 @@ Mike Schwartz and Or Weis (Co-Founder / CEO, Permit.io) debate Apple’s acquisi
 
 ## Takeaways 
 
-TBD
+* Or Weis thinks the simplest explaination for Apple's acquisition of Styra is because Apple uses it internally for their cloud infrastructure. He posits a different group would evaluate its feasibility for iPhone usage.
+
+* OPA could run on an iPhone (it's written in Go), but the tool chain is not ideal. iGovernor is still on the table! 
+
+* From an open source business standpoint, OPA has great adoption (10M downloads) but the monetization strategy around DAS did not result in a high growth business. And unfortunately the Strya trademark is less known then the OPA trademark, which is backwards for most successful open source businesses (e.g. Red Hat/Fedora, Terraform/OpenTofu, OpenSearch/Lucene). Its reminisent of Docker, who also lost control of their trademark and failed to release compelling enteprise software. 
+
+* The good news is that some of the commercial stuff Styra was holding back is going to get open sourced. The bad news is that there is uncertainty. In 2018, there were some hiccups when Apple open sourced FoundationDB. Probably the best thing to do is to track who reviews PRs and cuts releases after the hiring shuffle. Hopefully, Apple’s involvement translates into more releases and better engineering hygiene—as eventually happened with FoundationDB.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1gZTgciYYnmHNtbQW-OaLtmcShTyohdC_/view?usp=drive_link)
