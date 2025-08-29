@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode138-whatonearthissilentm7365519938582736896/theater/)
+* [Youtube Video](https://www.youtube.com/live/i2o919oMFkw?si=6nQJbC5-4Vnystg_)
 
 ## Description 
 
