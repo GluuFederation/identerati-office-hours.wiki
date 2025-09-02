@@ -19,8 +19,14 @@ Most IAM teams have done the right things: deploying modern MFA, supporting pass
 
 ## Takeaways 
 
-TBD
+* ⚡ Relock technology enables enterprises to cryptographically recognize a browser, and can result in the Relock server minting a JWT attestation that this browser is recognized. It's deployable as a SaaS or self-hosted. 
+
+* ⚡ The SaaS version can detect impossible travel based on the IP address, and return some extra metadata based on the ip address. 
+
+* ⚡ The browser can continually check for authentication in the background--even if the user is not asserting an identity. 
+
+* ⚡ Jaded identerati are too quick to dismiss identity inventions. I forgot to ask if Relock uses Rust/WASM. But it reminds me of the Cedarling, which uses Rust code running cryptographic operations in WASM, in the browser, making new things possible, like 50µs authz decisions.  
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1vmVD6qyfC7UoQVGvmX7RXNGmz4nPn5__/view?usp=drive_link)
