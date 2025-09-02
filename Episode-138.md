@@ -21,6 +21,8 @@ Most IAM teams have done the right things: deploying modern MFA, supporting pass
 
 * ⚡ Relock technology enables enterprises to cryptographically recognize a browser, and can result in the Relock server minting a JWT attestation that this browser is recognized. It's deployable as a SaaS or self-hosted. 
 
+* ⚡ The server cannot impersonate the user because it has only one of the keys.  
+
 * ⚡ The SaaS version can detect impossible travel based on the IP address, and return some extra metadata based on the ip address. 
 
 * ⚡ The browser can continually check for authentication in the background--even if the user is not asserting an identity. 
