@@ -25,7 +25,15 @@ In this episode of Identerati Office Hours, we’ll explore the role of an Event
 
 ## Takeaways 
 
-TBD
+* ⚡ The "Event Hub" listens on an endpoint for "events" from trusted systems on a SSF "receiver endpoint". For example, let's say your ITDR system detects an anomylous account... who's it gonna call? The idea is that the ITDR would POST a JWT-encoded Security Event Token ("SET") to the Event Hub via the receiver endpoint. 
+
+* ⚡ What the receiver does with the event is out of scope of the SSF standard. Perhaps the event is published to a pub/sub topic, so all interested parties can pick it up, e.g. Kafka. Or perhaps the same effect can be achieved simply by revoking some tokens. Or both.
+
+* ⚡ Which SET tokens to trust is also out of scope. Maybe it's time for the OpenID Federation spec to emerge from its long gestuation? Draft 43 looks promising... 
+
+* ⚡ Sean says "Know your Data - Identity is a living, context aware stream of signals, before, during and after." This would be important to detect anomolies via your ITDR, and to make policies about what's abnormal. 
+
+* ⚡ "Know your integration points or systems (Execution)"... This reminds me of [requirment 3 in the TBAC Registry](https://github.com/JanssenProject/jans/wiki/TBAC-Registry/#requirement-3) (a proposed design for a new project at Janssen Project): " As a System Architect, I want to track dependencies between capabilities and systems while assessing associated risks, so that I can understand the security and operational risks of system interactions and ensure proper risk-based governance." 
 
 ## Livestream Audio Archive
 
