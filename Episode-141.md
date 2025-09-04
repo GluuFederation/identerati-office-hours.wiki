@@ -6,8 +6,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode140-obooauth-encodingdel7365872509478457345/theater/)
+* [Youtube Video](https://www.youtube.com/live/b7En6EFvTXc?si=qE4-1PHNw0d6lDdZ)
 
 ## Description 
 
