@@ -27,6 +27,8 @@ In this episode of Identerati Office Hours, we’ll explore the role of an Event
 
 * ⚡ The "Event Hub" listens on an endpoint for "events" from trusted systems on a SSF "receiver endpoint". For example, let's say your ITDR system detects an anomylous account... who's it gonna call? The idea is that the ITDR would POST a JWT-encoded Security Event Token ("SET") to the Event Hub via the receiver endpoint. 
 
+* ⚡ Do We Really Need an Identity "Event Hub"?... I don't know. But having an SSF event receiver sounds like a good idea, even if it doesn't need to be a new component in the IAM stack.
+
 * ⚡ What the receiver does with the event is out of scope of the SSF standard. Perhaps the event is published to a pub/sub topic, so all interested parties can pick it up, e.g. Kafka. Or perhaps the same effect can be achieved simply by revoking some tokens. Or both.
 
 * ⚡ Which SET tokens to trust is also out of scope. Maybe it's time for the OpenID Federation spec to emerge from its long gestuation? Draft 43 looks promising... 
