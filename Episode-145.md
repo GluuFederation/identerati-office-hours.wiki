@@ -1,7 +1,8 @@
 ## Title: Breaking Identity With AI Agents
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Arnaud Lacour](https://www.linkedin.com/in/arnaudlacour/), Head of AI & Disruptive Programs, Ping Identity
+* ?
 
 ## Channels
 
