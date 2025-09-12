@@ -10,7 +10,7 @@
 
 ## Description 
 
-How will Identity Governance & Access (IGA) programs evolve beyond rote automation into adaptive, machine-learning-driven intelligence. Manoj will share insights from his recent articles on applying ML to access governance and on avoiding the “doomscrolling” traps that derail IGA initiatives. Expect discussion of real-world patterns and anti-patterns, including how enterprise data models, contextual signals, and policy-driven decisioning can create smarter, more responsive governance. Whether you’re an IGA practitioner, security leader, or simply curious about the next frontier in identity, this session will offer actionable ideas to transcend compliance and deliver true intelligence in access control.
+How will Identity Governance & Access (IGA) programs evolve beyond rote automation into adaptive, machine-learning-driven intelligence. Manoj will share insights from his recent articles on applying ML to access governance and on avoiding the “doomscrolling” traps that derail IGA initiatives. We'll discuss real-world patterns and anti-patterns, including how enterprise data models, contextual signals, and policy-driven decisioning can create smarter, more responsive governance. This session will offer actionable ideas to transcend compliance and deliver true intelligence in access control.
 
 ## Homework 
 
