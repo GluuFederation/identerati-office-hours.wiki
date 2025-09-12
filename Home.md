@@ -8,7 +8,7 @@ Welcome to the Identerati Office Hours Wiki!
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
 | 144| [.](https://gluu.co/ioh-144) | [.](.) | [.](.) | 
-| 143| [Unlocking Continuous Zero Trust Authorization with Cedar](https://gluu.co/ioh-143) | [Justin McCarthy] (https://www.linkedin.com/in/justinmccarthy/) | 
+| 143| [Unlocking Continuous Zero Trust Authorization with Cedar](https://gluu.co/ioh-143) | [Justin McCarthy](https://www.linkedin.com/in/justinmccarthy/) | 
 | 142| [IGA: From automation to intelligence](https://gluu.co/ioh-142) | [Manoj Kumar](https://www.linkedin.com/in/teampax/) | 
 | 141| [OBO OAuth](https://gluu.co/ioh-141) | [Thilina Senarath](https://www.linkedin.com/in/shashimal97/) | [Ayesha Dissanayaka](https://www.linkedin.com/in/ayeshadissanayaka/) | 
 | 140| [Digital identity, sovereignty, and the erosion of foundational principles](https://gluu.co/ioh-140) | [Christopher Allen](https://www.linkedin.com/in/christophera/) | 
