@@ -14,7 +14,7 @@ Dive into the emerging challenges of AI identity, access, and accountability, es
 
 ## Homework 
 
-* [Identity for AI: Who Are Your Agents and What Can They Do?](https://workos.com/blog/identity-for-ai-agents), blog by Michael Ginich or Workos
+* [Identity for AI: Who Are Your Agents and What Can They Do?](https://workos.com/blog/identity-for-ai-agents), blog by Michael Grinich of Workos
 
 * [Agentic Internet Workshop](https://agenticinternetworkshop.org/) -  Get your tickets now! 
 
