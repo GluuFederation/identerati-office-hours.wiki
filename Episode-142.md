@@ -1,12 +1,12 @@
 ## Title: IGA: From automation to intelligence
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Manoj Kumar](https://www.linkedin.com/in/teampax/) 
+* Guest: [Manoj Kumar](https://www.linkedin.com/in/teampax/), Director Pax Identity
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode142-iga-fromautomationto7372291883730964481/theater/)
+* [Youtube Video](https://www.youtube.com/live/JWAK9T7rYg0?si=yB_IORYtHQvoPHyj)
 
 ## Description 
 
