@@ -14,7 +14,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 140| [Digital identity, sovereignty, and the erosion of foundational principles](https://gluu.co/ioh-140) | [Christopher Allen](https://www.linkedin.com/in/christophera/) | 
 | 139 | [The role of an Event Hub in the modern enterprise IAM stack](https://gluu.co/ioh-139) | [Sean O'Dell](https://www.linkedin.com/in/seanodentity/) 
 | 138 | [Re/Lock](https://gluu.co/ioh-138) | [Prem Cherklevich](https://www.linkedin.com/in/przemek-czerklewicz/) | 
-| 137 | [.](https://gluu.co/ioh-137) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) | 
+| 137 | [iOPA: Styra Gets a Genius Bar Makeover](https://gluu.co/ioh-137) | [Or Weis](https://www.linkedin.com/in/orweis/) | 
 | 136 | [10 Years of Identiverse](https://gluu.co/ioh-136) | [Andi Hindle ](https://www.linkedin.com/in/ahindle/) |
 | 135 | [Cedar Analysis Toolkit](https://gluu.co/ioh-135) | [Spencer Erickson ](https://www.linkedin.com/in/spencer-erickson/) | [Liana Hadarean](https://www.linkedin.com/in/liana-h-ab5a7a21/) | 
 | 134 | [OIDC-A: Securing AI Agent Identity](https://gluu.co/ioh-134) | [Subramanya Nagabhushanaradhya](https://www.linkedin.com/in/nsubramanya/) | [Tobin South](https://www.linkedin.com/in/tobinsouth/) | 
