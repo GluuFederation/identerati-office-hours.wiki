@@ -11,7 +11,7 @@
 
 ## Description 
 
-Dive into the emerging challenges of AI identity, access, and accountability, especially for agents that can act on behalf of humans. Persona shadowing? Capability tokens? Delegation chains? How can AI agents act on our behalf while preserving traceability and least-privilege access? Plus, we’ll discuss some of the standards available and in development, like OIDC-A, UMA, and verifiable credentials, and what they mean for building secure systems. Finally, we’ll connect all this to the upcoming Agentic Internet Workshop — a neutral space for protocol innovators to collaborate on agent identity solutions--be there are be square! 
+Dive into the emerging challenges of AI identity, access, and accountability, especially for agents that can act on behalf of humans. Persona shadowing? Capability tokens? Delegation chains? How can AI agents act on our behalf while preserving traceability and least-privilege access? We'll discuss some of the standards (or lack thereof), especially OAuth, WIMSE, OpenID, FIDO and others. Finally, we’ll connect all this to the upcoming Agentic Internet Workshop — a neutral space for protocol innovators to collaborate on agent identity solutions--at the Computer History Museam in Mountain View, CA... be there are be square! 
 
 ## Homework 
 
