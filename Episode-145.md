@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Arnaud Lacour](https://www.linkedin.com/in/arnaudlacour/), Head of AI & Disruptive Programs, Ping Identity
-* ?
+* Guest: [Richard Bird](https://www.linkedin.com/in/rbird/), Chief Security Officer, Singular.ai
 
 ## Channels
 
@@ -16,6 +16,8 @@ Dive into the emerging challenges of AI identity, access, and accountability, es
 ## Homework 
 
 * [Identity for AI: Who Are Your Agents and What Can They Do?](https://workos.com/blog/identity-for-ai-agents), blog by Michael Grinich of Workos
+
+* [Richard's Post to OpenID AI Community Group](https://lists.openid.net/pipermail/openid-aiim/Week-of-Mon-20250721/000026.html)
 
 * [Agentic Internet Workshop](https://agenticinternetworkshop.org/) -  Get your tickets now! 
 
