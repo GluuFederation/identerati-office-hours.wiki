@@ -10,7 +10,11 @@
 
 ## Description 
 
+
+
 ## Homework 
+
+* [AuthZed is 5: What We Learned from Our First Authorization Infrastructure Event](https://authzed.com/blog/authzed-is-5-event-recap-authorization-infrastructure-insights)
 
 ## Takeaways 
 
