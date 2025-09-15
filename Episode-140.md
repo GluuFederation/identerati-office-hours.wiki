@@ -14,14 +14,12 @@ Imagine an API issues a search—but the results contain confidential records ab
 
 Specifically, we’ll demonstrate how an approach to access management called “TBAC” (Token-Based Access Control) can be used with signed JWT tokens to create a cryptographic chain of custody for authorization for cloud or mobile applications from the identification of the person and workload to the OpenSearch query for data.
 
+## Slides 
+
+* [Securing Data with Cedar](https://github.com/user-attachments/files/22325288/Schwartz_OpenSeachConf_2025--Securing.Data.with.Cedar.pdf)
+
 ## Links 
 
-
-
-## Takeaways 
-
-TBD
-
-## Livestream Audio Archive
-
-[Will be Here](.)
+* [Sample pluigin project on Github](https://gluu.co/opensearch-demo)
+* [Cedarling Docs](https://docs.jans.io/stable/cedarling/)
+* [Cedar Homepage](https://www.cedarpolicy.com/)
