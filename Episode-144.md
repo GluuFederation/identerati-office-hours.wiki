@@ -1,7 +1,7 @@
-## Title: 
+## Title: SpiceDB: Lessons learned from the first 5 years
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/), CEO at AuthZed
 
 ## Channels
 
