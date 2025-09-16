@@ -21,6 +21,7 @@ Analyzable Authorization](https://arxiv.org/pdf/2403.04651)
 * [AWS re:Inforce 2025 - How MongoDB uses Cedar policy language for fine-grained authorization](https://youtu.be/Ui7cFy23Y9o?si=CSyMaoAKksBlq379)
 * Video [Neha Rungta Keynote ICSE2025: Engineering correctness for a domain](https://youtu.be/0NE_oTXoOCE)
 * Amazon Science Article (Background): [A gentle introduction to automated reasoning](https://www.amazon.science/blog/a-gentle-introduction-to-automated-reasoning)
+* [Cedarling Docs](https://docs.jans.io/stable/cedarling/)
 
 ## Takeaways 
 
