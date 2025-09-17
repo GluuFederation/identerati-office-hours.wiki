@@ -14,6 +14,8 @@ How will Identity Governance & Access (IGA) programs evolve beyond rote automati
 
 ## Homework 
 
+* [The vanishing contour of the IGA Business case](https://medium.com/@manoj.kumar_48658/the-vanishing-contour-of-the-iga-business-case-772ccdf44eb4)
+
 * [Unpacking Machine Learning for Access Governance](https://medium.com/@manoj.kumar_48658/unpacking-machine-learning-for-identity-governance-6098e35ee924)
 
 * [# Doomscrolling an Identity Governance Programme](https://medium.com/@manoj.kumar_48658/doomscrolling-an-identity-governance-programme-45a94c4ed12e)
