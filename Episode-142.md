@@ -22,6 +22,10 @@ How will Identity Governance & Access (IGA) programs evolve beyond rote automati
 
 * [PAM - A reset is overdue](https://medium.com/@manoj.kumar_48658/a-pam-re-wire-is-overdue-8aaaa54e3622)
 
+## Event in London (Nov 25) 
+
+* [Enterprise Identity Forum](https://paxidentity.com/pax-events/) - Rosewood London, 252 High Holborn, London WC1V 7EN
+
 ## Takeaways 
 
 TBD
