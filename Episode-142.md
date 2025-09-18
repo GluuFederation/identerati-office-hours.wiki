@@ -26,14 +26,6 @@ How will Identity Governance & Access (IGA) programs evolve beyond rote automati
 
 * [Enterprise Identity Forum](https://paxidentity.com/pax-events/) - Rosewood London, 252 High Holborn, London WC1V 7EN
 
-## Cisco Article on "TBAC"
-
-[This article](https://outshift.cisco.com/blog/tool-transaction-task-based-access-control-tbac) is very aligned with Manoj's vision: 
-
-<img width="1164" height="477" alt="image" src="https://github.com/user-attachments/assets/f3b718f1-1e33-46a4-8156-1a4f316d6aa6" />
-
-The key is that the end user experience is good so the team feels good about the system! 
-
 ## Takeaways 
 
 * ⚡ The catalyst for IGA tools was regulatory compliance, not security. And perhaps, not-surprisingly, not much security benefit has been derived in the process--which is arduous and expensive. 
@@ -43,6 +35,14 @@ The key is that the end user experience is good so the team feels good about the
 * ⚡ Millions of permissions and thousands of applications--from a data science perspective, it's not a huge data set. For this size of data, graphs are a good fit.
 
 * ⚡ New tools for goverance are needed, and they won't look the same. But if they improve UX and security, it's bad news for the Sailpoints and Savyints of the world. Can the old dogs learn new tricks? Given the total lack of innovation in the last 17 years, don't hold your breath.
+
+## Cisco Article on "TBAC"
+
+[This article](https://outshift.cisco.com/blog/tool-transaction-task-based-access-control-tbac) is very aligned with Manoj's vision: 
+
+<img width="1164" height="477" alt="image" src="https://github.com/user-attachments/assets/f3b718f1-1e33-46a4-8156-1a4f316d6aa6" />
+
+The key is that the end user experience is good so the team feels good about the system! 
 
 ## Livestream Audio Archive
 
