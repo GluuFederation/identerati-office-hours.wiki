@@ -25,9 +25,6 @@ Discover how this model:
 • Reduces the risk of unauthorized or overly broad access ❌
 • Simplifies policy management in complex environments ⚙️
 
-👩‍💻 Who Should Attend
-Whether you’re a security engineer, architect, or tech leader, this session will give you tangible insights for implementing modern Zero Trust models. 🔑
-
 ## Homework 
 
 * [Unlocking Continuous Zero Trust Authorization with Strong Policy Engine](https://www.strongdm.com/blog/continuous-zero-trust-authorization)
