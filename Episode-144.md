@@ -10,7 +10,7 @@
 
 ## Description 
 
-
+AuthZed is 5 and SpiceDB is shaping modern authorization! In this epsidoe, we look at the key technical challenges like the “dual-write” problem, relationship-based access control versus rigid roles, and how AI agents are influencing the future of permissions systems. And what’s coming next for SpiceDB. Tune in to get an update from Co-Founder and CTO of Authzed, Jake Moshenko. 
 
 ## Homework 
 
