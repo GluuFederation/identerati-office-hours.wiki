@@ -10,7 +10,23 @@
 
 ## Description 
 
-Explore how StrongDM’s new Continuous Zero Trust Authorization transforms access control through real-time, contextual authorization—and why static, role-based permissions are no longer enough. Justin will walk through the Strong Policy Engine powered by the Cedar policy language: how it enables write-once, enforce anywhere policies, adds device posture and other signals for adaptive risk assessment, and delivers distributed enforcement across your infrastructure. Learn what this means for improving security posture, reducing risk of unauthorized or overly broad access, and simplifying policy management in complex environments. Whether you're a security engineer, architect, or tech leader, this livestream will give you tangible insights into implementing modern Zero Trust models.
+🚀 Explore the Future of Access Control
+StrongDM’s new Continuous Zero Trust Authorization transforms access control with real-time, contextual authorization—making static, role-based permissions a thing of the past. ✋🛑
+
+🧩 Inside the Strong Policy Engine
+Justin will walk through how the Strong Policy Engine—powered by the Cedar policy language—enables write-once, enforce-anywhere policies. Learn how it pulls in device posture and other dynamic signals to deliver adaptive risk assessment. 📡🔒
+
+🌐 Distributed Enforcement
+See how StrongDM delivers distributed enforcement across your infrastructure, ensuring every decision is evaluated continuously and contextually. ⚡🌍
+
+✅ Key Takeaways
+Discover how this model:
+• Improves your overall security posture 🛡️
+• Reduces the risk of unauthorized or overly broad access ❌
+• Simplifies policy management in complex environments ⚙️
+
+👩‍💻 Who Should Attend
+Whether you’re a security engineer, architect, or tech leader, this session will give you tangible insights for implementing modern Zero Trust models. 🔑
 
 ## Homework 
 
