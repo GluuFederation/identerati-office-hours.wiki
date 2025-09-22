@@ -7,7 +7,8 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
-| 144| [.](https://gluu.co/ioh-144) | [.](.) | [.](.) | 
+| 145| [Breaking Identity With AI Agents](https://gluu.co/ioh-145) | [Arnaud Lacour](https://www.linkedin.com/in/arnaudlacour/) | [Richard Bird](https://www.linkedin.com/in/rbird/) | 
+| 144| [SpiceDB: Lessons learned from the first 5 years](https://gluu.co/ioh-144) | [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/) | 
 | 143| [Unlocking Continuous Zero Trust Authorization with Cedar](https://gluu.co/ioh-143) | [Justin McCarthy](https://www.linkedin.com/in/justinmccarthy/) | 
 | 142| [IGA: From automation to intelligence](https://gluu.co/ioh-142) | [Manoj Kumar](https://www.linkedin.com/in/teampax/) | 
 | 141| [OBO OAuth](https://gluu.co/ioh-141) | [Thilina Senarath](https://www.linkedin.com/in/shashimal97/) | [Ayesha Dissanayaka](https://www.linkedin.com/in/ayeshadissanayaka/) | 
