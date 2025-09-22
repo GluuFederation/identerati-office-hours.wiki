@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode144-spicedb-lessonslearn7374897206333669376/theater/)
+* [Youtube Video](https://www.youtube.com/live/HYtKTD9_Zqk?feature=shared)
 
 ## Description 
 
