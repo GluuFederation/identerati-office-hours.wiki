@@ -6,8 +6,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode145-breakingidentitywith7374924484761309184/theater/)
+* [Youtube Video](https://www.youtube.com/live/6x3hkwqjvZk?feature=shared)
 
 ## Description 
 
