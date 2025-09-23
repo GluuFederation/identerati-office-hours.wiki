@@ -36,8 +36,6 @@ Discover how this model:
 
 * ⚡ Computers are really fast. The quantity of data produced for security events is relatively small--probably a lot less vectors then we use to make shopping recommendations. There is prior art to solve how to move and process this data, and it can be accomplished in a few microflips. 
 
-* ⚡ Schema is good for analyzablity 
-
 * ⚡ Maybe it doesn't matter whether you organize by person or resource. The *BAC says "whatever" to your plan is to control access as long as it can be unified under a common policy syntax. 
 
 * ⚡ Zero Trust is a state of enlightenment that no organization has ever attained. But it's a useful pattern for us to think about security architecture. 
