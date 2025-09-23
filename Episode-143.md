@@ -1,7 +1,7 @@
 ## Title: Unlocking Continuous Zero Trust Authorization with Cedar
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Justin McCarthy](https://www.linkedin.com/in/justinmccarthy/) 
+* Guest: [Justin McCarthy](https://www.linkedin.com/in/justinmccarthy/), Co-Founder & CTO at StrongDM
 
 ## Channels
 
