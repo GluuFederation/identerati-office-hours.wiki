@@ -20,7 +20,13 @@ Join us live as we dive into authentication architecture for microservices, expl
 
 ## Takeaways 
 
-TBD
+* ⚡ OWASP Authn/Authz design patterns are canonical once they are published. There is an opportunity for Identerati to engage, but they generally don't (crickets chirping...). Identerati need to help if we want these patterns to represent the current best practices and help application developers understand prior art.  
+
+* ⚡ OpenID Connect is not seen as a solution for microservices authn/authz. This makes sense to a certain extent, because microservices are not directly connected to the human, and OIDC is after all an identity layer, especially for humans using third party applications. But why OAuth isn't seen as more foundational and useful--the OAuth community needs to do more outreach or their solutions will remain esoteric and recondite. 
+
+* ⚡ The old OWASP archiecture was really dated. Dmitrij spent three months working on updating these, and they are better now. But more work is needed. I think there could be more patterns that address different ways to convey trust. I also wonder if there should be room for new patterns, which are as yet unproven--we have new challenges and thus need to catalyze invention. 
+
+* ⚡ Relying on a proxy for security is still really popular for microservices, but it violates "Zero Trust" archiectural patterns. If the hacker get on a trusted network, it can bypass the proxy and call the microservice directly. A Zero Trust solution would also want policy enforcement embedded in the microservice--in case the proxy approach fails. Proxy security is good--why pass a bad request to the microservice? But it's not enough today. 
 
 ## Livestream Audio Archive
 
