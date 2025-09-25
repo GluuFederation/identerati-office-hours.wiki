@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode144-unlockingcontinuousz7375934552462036992/theater/)
+* [Youtube Video](https://www.youtube.com/live/YLJcH1Jv6Y8?si=MMLNxx0uSWWn4LNk)
 
 ## Description 
 
