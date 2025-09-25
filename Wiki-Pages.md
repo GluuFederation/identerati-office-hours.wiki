@@ -7,6 +7,7 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 146| [Top 5 Reasons To Use Cedar](https://gluu.co/ioh-146) | [Emina Torlak](https://www.linkedin.com/in/emina-torlak-00451013/) | 
 | 145| [Breaking Identity With AI Agents](https://gluu.co/ioh-145) | [Arnaud Lacour](https://www.linkedin.com/in/arnaudlacour/) | [Richard Bird](https://www.linkedin.com/in/rbird/) | 
 | 144| [SpiceDB: Lessons learned from the first 5 years](https://gluu.co/ioh-144) | [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/) | 
 | 143| [Unlocking Continuous Zero Trust Authorization with Cedar](https://gluu.co/ioh-143) | [Justin McCarthy](https://www.linkedin.com/in/justinmccarthy/) | 
