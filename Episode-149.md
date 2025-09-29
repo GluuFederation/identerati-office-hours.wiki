@@ -1,4 +1,4 @@
-## Title:  Unlocking Value, Mitigating Risk: The C-Suite Guide to IAM Advisory
+## Title:  The C-Suite Guide to IAM Advisory
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Pawan Nallan Chakravartula](https://www.linkedin.com/in/pawanatsecurdi/)
