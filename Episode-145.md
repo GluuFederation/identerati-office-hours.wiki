@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Arnaud Lacour](https://www.linkedin.com/in/arnaudlacour/), Head of AI & Disruptive Programs, Ping Identity
-* Guest: [Richard Bird](https://www.linkedin.com/in/rbird/), Chief Security Officer, Singular.ai
+* Guest: [Richard Bird](https://www.linkedin.com/in/rbird/), Chief Security Officer, [Singulr.ai](https://www.singulr.ai/)
 
 ## Channels
 
