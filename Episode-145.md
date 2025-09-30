@@ -29,9 +29,9 @@ Dive into the emerging challenges of AI identity, access, and accountability, es
 
 * ⚡ Shoe-horning agents into existing identity goverance platforms won't work, and it will cost you a bunch of money as the numbers of identities grows exponentially. 
 
-* ⚡ 
+* ⚡ The tech industry is under huge pressure to deliver AI security (weeks/months). But the time for consensus and careful engineering of new standards really be accelerated? If so, by how much? 
 
-* ⚡ 
+* ⚡ Tokens themselves aren't the problem. What we need are new types of tokens, new flows to obtain tokens, and new trust frameworks to enable consumption of tokens across domain boundaries. 
 
 ## Livestream Audio Archive
 
