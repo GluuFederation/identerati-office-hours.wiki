@@ -25,8 +25,14 @@ Dive into the emerging challenges of AI identity, access, and accountability, es
 
 ## Takeaways 
 
-TBD
+* ⚡ Agent identity taxonomy -- what does the agent do and how does that change over time. There are a wide array of agents with different capabilities (science fiction analogy: is it an "Agriculture-bot" or a "Security-bot")--different risk and policies are required based on the type of agent you are governing. 
+
+* ⚡ Shoe-horning agents into existing identity goverance platforms won't work, and it will cost you a bunch of money as the numbers of identities grows exponentially. 
+
+* ⚡ 
+
+* ⚡ 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1v_QL6IyYWZ2zDd-xHPsQffLQS6VKRJKZ/view?usp=drive_link)
