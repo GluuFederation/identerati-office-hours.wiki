@@ -19,6 +19,8 @@ Dive into the emerging challenges of AI identity, access, and accountability, es
 
 * [Richard's Post to OpenID AI Community Group](https://lists.openid.net/pipermail/openid-aiim/Week-of-Mon-20250721/000026.html)
 
+* [Cisco Outshift Blog: TBAC](https://outshift.cisco.com/blog/tool-transaction-task-based-access-control-tbac)
+
 * [Agentic Internet Workshop](https://agenticinternetworkshop.org/) -  Get your tickets now! 
 
 ## Takeaways 
