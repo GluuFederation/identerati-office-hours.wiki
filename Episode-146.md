@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode146-top5reasonstouseceda7376088313423777792/theater/)
+* [Youtube Video](https://www.youtube.com/live/b4gxRzadung?si=zocJMiZv5eXZL9qo)
 
 ## Description 
 
