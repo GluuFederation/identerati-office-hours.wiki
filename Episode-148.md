@@ -1,7 +1,7 @@
 ## Title: Yes, we need an identity data lake
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Nicholas Bowerman](https://www.linkedin.com/in/nicholas-bowerman-71072116a/), Solutions Architect, [AKA Identity](https://www.akaidentity.io/)
+* Guest: [Nicholas Bowerman](https://www.linkedin.com/in/nicholas-bowerman-71072116a/), Solutions Architect
 
 ## Channels
 
