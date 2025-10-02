@@ -1,12 +1,12 @@
 ## Title: Yes, we need an identity data lake
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Nicholas Bowerman](https://www.linkedin.com/in/nicholas-bowerman-71072116a/), Solutions Architect
+* Guest: [Nicholas Bowerman](https://www.linkedin.com/in/nicholas-bowerman-71072116a/), Solutions Architect, [IDMWORKS](https://www.idmworks.com/)
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode148-yes-weneedanidentity7378551127723814912/theater/)
+* [Youtube Video](https://www.youtube.com/live/MQoqIroxewQ?si=StTTIyP-KrIUuYhW)
 
 ## Description 
 
