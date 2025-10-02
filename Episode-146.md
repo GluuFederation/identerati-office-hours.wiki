@@ -23,7 +23,13 @@ Analyzable Authorization](https://arxiv.org/pdf/2403.04651)
 
 ## Takeaways 
 
-TBD
+* ⚡ Cedar's safety and analyzability are related, but a little different. If a policies are not analyzable, it might be hard to know if they are safe. But analysis enables declarative security, which is important by itself. 
+
+* ⚡ Analyzability and expressiveness are complimentary--the more you have of one, the less of the other. The design of Cedar strives to maximize expressability while still allowing analysis. 
+
+* ⚡ The top five Cedar features we wanted to emphasize were: Analyzablity, Ergonomic, Expressiveness, Safety, Performance. While we didn't get to discuss all these in our livestream, I realized one feature that was really critical for the Cedarling was "portablity"--the abilty to run a Cedar engine in the browser, cloud, or even a database. 
+
+* ⚡ While Cedar is getting a lot of adoption outside Amazon, it's noteworthy how much internal adoption it's getting too. Don't assume its easy to convince Amazon team to use internally developed tools. It's a tough audience.
 
 ## Livestream Audio Archive
 
