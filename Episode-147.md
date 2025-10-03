@@ -14,7 +14,7 @@ What is Dynamic security orchestration?  How can enterprises weave contextual id
 
 ## Homework 
 
-* Sailpoint Navigate 2025 [Linkedin Post](https://www.linkedin.com/posts/nynymike_beyond-automation-the-rise-of-dynamic-security-activity-7379228328857309185-CUvG?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAArUy4Bb5Ha4b5n1mmyBhevew7nxXkSV14)
+* Sailpoint Navigate 2025 [Linkedin Post](https://www.linkedin.com/posts/nynymike_beyond-automation-the-rise-of-dynamic-security-activity-7379228328857309185-CUvG)
 
 ## Takeaways 
 
