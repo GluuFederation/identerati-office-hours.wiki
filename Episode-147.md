@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](https://www.linkedin.com/events/episode147-dynamicsecurityorche7380005571548073984/theater/)
-* [Youtube Video](https://www.youtube.com/live/e-NAAUptIe0?si=DoZ0nsiDqC2QjJEw)
+* [Linkedin Event](https://www.linkedin.com/events/episode147-dynamicsecurityorche7380217739476606977/theater/)
+* [Youtube Video](https://www.youtube.com/live/4yajyqbR9dM?si=H8CaXAH0ZFOcodPU)
 
 ## Description 
 
