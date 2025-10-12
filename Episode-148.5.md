@@ -12,7 +12,7 @@
 
 “Govern with Proof” is the new mantra for enterprise security. Traditional identity governance has failed to keep up with dynamic, distributed systems — Trust Governance unifies cryptographic assurance, formal policy verification, and continuous data feedback to close the gap. Join us to explore how CISOs can move beyond entitlement reviews to provable, automated governance that plays nice with CI/CD.
 
-## Diagram
+## Architecture of Trust Governance
 
 ![trust_governance-Components_sub-systems](https://github.com/user-attachments/assets/2f6509ce-7f74-4859-a1f7-cee0456b8934)
 
