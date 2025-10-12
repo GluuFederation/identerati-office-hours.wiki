@@ -2,6 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Identerati at Large
+* Guest: [Andor Kesselman](https://www.linkedin.com/in/andorsk/)
 
 ## Channels
 
