@@ -22,9 +22,6 @@ Take the simplest distributed transaction: two workers exchanging a single messa
 
 ## Takeaways 
 
-
-TBD
-
 * https://lists.identity.foundation/g/taawg/topic/use_case_booking_a_flight/115356400
 
 ## Livestream Audio Archive
