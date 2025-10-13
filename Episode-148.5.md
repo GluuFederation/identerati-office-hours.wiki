@@ -1,8 +1,8 @@
-## Title: 
+## Title: Governing risk in the AI Era
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Identerati at Large
-* Guest: [Andor Kesselman](https://www.linkedin.com/in/andorsk/)
+* Guest: [Andor Kesselman](https://www.linkedin.com/in/andorsk/), Founder DIF Labs
 
 ## Channels
 
@@ -11,7 +11,7 @@
 
 ## Description 
 
-“Govern with Proof” is the new mantra for enterprise security. Traditional identity governance has failed to keep up with dynamic, distributed systems — Trust Governance unifies cryptographic assurance, formal policy verification, and continuous data feedback to close the gap. Join us to explore how CISOs can move beyond entitlement reviews to provable, automated governance that plays nice with CI/CD.
+Traditional identity governance has failed to keep up with dynamic, distributed systems — Trust Governance unifies federation, formal policy verification, continuous data pipelines and dynamic authorization. Join us to explore how CISOs can move beyond entitlement reviews to provable, automated governance that plays nice with CI/CD, in order to govern with proof. 
 
 ## Architecture of Trust Governance
 
