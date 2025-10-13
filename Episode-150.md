@@ -27,9 +27,4 @@ TBD
 
 [Will be Here](.)
 
-
-1. Title: 
-2. Topic: 
-3. Homework: 
-
 basically we can talk about zero trust in general, and I can talk about how we're securing mcp, and we can also touch on native ssh access with zero trust baked in (no client)
