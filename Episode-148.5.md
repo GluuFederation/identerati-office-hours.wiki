@@ -15,7 +15,7 @@ Traditional identity governance has failed to keep up with dynamic, distributed 
 
 ## Architecture of Trust Governance
 
-![trust_governance-Components_sub-systems](https://github.com/user-attachments/assets/2f6509ce-7f74-4859-a1f7-cee0456b8934)
+![trust_governance-Components_sub-systems (1)](https://github.com/user-attachments/assets/f8a4136d-c634-4b23-8891-ea3d9ff02251)
 
 
 ## Homework 
