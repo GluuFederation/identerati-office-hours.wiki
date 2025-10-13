@@ -1,7 +1,7 @@
 ## Title: Dashlane: Stronger Logins with FIDO2 Security Keys
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Rew Islam](https://www.linkedin.com/in/rewislam/) 
+* Guest: [Rew Islam](https://www.linkedin.com/in/rewislam/), Director Product Innovation at [Dashlane](https://www.dashlane.com/)
 
 ## Channels
 
