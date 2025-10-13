@@ -17,7 +17,8 @@ In this episode, I share my perspective as the former head of the Social Securit
 ## Takeaways 
 
 TBD
+(https://www.gao.gov/products/gao-24-106770?utm_source=chatgpt.com)
 
 ## Livestream Audio Archive
 
-[Will be Here](https://www.gao.gov/products/gao-24-106770?utm_source=chatgpt.com)
+[Will be Here]
