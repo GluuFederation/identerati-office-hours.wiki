@@ -1,4 +1,4 @@
-## Title: 
+## Title: Applying Governance to Digital Trust.
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [.](.) 
@@ -10,7 +10,13 @@
 
 ## Description 
 
+Learn how a risk-based trust model is architecting how technology ecosystems are governed.  Hear how the C2PA and GLEIF have used the Trust Over IP Governance Metamodel to provide a transparent and accountable framework to prove its integrity to users and relying parties.
+
 ## Homework 
+
+* a. https://trustoverip.org/our-work/deliverables/
+* b. https://github.com/c2pa-org/conformance-public
+* c. https://www.gleif.org/en/organizational-identity/introducing-the-verifiable-lei-vlei/introducing-the-vlei-ecosystem-governance-framework
 
 ## Takeaways 
 
