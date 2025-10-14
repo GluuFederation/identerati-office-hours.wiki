@@ -1,7 +1,7 @@
 ## Title: Applying Governance to Digital Trust.
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Scott Perry](https://www.linkedin.com/in/scott-perry-1b7a254/)
+* Guest: [Scott Perry](https://www.linkedin.com/in/scott-perry-1b7a254/), Founder/CEO [Digital Governance Institute]([www.digitalgovernanceinstitute.com](https://www.digitalgovernanceinstitute.com/))
 
 ## Channels
 
