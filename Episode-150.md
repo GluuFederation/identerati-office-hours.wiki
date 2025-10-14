@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode150-agenticaccess-oauthg7383545506729422848/theater/)
+* [Youtube Video](https://www.youtube.com/live/1sF3KzFQ4fQ?si=bWupn1hoo6ufILe5)
 
 ## Description 
 
