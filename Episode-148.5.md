@@ -20,7 +20,10 @@ Traditional identity governance has failed to keep up with dynamic, distributed 
 
 ## Takeaways 
 
-TBD
+* ⚡ For an enterprise, governance is a "process" -- it's an ongoing, disciplined approach to IT security risk mitigation.
+* ⚡ Did federation break IGA? Was AI the forcing function for this governance reckoning, which has been there for years? 
+* ⚡ Permissions, Entitlements, Preferences -- all potential pitfalls when thinking about governance. 
+* ⚡ If IGA is theatrical regarding IT security risk mitigation, at what point do enterprises build a new process to govern? 
 
 ## Livestream Audio Archive
 
