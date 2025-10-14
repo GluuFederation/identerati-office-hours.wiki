@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode151-dashlane-strongerlog7383609642951561216/theater/)
+* [Youtube Video](https://www.youtube.com/live/j4HfIcikznc?si=TYTIShqmgamyAjU9)
 
 ## Description 
 
