@@ -1,7 +1,7 @@
 ## Title: Agentic Access: OAuth Gets You In, Zero Trust Keeps You Safe
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Nick Taylor](https://www.linkedin.com/in/nickytonline/)
+* Guest: [Nick Taylor](https://www.linkedin.com/in/nickytonline/), Developer Advocate [Pomerium](https://www.pomerium.com/)
 
 ## Channels
 
@@ -17,7 +17,6 @@ AI agents are no longer speculative—they’re querying APIs, rewriting records
 * https://github.com/pomerium/pomerium
 * https://www.pomerium.com/docs/capabilities/native-ssh-access 
 * https://www.pomerium.com/docs/capabilities/mcp
-
 
 ## Takeaways 
 
