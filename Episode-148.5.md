@@ -22,6 +22,7 @@ Traditional identity governance has failed to keep up with dynamic, distributed 
 
 * Mike's Medium Article: [Trust Governance](https://gluufederation.medium.com/trust-governance-6eeded59eaab)
 * [Trust Hub Requirements Document](https://github.com/JanssenProject/jans/wiki/Trust-Hub-Requirements)
+* [Hobble your AI agents to prevent them from hurting you too badly](https://www.theregister.com/2025/10/09/zenity_ai_agent_security_summit_recap/)
 
 ## Takeaways 
 
