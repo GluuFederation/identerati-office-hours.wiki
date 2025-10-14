@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode149-thec-suiteguidetoiam7378553215568646144/theater/)
+* [Youtube Video](https://www.youtube.com/live/ZCNIKaO2LAo?si=_qsUt_zpySgfZcMy)
 
 ## Description 
 
