@@ -6,8 +6,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode148-5-governingriskinthe7383536365386440704/theater/)
+* [Youtube Video](https://www.youtube.com/live/d78PsbVke1Y?si=8lrAizQ48e1bva3y)
 
 ## Description 
 
