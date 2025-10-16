@@ -27,4 +27,4 @@ Every digital initiative hinges on identity. Join SecurDI's CEO - Pawan Nallan t
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/15aZ6Sfu_pNYB63RQoOkCInBuYWnBIQMz/view?usp=drive_link)
