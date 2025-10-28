@@ -5,14 +5,14 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode149-5-oauthclientidmetad7388956828883267588/theater/)
+* [Youtube Video](https://www.youtube.com/live/DHf_95lNrj8?si=wCgGC8JQaWION0dW)
 
 ## Description 
 
-Join us for the next episode of Idenerati Office Hours where we’ll be diving into the newly approved draft‑parecki‑oauth‑client‑id‑metadata‑document‑03—a game-changer for OAuth client identification. This specification introduces a mechanism by which an OAuth client uses a URL as its client_id, pointing to a JSON metadata document that authorization servers can fetch dynamically, eliminating the need for prior dynamic client registration. 
-[IETF](https://www.ietf.org/archive/id/draft-parecki-oauth-client-id-metadata-document-03.txt)
- We’re thrilled to be joined by the Director of Identity Standards at Okta, underscoring how seriously SaaS providers are taking this (and yes, it’s already been adopted by Stytch!). With formal approval now in place, this draft is on track to become an RFC very soon—don’t miss the discussion on what that means for client onboarding and trust frameworks. Whether you’re building identity infrastructures, securing integrations, or just keeping an eye on standards evolution, this episode will equip you with key take-aways and real-world implications.
+Clients identify themselves with their own URL, and host their metadata (name, logo, redirect URL) in a JSON document at that URL. They then use that URL as the client_id to introduce themselves to an authorization server for the first time.
+
+The mechanism of clients identifying themselves as a URL has been in use in IndieAuth for over a decade, and more recently has been adopted by BlueSky for their OAuth API. The recent surge in interest in MCP has further demonstrated the need for this to be a standardized mechanism, and was the main driver in the latest round of discussion for the document! This could replace Dynamic Client Registration in MCP, dramatically simplifying management of clients, as well as enabling servers to limit access to specific clients if they want.
 
 ## Homework 
 
