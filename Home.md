@@ -7,6 +7,13 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 151| [Dashlane: Stronger Logins with FIDO2 Security Keys](https://gluu.co/ioh-151) | [Rew Islam](https://www.linkedin.com/in/rewislam/) |
+| 150| [Agentic Access: OAuth Gets You In, Zero Trust Keeps You Safe](https://gluu.co/ioh-150) | [Nick Taylor](https://www.linkedin.com/in/nickytonline/) 
+| 149.5| [OAuth Client ID Metadata Document](https://gluu.co/ioh-149.5) | [Aaron Parecki](https://www.linkedin.com/in/aaronparecki/) |
+| 149| [The C-Suite Guide to IAM Advisory](https://gluu.co/ioh-149) | [Pawan Nallan Chakravartula](https://www.linkedin.com/in/pawanatsecurdi/) | [Andor Kesselman](https://www.linkedin.com/in/andorsk/) | 
+| 148.5| [Governing risk in the AI Era](https://gluu.co/ioh-148.5) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | [Andor Kesselman](https://www.linkedin.com/in/andorsk/) | 
+| 148| [Yes, we need an identity data lake](https://gluu.co/ioh-148) | [Nicholas Bowerman](https://www.linkedin.com/in/nicholas-bowerman-71072116a/) | 
+| 147| [Dynamic Security Orchestration](https://gluu.co/ioh-147) | [Darran Rolls](https://www.linkedin.com/in/darran-rolls/) |
 | 146| [Top 5 Reasons To Use Cedar](https://gluu.co/ioh-146) | [Emina Torlak](https://www.linkedin.com/in/emina-torlak-00451013/) | 
 | 145| [Breaking Identity With AI Agents](https://gluu.co/ioh-145) | [Arnaud Lacour](https://www.linkedin.com/in/arnaudlacour/) | [Richard Bird](https://www.linkedin.com/in/rbird/) | 
 | 144| [SpiceDB: Lessons learned from the first 5 years](https://gluu.co/ioh-144) | [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/) | 
