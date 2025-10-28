@@ -17,6 +17,7 @@ The mechanism of clients identifying themselves as a URL has been in use in Indi
 ## Homework 
 
 * [IETF DataTracker Page](https://datatracker.ietf.org/doc/draft-parecki-oauth-client-id-metadata-document/03/)
+* [Stytch Blog](https://stytch.com/blog/stytch-supports-cimd/)
 
 ## Takeaways 
 
