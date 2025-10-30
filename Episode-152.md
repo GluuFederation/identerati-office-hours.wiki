@@ -10,7 +10,7 @@
 
 ## Description 
 
-Leland Dude shares his perspective as the former head of the Social Security Administration on one of the government’s most pressing challenges: identity management. For decades, the SSA has been at the heart of America’s identity infrastructure, yet the systems the US relies on was built for another era. Where does the US government fall short? Outdated technology, fragmented processes, overreliance on the Social Security Number—-these gaps leave Americans vulnerable to fraud, inefficiency, and eroded trust. Most importantly, where does the SSA need to go next? How can the US build secure, interoperable digital credentials, harness innovation to improve payment integrity, and create an identity ecosystem that balances security, privacy, and access for every American.
+Leland Dudek, former acting head of the Social Security Administration from February to May 2025, shares his perspective on one of the government’s most pressing challenges: citizen identity management. For decades, the SSA has been at the heart of America’s identity infrastructure, yet the systems the US relies on was built for another era. Where does the US government fall short? Outdated technology, fragmented processes, overreliance on the Social Security Number—-these gaps leave Americans vulnerable to fraud, inefficiency, and eroded trust. Most importantly, where does the SSA need to go next? How can the US build secure, interoperable digital credentials, harness innovation to improve payment integrity, and create an identity ecosystem that balances security, privacy, and access for every American.
 
 ## Homework 
 
