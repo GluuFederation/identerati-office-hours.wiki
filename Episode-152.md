@@ -1,4 +1,4 @@
-## Title: Identity Management in Government: Lessons from Social Security
+## Title: Citizen Identity: Lessons from Social Security
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Leland Dudek](https://www.linkedin.com/in/leland-dudek/)
