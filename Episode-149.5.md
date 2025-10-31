@@ -21,7 +21,10 @@ The mechanism of clients identifying themselves as a URL has been in use in Indi
 
 ## Takeaways 
 
-TBD
+* ⚡ CIMD fixes two important problems for federation: 1) defines RP entity id as a URI; 2) URI Resolves RP metadata.
+* ⚡ For AS, eliminated pesky duplicate registrations. Leverages DNS trust model as a baseline--i.e. control of the URI.
+* ⚡ Mobile apps and desktop apps can't publish Internet accessible URIs, so workarounds are needed. For mobile apps, platform attestations and OAuth ABC authentication is a good pattern. For desktop apps, hacky solutions may be needed. 
+* ⚡ Not in the livestream, but according to Leif Johanssen, apparently OpenID Federation 2.0 will support CIMD. (OpenID Federation 1.0 should be draft 43, if you're wondering.)
 
 ## Livestream Audio Archive
 
