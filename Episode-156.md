@@ -10,11 +10,11 @@
 
 ## Description 
 
+Roland wrote a plugin that adds support for querying and manipulating relations from [Authzed](https://authzed.com/) [SpiceDB](https://github.com/authzed/spicedb) via gRPC as custom builtin commands for [Open Policy Agent](https://www.openpolicyagent.org/). Why does this make sense? How's it working out? Join us to find out! 
 
 ## Homework 
 
-* [](https://github.com/umbrellaassociates/opa-spicedb)
-
+* [Github Project](https://github.com/umbrellaassociates/opa-spicedb)
 
 ## Takeaways 
 
