@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode156-opa-spicedbconnector7391206413018099713/theater/)
+* [Youtube Video](https://www.youtube.com/live/g7aFhkBx-c4?si=coisvhpPFKVrwiev)
 
 ## Description 
 
