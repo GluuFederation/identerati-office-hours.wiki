@@ -7,6 +7,7 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 158| [What Is Declarative IGA?](https://gluu.co/ioh-158) | [Brian Iverson](https://www.linkedin.com/in/fearofmimes/) | 
 | 157| [Third Party Risk Mgt (TPRM) needs an intervention](https://gluu.co/ioh-157) | [Kamal Govindaswamy](https://www.linkedin.com/in/kgswamy/) | 
 | 156| [OPA - SpiceDB Connector](https://gluu.co/ioh-156) | [Roland Baum](https://www.linkedin.com/in/roland-baum/) | 
 | 155| [Applying Governance to Digital Trust](https://gluu.co/ioh-155) | [Scott Perry](https://www.linkedin.com/in/scott-perry-1b7a254/) | 
