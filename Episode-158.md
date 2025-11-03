@@ -14,7 +14,7 @@ In this episode weâ€™ll explore the shift from legacy role-based IGA toward a â€
 
 ## Homework 
 
-* [Declarative Manifesto](https://declarativeiga.substack.com/p/manifesto)
+* [Declarative IGA Manifesto](https://declarativeiga.substack.com/p/manifesto)
 * [I Was Wrong About Roles In IGA](https://declarativeiga.substack.com/p/i-was-wrong-about-roles-in-iga)
 * [Entitlements, Permissions and Authorization Constructs](https://declarativeiga.substack.com/p/entitlements-permissions-and-authorization)
 
