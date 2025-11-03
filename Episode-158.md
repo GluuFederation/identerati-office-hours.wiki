@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode158-whatisdeclarativeiga7391224896116150272/theater/)
+* [Youtube Video](https://www.youtube.com/live/kNVCAeaeY1E?si=iFGf23VfBSHkiLDL)
 
 ## Description 
 
