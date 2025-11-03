@@ -9,6 +9,7 @@
 * [Youtube Video](.)
 
 ## Description 
+True AI agent trust comes from binding actions to verifiable agent identities, enabling attested, decentralized execution rather than fragile token-passing models. Join us for a deep authz discussion with one of the lead contributors of the PermGuard open source authorization solution. 
 
 Lately there has been a lot of discussion about the “trust” of AI agents. At a high level, the real challenge is that integration and security are often conflated. MCP essentially addresses integration—an orchestration layer—but it does not solve the problem of trust. The first step is to clearly separate security from integration and coordination.
 
