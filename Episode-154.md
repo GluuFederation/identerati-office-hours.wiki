@@ -1,7 +1,7 @@
 ## Title: 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/) 
 
 ## Channels
 
@@ -10,7 +10,11 @@
 
 ## Description 
 
+Join us for a special Identerati Office Hours with Reed McGinley-Stempel, co-founder and CEO of Stytch, fresh on the heels of its acquisition by Twilio. We’ll dig into how this move expands Stytch’s reach across Twilio’s global developer ecosystem and what new identity, messaging, AI and trust-layer capabilities are in the works. Reed will share early insights on roadmap opportunities, integrations, and what this means for developers building the next wave of secure user experiences.
+
 ## Homework 
+
+* [Stytch Joins Twilio](https://stytch.com/blog/stytch-joins-twilio/)
 
 ## Takeaways 
 
