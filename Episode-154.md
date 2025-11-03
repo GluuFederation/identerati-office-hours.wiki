@@ -1,4 +1,4 @@
-## Title: 
+## Title: Twilio Acquires Stytch: The Future of Agent-Ready Identity
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/), Co-Founder and CTO of [Stytch](https://stytch.com/)
