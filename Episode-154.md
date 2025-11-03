@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode154-twilioacquiresstytch7391177661512970242/theater/)
+* [Youtube Video](https://www.youtube.com/live/zeo4A0MM5n8?si=A1nKsqtjwXPz_3D4)
 
 ## Description 
 
