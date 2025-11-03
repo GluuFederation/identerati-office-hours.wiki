@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode155-applyinggovernanceto7391203061173612547/theater/)
+* [Youtube Video](https://www.youtube.com/live/lTxoF5M7TbI?si=uvjXbd4ZJ-F869Qm)
 
 ## Description 
 
