@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode153-aiagenttrustviadecen7391169567332622336/theater/)
+* [Youtube Video](https://www.youtube.com/live/rAwMh5CPkCs?si=ElvSVucZCXrLo3vT)
 
 ## Description 
 True AI agent trust comes from binding actions to verifiable agent identities, enabling attested, decentralized execution rather than fragile token-passing models. Join us for a deep authz discussion with one of the lead contributors of the PermGuard open source authorization solution. 
