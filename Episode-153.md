@@ -1,4 +1,4 @@
-## Title: AI Agents and the Layers of Trust: From Confusion to Decentralized Machine Identity
+## Title: AI Agent Trust via Decentralized Machine Identity
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/), Co-founder / CTO [Nitro Agility](http://www.nitroagility.com/)
