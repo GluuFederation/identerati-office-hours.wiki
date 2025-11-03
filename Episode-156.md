@@ -1,7 +1,7 @@
-## Title: 
+## Title: OPA - SpiceDB Connector
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Roland Baum](https://www.linkedin.com/in/roland-baum/)
 
 ## Channels
 
@@ -10,7 +10,11 @@
 
 ## Description 
 
+
 ## Homework 
+
+* [](https://github.com/umbrellaassociates/opa-spicedb)
+
 
 ## Takeaways 
 
