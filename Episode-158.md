@@ -2,6 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Brian Iverson](https://www.linkedin.com/in/fearofmimes/), Identity analyst 
+* Guest: [Manoj Kumar](https://www.linkedin.com/in/teampax/), Director, [Pax Identity](https://paxidentity.com/)
 
 ## Channels
 
