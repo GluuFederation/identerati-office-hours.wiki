@@ -2,7 +2,6 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Kamal Govindaswamy](https://www.linkedin.com/in/kgswamy/), Co-founder and Partner at [Tueoris](https://tueoris.com/)
-* Guest: [Manoj Kumar](https://www.linkedin.com/in/teampax/), Director, [Pax Identity](https://paxidentity.com/)
 
 ## Channels
 
