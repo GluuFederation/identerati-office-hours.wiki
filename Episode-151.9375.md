@@ -14,7 +14,10 @@
 
 ## Takeaways 
 
-TBD
+* ⚡ 
+* ⚡ 
+* ⚡ 
+* ⚡ 
 
 ## Livestream Audio Archive
 
