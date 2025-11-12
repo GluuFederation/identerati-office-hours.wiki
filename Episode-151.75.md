@@ -25,4 +25,4 @@ Chat with Marc Boorshtein at KubeCon 25 about new trends in token exchange and h
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/10cimPko3ZHcoh4NQPcvFOea6auglffDv/view?usp=drive_link)
