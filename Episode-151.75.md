@@ -21,7 +21,7 @@ Chat with Marc Boorshtein at KubeCon 25 about new trends in token exchange and h
 
 ## Read Marc's Book
 
-* 
+* [Kubernetes – An Enterprise Guide](https://a.co/d/74EINJU)
 
 ## Livestream Audio Archive
 
