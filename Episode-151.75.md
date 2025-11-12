@@ -14,10 +14,10 @@ Chat with Marc Boorshtein at KubeCon 25 about new trends in token exchange and h
 
 ## Takeaways 
 
-* ⚡ 
-* ⚡ 
-* ⚡ 
-* ⚡ 
+* ⚡ Token Exchange helps achieve the promise of "down-scoping" tokens to achieve least privilege. 
+* ⚡ Transaction tokens define a new token exchange flow that can help prevent stolen tokens (see Episode 116), and prevent a swath of attacks. 
+* ⚡ Kubernetes is starting to build in token validation features--for example it can validate JWTs from multiple issuers, and map claims to Kubernetes entities. 
+* ⚡ Kubernetes Dynamic Resource Allocation (DRA) opens interesting new possibilities for runtime authorization. 
 
 ## Read Marc's Book
 
