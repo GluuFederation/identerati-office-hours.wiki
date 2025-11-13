@@ -23,7 +23,9 @@ We’ll also break down emerging Kubernetes security capabilities, including the
 Join us for a practical, high-signal session that will help you bring sanity, safety, and structure back to cluster-level authorization.
 
 
-## Homework 
+## Session
+
+* [Tools and Strategies for Making the Most of Kubernetes Access Control - Lucas Käldström, Upbound & Micah Hausler, AWS](https://kccncna2025.sched.com/event/27FdC/tools-and-strategies-for-making-the-most-of-kubernetes-access-control-lucas-kaldstrom-upbound-micah-hausler-aws) 
 
 ## Takeaways 
 
