@@ -1,11 +1,5 @@
 ## Title: Live from KubeCon: Taming Kubernetes Access Control
 
-Struggling to write least-privilege access control policies for Kubernetes? Worried about over-permissive Helm charts and sprawling RBAC rules that nobody fully understands? In this episode, we dig into how to right-size permissions semi-automatically, audit who can access sensitive resources, and validate whether policy refactors are actually correct.
-
-We’ll also break down emerging Kubernetes security capabilities, including the new Conditional Authorization feature and Dynamic Resource Allocation, and what they mean for the future of workload-level governance.
-
-Join us for a practical, high-signal session that will help you bring sanity, safety, and structure back to cluster-level authorization.
-
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Lucas Käldström](https://www.linkedin.com/in/luxas/), Kubernetes and cloud native contributor 
 
@@ -16,12 +10,9 @@ Join us for a practical, high-signal session that will help you bring sanity, sa
 
 ## Description 
 
-Struggling to write least-privilege access control policies for Kubernetes? Worried about over-permissive Helm charts and sprawling RBAC rules that nobody fully understands? In this episode, we dig into how to right-size permissions semi-automatically, audit who can access sensitive resources, and validate whether policy refactors are actually correct.
+Have you ever struggled writing least-privilege access control policies for Kubernetes? Are you concerned about the wide permissions of installed Helm charts? Do you manage to regularly audit who has access to sensitive resources? How to right-size your RBAC rules semi-automatically, audit who can access sensitive resources, and check whether policy refactors are correct. What is the Kubernetes Conditional Authorization feature? Dynamic Resource Allocation?
 
-We’ll also break down emerging Kubernetes security capabilities, including the new Conditional Authorization feature and Dynamic Resource Allocation, and what they mean for the future of workload-level governance.
-
-Join us for a practical, high-signal session that will help you bring sanity, safety, and structure back to cluster-level authorization.
-
+Join us for a practical, high-signal discussion, live from KubeCon, to follow-up on Lukas and Micah's 2025 Kubecon session.
 
 ## Session
 
