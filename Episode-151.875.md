@@ -1,4 +1,4 @@
-## Title: KubeCon Live: Taming Kubernetes Access Control
+## KubeCon Live: Taming Kubernetes Access Control
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Lucas Käldström](https://www.linkedin.com/in/luxas/), Kubernetes and cloud native contributor 
