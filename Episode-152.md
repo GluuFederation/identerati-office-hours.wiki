@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode152-citizenidentity-less7389488727187836928/theater/)
+* [Youtube Video](https://www.youtube.com/live/fKrccRwAkik?si=aFOSXb9_oF0dhQ5E)
 
 ## Description 
 
