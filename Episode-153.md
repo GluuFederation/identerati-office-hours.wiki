@@ -25,6 +25,13 @@ Take the simplest distributed transaction: two workers exchanging a single messa
 
 ## Takeaways 
 
+* ⚡ DIDs might make better identifiers then URIs for agents. DIDs give you built-in discovery--e.g. you can resolve a DID to a DID document by implementing the DID method. But I was hoping to hear more about how to connect the dots. What claims would the DID document contain? Would the DID document also contain public keys? Which DID method is best for agentic identity? 
+
+* ⚡ There are a lot of ways to use OAuth incorrectly that will result in bad things happening. OAuth has 33 RFCs and at least half a dozen active drafts, so the article in the homeworks categorization of "OAuth" is not precise, and makes it hard to understand what part of OAuth is problematic for what use case. 
+
+* ⚡ Attestations build up from the hardware, operating system, network and application layer. Agents 
+
+* ⚡ Zero Trust Networking--of course we want that. But Zero Trust is more challenging at the edges than in the middle (i.e. the network). Specifically, zero trust networking doesn't help you in the application layer or database layer--and that's where AI is pushing the boundaries of authorized access. 
 
 ## Livestream Audio Archive
 
