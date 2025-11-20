@@ -29,7 +29,9 @@ Take the simplest distributed transaction: two workers exchanging a single messa
 
 * ⚡ There are a lot of ways to use OAuth incorrectly that will result in bad things happening. OAuth has 33 RFCs and at least half a dozen active drafts, so the article in the homeworks categorization of "OAuth" is not precise, and makes it hard to understand what part of OAuth is problematic for what use case. 
 
-* ⚡ Attestations build up from the hardware, operating system, network and application layer. Agents 
+* ⚡ Attestations accumulate from the hardware, operating system, network, domain federation, application and data layers. At some point, an agent (or infrastructure workload) needs to trade these assertions to obtain (or self-assert) some kind of globally unique identifier (which is needed to correlate the agent's activity). That could be a URI, DID, public key fingerprint, guid or anything else. But for authorization purposes, what generally matters more then identifier are the claims associated with that identifier. 
+
+* ⚡ If they are short lived (e.g. one minute), cryptographically bound to a client, exchanged for transactionally scoped purposes, and checked for revocation for high value transactions.... are OAuth tokens actually static? 
 
 * ⚡ Zero Trust Networking--of course we want that. But Zero Trust is more challenging at the edges than in the middle (i.e. the network). Specifically, zero trust networking doesn't help you in the application layer or database layer--and that's where AI is pushing the boundaries of authorized access. 
 
