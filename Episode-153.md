@@ -21,10 +21,10 @@ Take the simplest distributed transaction: two workers exchanging a single messa
 
 * [Nicola's Linkedin Post](https://lnkd.in/p/gbHzR3V5)
 * [Building AI Trust at Scale: Authorising Autonomous Agents at Scale](https://blog.identity.foundation/building-ai-trust-at-scale-4/)
+* https://lists.identity.foundation/g/taawg/topic/use_case_booking_a_flight/115356400
 
 ## Takeaways 
 
-* https://lists.identity.foundation/g/taawg/topic/use_case_booking_a_flight/115356400
 
 ## Livestream Audio Archive
 
