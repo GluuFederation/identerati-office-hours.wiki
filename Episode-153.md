@@ -20,12 +20,12 @@ Take the simplest distributed transaction: two workers exchanging a single messa
 ## Homework 
 
 * [Nicola's Linkedin Post](https://lnkd.in/p/gbHzR3V5)
-* [Building AI Trust at Scale: Authorising Autonomous Agents at Scale](https://blog.identity.foundation/building-ai-trust-at-scale-4/)
+* [Building AI Trust at Scale: Authorising Autonomous Agents at Scale](https://blog.identity.foundation/building-ai-trust-at-scale-4/) by 
 * https://lists.identity.foundation/g/taawg/topic/use_case_booking_a_flight/115356400
 
 ## Takeaways 
 
-* ⚡ DIDs might make better identifiers then URIs for agents. DIDs give you built-in discovery--e.g. you can resolve a DID to a DID document by implementing the DID method. But I was hoping to hear more about how to connect the dots. What claims would the DID document contain? Would the DID document also contain public keys? Which DID method is best for agentic identity? 
+* ⚡ DIDs might make better identifiers then URIs for agents. DIDs give you built-in discovery--e.g. you can resolve a DID to a DID document by implementing the DID method. But I was hoping to hear more about how to connect the dots. What claims would the DID document contain? Would the DID document also contain public keys? Which DID method is best for agentic identity? by [Misha Deville](https://www.linkedin.com/in/misha-deville/)
 
 * ⚡ There are a lot of ways to use OAuth incorrectly that will result in bad things happening. OAuth has 33 RFCs and at least half a dozen active drafts, so the article in the homeworks categorization of "OAuth" is not precise, and makes it hard to understand what part of OAuth is problematic for what use case. 
 
