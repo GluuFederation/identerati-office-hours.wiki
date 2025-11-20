@@ -15,6 +15,7 @@ Kamal asserts that Third Party Risk Management (TPRM) needs collective and coord
 ## Homework 
 
 * Call for intervention [Linkedin Post](https://www.linkedin.com/posts/kgswamy_cyber-tprm-cybereconomics-activity-7152662928024854529-ju0j)
+* [An Open Letter to Senators Wyden and Warner](https://www.linkedin.com/pulse/open-letter-senators-wyden-warner-kamal-govindaswamy-zjroc/)
 * [Ten Principles For Effective And Sustainable Cyber Third Party Risk Management](https://www.linkedin.com/pulse/ten-principles-effective-sustainable-cyber-third-risk-govindaswamy-r5q3c)
 * [Hello IGA](https://www.linkedin.com/pulse/hello-iga-kamal-govindaswamy)
 * Timeless Principles for Effective Sustainable Cybersecurity Programs [Linkedin Post](https://www.linkedin.com/posts/kgswamy_timeless-cyber-principles-activity-7157074076094660608-Ya2p)
