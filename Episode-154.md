@@ -14,11 +14,17 @@ Join us for a special Identerati Office Hours with Reed McGinley-Stempel, co-fou
 
 ## Homework 
 
+* [Stytch MCP Server](https://stytch.com/docs/workspace-management/stytch-mcp)
 * [Stytch Joins Twilio](https://stytch.com/blog/stytch-joins-twilio/)
+* [Stytch AI Agent Landing Page](https://stytch.com/ai-agent-ready)
 
 ## Takeaways 
 
-TBD
+* ⚡
+* ⚡
+* ⚡
+* ⚡
+
 
 ## Livestream Audio Archive
 
