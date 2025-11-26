@@ -20,14 +20,13 @@ Join us for a special Identerati Office Hours with Reed McGinley-Stempel, co-fou
 
 ## Takeaways 
 
-* ⚡ Stytch's security model assumes an AI agent is acting on behalf of a person. This makes for some enterprise use cases, but I wonder what happens when agentic AI scenarios get more complex. For example what happens when one MCP server calls another MCP server? 
+* ⚡ The Stytch MCP interface for developers, which allows control of their own platform, is a great example of the power of AI-enabling your developer tool. They are ahead of the curve in this area.
 
-* ⚡ The Stytch MCP interface for developers, which allows control of their own platform, is a very good example of the power of AI-enabling your developer tool. They are ahead of the curve in this area.  
+* ⚡ The acquisition with Twilio makes a lot of sense to me. It's a next level authentication service that goes beyond sending SMS messages. Stytch is in a good position to keep innovating new features, as evidenced by their focus on new AI identity challenges.
 
-* ⚡ The acquisition with Twilio makes a lot of sense to me. It's a next level authentication service that goes beyond sending SMS messages. Stytch is in a good position to keep innovating new features, as evidenced by their focus on new AI identity challenges. 
+* ⚡ Stytch's security model assumes an AI agent is acting on behalf of a person. This makes sense for some enterprise use cases, but I wonder what happens when agentic AI scenarios get more complex. For example what happens when one MCP server calls another MCP server?
 
-* ⚡ Stytch is on the sidelines right now with regard to authz. But if they dive in, it will be really interesting to see how, given their keen sense of what defines great developer experience. 
-
+* ⚡ Stytch is on the sidelines right now with regard to authz. But if they dive in, it will be really interesting to see how, given their keen sense of what defines great developer experience.
 
 ## Livestream Audio Archive
 
