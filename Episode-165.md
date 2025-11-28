@@ -12,6 +12,8 @@
 
 ## Homework 
 
+* [AI Should Not Be the Governor — It Must Be Governed](https://www.linkedin.com/pulse/ai-should-governor-must-governed-lewin-wanzer-qu5jf)
+
 ## Takeaways 
 
 TBD
