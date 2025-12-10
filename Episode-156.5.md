@@ -1,4 +1,4 @@
-## Title: Gartner IGA Authz Chat with Sarah
+## Title: Gartner IAM Authz Chat with Sarah
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/), Identerati
