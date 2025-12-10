@@ -11,7 +11,6 @@ Welcome to the Identerati Office Hours Wiki!
 | 159| [IDM / PAM -- TBD ??? ](https://gluu.co/ioh-159) | [Shashwat Sehgal](https://www.linkedin.com/in/shashwatsehgal/) | 
 | 158| [What Is Declarative IGA?](https://gluu.co/ioh-158) | [Brian Iverson](https://www.linkedin.com/in/fearofmimes/) | [Manoj Kumar](https://www.linkedin.com/in/teampax/) | 
 | 157| [Third Party Risk Mgt (TPRM) needs an intervention](https://gluu.co/ioh-157) | [Kamal Govindaswamy](https://www.linkedin.com/in/kgswamy/) | 
-https://gluu.co/ioh-156.5
 | 156.5| [Gartner IAM Authz Chat with Sarah](https://gluu.co/ioh-156.5) | [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/)  | 
 | 156| [OPA - SpiceDB Connector](https://gluu.co/ioh-156) | [Roland Baum](https://www.linkedin.com/in/roland-baum/) | 
 | 155| [Applying Governance to Digital Trust](https://gluu.co/ioh-155) | [Scott Perry](https://www.linkedin.com/in/scott-perry-1b7a254/) | 
