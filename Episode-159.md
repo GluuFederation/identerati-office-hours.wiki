@@ -1,4 +1,4 @@
-## Title: RIP static access: JIT is the new least privilege
+## Title: The Rise of JIT Access
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Shashwat Sehgal ](https://www.linkedin.com/in/shashwatsehgal/), CEO & Founder [P0 Security](https://www.p0.dev/)
