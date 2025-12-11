@@ -10,12 +10,7 @@
 
 ## Description
 
-What more than 5,000 open-source MCP servers tell us about the true security posture of AI agent infrastructure?
-* How often secrets sit in plain text?
-* Why misconfigured servers create silent blast radius?
-* How small mistakes in MCP setups can expose entire environments?
-
-Read the research and join us for this episode to get a clear path forward on hardening your agent infrastructure before it becomes a liability.
+What do more than 5,000 open-source MCP servers tell us about the true security posture of AI agent infrastructure? How often secrets sit in plain text? Why do misconfigured servers create silent blast radius? How can small mistakes in MCP setups can expose entire environments? Read the research and join us for this episode to get a clear path forward on hardening your agent infrastructure before it becomes a liability.
 
 ## Homework 
 
