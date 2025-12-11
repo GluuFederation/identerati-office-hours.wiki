@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode161-govopsholidayspecial7405014305139548160/theater/)
+* [Youtube Video](https://www.youtube.com/live/YfrEGJvugSU?si=_QxPDyOoAAvIxsJM)
 
 ## Description 
 
