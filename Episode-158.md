@@ -24,12 +24,12 @@ In this episode we’ll explore the shift from legacy role-based IGA toward a �
 
 * ⚡ Imperative programming specifies how to perform a computation--the sequence of operations. Declarative programming specifies what the result should be, not the step-by-step method to achieve it. The runtime system determines how to compute the result. Brian asserts that today's IGAs are imperative, which seem like an easier approach at first, but then becomes harder to maintain in the long term as exceptions start to degrade the initial simplicity. 
 
-* ⚡ It's time to question the utility of Join-Mover-Leaver (J-M-L). 
+* ⚡ Access reviews of static entitlements is a foundational weakness of IGA. Post-interview, Brian asserted 80% of of decisions could be made according to policies. We need to more efficiently prioritize what needs manual human review. 
 
-* ⚡ Segregation of Duty (SoD)
+* ⚡ It's time to question the utility of Join-Mover-Leaver (J-M-L). Systems should be smart enough to know that a person with a certain status should not have access. If policies were correct, you wouldn't need to do anything when a person leaves. 
 
-* ⚡ 80% of of decisions could be made according to policies. 
+* ⚡ Modern IGA is particularly bad at deriving risk (which is not surprising because IGA was built for compliance, before a time when cybersecurity risk was existential). One of the challenges with risk calculation is IGA's focus on entitlements, an abstraction which can obscure the enterprise capability being accessed. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/17JR55Z0WzdeXEeBK038P_JBNaOsXl0PN/view?usp=drive_link)
