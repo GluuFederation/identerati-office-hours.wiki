@@ -6,8 +6,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode160-redefiningdatasecuri7405004274193219584/theater/)
+* [Youtube Video](https://www.youtube.com/live/1M43n8Muxz0?si=TYunZ46WK1_akuI2)
 
 ## Description 
 
