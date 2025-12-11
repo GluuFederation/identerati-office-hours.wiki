@@ -17,7 +17,7 @@ As AI driven systems increasingly automate decision making, organizations face n
 
 ## Takeaways 
 
-TBD
+* [Slide Deck](https://drive.google.com/file/d/1F06bxRJcYOfUnYMGyG4o9LmQC_enh9Q1/view?usp=drive_link)
 
 ## Livestream Audio Archive
 
