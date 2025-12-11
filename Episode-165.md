@@ -1,7 +1,7 @@
 ## Title: AI Should Not Be the Governor
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Lewin Wanzer](https://www.linkedin.com/in/lewinwanzer/), Chief Executive Officer. Tourque AI  
 
 ## Channels
 
@@ -9,6 +9,8 @@
 * [Youtube Video](.)
 
 ## Description 
+
+Rapid AI proliferation, agentic workloads, and predictive LLM reasoning challenge traditional governance frameworks. Organizations require a deterministic, policy-driven operational model for alignment and accountability. Next-generation governance architectures can preserve human stewardship while ensuring AI systems operate transparently, safely, and in accordance with organizational and societal values. Join us for an IOH episode where we unpack the deeper implications for enterprise architecture, ethics, and operational control.
 
 ## Homework 
 
