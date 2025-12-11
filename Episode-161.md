@@ -1,7 +1,7 @@
 ## Title: GovOps Holiday Special
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) 
+* Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Authzenterati at Large
 
 ## Channels
 
