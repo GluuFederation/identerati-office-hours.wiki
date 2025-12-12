@@ -18,12 +18,11 @@ Kamal asserts that Third Party Risk Management (TPRM) needs collective and coord
 
 * [Linkedin Post](https://lnkd.in/gejXxUS4) The idea of [hashtag#SustainableCyber]() for [hashtag#CyberTRPM](https://www.linkedin.com/feed/hashtag/?keywords=cybertrpm)3. What is my proposal/solution 
 
-• [Linkedin Post](https://lnkd.in/gG6GitDi)[hashtag#TimelessCyberTPRM Principles](https://www.linkedin.com/feed/hashtag/?keywords=timelesscybertprmprinciples) is the foundation 
+* [Linkedin Post](https://lnkd.in/gG6GitDi)[hashtag#TimelessCyberTPRM Principles](https://www.linkedin.com/feed/hashtag/?keywords=timelesscybertprmprinciples) is the foundation 
 
-• [Linkedin Post](https://lnkd.in/gTrEPnBi) Actionable industry-agnostic 
+* [Linkedin Post](https://lnkd.in/gTrEPnBi) Actionable industry-agnostic 
 
-• [hashtag#ThePointAboutCyberMetrics](https://www.linkedin.com/feed/hashtag/?keywords=thepointaboutcybermetrics) https://lnkd.in/gEEqVSMx 
-
+* [Linkedin Post](https://lnkd.in/gEEqVSMx) [hashtag#ThePointAboutCyberMetrics](https://www.linkedin.com/feed/hashtag/?keywords=thepointaboutcybermetrics) 
 
 ## More from Kamal
 
