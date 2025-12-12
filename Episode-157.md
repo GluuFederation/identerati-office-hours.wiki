@@ -31,7 +31,13 @@ Kamal asserts that Third Party Risk Management (TPRM) needs collective and coord
 
 ## Takeaways 
 
-TBD
+* ⚡ TPRM is undertaken by procurement departments. Certifications don't mean much. Questionnaires sent to vendors are bullshit. Vendor exchanges could work (i.e. multi-party federations), but private exchanges operated by commercial vendors can't get enough vendors to achieve network economies. 
+
+* ⚡ Assessing this bullshit makes a bad situation worse--it wastes the time of the procurement department, and distracts them from the other important and effective things they could be doing with their time. 
+
+* ⚡ Define “outcomes” versus means. Not "Use MFA"... but "Exporting PII from a consumer database requires MFA". Avoid the nightmare scenario where your business wastes time and money on technologically-ancient security regulations.
+
+* ⚡ In supply chains or other enterprise ecosystems, multi-party federations which allow automation are probably the answer to drive down costs and improve security. But for many industries, a "Public-Private" partnership may be needed. 
 
 ## Livestream Audio Archive
 
