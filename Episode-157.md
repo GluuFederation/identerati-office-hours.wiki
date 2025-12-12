@@ -5,7 +5,6 @@
 
 ## Channels
 
-* [Linkedin Event](https://www.linkedin.com/events/episode157-thirdpartyriskmgt-tp7391216818108956672/theater/)
 * [Youtube Video](https://www.youtube.com/live/wzQZZ7HwAnk?si=Pp97Z_gcp749xyCa)
 
 ## Description 
