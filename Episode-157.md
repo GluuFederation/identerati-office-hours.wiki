@@ -16,7 +16,7 @@ Kamal asserts that Third Party Risk Management (TPRM) needs collective and coord
 
 * [TPRM : Improving Outcomes in the Ecosystem](https://tueoris.com/meaningful-outcomes-infosec/tprm/tprm-improving-outcomes-in-the-ecosystem/)
 
-* [Linkedin Post](https://lnkd.in/gejXxUS4) The idea of [hashtag#SustainableCyber]() for [hashtag#CyberTRPM](https://www.linkedin.com/feed/hashtag/?keywords=cybertrpm). 
+* [Linkedin Post](https://lnkd.in/gejXxUS4) See [hashtag#SustainableCyber](https://www.linkedin.com/feed/hashtag/?keywords=sustainablecyber) and [hashtag#CyberTPRM](https://www.linkedin.com/feed/hashtag/?keywords=cybertrpm). 
 
 * [Linkedin Post](https://lnkd.in/gG6GitDi) See [hashtag#TimelessCyberTPRM Principles](https://www.linkedin.com/feed/hashtag/?keywords=timelesscybertprmprinciples) is the foundation 
 
