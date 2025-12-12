@@ -35,7 +35,7 @@ Kamal asserts that Third Party Risk Management (TPRM) needs collective and coord
 
 * ⚡ Processing this useless TPRM noise makes a bad situation worse--it wastes the time of the procurement department, and distracts them from the other important and effective things they could be doing with their time. 
 
-* ⚡ Define “outcomes” versus means. For example, not "Use MFA"... but "Exporting PII from a consumer database requires phishing resistent authentication". Overly prescriptive "means" results in a nightmare scenario where your business wastes time and money on technologically-ancient security guidelines.
+* ⚡ Define “outcomes” versus means. For example, not "Use MFA"... but "Exporting PII from a consumer database requires phishing resistent authentication". BEWARE: overly prescriptive "means" results in a nightmare scenario where your business wastes time and money on technologically-ancient security guidelines.
 
 * ⚡ In supply chains or other enterprise ecosystems, multi-party federations which allow automation are probably the answer to drive down costs and improve security. But for many industries, a "Public-Private" partnership may be needed. 
 
