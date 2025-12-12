@@ -7,8 +7,15 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
-| 160| [IDM / PAM -- TBD ??? ](https://gluu.co/ioh-160) | [.](.)](.) | 
-| 159| [IDM / PAM -- TBD ??? ](https://gluu.co/ioh-159) | [Shashwat Sehgal](https://www.linkedin.com/in/shashwatsehgal/) | 
+| 167| [Breaking through the IGA visibility wall](https://gluu.co/ioh-167) | [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/) | 
+| 166| [Zitadel](https://gluu.co/ioh-166) | [Florian Forster](https://www.linkedin.com/in/forsterflorian/) | 
+| 165| [AI Should Not Be the Governor](https://gluu.co/ioh-165) | [Lewin Wanzer](https://www.linkedin.com/in/lewinwanzer/) | 
+| 164| [Siros Foundation](https://gluu.co/ioh-164) | [Leif Johansson](https://www.linkedin.com/in/leifjohansson/) | 
+| 163| [Update from DR (Title TBD)](https://gluu.co/ioh-163) | [Armando J. Manzueta Peña](https://www.linkedin.com/in/ajmanzueta/) | 
+| 162| [State of MCP Server Identity Security???](https://gluu.co/ioh-162) | [Tal Skverer](https://www.linkedin.com/in/reverser/) | 
+| 161| [GovOps Holiday Special](https://gluu.co/ioh-161) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | 
+| 160| [Redefining Data Security for AI Agents](https://gluu.co/ioh-160) | [Justin McCarthy](https://www.linkedin.com/in/justinmccarthy/) | [Amol Kabe](https://www.linkedin.com/in/amolkabe/) | 
+| 159| [The Rise of JIT Access](https://gluu.co/ioh-159) | [Shashwat Sehgal](https://www.linkedin.com/in/shashwatsehgal/) | 
 | 158| [What Is Declarative IGA?](https://gluu.co/ioh-158) | [Brian Iverson](https://www.linkedin.com/in/fearofmimes/) | [Manoj Kumar](https://www.linkedin.com/in/teampax/) | 
 | 157| [Third Party Risk Mgt (TPRM) needs an intervention](https://gluu.co/ioh-157) | [Kamal Govindaswamy](https://www.linkedin.com/in/kgswamy/) | 
 | 156.5| [Gartner IAM Authz Chat with Sarah](https://gluu.co/ioh-156.5) | [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/)  | 
