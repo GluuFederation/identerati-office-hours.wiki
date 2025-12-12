@@ -14,12 +14,24 @@ Kamal asserts that Third Party Risk Management (TPRM) needs collective and coord
 
 ## Homework 
 
+* [TPRM : Improving Outcomes in the Ecosystem](https://tueoris.com/meaningful-outcomes-infosec/tprm/tprm-improving-outcomes-in-the-ecosystem/)
+
+* [Linkedin Post](- https://lnkd.in/gejXxUS4) The idea of [hashtag#SustainableCyber]() for [hashtag#CyberTRPM](https://www.linkedin.com/feed/hashtag/?keywords=cybertrpm)3. What is my proposal/solution 
+
+• [Linkedin Post](https://lnkd.in/gG6GitDi)[hashtag#TimelessCyberTPRM Principles](https://www.linkedin.com/feed/hashtag/?keywords=timelesscybertprmprinciples) is the foundation 
+
+• [Linkedin Post](https://lnkd.in/gTrEPnBi) Actionable industry-agnostic 
+
+• [hashtag#ThePointAboutCyberMetrics](https://www.linkedin.com/feed/hashtag/?keywords=thepointaboutcybermetrics) https://lnkd.in/gEEqVSMx 
+
+
+## More from Kamal
+
 * Call for intervention [Linkedin Post](https://www.linkedin.com/posts/kgswamy_cyber-tprm-cybereconomics-activity-7152662928024854529-ju0j)
-* [An Open Letter to Senators Wyden and Warner](https://www.linkedin.com/pulse/open-letter-senators-wyden-warner-kamal-govindaswamy-zjroc/)
+* [An Open Letter to Senators Wyden and Warner](https://www.linkedin.com/pulse/open-letter-senators-wyden-warner-kamal-govindaswamy-zjroc/) with an actionable framework
 * [Ten Principles For Effective And Sustainable Cyber Third Party Risk Management](https://www.linkedin.com/pulse/ten-principles-effective-sustainable-cyber-third-risk-govindaswamy-r5q3c)
 * [Hello IGA](https://www.linkedin.com/pulse/hello-iga-kamal-govindaswamy)
 * Timeless Principles for Effective Sustainable Cybersecurity Programs [Linkedin Post](https://www.linkedin.com/posts/kgswamy_timeless-cyber-principles-activity-7157074076094660608-Ya2p)
-* [TPRM : Improving Outcomes in the Ecosystem](https://tueoris.com/meaningful-outcomes-infosec/tprm/tprm-improving-outcomes-in-the-ecosystem/)
 
 ## Takeaways 
 
