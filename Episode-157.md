@@ -31,7 +31,7 @@ Kamal asserts that Third Party Risk Management (TPRM) needs collective and coord
 
 ## Takeaways 
 
-* ⚡ TPRM is undertaken by procurement departments. Certifications don't mean much. Questionnaires sent to vendors are ineffective. Vendor exchanges could work (i.e. multi-party federations), but private exchanges operated by commercial vendors can't get enough vendors to achieve network economies. All this has lead to record number of breaches from vendors who had passed prior year's TPRM reviews. 
+* ⚡ TPRM is most commonly undertaken by procurement departments. Vendor certifications don't mean much. Questionnaires sent to vendors are ineffective. Vendor exchanges could work (i.e. multi-party federations), but private exchanges operated by commercial vendors can't get enough vendors to achieve network economies. All this has lead to record number of breaches from vendors who had passed prior year's TPRM reviews.
 
 * ⚡ Processing this useless TPRM noise makes a bad situation worse--it wastes the time of the procurement department, and distracts them from the other important and effective things they could be doing with their time. 
 
