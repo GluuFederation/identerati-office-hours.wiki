@@ -24,6 +24,9 @@ Welcome to the Identerati Office Hours Wiki!
 | 154| [Twilio Acquires Stytch: The Future of Agent-Ready Identity](https://gluu.co/ioh-154) | [Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/) | 
 | 153| [AI Agents and the Layers of Trust: From Confusion to Decentralized Machine Identity](https://gluu.co/ioh-153) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) | 
 | 152| [Citizen Identity: Lessons from Social Security](https://gluu.co/ioh-152) | [Leland Dudek](https://www.linkedin.com/in/leland-dudek/) | 
+| 151.875| [KubeCon Live: Taming Kubernetes Access Control](https://gluu.co/ioh-151.875) | [Lucas Käldström](https://www.linkedin.com/in/luxas/) |
+| 151.75| [KubeCon Live: Token Exchange Trends](https://gluu.co/ioh-151.75) | [Marc Boorshtein](https://www.linkedin.com/in/marc-boorshtein-5979a82/) |
+| 151.5| [AI Agent Kubecon Debrief](https://gluu.co/ioh-151.5) | [Alex Olivier](https://www.linkedin.com/in/alexolivier/) |
 | 151| [Dashlane: Stronger Logins with FIDO2 Security Keys](https://gluu.co/ioh-151) | [Rew Islam](https://www.linkedin.com/in/rewislam/) |
 | 150| [Agentic Access: OAuth Gets You In, Zero Trust Keeps You Safe](https://gluu.co/ioh-150) | [Nick Taylor](https://www.linkedin.com/in/nickytonline/) 
 | 149.5| [OAuth Client ID Metadata Document](https://gluu.co/ioh-149.5) | [Aaron Parecki](https://www.linkedin.com/in/aaronparecki/) |
