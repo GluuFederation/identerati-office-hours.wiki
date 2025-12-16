@@ -20,11 +20,6 @@ Just-in-Time (JIT) access changes that equation: fast for developers, safe for s
 
 * [How CISOs Should Approach Identity Security – A First Principles Guide](https://www.p0.dev/resource/ciso-first-principles)
 
-* From the Wild West to Zero-Touch Production –Evolution of PAM 
-
-* The Path to Least Privilege – A Practical Approach to JIT Access
-
-
 ## Takeaways 
 
 TBD
