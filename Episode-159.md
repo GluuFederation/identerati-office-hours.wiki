@@ -22,8 +22,14 @@ Just-in-Time (JIT) access changes that equation: fast for developers, safe for s
 
 ## Takeaways 
 
-TBD
+* ⚡  PAM has evolved from a multi-user password vault, to Groups based authorization, to authorization engine driven authorization. 
+
+* ⚡ CISO's should look at "outcome driven metrics”. If the outcome we want is "to protect sensitive company assets from misuse", how do we measure that? Or perhaps the metrics should reflect the effectiveness of our governance program itself, which strives to reduce risk, increase transparency, and increase accountability. What metrics would measure if each of these three outcomes is heading in the right direction? 
+
+* ⚡ Modern identity programs can’t stop at provisioning and access enforcement. They also need continuous assurance that access posture. 
+
+* ⚡ PAM systems are always closely associated with certain applications. No PAM system does it all. So governing multiple PAM systems is an CISO reality. But its preferable to governing each application as a one-off. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](.)
