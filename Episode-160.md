@@ -19,7 +19,7 @@ As AI driven systems increasingly automate decision making, organizations face n
 
 ## Takeaways 
 
-* ⚡ AI is a new privileged surface area, especially if your workforce naively over-permissioned agents to data and systems.
+* ⚡ AI is a new privileged surface area, especially if your workforce naively over-permissions agents to data and systems.
 
 * ⚡ Mike agrees only with the "AM" part of "put IAM at the center of AI governance".
 
