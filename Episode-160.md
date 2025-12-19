@@ -15,10 +15,18 @@ As AI driven systems increasingly automate decision making, organizations face n
 
 ## Homework 
 
+* [Slide Deck](https://drive.google.com/file/d/1F06bxRJcYOfUnYMGyG4o9LmQC_enh9Q1/view?usp=drive_link)
+
 ## Takeaways 
 
-* [Slide Deck](https://drive.google.com/file/d/1F06bxRJcYOfUnYMGyG4o9LmQC_enh9Q1/view?usp=drive_link)
+* ⚡ AI is a new privileged surface area, especially if your workforce naively over-permissioned agents to data and systems.
+
+* ⚡ Mike agrees only with the "AM" part of "put IAM at the center of AI governance". 
+
+* ⚡ "Measure usage, safety, and resilience"? Why not "Risk, Transparency and Accountability"? And then how? 
+
+* ⚡ "Design with Guardrails"--I agree. That's why I've advocated for a "Governor Module". See my article on the Apple TV series "Murderbot" https://gluu.co/murderbot 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1xl6ccYU425MTVkH4Cs6WL_C67acB3JeC/view?usp=drive_link)
