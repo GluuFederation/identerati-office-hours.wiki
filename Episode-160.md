@@ -21,11 +21,11 @@ As AI driven systems increasingly automate decision making, organizations face n
 
 * ⚡ AI is a new privileged surface area, especially if your workforce naively over-permissioned agents to data and systems.
 
-* ⚡ Mike agrees only with the "AM" part of "put IAM at the center of AI governance". 
+* ⚡ Mike agrees only with the "AM" part of "put IAM at the center of AI governance".
 
-* ⚡ "Measure usage, safety, and resilience"? Why not "Risk, Transparency and Accountability"? And then how? 
+* ⚡ "Measure usage, safety, and resilience"? Why not "Risk, Transparency and Accountability"? And then how? Perhaps the metrics could be discussed and defined at a new "GovOps" OpenSSF WG? 
 
-* ⚡ "Design with Guardrails"--I agree. That's why I've advocated for a "Governor Module". See my article on the Apple TV series "Murderbot" https://gluu.co/murderbot 
+* ⚡ "Design with Guardrails"-- Agreed, but how? Do we need a "Governor Module" ala Apple TV series "Murderbot"? See Medium article:  https://gluu.co/murderbot
 
 ## Livestream Audio Archive
 
