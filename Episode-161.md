@@ -37,6 +37,10 @@ TBD
 
 ## GovOps Evolution
 
+### Legacy Control Planes
+
+<img width="668" height="422" alt="identity-service-components" src="https://github.com/user-attachments/assets/aa26f0b2-7f01-4ba9-843b-b2ee3449def8" />
+
 ### Gartner IAM Control Planes
 
 ![gartner_architecture](https://github.com/user-attachments/assets/110c3d50-3c8c-44cc-b540-9714c10c409e)
