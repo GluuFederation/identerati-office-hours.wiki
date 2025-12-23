@@ -35,8 +35,6 @@ TBD
 
 [Will be Here](.)
 
-## GovOps Evolution
-
 ### Legacy Control Planes
 
 <img width="668" height="422" alt="identity-service-components" src="https://github.com/user-attachments/assets/aa26f0b2-7f01-4ba9-843b-b2ee3449def8" />
