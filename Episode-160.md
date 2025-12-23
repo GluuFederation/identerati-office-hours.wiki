@@ -16,7 +16,6 @@ As AI driven systems increasingly automate decision making, organizations face n
 ## Homework 
 
 * [Slide Deck](https://drive.google.com/file/d/1F06bxRJcYOfUnYMGyG4o9LmQC_enh9Q1/view?usp=drive_link)
-* Cloudflare blog: [How to solve emergencies faster](https://blog.cloudflare.com/fail-small-resilience-plan/#how-will-we-solve-emergencies-faster)
 
 ## Takeaways 
 
