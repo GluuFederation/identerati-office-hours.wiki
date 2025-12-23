@@ -34,3 +34,23 @@ TBD
 ## Livestream Audio Archive
 
 [Will be Here](.)
+
+## GovOps Evolution
+
+### Gartner IAM Control Planes
+
+![gartner_architecture](https://github.com/user-attachments/assets/110c3d50-3c8c-44cc-b540-9714c10c409e)
+
+### Original Trust Governance Control Planes
+
+![Orignial_Architecture](https://github.com/user-attachments/assets/bc0e1844-d190-4418-8516-e9d6d25d637a)
+
+### Current GovOps Control Planes
+
+![govops-architecture](https://github.com/user-attachments/assets/3a75c4e1-19d7-4e65-b38e-a9b6135d4fcb)
+
+### Four Layers
+
+<img width="1334" height="848" alt="40layers-boxer" src="https://github.com/user-attachments/assets/14c78691-ff8b-4390-b09b-8d30c6cdff30" />
+
+
