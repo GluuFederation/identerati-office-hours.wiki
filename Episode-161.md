@@ -22,6 +22,8 @@ plan/#how-will-we-solve-emergencies-faster)
 * [GovOps Manifesto](https://gluu.co/govops-manifesto)
 * [GovOps Metrics](https://gluu.co/govops-metrics)
 * [GovOps Boxer Analogy](https://gluu.co/govops-boxing)
+* [GovOps upgrades Access Certification to Access Review](https://gluufederation.medium.com/govops-upgrades-access-certification-to-access-review-2962c3dbf91f)
+* [No, your proxy does not deliver “Zero Trust”](https://gluufederation.medium.com/no-your-proxy-does-not-deliver-zero-trust-de9059f28284)
 
 
 
