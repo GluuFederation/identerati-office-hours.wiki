@@ -16,8 +16,7 @@ Unwrap how traditional IGA and GRC models struggle to keep pace with today’s d
 
 * [Introducing GovOps](https://gluu.co/govops)
 
-* Cloudflare blog: [How to solve emergencies faster](https://blog.cloudflare.com/fail-small-resilience-
-plan/#how-will-we-solve-emergencies-faster)
+* Cloudflare blog: [How to solve emergencies faster](https://blog.cloudflare.com/fail-small-resilience-plan/#how-will-we-solve-emergencies-faster)
 
 #### Other GovOps Medium Articles
 * [GovOps Manifesto](https://gluu.co/govops-manifesto)
