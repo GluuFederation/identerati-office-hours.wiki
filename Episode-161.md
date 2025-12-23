@@ -51,6 +51,5 @@ TBD
 
 ### Four Layers
 
-<img width="1334" height="848" alt="40layers-boxer" src="https://github.com/user-attachments/assets/14c78691-ff8b-4390-b09b-8d30c6cdff30" />
-
+<img width="1536" height="1024" alt="4-layers" src="https://github.com/user-attachments/assets/b90b9d25-5547-49e7-b313-1a1aed29e9d2" />
 
