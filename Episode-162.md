@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/thedeathofidentity7408620776150511616/theater/)
+* [Youtube Video](https://www.youtube.com/live/MAoWerMAdEw?si=fKkqEqAv5MNktnjD)
 
 ## Description
 
