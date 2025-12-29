@@ -10,21 +10,12 @@
 
 ## Description 
 
-Together with UNDP, UNDP Dominican Republic, and the United Nations Office for Digital and Emerging Technologies, we are proud to officially launch the Digital Readiness Assessment (DRA) and begin developing our National DPI Safeguards Framework. These two foundational initiatives will guide the next decade of public-sector digitalization in the Dominican Republic.
-
-Aligned with our Digital Agenda 2030, this work underscores our commitment to building trusted, interoperable, and rights-based digital public infrastructure (DPI) that delivers real value to people. As part of this long-term transformation, we are strengthening DPI capabilities across our entire government ecosystem.
-
-Two examples highlight this approach:
-
-1️⃣ Social Development Sector Reform
-We are enhancing the Unified Beneficiary Registry, creating a modern digital G2P payments system, and designing an integrated, user-centric digital service experience for citizens—carried out in close collaboration with GCPS, the Ministry of the Presidency, and Supérate.
-
-2️⃣ Digital Enterprise Identity (Business Digital ID)
-We are supporting the Ministry of Industry, Commerce and MSMEs (MICM) to lead this sectoral DPI initiative, reinforcing a governance model that develops strong institutional capabilities around each key infrastructure component.
-
-These efforts are deeply interconnected with our core DPI platforms managed by the Government Bureau for ICT (OGTIC) and align with projects implemented in partnership with the Inter-American Development Bank (IDB), the World Bank, the Centre for Digital Public Infrastructure (CDPI), Co-Develop, the Digital Public Goods Alliance, and soon, the European Union’s Digital Alliance. Together, these collaborations are helping us advance enterprise architecture, interoperable digital services, and sector-specific DPI across the entire government.
+In this episode, we share an update from the Dominican Republic on the launch of two landmark initiatives: the Digital Readiness Assessment  and the National Digital Public Goods Safeguards Framework, developed in partnership with [UNDP](https://www.undp.org/) and the [UN 	
+Office for Digital and Emerging Technologies](https://www.un.org/digital-emerging-technologies/) to guide the next decade of public-sector digitalization. Strong citizen digital identity, and it's utility for public and private sectore transactions, is an important catalyst for DPI success. The conversation highlights how strong governance, cross-government coordination, and global partnerships are converging to deliver inclusive, human-centered digital transformation at scale.
 
 ## Homework 
+
+* [Linkedin Post](https://www.linkedin.com/posts/activity-7396330388882726913-j5Hj/)
 
 ## Takeaways 
 
