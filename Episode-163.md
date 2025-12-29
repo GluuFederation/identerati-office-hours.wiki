@@ -1,7 +1,7 @@
 ## Title: TBD
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Armando J. Manzueta Peña](https://www.linkedin.com/in/ajmanzueta/), Digital Security at [Ministerio de Administración Pública RD](https://map.gob.do/)
+* Guest: [Armando J. Manzueta Peña](https://www.linkedin.com/in/ajmanzueta/), Viceminister for Public Innovation and Technology at [Ministerio de Administración Pública RD](https://map.gob.do/)
 
 ## Channels
 
