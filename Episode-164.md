@@ -10,7 +10,7 @@
 
 ## Description
 
-Most people think of wallets as a mobile phone-based construct, but a new "web wallet" called wwWallet has emerged as one of the leading solutions in the EU digital identity wallet pilots. 
+Most people think of wallets as a mobile phone-based construct, but a new "web wallet" called wwWallet has emerged as one of the leading solutions in the EU digital identity wallet pilots, where the primary security device is a passkey or a webauthn token. It turns out you can do a lot with the browser--even in-person proximity flows. The need for native device API access is very small--passkeys do almost everythign needed by a wallet. In this livestream, we'll discuss some of the challenges, including selective disclosure and trust models. 
 
 ## Homework 
 
