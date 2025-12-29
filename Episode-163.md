@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode163-updatefromthedominic7411521065530716160/theater/)
+* [Youtube Video](https://www.youtube.com/live/j9Zmb26ZUn4?si=AoFtwrE7LZdkWxLk)
 
 ## Description 
 
