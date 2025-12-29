@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](https://www.linkedin.com/events/episode163-updatefromthedominic7411521065530716160/theater/)
-* [Youtube Video](https://www.youtube.com/live/j9Zmb26ZUn4?si=InBLxZ1pzXiHVxZX)
+* [Linkedin Event](https://www.linkedin.com/events/episode164-whynotapasskey-based7411541606480408576/theater/)
+* [Youtube Video](https://www.youtube.com/live/RSKsk5Ulutw?si=ylIUXbkZChN2KkqD)
 
 ## Description
 
