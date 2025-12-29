@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode165-aishouldnotbethegove7411551186841169920/theater/)
+* [Youtube Video](https://www.youtube.com/live/U7ZkE7LxQ5U?si=khljA4QrbAAuiNPi)
 
 ## Description 
 
