@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/episode167-breakingthroughtheig7411799389683392512/theater/)
+* [Youtube Video](https://www.youtube.com/live/Sx4QatxUY-Q?si=JTBAt9dAgDxgNTPT)
 
 ## Description 
 
@@ -18,7 +18,7 @@ Recent IGA studies find that enterprises only integrate 40% of their target appl
 
 ## Takeaways 
 
-TBD
+* TBD
 
 ## Livestream Audio Archive
 
