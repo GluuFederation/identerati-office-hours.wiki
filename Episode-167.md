@@ -1,8 +1,7 @@
 ## Title: Breaking through the IGA visibility wall
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/), Chief Identity Officer [HATSec](https://www.hatsec.com/)
-
+* Guest: [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/), Identerati
 ## Channels
 
 * [Linkedin Event](https://www.linkedin.com/events/episode167-breakingthroughtheig7411799389683392512/theater/)
