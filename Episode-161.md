@@ -25,15 +25,9 @@ Unwrap how traditional IGA and GRC models struggle to keep pace with today’s d
 * [GovOps upgrades Access Certification to Access Review](https://gluufederation.medium.com/govops-upgrades-access-certification-to-access-review-2962c3dbf91f)
 * [No, your proxy does not deliver “Zero Trust”](https://gluufederation.medium.com/no-your-proxy-does-not-deliver-zero-trust-de9059f28284)
 
-
-
-## Takeaways 
-
-TBD
-
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/15dH9uOinHEjYOOY4PUMINn8b_fjPWaxQ/view?usp=drive_link)
 
 ### Legacy Control Planes
 
