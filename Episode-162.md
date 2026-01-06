@@ -24,7 +24,7 @@ The problem of identity arises because we want to authorize an electronic agent 
 
 * ⚡ The mythical golem from 15th century Eastern European lore is perhaps the first literary example of the potential problems with delegation to an agent. The golem is powerful yet unstable: truth wielded without wisdom becomes dangerous. The golem acts mechanically, literally, and without moral insight. It follows commands too faithfully, revealing a central anxiety of the legend: Truth without judgment becomes tyranny. This is why the golem becomes dangerous—not because it lies, but because it cannot contextualize truth.
 
-* ⚡ Agents are comprised of multiple software "parts". Whereas the Golem has one creator, modern agentic software is built on a mountain of open source and commercial software. 
+* ⚡ Agents are comprised of multiple software "parts". Whereas the Golem has one creator, modern agentic software is built on a mountain of open source and commercial software. We need to trust the whole stack of software and its "judgment". 
 
 * ⚡ "Accountability scales" is true. And you can't have accountability without identity--not just human identity, but software and organizational identity is also important. But the elevation of identity as the core focus of governance is a mistake. Managing risk is probably the most important focus for a business--accountability is only needed when things go wrong. And a lack of transparency never results in trust. 
 
