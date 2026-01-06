@@ -18,7 +18,9 @@ The problem of identity arises because we want to authorize an electronic agent 
 * Turing Award Lecture [Reflections on Trusting Trust](https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf)
 * Podcast [Stories We Tell: The Golem](https://reformjudaism.org/podcasts/stories-we-tell/stories-we-tell-golem)
 
-* Mentioned in the Livestream: WSJ video [We Let AI Run a Vending Machine. It Stocked a Live Fish and a PlayStation](https://www.wsj.com/video/series/joanna-stern-personal-technology/we-let-ai-run-a-vending-machine-it-stocked-a-live-fish-and-a-playstation/ECA7F3CD-BA6F-4F34-9D2E-2B94571A0C68) 
+## Extra Credit
+
+* WSJ video [We Let AI Run a Vending Machine. It Stocked a Live Fish and a PlayStation](https://www.wsj.com/video/series/joanna-stern-personal-technology/we-let-ai-run-a-vending-machine-it-stocked-a-live-fish-and-a-playstation/ECA7F3CD-BA6F-4F34-9D2E-2B94571A0C68) 
 
 ## Takeaways 
 
