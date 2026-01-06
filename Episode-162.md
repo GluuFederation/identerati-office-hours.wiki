@@ -26,7 +26,7 @@ The problem of identity arises because we want to authorize an electronic agent 
 
 * ⚡ Agents are comprised of multiple software "parts". Whereas the Golem has one creator, modern agentic software is built on a mountain of open source and commercial software. 
 
-* "Accountability scales" is true. And you can't have accountability without identity--not just human identity, but software and organizational identity is also important. But the elevation of identity as the core focus of governance is a mistake. Managing risk is probably the most important focus for a business--accountability is only needed when things go wrong. And a lack of transparency never results in trust. 
+* ⚡ "Accountability scales" is true. And you can't have accountability without identity--not just human identity, but software and organizational identity is also important. But the elevation of identity as the core focus of governance is a mistake. Managing risk is probably the most important focus for a business--accountability is only needed when things go wrong. And a lack of transparency never results in trust. 
 
 ## Livestream Audio Archive
 
