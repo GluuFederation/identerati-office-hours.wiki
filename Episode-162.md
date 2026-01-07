@@ -32,6 +32,8 @@ The problem of identity arises because we want to authorize an electronic agent 
 
 * ⚡ "Accountability scales" is true. And you can't have accountability without identity--not just human identity, but software and organizational identity is also important. But the elevation of identity as the core focus of governance is a mistake. Managing risk is probably the most important focus for a business--accountability is only needed when things go wrong. And a lack of transparency never results in trust. 
 
+* ⚡ What should the agent do? Humans have morals, conscience, ethics, and norms to guide us--which collectively address the infinite number of things we should NOT do. But for agents, it's not that easy. If what the agent shouldn't do is infinite, all that matters--all that we can control--is the more bounded area of what the agent should do. It reminds me of the difference between rule of law v. civil law differences: do you need permission, or to ask for forgiveness. We can only govern the bounded allowed, not the infinite not-allowed. 
+
 ## Livestream Audio Archive
 
 [here](https://drive.google.com/file/d/1CJV51BP9xYmmDvRj7bn_JZ7AVs6ddBVd/view?usp=drive_link)
