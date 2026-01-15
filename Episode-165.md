@@ -16,8 +16,10 @@ Rapid AI proliferation, agentic workloads, and predictive LLM reasoning challeng
 
 * [AI Should Not Be the Governor — It Must Be Governed](https://www.linkedin.com/pulse/ai-should-governor-must-governed-lewin-wanzer-qu5jf)
 * [YouTube Video: 1 cubic milimeter of mouse brain...](https://youtu.be/4b33NTAuF5E?t=280)
+* Book: [My Journey from Mainframes to AI: A 40-Year Transformation in Technology, Leadership, and Vision](https://a.co/d/55HqDDj)
 * [Upload (TV series)](https://en.wikipedia.org/wiki/Upload_(TV_series)): In 2033, humans can "[upload](https://en.wikipedia.org/wiki/Mind_uploading)" themselves into a virtual afterlife of their choosing.
- * [Murderbot (TV series)](https://en.wikipedia.org/wiki/Murderbot_(TV_series)) - A media-obsessed [private security](https://en.wikipedia.org/wiki/Private_security) construct (manufactured from cloned human tissue and mechanical parts), calling itself Murderbot, must hide its newly acquired autonomy, while completing dangerous assignments and being simultaneously drawn to humans and appalled at their weakness. 
+
+
 
 ## Takeaways 
 
