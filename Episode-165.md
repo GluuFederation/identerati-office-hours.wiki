@@ -15,7 +15,7 @@ Rapid AI proliferation, agentic workloads, and predictive LLM reasoning challeng
 ## Homework 
 
 * [AI Should Not Be the Governor — It Must Be Governed](https://www.linkedin.com/pulse/ai-should-governor-must-governed-lewin-wanzer-qu5jf)
-* [Can You Upload Your Mind & Live Forever?](https://youtu.be/4b33NTAuF5E?si=QQeOPigCAXhvTRRP)
+* [1 cubic milimeter of mouse brain...](https://youtu.be/4b33NTAuF5E?t=280)
 * [Upload (TV series)](https://en.wikipedia.org/wiki/Upload_(TV_series)): In 2033, humans can "[upload](https://en.wikipedia.org/wiki/Mind_uploading)" themselves into a virtual afterlife of their choosing.
 
 ## Takeaways 
