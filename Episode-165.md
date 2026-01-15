@@ -19,11 +19,16 @@ Rapid AI proliferation, agentic workloads, and predictive LLM reasoning challeng
 * Book: [My Journey from Mainframes to AI: A 40-Year Transformation in Technology, Leadership, and Vision](https://a.co/d/55HqDDj)
 * [Upload (TV series)](https://en.wikipedia.org/wiki/Upload_(TV_series)): In 2033, humans can "[upload](https://en.wikipedia.org/wiki/Mind_uploading)" themselves into a virtual afterlife of their choosing.
 
-
-
 ## Takeaways 
 
-TBD
+* ⚡ Allowing AI to "govern" is abdication--governance implies human oversight. However, using LLMs as a new tool to make humans better "stewards" of technology does make sense, especially if we can help humans prioritize which risks need mitigation. 
+
+* ⚡ Ultimately only humans have a moral compass. One cubic milimeter of mouse brain required 2M GB of cloud storage. Silicon-based reasoning is not capable of approaching the power endowed on humans by the Creator (or Mother Nature if you prefer). 
+
+* ⚡ At what point could an AI become a "Person"? Lewin leans toward never. Mike is less sure, although he agrees we're nowhere close to having to decide this question.
+
+* ⚡ The profound digital transformation of our society could lead to apocolytic results, and arguably we're ignoring the warning signs. Without progress on digital governance, the risks of tragic mistakes are even greater. 
+
 
 ## Livestream Audio Archive
 
