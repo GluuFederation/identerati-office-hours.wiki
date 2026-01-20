@@ -1,0 +1,27 @@
+## Title: Securing AI Agents Identites
+
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Guest: [Itzik Alvas](https://www.linkedin.com/in/itzik-alvas/), Co-Founder & CEO at Entro Security 
+
+## Channels
+
+* [Linkedin Event](.)
+* [Youtube Video](.)
+
+## Description 
+
+As organizations increasingly rely on AI agents, a new identity risk is emerging: non-human identities (NHIs). These entities, from service accounts to API keys, often hold high permissions, making them prime targets for attackers. In this episode, we review the evolving world of AI-driven operations and explore how to secure the identities of applications & AI agents. We'll discuss the lifecycle management challenges, common security gaps, and best practices for detection, classification, and remediation. Including how platforms like Entro Security are redefining NHI security in a world soon to be dominated by AI.
+
+## Homework 
+
+* Website: [Entro AI Agent Platform Product Page](https://entro.security/platform-ai-agents/)
+* White Paper: [Authenticating AI Agents, A Practical Guide for Security Architects and CISOs](https://hubs.la/Q03-Kyqh0) 
+* Video [Entro Security - Agentic Governance & Administration (AGA) - Product Demo](https://www.youtube.com/watch?v=zXh8WUsVOpc) 
+
+## Takeaways 
+
+TBD
+
+## Livestream Audio Archive
+
+[Will be Here](.)
