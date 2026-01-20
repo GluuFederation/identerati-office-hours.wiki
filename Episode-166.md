@@ -18,7 +18,7 @@ Founded in Switzerland by identity and infrastructure veterans, Zitadel emerged 
 
 ## Takeaways 
 
-* ⚡ Zitadel founders found there was no open source multi-tenant platform... like open source Okta. Keycloak has "Realms", but it's not scalable and hard to customize. Janssen Project and Ory are single tenant. So they wrote one! 
+* ⚡ Zitadel founders saw no open source multi-tenant platform... like open source Okta. Keycloak has "Realms", but it's not scalable and hard to customize. Janssen Project (Gluu) and Ory are single tenant. So they wrote one!
 
 * ⚡ The project was founded in 2021. Zitadel offers both hosted and self-hosted products, with a cloud native approach to deployment and customizations.
 
