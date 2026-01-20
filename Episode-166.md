@@ -18,8 +18,14 @@ Founded in Switzerland by identity and infrastructure veterans, Zitadel emerged 
 
 ## Takeaways 
 
-TBD
+* ⚡ Zitadel founders found there was no open source multi-tenant platform... like open source Okta. Keycloak has "Realms", but it's not scalable and hard to customize. Janssen Project and Ory are single tenant. So they wrote one! 
+
+* ⚡ The project was founded in 2021. Zitadel offers both hosted and self-hosted products, with a cloud native approach to deployment and customizations.
+
+* ⚡  Tenant key management is light--keys are stored in the database. Florian says they don't want to get locked into cloud specific key management features right now. 
+
+* ⚡ Florian asserts that despite advances in passkeys, UX for human authentication is not a solved problem. Passwords and other low-tech authenticators are here to stay for the time being... 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1Z5Qj5XTr4hNjvcetuHA6G3OpPsjeVava/view?usp=drive_link)
