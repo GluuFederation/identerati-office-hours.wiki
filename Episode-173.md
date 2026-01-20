@@ -5,7 +5,7 @@
 
 ## Channels
 
-* [Linkedin Event](https://www.linkedin.com/events/7419502083911053312?viewAsMember=true)
+* [Linkedin Event](https://www.linkedin.com/events/7419502083911053312)
 * [Youtube Video](https://www.youtube.com/live/KKfFZOVCGbo?si=NUI_SS2LcnPCHmuw)
 
 ## Description 
