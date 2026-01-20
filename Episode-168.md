@@ -10,7 +10,8 @@
 * [Youtube Video](.)
 
 ## Description
- 
+
+In this Identerati Office Hours episode, we sit down with FK—one of the early architects of Zero Trust for cloud-native systems and a key force behind SPIFFE/SPIRE—to trace his journey from standardizing non-human identity to co-authoring Bottom Turtle, and to unpack what developers still get wrong about OAuth, SPIFFE, and FedRAMP in a Kubernetes world. The conversation ranges from why sovereignty is harder than “just deploy to GovCloud,” to how compliance is shifting from periodic audits to continuous automation—contrasting LLM-assisted certification ideas with the rigor and limits of OSCAL. We then pivot to AI and MCP security: what real-world incidents (including the infamous Wall Street Journal vending-machine experiment) revealed about agent failure modes, how SAFE-MCP emerged as a community clearinghouse, and where it could evolve—from controls and OSCAL mappings to a viable security service ecosystem. Finally, FK connects the dots to GovOps, reflects on how efforts like OpenSSF might shape compliance-as-code, shares lessons from customers in 2025, and previews the questions he’s most eager to explore as agentic AI accelerates into 2026.
 
 ## Homework
 * [SAFE-MCP, a Community-Built Framework for AI Agent Security | The New Stack](https://thenewstack.io/safe-mcp-a-community-built-framework-for-ai-agent-security/)
