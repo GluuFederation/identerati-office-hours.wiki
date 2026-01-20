@@ -15,7 +15,7 @@ AI agents are becoming central to enterprise workflows, but the protocols underl
 ## Homework 
 
 * TheNewStack article: [Why AI Agents Need Their Own Identity, Not Yours](https://thenewstack.io/why-ai-agents-need-their-own-identity-not-yours/)
-* Blog [Agentic AI is not Secure](https://authzed.com/blog/agentic-ai-is-not-secure#requirements-for-secure-agent-infrastructure)
+* AuthZed Blog: [Agentic AI is not Secure](https://authzed.com/blog/agentic-ai-is-not-secure#requirements-for-secure-agent-infrastructure)
 * CloudCast: [AuthZ in the age of Agents](https://www.youtube.com/watch?v=1tbSeWhVhZs)
 
 ## Takeaways 
