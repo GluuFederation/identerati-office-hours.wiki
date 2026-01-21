@@ -1,4 +1,4 @@
-## Title: 
+## Title: You're Thinking About Agent Authorization Wrong
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko)
