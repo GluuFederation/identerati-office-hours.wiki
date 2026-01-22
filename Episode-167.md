@@ -21,9 +21,9 @@ Recent IGA studies find that enterprises only integrate 40% of their target appl
 
 * ⚡ Running as a headless API agent, Stackbob can observe by integrating server-side and consuming audit / event logs, SCIM API calls, IDP signals and webhooks. Using a browser agent, the agent can see even more detail, like which web apps are being accessed. 
 
-* ⚡ 
+* ⚡ Even without using the StackBob Agent for dynamic provisioning, it can really increase visbility, regarding who is using which applications and how. 
 
-* ⚡ 
+* ⚡ The agentic browser plugin could also act as a credential vault for non-SSO enabled applications. 
 
 ## Livestream Audio Archive
 
