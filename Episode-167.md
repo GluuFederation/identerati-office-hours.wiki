@@ -13,11 +13,17 @@ Recent IGA studies find that enterprises only integrate 40% of their target appl
 
 ## Homework 
 
-* TBD
+* [StackBob.Ai Website](https://www.stackbob.ai/)
 
 ## Takeaways 
 
-* TBD
+* ⚡ It takes 2-4 weeks to connect an enterprise application. IGA projects spend a lot of time and money integrating 40% of enterprise applications and then run out of steam.
+
+* ⚡ Running as a headless API agent, Stackbob can observe by integrating server-side and consuming audit / event logs, SCIM API calls, IDP signals and webhooks. Using a browser agent, the agent can see even more detail, like which web apps are being accessed. 
+
+* ⚡ 
+
+* ⚡ 
 
 ## Livestream Audio Archive
 
