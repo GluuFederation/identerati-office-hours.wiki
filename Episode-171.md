@@ -14,7 +14,7 @@ Stale permissions and manual access policy enforcement are a constant security r
 
 ## Homework 
 
-* [Manning Book](https://www.manning.com/books/dynamic-authorization) Early Release 
+* [Dynamic Authorization Manning Book](https://www.manning.com/books/dynamic-authorization) Early Release 
 
 ## Takeaways 
 
