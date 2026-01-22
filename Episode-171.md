@@ -1,7 +1,7 @@
 ## Title: Dynamic Authorization Update
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Phil Windley](https://www.linkedin.com/in/windley/), Author, IIW Founder and Organizer
 
 ## Channels
 
@@ -10,7 +10,11 @@
 
 ## Description 
 
+Stale permissions and manual access policy enforcement are a constant security risk. Dynamic authorization—automatic systems that eliminate permanent access grants and manual review-and-revise processes—can radically improve access control. How can you accomplish this? Phil is working on a book for Manning that lays out a practical guide for how to switch from crude yes/no permissions to flexible, policy-driven rules that adapt instantly. 
+
 ## Homework 
+
+* [Manning Book](https://www.manning.com/books/dynamic-authorization) Early Release 
 
 ## Takeaways 
 
