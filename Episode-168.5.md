@@ -1,4 +1,4 @@
-## Title: Securing AI Agents Identites
+## Title: Securing AI Agent Identity
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Itzik Alvas](https://www.linkedin.com/in/itzik-alvas/), Co-Founder & CEO at Entro Security 
