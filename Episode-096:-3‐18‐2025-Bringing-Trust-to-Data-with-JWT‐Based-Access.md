@@ -19,7 +19,7 @@ The iSHARE ecosystems have been leveraging Token-Based Access Control (TBAC) for
 
 ## Takeaways 
 
-* ⚡ iSHARE is an example of TBAC because the policies are built off two tokens, an OAuth access token JWT for workload authentication, and a JWT issued by an iSHARE Authorization Registry, with details about the extent of acccess. 
+* ⚡ iSHARE could be an example of token based access control (TBAC) because the policies are built off two tokens, an OAuth access token JWT for workload authentication, and a JWT issued by an iSHARE Authorization Registry, with details about the extent of acccess. 
 
 * ⚡ The goal of iSHARE is to give the "Data Rights Holder" (e.g. an organizational participant in an ecosystem federation), the assurances it needs in order to share its confidential data in order to achieve some beneficial industry outcome. For example in the logistics industry, making sure trucks are fully loaded, or getting the data to publish industry wide statistics.
 
