@@ -24,11 +24,11 @@ Frederick Kautz is an early architect of Zero Trust principles for cloud native 
 
 ## Takeaways 
 
-* ⚡ We need more Agentic AI best practices that will eventually shape the controls used in compliance frameworks. SAFE-MCP seems to be helping the industry document and flush out those best practices. 
-
 * ⚡ At a high level, SAFE-MCP asks "how can software be attacked" and "what can you do about it?"
 
-* ⚡  In 1979, IBM manuals asserted that "A computer can never be held accountable". But today, if something goes wrong, perhaps its essential that we do exactly that--we need to know the identity of the software (i.e. "computers") that were involved in the event. We also need to know about the people, organizations and possibly business units involved. But holding software accountable seems in scope today.
+* ⚡ We need more Agentic AI best practices that will eventually shape the controls used in compliance frameworks. SAFE-MCP seems to be helping the industry document and flush out those best practices. 
+
+* ⚡ In 1979, IBM dogma professed that "a computer can never be held accountable". But today, if something goes wrong, we must do exactly that--we need to know the identity of the software (i.e. "computers") that were involved in the event. We also need to know about the people, organizations and possibly business units involved. But holding software accountable seems in scope today, especially vis-a-vis autonomous agents and MCP services.
 
 * ⚡ Don't conflate LLM with agentic AI or MCP. While an LLM might inform the action of an agent, the agent acts on it. And that might involve invoking an remote MCP service that takes additional autonomous actions--for which it is responsible. In a way the LLM is just a new kind of web search or database result. The LLM results themselves aren't in control, the just inform.
 
