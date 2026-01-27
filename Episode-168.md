@@ -1,4 +1,4 @@
-## Title: SAFE-MCP & GovOps for AI
+## Title: SAFE-MCP for Agentic AI
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Frederick Kautz](https://www.linkedin.com/in/fkautz/), Co-Founder / CEO [Astha.ai](https://www.astha.ai/)
@@ -6,8 +6,8 @@
 
 ## Channels
 
-* [Linkedin Event](https://www.linkedin.com/events/7419893995947941889)
-* [Youtube Video](https://www.youtube.com/live/EwSXlj2ml7w?si=3_fLeg5Yy9Ud4gSS)
+* [Linkedin Event](https://www.linkedin.com/events/7422029844269522945)
+* [Youtube Video](https://www.youtube.com/live/5QIZiocE3Ic?si=3BCVtBIeDV0BLUm7)
 
 ## Description
 
@@ -37,3 +37,7 @@ Frederick Kautz is an early architect of Zero Trust principles for cloud native 
 ## Livestream Audio Archive
 
 [here](https://drive.google.com/file/d/1fGsjQmPPk-ZfOB78ZMYul_Oa-mb6JeNM/view?usp=drive_link)
+
+## Post 
+
+Agentic AI + the MITRE ATT&CK® framework? For more info, tune into Episode 148
