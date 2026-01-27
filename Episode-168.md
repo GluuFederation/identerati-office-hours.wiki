@@ -26,6 +26,8 @@ Frederick Kautz is an early architect of Zero Trust principles for cloud native 
 
 * ⚡ At a high level, SAFE-MCP asks "how can software be attacked" and "what can you do about it?"
 
+⚡ If businesses cannot quantify the risk of an AI software agent, they can't deploy it to production. SAFE-MCP was designed to help quantify that risk. 
+
 * ⚡ We need more Agentic AI best practices that will eventually shape the controls used in compliance frameworks. SAFE-MCP seems to be helping the industry document and flush out those best practices. 
 
 * ⚡ In 1979, IBM dogma professed that "a computer can never be held accountable". But today, if something goes wrong, we must do exactly that--we need to know the identity of the software (i.e. "computers") that were involved in the event. We also need to know about the people, organizations and possibly business units involved. But holding software accountable seems in scope today, especially vis-a-vis autonomous agents and MCP services.
