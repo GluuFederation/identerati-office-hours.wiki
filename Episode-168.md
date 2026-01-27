@@ -38,6 +38,3 @@ Frederick Kautz is an early architect of Zero Trust principles for cloud native 
 
 [here](https://drive.google.com/file/d/1fGsjQmPPk-ZfOB78ZMYul_Oa-mb6JeNM/view?usp=drive_link)
 
-## Post 
-
-Agentic AI + the MITRE ATT&CK® framework? For more info, tune into Episode 148
