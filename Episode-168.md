@@ -26,7 +26,7 @@ Frederick Kautz is an early architect of Zero Trust principles for cloud native 
 
 * ⚡ At a high level, SAFE-MCP asks "how can software be attacked" and "what can you do about it?"
 
-⚡ If businesses cannot quantify the risk of an AI software agent, they can't deploy it to production. SAFE-MCP was designed to help quantify that risk. 
+* ⚡ If businesses cannot quantify the risk of an AI software agent, they can't deploy it to production. SAFE-MCP was designed to help quantify that risk. 
 
 * ⚡ We need more Agentic AI best practices that will eventually shape the controls used in compliance frameworks. SAFE-MCP seems to be helping the industry document and flush out those best practices. 
 
@@ -36,4 +36,4 @@ Frederick Kautz is an early architect of Zero Trust principles for cloud native 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1fGsjQmPPk-ZfOB78ZMYul_Oa-mb6JeNM/view?usp=drive_link)
