@@ -5,8 +5,7 @@
 
 ## Channels
 
-* [Linkedin Event](https://www.linkedin.com/events/7422033016488890369)
-* [Youtube Video](https://www.youtube.com/live/QOudi07sZW8?si=ngHGAdjoJq4l730Q)
+* CANCELLED
 
 ## Description 
 
