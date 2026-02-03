@@ -20,8 +20,14 @@ AI agents are becoming central to enterprise workflows, but the protocols underl
 
 ## Takeaways 
 
-TBD
+* ⚡ Move enforcement as close to the data as possible! 
+
+* ⚡ Agents impersonating a human, even if that impersonation is "attenuated" (i.e. a subset of the human's access rights),  open a Pandora's box of dangerous unforseen consequences. 
+
+* ⚡ Graph engines typically answer reachability questions like “Is there a path from subject to resource with a valid relation?”. Graphs are really good for answering questions like "Who can do what?". This is made even faster by a feature AuthZed calls "Materialize", which consumes the entire graph, computing all the endpoints. 
+
+* ⚡ Jake thinks graphs are more developer-friendly, and that the majority of security questions developers need to enforce are decided based on the relationship of the entities interacting. He questions why developers would want to learn another programing language or syntax for authorization (e.g. Rego or Cedar). 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1N0Uol3BeKmMn5Wu2s9SVdhQq-y5kujpM/view?usp=drive_link)
