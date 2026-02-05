@@ -15,6 +15,7 @@ Stale permissions and manual access policy enforcement are a constant security r
 ## Homework 
 
 * Manning Book [Dynamic Authorization](https://www.manning.com/books/dynamic-authorization) (Early Release) 
+* [Why Authorization Is the Hard Problem in Agentic AI](https://www.technometria.com/p/why-authorization-is-the-hard-problem)
 
 ## Takeaways 
 
