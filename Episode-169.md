@@ -1,4 +1,4 @@
-## Title: 
+## Title: Claim 169: Interoperable QR Codes for Cross-Border Identity
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/), CTO MOSIP
