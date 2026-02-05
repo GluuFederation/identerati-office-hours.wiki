@@ -10,7 +10,7 @@
 
 ## Description 
 
-Agentic AI represents the next evolution of artificial intelligence, enabling systems to autonomously perform tasks such as booking travel, managing payments, scheduling activities, and executing enterprise workflows based on user intent and preferences. As these AI agents increasingly act on behalf of individuals, ensuring trust, security, and accountability becomes critical. The blog explores the growing risks of fraud, identity manipulation, and unauthorized AI actions, highlighting the need for advanced identity verification methods such as machine-to-machine authentication, verifiable credentials, and biometric-bound identity frameworks like the Circle of Identity. It also discusses how decentralized, privacy-first biometric infrastructure can help secure AI-driven interactions while maintaining user privacy and ensuring trustworthy digital ecosystems.
+Agentic AI is moving from recommendation engines to autonomous actors—booking flights, moving money, and making decisions on our behalf. In this episode, we unpack what changes when AI doesn’t just advise, but acts with intent across identity, payments, and enterprise workflows. Using real-world examples like AI-driven financial assistants, we explore why authorization, accountability, and trust become the hardest problems to solve. We’ll examine emerging risks—from agent impersonation to injection attacks—and why traditional machine-to-machine authentication is no longer sufficient. Finally, we’ll discuss what a trustworthy architecture for agentic AI looks like, and how identity must evolve to keep humans provably in the loop.
 
 ## Homework 
 
