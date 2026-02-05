@@ -1,4 +1,4 @@
-## Title: 
+## Title: Citizen Login with Inji Wallet 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org), 
 * Guest: [Vishwa Vaidyanathan](https://www.linkedin.com/in/vishwanath-vaidyanathan-86986146/), Principal Architect, MOSIP
