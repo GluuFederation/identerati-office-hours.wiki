@@ -7,6 +7,13 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 174| [When AI Agents Take the Lead, Who Do They Become?](https://gluu.co/ioh-174) | [Frances Zelazny](https://www.linkedin.com/in/franceszelazny/) | 
+| 173| [From CIDO to IPO: Applying Product Ownership to Identity](https://gluu.co/ioh-173) | [Eve Maler](https://www.linkedin.com/in/evemaler/) | 
+| 172| [Citizen Login with Inji Wallet](https://gluu.co/ioh-172) | [Vishwa Vaidyanathan](https://www.linkedin.com/in/vishwanath-vaidyanathan-86986146/) | [Sanchi Singh](https://www.linkedin.com/in/sanchi-singh-166289177/)
+| 171| [Dynamic Authorization Update](https://gluu.co/ioh-171) | [Phil Windley](https://www.linkedin.com/in/windley/) | 
+| 170| [You're Thinking About Agent Authorization Wrong](https://gluu.co/ioh-170) | [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/) | 
+| 169| [Interoperable QR Codes for Cross-Border Identity](https://gluu.co/ioh-169) | [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/) | [SasiKumar Ganesan](https://www.linkedin.com/in/sasikumarganesan/)
+| 168| [SAFE-MCP for Agentic AI](https://gluu.co/ioh-168) | [Frederick Kautz](https://www.linkedin.com/in/fkautz/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/)
 | 167| [Breaking through the IGA visibility wall](https://gluu.co/ioh-167) | [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/) | 
 | 166| [Zitadel](https://gluu.co/ioh-166) | [Florian Forster](https://www.linkedin.com/in/forsterflorian/) | 
 | 165| [AI Should Not Be the Governor](https://gluu.co/ioh-165) | [Lewin Wanzer](https://www.linkedin.com/in/lewinwanzer/) | 
