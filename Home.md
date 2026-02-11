@@ -7,6 +7,8 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 176| [Secrets Leak! ... Why Do We Have Secrets?](https://gluu.co/ioh-176) | [Dwayne McDaniel ](https://www.linkedin.com/in/dwaynemcdaniel/) | 
+| 175| [Agentic Transaction Tokens](https://gluu.co/ioh-175) | [Ashay Raut](https://www.linkedin.com/in/ashay-r-b06b1647/) | 
 | 174| [When AI Agents Take the Lead, Who Do They Become?](https://gluu.co/ioh-174) | [Frances Zelazny](https://www.linkedin.com/in/franceszelazny/) | 
 | 173| [From CIDO to IPO: Applying Product Ownership to Identity](https://gluu.co/ioh-173) | [Eve Maler](https://www.linkedin.com/in/evemaler/) | 
 | 172| [Citizen Login with Inji Wallet](https://gluu.co/ioh-172) | [Vishwa Vaidyanathan](https://www.linkedin.com/in/vishwanath-vaidyanathan-86986146/) | [Sanchi Singh](https://www.linkedin.com/in/sanchi-singh-166289177/)
