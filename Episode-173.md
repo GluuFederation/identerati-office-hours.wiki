@@ -20,7 +20,13 @@ Most organizations “back into” identity as they grow, and as regulations com
 
 ## Takeaways 
 
-TBD
+* ⚡ Excellence at digital identity is a key activity for enterprises--it's now a part of the business model that CEOs can't afford to ignore. 
+
+* ⚡ While risk management is probably enough of a reason for CEOs to start thinking more about digital identity, harnessing the promise of AI might be more pressing in the current moment. Without excellence in digital identity, it's hard to see how enterprises will be able to launch the advanced services they need to compete. 
+
+* ⚡ A product management approach to identity pattern matches with the challenge, and is the direction many of the best run enterprises are already heading. So our industry might see more people with the "Identity Product Owner" or "IPO" title. Or what about a CIPO -- "Chief Identity Product Owner"? 
+
+* ⚡ Even if you're not a CEO, thinking about identity from the CEO perspective can help you war game out the business rationale for investing in digital identity technology.  
 
 ## Livestream Audio Archive
 
