@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7430712892343328768)
+* [Youtube Video](https://www.youtube.com/live/GbAE49CewYA?si=1IAzCI3EbOpaHEly)
 
 ## Description 
 The IETF draft "Transaction Tokens for Agents" proposes an extension to the OAuth Transaction Tokens framework that addresses secure context propagation for autonomous and delegated agent workloads. It introduces actor and principal context fields into short-lived transaction tokens, enabling microservices and API call graphs to both identify the acting agent and the human or system that initiated its actions — improving traceability and authorization granularity in AI agent-driven systems. We’ll unpack real world use cases, how this fits into the evolving OAuth ecosystem, and what this means for developers building secure agentic applications that need fine-grained access control and transparent auditability.
