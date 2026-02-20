@@ -1,20 +1,19 @@
-## Title: When AI Agents Take the Lead, Who Do They Become?
+## Title: Agentic Transaction Tokens
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Frances Zelazny](https://www.linkedin.com/in/franceszelazny), Co-Founder & CEO, Anonybit
+* Guest: [Ashay Raut](https://www.linkedin.com/in/ashay-r-b06b1647/), Principal Engineer at Amazon
 
 ## Channels
 
-* [Linkedin Event](https://www.linkedin.com/events/7425326299117940736)
-* [Youtube Video](https://www.youtube.com/live/4yKPqB6c96s?si=bhEYsxo9IJSf4dTB)
+* [Linkedin Event](.)
+* [Youtube Video](.)
 
 ## Description 
-
-Agentic AI is moving from recommendation engines to autonomous actors—booking flights, moving money, and making decisions on our behalf. In this episode, we unpack what changes when AI doesn’t just advise, but acts with intent across identity, payments, and enterprise workflows. Using real-world examples like AI-driven financial assistants, we explore why authorization, accountability, and trust become the hardest problems to solve. We’ll examine emerging risks—from agent impersonation to injection attacks—and why traditional machine-to-machine authentication is no longer sufficient. Finally, we’ll discuss what a trustworthy architecture for agentic AI looks like, and how identity must evolve to keep humans provably in the loop.
+The IETF draft "Transaction Tokens for Agents" proposes an extension to the OAuth Transaction Tokens framework that addresses secure context propagation for autonomous and delegated agent workloads. It introduces actor and principal context fields into short-lived transaction tokens, enabling microservices and API call graphs to both identify the acting agent and the human or system that initiated its actions — improving traceability and authorization granularity in AI agent-driven systems. We’ll unpack real world use cases, how this fits into the evolving OAuth ecosystem, and what this means for developers building secure agentic applications that need fine-grained access control and transparent auditability.
 
 ## Homework 
 
-* Linkedin Article: [The Rise of Agentic AI: When Machines Take the Lead, Who Do They Become?](https://www.linkedin.com/pulse/rise-agentic-ai-when-machines-take-lead-who-do-become-frances-zelazny-1nl1e)
+* 
 
 ## Takeaways 
 
