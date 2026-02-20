@@ -14,7 +14,10 @@ Secrets were designed for humans logging into systems. But modern software is no
 
 ## Homework 
 
-
+* GitGuardian Blog [Identities Do Not Exist in a Vacuum](https://blog.gitguardian.com/identities-do-not-exist-in-a-vacuum/)
+* [The State of Secrets Sprawl 2025](https://nhimg.org/the-state-of-secrets-sprawl-2025)
+* Entro Security Blog [What 27 Million NHIs Taught Us About Identity Sprawl, Secret Exposure, and Shadow Access](https://entro.security/blog/takeaways-nhi-secrets-risk-report/)
+* CyberArk [2025 State of Machine Identity Security Report](https://www.cyberark.com/state-of-machine-identity-security-report/)
 
 ## Takeaways 
 
