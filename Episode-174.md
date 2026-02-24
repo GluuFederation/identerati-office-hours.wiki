@@ -14,6 +14,7 @@ The IETF draft "Transaction Tokens for Agents" proposes an extension to the OAut
 ## Homework 
 
 * [Transaction Tokens for Agents](https://www.ietf.org/archive/id/draft-oauth-transaction-tokens-for-agents-00.html)
+* [OAuth Transaction Tokens Best Current Practice](https://www.ietf.org/archive/id/draft-oauth-transactiontokens-bcp-01.html)
 
 ## Takeaways 
 
