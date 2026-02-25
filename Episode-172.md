@@ -19,8 +19,11 @@ Issuing citizen credentials is only half the challenge--public and private secto
 
 ## Takeaways 
 
-TBD
+* ⚡ Web/Cloud wallets are likely to be more common then mobile wallets, expanding accessibility by millions or possibly even billions. 
+* ⚡ Cloud wallets are recoverable -- they can't be lost like a device or laptop. That's a big advantage for non-digital citizens. 
+* ⚡ Cloud wallets can be a bridge. When citizens get mobile devices, they can sync their cloud data locally to their device. 
+* ⚡ Kiosks are a great idea, but it then becomes really important to authenticate people biometrically. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1q-xZhc1AhEmkq-xBMlZdTPBkrw6fCHrl/view?usp=drive_link)
