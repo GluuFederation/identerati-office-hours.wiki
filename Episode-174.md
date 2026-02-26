@@ -18,11 +18,16 @@ The IETF draft "Transaction Tokens for Agents" proposes an extension to the OAut
 * OpenId AIIM group presentation [TxTokensForAgents.pdf](https://github.com/user-attachments/files/25531436/TxTokensForAgents.pdf)
 * IOH Episode 116 [Replays Rejected: Fortifying Microservices Against Stolen Tokens](https://gluu.co/ioh-116)
 
-
 ## Takeaways 
 
-TBD
+* ⚡ The “large service graph problem” in Service-Oriented Architecture (SOA) refers to the operational, cognitive, and governance complexity that emerges as the number of services and their interdependencies grow non-linearly. Services using OAuth token exchange to obtain a transaction token (or "TrAT" as Atul says...) is an increasingly useful pattern for SOA, especially when software crosses trust boundaries. 
+
+* ⚡ The OAuth TrAT Best Current Practices ("BCP") draft is meant to help guide deployments... much needed as the core TrAT stanadard leaves a lot of details undefined for implementors. 
+
+* ⚡ Transaction Tokens for Agents defines some standard claims to specify the human and agentic actors involved in a transaction. It also may include claims to support encrypted data. 
+
+* ⚡ An enterprise can make many policies based on the contents of one TrAT, issued centrally. But will one TrAT be enough? What if a software has obtained authorization from two diffent business domains? What about information orthogonal to identity, like attestations about the trust worthiness of the hardware platform? 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1f5-w73DEyagFbMN5VVmaFG97gg1Lwjqp/view?usp=drive_link)
