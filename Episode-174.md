@@ -16,6 +16,7 @@ The IETF draft "Transaction Tokens for Agents" proposes an extension to the OAut
 * [Transaction Tokens for Agents](https://www.ietf.org/archive/id/draft-oauth-transaction-tokens-for-agents-00.html)
 * [OAuth Transaction Tokens Best Current Practice](https://www.ietf.org/archive/id/draft-oauth-transactiontokens-bcp-01.html)
 * OpenId AIIM group presentation [TxTokensForAgents.pdf](https://github.com/user-attachments/files/25531436/TxTokensForAgents.pdf)
+* IOH Episode 116 [Replays Rejected: Fortifying Microservices Against Stolen Tokens](https://gluu.co/ioh-116)
 
 
 ## Takeaways 
