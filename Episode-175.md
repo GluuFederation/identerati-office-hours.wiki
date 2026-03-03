@@ -25,7 +25,13 @@ Secrets were designed for humans logging into systems. But modern software is no
 
 ## Takeaways 
 
-TBD
+* Supply-chain attacks are now “secret-harvesting worms,” not one-off incidents. The Shai-Hulud virus steals credentials, exfiltrates them, reinfects the downstream infrastructure dependency graph, and has mutated to wreak havoc, like wiping Github project stars--which just serves to distract from the real objective of stealing credentials.
+
+* Key binding can prevent replayability, but at the expense of developer simplicity. Even if you developers use the new SPIFFIE OAuth token grant, the token would still need proof of possession to prevent replay.
+
+* GitGuardian increases visibility, which is essential for enterprisess to govern secrets management. Their recommended first move is inventory: scan repos, CI/CD, secret managers, and even developer machines to find usable credentials (not just high-entropy strings). Governance is defined as: desired state → current state → remediation path, measured by drift and progress, emphasizing remediation workflows rather than hard enforcement gates.
+
+* One of the core consistent failures is standing privilege mapped against a specific software identity. Automated decisions to grant access or share information should be driven by claims + context. The software identity is needed for accountability. But the software's claims are the input to policy. We need to move away from identity based security ("PARC")--where the principal is the software identity, towards capability based security ("ARC"), where the identity of the software is attested by tokens (e.g. JWTs) signed by trusted issuers. 
 
 ## Livestream Audio Archive
 
