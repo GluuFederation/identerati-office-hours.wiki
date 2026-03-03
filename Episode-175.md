@@ -18,6 +18,9 @@ Secrets were designed for humans logging into systems. But modern software is no
 * [The State of Secrets Sprawl 2025](https://nhimg.org/the-state-of-secrets-sprawl-2025)
 * Entro Security Blog [What 27 Million NHIs Taught Us About Identity Sprawl, Secret Exposure, and Shadow Access](https://entro.security/blog/takeaways-nhi-secrets-risk-report/)
 * CyberArk [2025 State of Machine Identity Security Report](https://www.cyberark.com/state-of-machine-identity-security-report/)
+* [Shai Hulud Attacks Persist Through GitHub Actions Vulnerabilities](https://www.aikido.dev/blog/github-actions-incident-shai-hulud-supply-chain-attack)
+* [An AI Agent Just Pwned Trivy's 32K-Star Repo via GitHub Actions](https://awesomeagents.ai/news/hackerbot-claw-trivy-github-actions-compromise/)
+
 
 ## Takeaways 
 
