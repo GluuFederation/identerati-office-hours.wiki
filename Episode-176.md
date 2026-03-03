@@ -19,11 +19,12 @@ Having been in the hot seat during major incidents such as SolarWinds and the St
 Whether you’re responsible for IAM, security operations, or overall cyber resilience, this episode will help you understand what’s changing—and what you can do about it.
 
 ## Homework 
-https://www.dhs.gov/archive/news/2024/04/02/cyber-safety-review-board-releases-report-microsoft-online-exchange-incident-summer
 
-https://www.semperis.com/resources/security-of-critical-infrastructure-act-and-your-identity-infrastructure/
+* [DHS Press Release: Cyber Safety Review Board Releases Report on Microsoft Online Exchange Incident from Summer 2023](https://www.dhs.gov/archive/news/2024/04/02/cyber-safety-review-board-releases-report-microsoft-online-exchange-incident-summer)
 
-https://en.wikipedia.org/wiki/Identity_threat_detection_and_response
+* [Semperis Blog: The Security of Critical Infrastructure Act and Your Identity Infrastructure](https://www.semperis.com/resources/security-of-critical-infrastructure-act-and-your-identity-infrastructure/)
+
+* [Wikipedia: ITDR](https://en.wikipedia.org/wiki/Identity_threat_detection_and_response)
 
 ## Takeaways 
 
