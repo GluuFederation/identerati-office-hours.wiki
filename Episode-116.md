@@ -17,6 +17,7 @@ If you're attending Identiverse this year, they will also be presenting this top
 
 ## Homework 
 
+* [Transaction token OAuth WG Page](https://datatracker.ietf.org/doc/draft-ietf-oauth-transaction-tokens/)
 * [Identiverse 2025 Slides](https://github.com/user-attachments/files/20776389/episode-116-Tx-Tokens.pdf) 
 * [Transaction Token JWT Claims](https://drafts.oauth.net/oauth-transaction-tokens/draft-ietf-oauth-transaction-tokens.html#name-jwt-body-claims)
 
