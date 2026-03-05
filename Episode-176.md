@@ -26,6 +26,8 @@ Whether you’re responsible for IAM, security operations, or overall cyber resi
 
 * [Wikipedia: ITDR](https://en.wikipedia.org/wiki/Identity_threat_detection_and_response)
 
+* [IOH 92: Tracking Identity Threats Before They Track You, Verosint Co-Founder Mark Matchelor and Amie Dsouza](https://gluu.co/ioh-92)
+
 ## Takeaways 
 
 TBD
