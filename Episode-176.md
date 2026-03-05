@@ -36,7 +36,7 @@ Whether you’re responsible for IAM, security operations, or overall cyber resi
 
 * ⚡ Attackers are moving horizontally from human accounts to infrastructure. Identity infrastructure is a particularly attractive target. If an adversary can mint valid tokens, it becomes systemic compromise. 
 
-* ⚡ It's hard to detect the signal from the noise with disparate authentication systems. In Solar Winds, the first clue about an attack were tokens issued without corresponding MFA events. In order to detect this threat, you need to join both systems logs, and implement some simple sanity checks, for example, a declarative statement like "All tokens that protect email capabilities require verified MFA events".
+* ⚡ Detecting IDP attacks are hard, simply because it's hard to detect the signal from the noise with disparate authentication systems. In Solar Winds, the first clue about an attack were tokens issued without corresponding MFA events. In order to detect this threat, you need to join both systems logs, and implement some simple sanity checks, for example, a declarative statement like "All tokens that protect email capabilities require verified MFA events".
 
 ## Livestream Audio Archive
 
