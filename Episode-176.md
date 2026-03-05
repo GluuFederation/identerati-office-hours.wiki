@@ -30,8 +30,14 @@ Whether you’re responsible for IAM, security operations, or overall cyber resi
 
 ## Takeaways 
 
-TBD
+* ⚡ “Nothing ever gets through” is a fantasy. Identity resilience is a continuous loop: (1) Harden before an attack; (2) Detect/disrupt during it; (3) Be ready to recover after it. Cyber attackers are learning rapidly, for example, the SolarWinds attack was a template that turned into commodity tradecraft.
+
+* ⚡ Legacy applications never get re-written to support the latest identity infrastructure. That means Kerberos/RADIUS/SAML won’t disappear when new tech (e.g. OAuth, Verifiable Credentials...) gets added on top. Despite wide cloud identity adoption, local Active Directory services are still run in 90% of enterprises.
+
+* ⚡ Attackers are moving horizontally from human accounts to infrastructure. Identity infrastructure is a particularly attractive target. If an adversary can mint valid tokens, it becomes systemic compromise. 
+
+* ⚡ Its hard to detect the signal from the noise with disparate authentication systems. In Solar Winds, the first clue about an attack was tokens that were issued without corresponding MFA events. In order to detect this threat, you need to join both systems logs, and implement some simple sanity checks, for example, a declarative statement like "All tokens that protect email capabilities require verified MFA events". 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1kkpK-YYpPE8MzGYb5E_BIexJT3do0Pwm/view?usp=drive_link)
