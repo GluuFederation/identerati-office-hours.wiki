@@ -1,7 +1,7 @@
 ## Title: QR Code Identity Presentation
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [[Resham Chugani](https://www.linkedin.com/in/resham-chugani-18287224), Product Manager at [MOSIP](https://mosip.io)
+* Guest: [Resham Chugani](https://www.linkedin.com/in/resham-chugani-18287224), Product Manager at [MOSIP](https://mosip.io)
 * Guest: [Jeremi Joslin](https://www.linkedin.com/in/jeremijoslin/), Executive Director [OpenSPP](https://openspp.org/)
 
 ## Channels
