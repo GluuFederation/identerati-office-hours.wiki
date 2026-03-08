@@ -1,7 +1,7 @@
-## Title: 
+## Title: Evolving Developers Scalable Authz
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Eli Israel](https://www.linkedin.com/in/eliasisrael/), Managing Partner @ Gartner 
 
 ## Channels
 
@@ -10,7 +10,12 @@
 
 ## Description 
 
+In this episode of Identerati Office Hours, we explore how modern development teams are evolving scalable authorization (authz) as software architectures shift toward microservices, APIs, and increasingly agentic systems. Joining us is a Gartner analyst focused on developer productivity, who helps organizations build faster, happier engineering teams while reducing the cost of quality and accelerating time-to-market. Together we examine why authorization is becoming a developer productivity problem as much as a security one, and how new approaches—policy-as-code, decentralized enforcement, and better governance models like GovOps—can help teams ship secure systems without slowing innovation.
+
 ## Homework 
+
+* [Enterprise Security needs Brains, Body, Eyes, and Muscles](https://gluufederation.medium.com/enterprise-security-needs-brains-body-eyes-and-muscles-cae7bd25e3e9)
+
 
 ## Takeaways 
 
