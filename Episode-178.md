@@ -1,7 +1,7 @@
 ## Title: Who Governs the Bots?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: []()
+* Guest: [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/), Mr. NHI
 
 ## Channels
 
