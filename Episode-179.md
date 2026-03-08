@@ -1,7 +1,8 @@
 ## Title: 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Sanjiva Weerawarana](https://www.linkedin.com/in/sanjivaweerawarana/), WSO2 Founder, Director, CEO & Chief Product Officer
+* Guest: [Omindu Rathnaweera](https://www.linkedin.com/in/omindu/), WSO2 Director - Head of Product and Architecture, Identity and Access Management
 
 ## Channels
 
@@ -10,7 +11,7 @@
 
 ## Description 
 
-WSO2 is undertaking a ground-up re-write of Identity Server, moving from old crusty Java --> to shiny, new Go-based Thunder architecture.  What does the shift from Java means for scalability, security, and developer tooling? What does this mean for the future of open-source identity platforms? What does does it signal for the broader IAM market? Special guest appearance from [Sanjiva Weerawarana](https://www.linkedin.com/in/sanjivaweerawarana/), legendary Founder, Director, CEO and product leader of WS02 for the last 20 years. 
+WSO2 is undertaking a ground-up re-write of Identity Server, moving from old crusty Java --> to shiny, new Go-based Thunder architecture.  What does the shift from Java means for scalability, security, and developer tooling? What does this mean for the future of open-source identity platforms? What does does it signal for the broader IAM market? Special guest appearance from , legendary founder, director, CEO and product leader of WS02 for the last 20 years. 
 
 ## Homework 
 
