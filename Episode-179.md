@@ -1,7 +1,7 @@
 ## Title: WSO2 Launches Go Thunder Identity Server
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Sanjiva Weerawarana](https://www.linkedin.com/in/sanjivaweerawarana/), WSO2 Founder, Director, CEO & Chief Product Officer
+* Guest: [Geethika Cooray](https://www.linkedin.com/in/geethika-cooray-77440b17/), Vice President & General Manager - Identity & Access Mgt at WSO2
 * Guest: [Omindu Rathnaweera](https://www.linkedin.com/in/omindu/), WSO2 Director - Head of Product and Architecture, Identity and Access Management
 
 ## Channels
