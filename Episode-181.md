@@ -1,4 +1,4 @@
-## Title: Evolving Developers Scalable Authz
+## Title: Catalyzing Authz-Aware Developers
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Eli Israel](https://www.linkedin.com/in/eliasisrael/), Managing Partner @ Gartner 
@@ -14,8 +14,9 @@ In this episode of Identerati Office Hours, we explore how modern development te
 
 ## Homework 
 
+* [AuthZ at scale in platform environments](https://platformengineering.org/blog/authz-at-scale-in-platform-environments)
+* [Updating OWASP’s Microservice Security Cheat Sheet: Authorization Patterns](https://www.innoq.com/en/blog/2025/06/owasp-microservice-security-cheat-sheet-update-authorization-patterns/)
 * [Enterprise Security needs Brains, Body, Eyes, and Muscles](https://gluufederation.medium.com/enterprise-security-needs-brains-body-eyes-and-muscles-cae7bd25e3e9)
-
 
 ## Takeaways 
 
