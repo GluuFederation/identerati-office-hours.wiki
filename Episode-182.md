@@ -1,7 +1,9 @@
 ## Title: 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Sandeep Khurana](https://www.linkedin.com/in/sandeep-khurana-cissp-aws-225bb32b/), 
+Technical Consultant, Identity & Access Management at Wipro
+* Guest: [Mark Dobrinic](https://www.linkedin.com/in/mark-dobrinic-4754524/), Software Developer and Identity Specialist at Curity
 
 ## Channels
 
