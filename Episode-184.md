@@ -2,10 +2,11 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Jeremy Wan](https://www.linkedin.com/in/jeremy-w-11114529/), Owner of SOT Security
+
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7436850682579701760?viewAsMember=true)
+* [Youtube Video](https://www.youtube.com/live/sWHQQrsVpZU)
 
 ## Description 
 
