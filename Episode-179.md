@@ -11,7 +11,7 @@
 
 ## Description 
 
-WSO2 is undertaking a ground-up re-write of Identity Server, moving from old crusty Java --> to shiny, new Go Thunder architecture.  What does the shift from Java means for scalability, security, and developer tooling? What does this mean for the future of open-source identity platforms? What does does it signal for the broader IAM market? Special guest appearance from legendary founder, director, CEO and product leader of WS02 for the last 20 years. 
+WSO2 is undertaking a ground-up re-write of Identity Server, moving from old crusty Java --> to shiny, new Go Thunder architecture.  What does the shift from Java means for scalability, security, and developer tooling? What does this mean for the future of open-source identity platforms? What does does it signal for the broader IAM market? 
 
 ## Homework 
 
