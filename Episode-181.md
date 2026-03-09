@@ -1,7 +1,7 @@
 ## Title: Catalyzing Authz-Aware Developers
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Eli Israel](https://www.linkedin.com/in/eliasisrael/), Managing Partner @ Gartner 
+* Guest: [Eli Israel](https://www.linkedin.com/in/eliasisrael/), Managing Partner @ [Gartner](https://gartner.com) 
 
 ## Channels
 
