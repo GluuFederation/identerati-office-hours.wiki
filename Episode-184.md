@@ -1,8 +1,7 @@
 ## Title: The intersection of IAM, AI and Web3
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Jeremy Wan](https://www.linkedin.com/in/jeremy-w-11114529/), Security Expert
-
+* Guest: [Jeremy Wan](https://www.linkedin.com/in/jeremy-w-11114529/), Owner of SOT Security
 ## Channels
 
 * [Linkedin Event](.)
