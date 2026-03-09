@@ -10,6 +10,7 @@
 
 ## Description 
 
+OAuth, OpenID Connect, and SAML are foundational protocols for modern identity and access management—but they were designed to solve different problems and are often misunderstood. In this episode of Identerati Office Hours, we unpack how OAuth focuses on delegated authorization, how OpenID Connect layers identity on top of OAuth, and why SAML still powers many enterprise single sign-on deployments. Join us for a practical discussion on when each protocol fits best, how they interoperate, and what developers and architects should consider when choosing among them.
 
 ## Homework
 
