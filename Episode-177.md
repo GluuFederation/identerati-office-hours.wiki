@@ -22,7 +22,15 @@ This episode will examine how post-quantum cryptography is reshaping identity an
 
 ## Takeaways 
 
-TBD
+* ⚡ Signing--not encryption--is the biggest risk posed by post-quantum cryptographic attacks. Any trust models based on signatures -- like electronically signed documents or hardware authenticity -- will be useless. Fraudulent artifacts will be impossible to distinguish from legitimate ones.
+
+* ⚡ Crypto agility is the real architectural aspiration. The goal is not merely swapping RSA for a new algorithm once, but designing systems so cryptography, providers, keys, and rotation policies can evolve without rewriting business logic.
+
+* ⚡ Legacy IAM protocols and deployments will be the hardest part of the migration. Older applications that use Kerberos, SAML, WS-Trust etc. will live on even if they never support PQC--long-lived enterprise integrations rarely disappear as Alex Weinert observed in Episode 176.
+
+* ⚡ The software industry is underprepared if the apocolyptic PQC date is really in 2030. NIST is pushing migration planning, but most organizations still do not have a clear inventory of where vulnerable cryptography lives.
+
+* ⚡ New software should produce a cryptographic bill of materials or "CBOM", to document cryptographic signing and encryption usage.
 
 ## Livestream Audio Archive
 
