@@ -16,9 +16,9 @@ This episode will examine how post-quantum cryptography is reshaping identity an
 
 1. https://csrc.nist.gov/projects/post-quantum-cryptography
 2. Medium Article [Trust Now, Forge Later: The Real Nightmare of Digital Trust](https://medium.com/@hwupathum/trust-now-forge-later-the-real-nightmare-of-digital-trust-47a0e7e6cbdd)
-3. https://www.ibm.com/quantum/blog/crypto-agility
-4. https://developers.cloudflare.com/ssl/post-quantum-cryptography/
-5. https://www.keyfactor.com/blog/hybrid-confusion-composite-promise-reflections-from-the-pki-consortiums-2025-pqc-conference/
+3. IBM Blog [Crypto Agility](https://www.ibm.com/quantum/blog/crypto-agility)
+4. [CloudFlare SSL blog](https://developers.cloudflare.com/ssl/post-quantum-cryptography/)
+5. [Hybrid Confusion, Composite Promise: Reflections from the PKI Consortium’s 2025 PQC Conference](https://www.keyfactor.com/blog/hybrid-confusion-composite-promise-reflections-from-the-pki-consortiums-2025-pqc-conference/)
 
 ## Takeaways 
 
