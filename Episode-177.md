@@ -15,7 +15,7 @@ This episode will examine how post-quantum cryptography is reshaping identity an
 ## Homework 
 
 1. https://csrc.nist.gov/projects/post-quantum-cryptography
-2. [https://medium.com/identity-beyond-borders/trust-now-forge-later-the-real-nightmare-of-digital-trust-47a0e7e6cbdd](https://www.linkedin.com/safety/go?url=https%3A%2F%2Fmedium.com%2Fidentity-beyond-borders%2Ftrust-now-forge-later-the-real-nightmare-of-digital-trust-47a0e7e6cbdd&trk=flagship-messaging-web&messageThreadUrn=urn%3Ali%3AmessagingThread%3A2-MjJiZTAwMTUtNjFmYy00YmYzLWE3NjctMGIwNTUwOGVlNmFiXzEwMA%3D%3D)
+2. Medium Article [Trust Now, Forge Later: The Real Nightmare of Digital Trust](https://medium.com/@hwupathum/trust-now-forge-later-the-real-nightmare-of-digital-trust-47a0e7e6cbdd)
 3. https://www.ibm.com/quantum/blog/crypto-agility
 4. https://developers.cloudflare.com/ssl/post-quantum-cryptography/
 5. https://www.keyfactor.com/blog/hybrid-confusion-composite-promise-reflections-from-the-pki-consortiums-2025-pqc-conference/
