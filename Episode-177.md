@@ -1,4 +1,4 @@
-## Title: PQC Transition in IAM: Agility, Hybrids, and Risk
+## Title: Post-Quantum Cryptography: Transition in IAM
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Udara Pathum ](https://www.linkedin.com/in/hwupathum/), Associate Technical Lead @WSO2
