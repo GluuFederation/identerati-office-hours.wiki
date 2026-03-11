@@ -8,6 +8,8 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/7435789414271762432)
 * [Youtube Video](https://www.youtube.com/live/b2afNZSBi1U?si=ilpuyurNcTxFglnn)
+* [Short - Resham](https://youtube.com/shorts/J0PtQ-WpiE8?si=5lGFHkh8a8Or_ZaE)
+* [Short - Jeremi](https://youtube.com/shorts/LI7dpT50uPU?si=3UrcfGDaOBynIxpO)
 
 ## Description 
 
