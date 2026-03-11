@@ -20,7 +20,7 @@ MOSIP Claim 169 version 1.2 aims to standardize how identity data travels in com
 
 ## Takeaways 
 
-* ⚡ A QR code is not inherently secure just because it looks opaque. The real value comes from packaging identity data in a signed, standardized format that verifiers can trust and validate offline. [RFC 8392](https://datatracker.ietf.org/doc/html/rfc8392) -- CBOR Web Token -- is a "compact means of representing claims to be transferred between two parties." One possible claim for a CWT is "identity_data", which is CWT claim key 169. The IANA docs for claim 169 link to MOSIP's schema--currently version 1.2. See: https://www.iana.org/assignments/cwt/cwt.xhtml 
+* ⚡ A QR code is not inherently secure just because it looks opaque. The real value comes from packaging identity data in a signed, standardized format that verifiers can trust and validate offline. [RFC 8392](https://datatracker.ietf.org/doc/html/rfc8392) -- CBOR Web Token or CWT -- is a "compact means of representing claims to be transferred between two parties." One possible claim for a CWT is "identity_data", which is CWT claim key 169. The IANA docs for claim 169 link to MOSIP's schema--currently version 1.2. See: https://www.iana.org/assignments/cwt/cwt.xhtml 
 
 * ⚡ Claim 169 is trying to solve a very practical problem: how to verify identity offline when connectivity, devices, and infrastructure are limited. That makes it especially relevant for humanitarian aid, social protection, and cross-border scenarios.
 
