@@ -26,7 +26,7 @@ MOSIP Claim 169 version 1.2 aims to standardize how identity data travels in com
 
 * ⚡ Usable face image can actually fit inside a signed QR payload. With aggressive compression and careful preprocessing, facial images around 600 bytes may still be viable for low-assurance matching.
 
-* ⚡ Claim 169 is attractive because it can be printed on paper or plastic, not just shown from a phone,  is cheaper and easier to issue at scale. That makes it more inclusive for refugees, low-resource populations, and anyone without a reliable device--good for temporary or program-specific credentials for crisis response and field service delivery.
+* ⚡ Claim 169 is attractive because it can be printed on paper or plastic, not just shown from a phone. That makes it more inclusive for refugees, low-resource populations, and anyone without a reliable device--good for temporary or program-specific credentials for crisis response and field service delivery.
 
 * ⚡ The hardest problem is not encoding the data but managing trust. Cross-border adoption will depend on governance, key management, and agreement on which issuers and signatures verifiers should accept.
 
