@@ -1,4 +1,4 @@
-## Title: Identity-centric to Proof-centric Authz Models
+## Title: Identity-Centric to Proof-Centric Authz Models
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Alan Karp](https://www.linkedin.com/in/alanhkarp/), Distributed Systems Architect, Hacker
