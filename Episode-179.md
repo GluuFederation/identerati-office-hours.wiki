@@ -17,7 +17,7 @@ Instead of only relying on a single identity, decisions increasingly evaluate mu
 
 ## Homework 
 
-* [Linkedin Post](ARC + Array of Tokens -- this is what modern authz looks like. )
+* Linkedin Post: [ARC + Array of Tokens -- this is what modern authz looks like](https://gluu.co/arc)
 
 
 ## Takeaways 
