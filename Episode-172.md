@@ -6,8 +6,9 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7432180434974965760)
+* [Youtube Video](https://www.youtube.com/live/a-Iua9fdpzY?si=A3VNn4ww4_vW5IUQ)
+* [Short with Sanchi](https://youtube.com/shorts/L7NeyEQ7CKs?si=SlUDM_60g_AMcTII)
 
 ## Description 
 
