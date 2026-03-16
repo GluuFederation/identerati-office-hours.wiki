@@ -14,7 +14,7 @@ Enterprises institutions now operate vast ecosystems of non-human identities: se
 
 ## Homework 
 
-* [GovOps WG Proposal](https://github.com/JanssenProject/GovOps/blob/govops-proposal/openssf-proposal.md)
+* [GovOps WG Proposal]( https://gluu.co/govops-draft)
 
 ## Takeaways 
 
