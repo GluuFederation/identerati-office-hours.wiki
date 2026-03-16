@@ -13,7 +13,7 @@
 * Github Home: [AAuth](https://github.com/dickhardt/draft-hardt-aauth/blob/main/README.md)
 * [How Agent Auth points toward a new approach to agentic security](https://thefocusgrouponline.substack.com/p/dick-hardt-on-mcp-security) article by [Mike Neuenschwander](https://substack.com/@mikespubs) and [Jamie Lewis](https://substack.com/@jml58), 12/8/2025
 
-# George Fletcher's Review
+### George Fletcher's Review
 
 ```
 General comments
