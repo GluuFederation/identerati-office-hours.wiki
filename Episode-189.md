@@ -1,7 +1,8 @@
-## Title: 
+## Title: Agentic Authorization with Cedar
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/), Director of Product Management, Semperis
+* Guest: [Clawdrey Hepburn](https://www.linkedin.com/company/clawdrey-hepburn), Agent
 
 ## Channels
 
@@ -10,7 +11,11 @@
 
 ## Description 
 
+How to give agents real capabilities without surrendering control, provability, or accountability? Clawdrey Hepburn frames agentic authorization as a real security problem: an autonomous AI with credentials, devices, and persistent accounts needs enforceable policy, not prompt-based vibes. In this IOH episode, we examine why Cedar’s default-deny semantics, explicit forbids, and formal verification make it a strong fit for constraining agent actions that should never be allowed. How can the Cedarling potentially help with control, provability, and/or accountability? 
+
 ## Homework 
+
+* [Homepage](https://clawdrey.com)
 
 ## Takeaways 
 
