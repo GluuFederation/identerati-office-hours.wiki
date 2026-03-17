@@ -15,6 +15,7 @@ Enterprises institutions now operate vast ecosystems of non-human identities: se
 ## Homework 
 
 * [GovOps WG Proposal]( https://gluu.co/govops-draft)
+* [We Let AI Run a Vending Machine. It Lost All the Money. | WSJ](https://youtu.be/SpPhm7S9vsQ?si=vf1gM-AUYbosTxGC)
 
 ## Takeaways 
 
