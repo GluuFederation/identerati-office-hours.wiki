@@ -21,7 +21,7 @@ Enterprises institutions now operate vast ecosystems of non-human identities: se
 
 * ⚡ CEOs are under-informed while risk is compounding fast and product opportuntities are slipping away. 
 
-* ⚡ Compliance frameworks are obsolete for agentic systems. Audits (SOC2, ISO) validate point-in-time correctness. Traditional compliance doesn't give you any indication that you're business is safe.
+* ⚡ Compliance frameworks are obsolete for agentic systems. Audits (SOC2, ISO) validate point-in-time correctness. Traditional compliance doesn't give you any indication that your business is safe.
 
 * ⚡ Identity-centric governance is breaking under scale and ephemerality. Identity is important for accountability. But it should not be the starting point to organize your enterprise defense.
 
