@@ -18,8 +18,14 @@ Enterprises institutions now operate vast ecosystems of non-human identities: se
 
 ## Takeaways 
 
-TBD
+* ⚡ CEOs are under-informed while risk is compounding fast and product opportuntities are slipping away. 
+
+* ⚡ Compliance frameworks are obsolete for agentic systems. Audits (SOC2, ISO) validate point-in-time correctness. Traditional compliance doesn't give you any indication that you're business is safe.
+
+* ⚡ Identity-centric governance is breaking under scale and ephemerality. Identity is important for accountability. But it should not be the starting point to organize your enterprise defense.
+
+* ⚡ Organizations still struggle with basic visibility. Agentic systems amplify this gap. If enterprises have no organizing principal for cybersecurity governance, vendors will continue to sell them fragmented tools whose opportunity costs dwarf their sticker price.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1CA9vJYrwxlMGKh4FATu9cLqkwrcUqSTk/view?usp=drive_link)
