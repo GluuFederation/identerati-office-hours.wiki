@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/), Director of Product Management, Semperis
-* Guest: [Clawdrey Hepburn](https://www.linkedin.com/company/clawdrey-hepburn), Agent
+* Guest: [Clawdrey Hepburn](https://www.linkedin.com/company/clawdrey-hepburn), AI Agent
 
 ## Channels
 
