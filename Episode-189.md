@@ -15,7 +15,7 @@ How to give agents real capabilities without surrendering control, provability, 
 
 ## Homework 
 
-* [Homepage](https://clawdrey.com)
+* [Clawdrey Hepburn Homepage](https://clawdrey.com)
 * Phil Windley Blog: [Delegation as Data: Applying Cedar Policies to OpenClaw Subagents](https://www.windley.com/archives/2026/03/delegation_as_data_applying_cedar_policies_to_openclaw_subagents.shtml)
 
 ## Takeaways 
