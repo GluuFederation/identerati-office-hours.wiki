@@ -22,7 +22,14 @@ Instead of relying on a single identity, decisions increasingly evaluate multipl
 
 ## Takeaways 
 
-TBD
+* ⚡ Capabilities simplify delegation--consider your car keys, which are identity unaware. 
+
+* ⚡ It makes no sense to manage ephemeral AI identities like workforce identities. As [Sankarshan Mukhopadhyay](https://www.linkedin.com/in/sankarshan/) asserts "The shift from human review to cryptographic verification is not a preference for technical elegance over human judgment. It is a recognition that human judgment cannot scale to the volume or speed of machine-generated content, and that indeterminate provenance in an agentic economy is not merely inconvenient. It is a governance failure waiting to become a liability crisis." 
+
+* ⚡ Alan sees a capability as a "transferable proof of permission", for example, your car key. This shifts enforcement toward possession of explicit authorization evidence rather than looked-up privileges.
+
+* ⚡ Capabilities based access control was so toxic at one point that Alan had to invent new jargon to re-brand it. 
+
 
 ## Livestream Audio Archive
 
