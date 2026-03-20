@@ -17,8 +17,6 @@ Instead of relying on a single identity, decisions increasingly evaluate multipl
 
 ## Homework 
 
-* Linkedin Post: [ARC + Array of Tokens -- this is what modern authz looks like](https://gluu.co/arc)
-
 * [Capability Myths Demolished](https://papers.agoric.com/assets/pdf/papers/capability-myths-demolished.pdf)
 
 * [Delegating Responsibility in Digital Systems: Horton’s “Who Done It?”](https://www.usenix.org/legacy/event/hotsec07/tech/full_papers/miller/miller.pdf)
@@ -39,6 +37,9 @@ we can simply do both, and so save the day.
 
 with apologies to Dr. Seuss
 ```
+
+* Linkedin Post: [ARC + Array of Tokens -- this is what modern authz looks like](https://gluu.co/arc)
+
 
 ## Takeaways 
 
