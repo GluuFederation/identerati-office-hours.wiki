@@ -19,6 +19,26 @@ Instead of relying on a single identity, decisions increasingly evaluate multipl
 
 * Linkedin Post: [ARC + Array of Tokens -- this is what modern authz looks like](https://gluu.co/arc)
 
+* [Capability Myths Demolished](https://papers.agoric.com/assets/pdf/papers/capability-myths-demolished.pdf)
+
+* [Delegating Responsibility in Digital Systems: Horton’s “Who Done It?”](https://www.usenix.org/legacy/event/hotsec07/tech/full_papers/miller/miller.pdf)
+
+* [From ABAC to ZBAC: The Evolution of Access Control Models](https://www.jinfowar.com/journal/volume-9-issue-2/abac-zbac-evolution-access-control-models)
+
+```
+Programs do good things, but also do bad,
+making software security more than a fad.
+The authority of programs, we do need to tame.
+But bad things still happen. Who do we blame?
+
+From the very beginnings of access control:
+Should we be safe by construction,
+or should we patrol?
+Horton shows how, in an elegant way,
+we can simply do both, and so save the day.
+
+with apologies to Dr. Seuss
+```
 
 ## Takeaways 
 
@@ -26,10 +46,9 @@ Instead of relying on a single identity, decisions increasingly evaluate multipl
 
 * ⚡ It makes no sense to manage ephemeral AI identities like workforce identities. As [Sankarshan Mukhopadhyay](https://www.linkedin.com/in/sankarshan/) asserts "The shift from human review to cryptographic verification is not a preference for technical elegance over human judgment. It is a recognition that human judgment cannot scale to the volume or speed of machine-generated content, and that indeterminate provenance in an agentic economy is not merely inconvenient. It is a governance failure waiting to become a liability crisis." 
 
-* ⚡ Alan sees a capability as a "transferable proof of permission", for example, your car key. This shifts enforcement toward possession of explicit authorization evidence rather than looked-up privileges.
+* ⚡ Alan sees a capability as a "transferable proof of permission", for example, your car key. This shifts enforcement toward possession of explicit authorization evidence rather than looked-up privileges in a graph.
 
 * ⚡ Capabilities based access control was so toxic at one point that Alan had to invent new jargon to re-brand it. 
-
 
 ## Livestream Audio Archive
 
