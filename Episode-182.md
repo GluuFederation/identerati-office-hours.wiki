@@ -1,8 +1,6 @@
 ## Title: SAML v. OpenID Connect v. OAuth
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Sandeep Khurana](https://www.linkedin.com/in/sandeep-khurana-cissp-aws-225bb32b/), 
-Technical Consultant, Identity & Access Management at [Wipro](https://www.wipro.com)
 * Guest: [Mark Dobrinic](https://www.linkedin.com/in/mark-dobrinic-4754524/), Software Developer and Identity Specialist at [Curity](https://curity.io]
 
 ## Channels
