@@ -23,7 +23,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 172| [Citizen Login with Inji Wallet](https://gluu.co/ioh-172) | [Vishwa Vaidyanathan](https://www.linkedin.com/in/vishwanath-vaidyanathan-86986146/) | [Sanchi Singh](https://www.linkedin.com/in/sanchi-singh-166289177/)
 | 171| [Dynamic Authorization Update](https://gluu.co/ioh-171) | [Phil Windley](https://www.linkedin.com/in/windley/) | 
 | 170| [You're Thinking About Agent Authorization Wrong](https://gluu.co/ioh-170) | [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/) | 
-| 169| [QR Code Identity Presentation](https://gluu.co/ioh-169) | [Resham Chugani](https://www.linkedin.com/in/resham-chugani-18287224) | [Jeremi Joslin](https://www.linkedin.com/in/jeremijoslin/
+| 169| [QR Code Identity Presentation](https://gluu.co/ioh-169) | [Resham Chugani](https://www.linkedin.com/in/resham-chugani-18287224) | [Jeremi Joslin](https://www.linkedin.com/in/jeremijoslin/) | 
 | 168| [SAFE-MCP for Agentic AI](https://gluu.co/ioh-168) | [Frederick Kautz](https://www.linkedin.com/in/fkautz/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/)
 | 167| [Breaking through the IGA visibility wall](https://gluu.co/ioh-167) | [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/) | 
 | 166| [Zitadel](https://gluu.co/ioh-166) | [Florian Forster](https://www.linkedin.com/in/forsterflorian/) | 
