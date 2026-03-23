@@ -7,6 +7,15 @@ Welcome to the Identerati Office Hours Wiki!
 
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 185| [The Human Gap in Your Identity Program](https://gluu.co/ioh-185) | [Sean Juroviesky](https://www.linkedin.com/in/sean-juroviesky/) | 
+| 184| [The intersection of IAM, AI and Web3](https://gluu.co/ioh-184) | [Jeremy Wan](https://www.linkedin.com/in/jeremy-w-11114529/) | 
+| 183| [Bots With Keys: Welcome to AAuth](https://gluu.co/ioh-183) | [Dick Hardt](https://www.linkedin.com/in/dickhardt/) | [Rohit Khare](hhttps://www.linkedin.com/in/rohitkhare/) 
+| 182| [SAML v. OpenID Connect v. OAuth](https://gluu.co/ioh-182) | [Mark Dobrinic](https://www.linkedin.com/in/mark-dobrinic-4754524/) | 
+| 181| [Catalyzing Authz-Aware Developers?](https://gluu.co/ioh-181) | [Eli Israel](https://www.linkedin.com/in/eliasisrael/) | 
+| 180| [When AI Agents Take the Lead, Who Do They Become?](https://gluu.co/ioh-180) | [Frances Zelazny](https://www.linkedin.com/in/franceszelazny/) | 
+| 179| [Identity-Centric to Proof-Centric Authz Models](https://gluu.co/ioh-179) | [Alan Karp](https://www.linkedin.com/in/alanhkarp/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/)
+| 178| [Who Governs the Bots?](https://gluu.co/ioh-178) | [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/) | 
+| 177| [Post-Quantum Cryptography: Transition in IAM](https://gluu.co/ioh-177) | [Udara Pathum](https://www.linkedin.com/in/hwupathum/) | 
 | 176| [Secrets Leak! ... Why Do We Have Secrets?](https://gluu.co/ioh-176) | [Dwayne McDaniel ](https://www.linkedin.com/in/dwaynemcdaniel/) | 
 | 175| [Agentic Transaction Tokens](https://gluu.co/ioh-175) | [Ashay Raut](https://www.linkedin.com/in/ashay-r-b06b1647/) | 
 | 174| [When AI Agents Take the Lead, Who Do They Become?](https://gluu.co/ioh-174) | [Frances Zelazny](https://www.linkedin.com/in/franceszelazny/) | 
@@ -14,7 +23,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 172| [Citizen Login with Inji Wallet](https://gluu.co/ioh-172) | [Vishwa Vaidyanathan](https://www.linkedin.com/in/vishwanath-vaidyanathan-86986146/) | [Sanchi Singh](https://www.linkedin.com/in/sanchi-singh-166289177/)
 | 171| [Dynamic Authorization Update](https://gluu.co/ioh-171) | [Phil Windley](https://www.linkedin.com/in/windley/) | 
 | 170| [You're Thinking About Agent Authorization Wrong](https://gluu.co/ioh-170) | [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/) | 
-| 169| [Interoperable QR Codes for Cross-Border Identity](https://gluu.co/ioh-169) | [Ramesh Narayanan](https://www.linkedin.com/in/therameshnarayanan/) | [SasiKumar Ganesan](https://www.linkedin.com/in/sasikumarganesan/)
+| 169| [QR Code Identity Presentation](https://gluu.co/ioh-169) | [Resham Chugani](https://www.linkedin.com/in/resham-chugani-18287224) | [Jeremi Joslin](https://www.linkedin.com/in/jeremijoslin/
 | 168| [SAFE-MCP for Agentic AI](https://gluu.co/ioh-168) | [Frederick Kautz](https://www.linkedin.com/in/fkautz/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/)
 | 167| [Breaking through the IGA visibility wall](https://gluu.co/ioh-167) | [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/) | 
 | 166| [Zitadel](https://gluu.co/ioh-166) | [Florian Forster](https://www.linkedin.com/in/forsterflorian/) | 
