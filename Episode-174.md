@@ -22,6 +22,8 @@ The IETF draft "Transaction Tokens for Agents" proposes an extension to the OAut
 * OpenId AIIM group presentation [TxTokensForAgents.pdf](https://github.com/user-attachments/files/25531436/TxTokensForAgents.pdf)
 * IOH Episode 116 [Replays Rejected: Fortifying Microservices Against Stolen Tokens](https://gluu.co/ioh-116)
 
+![amazon-retail-soa-cloud](https://github.com/user-attachments/assets/4ba85ed9-1885-4605-a46b-dc24ab4c6659)
+
 ## Takeaways 
 
 * ⚡ The “large service graph problem” in Service-Oriented Architecture (SOA) refers to the operational, cognitive, and governance complexity that emerges as the number of services and their interdependencies grow non-linearly. Services using OAuth token exchange to obtain a transaction token (or "TrAT" as Atul says...) is an increasingly useful pattern for SOA, especially when software crosses trust boundaries. 
