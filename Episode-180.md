@@ -15,6 +15,7 @@ Agentic AI is moving from recommendation engines to autonomous actors—booking 
 ## Homework 
 
 * Linkedin Article: [The Rise of Agentic AI: When Machines Take the Lead, Who Do They Become?](https://www.linkedin.com/pulse/rise-agentic-ai-when-machines-take-lead-who-do-become-frances-zelazny-1nl1e)
+* [We Let AI Run a Vending Machine. It Stocked a Live Fish and a PlayStation](https://youtu.be/SpPhm7S9vsQ) 
 
 ## Takeaways 
 
