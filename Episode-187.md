@@ -1,7 +1,7 @@
 ## Title: Automated Reasoning Meets AI: The Next Leap in Verified Infrastructure
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Varun Pant](https://www.linkedin.com/in/varunp1/), Product Leader [AWS] (http://aws.amazon.com/)
+* Guest: [Varun Pant](https://www.linkedin.com/in/varunp1/), Product Leader [AWS](http://aws.amazon.com/)
 * Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Product Manager & Software Architect
 
 ## Channels
