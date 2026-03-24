@@ -20,7 +20,9 @@ The problem of identity arises because we want to authorize an electronic agent 
 
 ## Extra Credit
 
-* WSJ video [We Let AI Run a Vending Machine. It Stocked a Live Fish and a PlayStation](https://www.wsj.com/video/series/joanna-stern-personal-technology/we-let-ai-run-a-vending-machine-it-stocked-a-live-fish-and-a-playstation/ECA7F3CD-BA6F-4F34-9D2E-2B94571A0C68) 
+* [We Let AI Run a Vending Machine. It Stocked a Live Fish and a PlayStation](https://youtu.be/SpPhm7S9vsQ) 
+
+* [Rubrik CEO on Balancing AI Growth and Cybersecurity](https://www.wsj.com/video/series/wsj-leadership-institute-leaders/rubrik-ceo-on-balancing-ai-growth-and-cybersecurity/35AAEB00-5FA3-43D1-89CC-F4D9341C04AF?st=fMKntL)
 
 ## Takeaways 
 
