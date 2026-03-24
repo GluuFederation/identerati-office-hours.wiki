@@ -20,8 +20,14 @@ Agentic AI is moving from recommendation engines to autonomous actors—booking 
 
 ## Takeaways 
 
-TBD
+* ⚡ Agents shift from task execution to mission autonomy-—agents may pivot, spawn sub-agents, or access new systems—expanding the attack surface and making traditional security assumptions invalid.
+
+* ⚡ Delegation + weak identity foundations = systemic risk. Without strong, verifiable identity and intent binding (e.g., cryptographic + biometric assertions), agents can act incorrectly, be hijacked, or misuse downstream systems—amplifying existing fraud, API abuse, and supply chain risks at machine speed.
+
+* ⚡ Intent is hard to express—and harder to preserve. Even if human intent is captured and signed, propagating and enforcing that intent across distributed systems (agents → APIs → microservices) remains unsolved.
+
+* ⚡ Governance failure—not technology—is the primary bottleneck. Effective security requires treating it as a business imperative and prioritizing high-risk areas. But, the norm in many enterprises is organizational complacency, reticence to fix legacy systems, checklist compliance, misaligned incentives, weak governance and ultimately security abdication.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1Tf2p2IQiz9i0Gt6401s5PBjRTzh6JcWq/view?usp=drive_link)
