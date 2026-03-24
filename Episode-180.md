@@ -1,7 +1,7 @@
 ## Title: When AI Agents Take the Lead, Who Do They Become?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Frances Zelazny](https://www.linkedin.com/in/franceszelazny), Co-Founder & CEO, Anonybit
+* Guest: [Frances Zelazny](https://www.linkedin.com/in/franceszelazny), Co-Founder & CEO, [Anonybit](https://www.anonybit.io/)
 
 ## Channels
 
