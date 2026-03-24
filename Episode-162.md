@@ -22,8 +22,6 @@ The problem of identity arises because we want to authorize an electronic agent 
 
 * [We Let AI Run a Vending Machine. It Stocked a Live Fish and a PlayStation](https://youtu.be/SpPhm7S9vsQ) 
 
-* [Rubrik CEO on Balancing AI Growth and Cybersecurity](https://www.wsj.com/video/series/wsj-leadership-institute-leaders/rubrik-ceo-on-balancing-ai-growth-and-cybersecurity/35AAEB00-5FA3-43D1-89CC-F4D9341C04AF?st=fMKntL)
-
 ## Takeaways 
 
 * ⚡ We should not conflate humans and software. The "User Agent" as defined by the SAML specifications is software controlled by a human-- it was a browser back in the early 2000s. But User Agents are getting more sophisticated, and doing more on behalf of humans. Agentic AI is a forcing function that requires people to recognize the impedance mismatch between human and software agency. 
