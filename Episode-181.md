@@ -1,7 +1,7 @@
 ## Title: Catalyzing Authz-Aware Developers
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Eli Israel](https://www.linkedin.com/in/eliasisrael/), Managing Partner @ [Gartner](https://gartner.com) 
+* Guest: [Eli Israel](https://www.linkedin.com/in/eliasisrael/), Managing Partner @ [Gartner](https://gartner.com)
 
 ## Channels
 
@@ -20,8 +20,14 @@ In this episode of Identerati Office Hours, we explore how modern development te
 
 ## Takeaways 
 
-TBD
+* ⚡ Centralized policy management is recognized as a best practice, but it's inconsistently implemented across organizations. Even experienced software teams show wide variance in how they handle authorization and considerations about how it may connect to enterprise-wide risk management and goverance.
+
+* ⚡ In the past, enterprises have assumed predictable software behavior (enumerable actions/resources). Modern agents on a "mission" pursue goals, making static policy models insufficient.
+
+* ⚡ You cannot prevent all undesirable agent behavior. Effective governance instead requires "Risk Management" (prioritizing based on risk/reward of capability), "Transparency" (observability of actions), "Accountability" (linking actions to responsible entities)". Governance needs to become more geered toward operational response than strict control.
+
+* ⚡ Developers lack a clear model for building “governable” software. There is no standardized guidance for how developers should design systems that are governable at the enterprise level. As a result, governance failures are often structural—not just operational—because security and authorization are not “designed in” from the start.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1tKOLR3-8Jv-ZcbCE397V72eDbCiMkTIy/view?usp=drive_link)
