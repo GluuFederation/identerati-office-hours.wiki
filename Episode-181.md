@@ -5,7 +5,7 @@
 
 ## Channels
 
-* [Linkedin Event](https://www.linkedin.com/events/7436839730819989504)
+* [Linkedin Event](https://www.linkedin.com/posts/identerati-office-hours_catalyzing-authz-aware-developers-in-this-activity-7443027880290476032-ebPc)
 * [Youtube Video](https://www.youtube.com/live/VKYHVOCV2JY)
 
 ## Description 
