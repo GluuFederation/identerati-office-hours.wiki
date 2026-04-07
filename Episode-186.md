@@ -1,7 +1,7 @@
 ## Title: 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Co-Host: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Product Manager & Software Architect
 
 ## Channels
 
@@ -10,7 +10,13 @@
 
 ## Description 
 
+The MCP Dev Summit was last week in NYC. The conference grew from 300 to 1200 attendees in the last year, which is an indicator of how much momentum MCP has an important new middleware technology. Identity, authorization and governance was mentioned in practically every talk. Mike was there presenting a session on MCP security, Zero Trust and GovOps. This episode will be a debrief on what we learned at the Summit and what new questions were uncovered. 
+
 ## Homework 
+
+* [Golem To Murderbot](https://gluu.co/golem) - Youtube video of Mike's talk
+* [Threat Modeling Authorization in MCP](https://mcpdevsummitna26.sched.com/event/2Hbhz/threat-modeling-authorization-in-mcp-sarah-cecchetti-openid-foundation), - Sarah Cecchetti, Semperis
+* [Mix-Up Attacks in MCP: Multi-Issuer Confusion and Mitigations ](https://mcpdevsummitna26.sched.com/event/2HbiE/mix-up-attacks-in-mcp-multi-issuer-confusion-and-mitigations-emily-lauber-microsoft), - Emily Lauber, Microsoft
 
 ## Takeaways 
 
