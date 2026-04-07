@@ -1,4 +1,4 @@
-## Title: MCP Dev Summit Debrief
+## Title: MCP Dev Summit 2026 Debrief
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Co-Host: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Product Manager & Software Architect
