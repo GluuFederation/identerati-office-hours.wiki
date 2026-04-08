@@ -15,9 +15,9 @@ Automated reasoning technologies — including solvers and theorem provers — h
 
 ## Homework 
 
-* https://dl.acm.org/doi/10.1145/3737447 — why AI systems need machine-checkable certificates of correctness 
-* https://github.com/leanprover/cslib — Lean's answer to Mathlib but for CS: verified algorithms, data structures, and cryptographic foundations 
-* https://leanprover.github.io/ — the theorem prover powering the autoformalization wave
+* [ACM Paper](https://dl.acm.org/doi/10.1145/3737447) — Why AI systems need machine-checkable certificates of correctness 
+* [Github Repo](https://github.com/leanprover/cslib) — Lean's answer to Mathlib but for CS: verified algorithms, data structures, and cryptographic foundations 
+* [Lean Project Homepage](https://leanprover.github.io/) — the theorem prover powering the autoformalization wave
 
 ## Takeaways 
 
