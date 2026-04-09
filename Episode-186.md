@@ -15,8 +15,11 @@ The MCP Dev Summit was last week in NYC. The conference grew from 300 to 1200 at
 ## Homework 
 
 * [Golem To Murderbot](https://gluu.co/golem) - Youtube video of Mike's talk
+
 * [Threat Modeling Authorization in MCP](https://mcpdevsummitna26.sched.com/event/2Hbhz/threat-modeling-authorization-in-mcp-sarah-cecchetti-openid-foundation), - Sarah Cecchetti, Semperis
+
 * [Mix-Up Attacks in MCP: Multi-Issuer Confusion and Mitigations ](https://mcpdevsummitna26.sched.com/event/2HbiE/mix-up-attacks-in-mcp-multi-issuer-confusion-and-mitigations-emily-lauber-microsoft), - Emily Lauber, Microsoft
+
 * Linkedin Article [Open-World OAuth](https://www.linkedin.com/feed/update/urn:li:ugcPost:7447509420152066048?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7447509420152066048%2C7447676476931424256%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287447676476931424256%2Curn%3Ali%3AugcPost%3A7447509420152066048%29) by [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) 
 >Open-world OAuth needs better protocol substrate: discovery, resource binding, sender constraints, metadata integrity, and first-contact trust. Agent authorization also needs governance above that substrate: a way to decide whether newly requested authority is still inside the task the user approved. Solving the first layer does not solve the second.
 
