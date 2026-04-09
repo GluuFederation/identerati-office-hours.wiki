@@ -28,6 +28,7 @@ The MCP Dev Summit was last week in NYC. The conference grew from 300 to 1200 at
 * “Skills” A self-describing capability bundle that exposes a specific function (or set of functions) to an agent, along with the metadata, schemas, and constraints required for safe and correct invocation ([summary](https://chatgpt.com/share/69d6bc60-e198-8328-8957-0b795cfba2ae) from ChatGPT)
 
 * [This](https://mcpdevsummitna26.sched.com/event/2ILhz/workshop-enabling-mcp-at-enterprise-scale-navigating-authentication-and-governance-challenges-bill-maxwell-shannon-williams-obot-ai-pre-registration-required-additional-fee) is the only talk with “Governance” in the title, but their concept of governance is clearly wrong
+>Work through real governance scenarios: integrating remote MCP servers with an enterprise IdP, scoping tool access by user group, and applying controls at the individual tool level
 
 ## Takeaways 
 
