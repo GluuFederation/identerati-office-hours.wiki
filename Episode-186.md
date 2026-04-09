@@ -14,6 +14,8 @@ The MCP Dev Summit was last week in NYC. The conference grew from 300 to 1200 at
 
 ## Homework 
 
+* [MCP Dev Summit Agenda](https://mcpdevsummitna26.sched.com/)
+
 * [Golem To Murderbot](https://gluu.co/golem) - Youtube video of Mike's talk
 
 * [Threat Modeling Authorization in MCP](https://mcpdevsummitna26.sched.com/event/2Hbhz/threat-modeling-authorization-in-mcp-sarah-cecchetti-openid-foundation), - Sarah Cecchetti, Semperis
