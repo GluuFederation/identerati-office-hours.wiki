@@ -53,7 +53,7 @@ The MCP Dev Summit was last week in NYC. The conference grew from 300 to 1200 at
 
 * ⚡ MCP is evolving from a simple CGI-like protocol into a foundational middleware layer. The introduction of “skills” shows the ecosystem is moving toward higher level functionality — but also raises new questions about interoperabilility, discovery and federation.
 
-* ⚡ “Governance” was mentioned dozens of times at the MCP Dev Summit (North America 2026), yet most people didn't define it, and seemed to be talking about different things. 
+* ⚡ “Governance” was mentioned dozens of times at the MCP Dev Summit, yet most people didn't define it, and seemed to be talking about different things. 
 
 * ⚡ Governing AI agents will require new patterns that combine continuous authorization and policy reasoning rather than relying on legacy IAM assumptions alone--what Rohit calls "governance" -- small "g". 
 
