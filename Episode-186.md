@@ -39,7 +39,7 @@ The MCP Dev Summit was last week in NYC. The conference grew from 300 to 1200 at
 
 * [The Agentic Mullet: code in the front, proofs in the back | Amplify Partners](https://www.amplifypartners.com/blog-posts/the-agentic-mullet-code-in-the-front-proofs-in-the-back) 
 
-* AAuth episode coming up too.
+* AAuth episode coming up too -- Episode 183,  Thursday 4/16/2026
 
 * [CSA Agentic AI Security Summit 2026](https://events.zoom.us/ev/AlbEsx8zci7U4VMXtgQApvVJ3V1AuSC_OE2CPhz_tnDBn6dPSp5Z~AuWpDplu9nUHh2ye4kIk-s0_Xd1VZk159clPgPTYFsiC2rCMvcMLrsgBeA) April 29-30
 
@@ -51,14 +51,14 @@ The MCP Dev Summit was last week in NYC. The conference grew from 300 to 1200 at
 
 ## Takeaways 
 
-* ⚡ MCP is rapidly evolving from a simple CGI-like protocol into a foundational middleware layer for AI agents. The introduction of “skills” shows the ecosystem is moving toward richer interoperability — but also raises urgent questions about metadata, access control, and safe usage.
+* ⚡ MCP is evolving from a simple CGI-like protocol into a foundational middleware layer. The introduction of “skills” shows the ecosystem is moving toward higher level functionality — but also raises new questions about interoperabilility, discovery and federation.
 
-* ⚡ “Governance” was mentioned dozens of times at the MCP Dev Summit (North America 2026), yet there is still little shared understanding of what it actually means.
+* ⚡ “Governance” was mentioned dozens of times at the MCP Dev Summit (North America 2026), yet most people didn't define it, and seemed to be talking about different things. 
 
-* ⚡ The rise of agentic AI is exposing the limits of traditional identity and access models built for humans, browsers, and static roles. Governing AI agents will require new patterns that combine continuous authorization, mission context, observability, and policy reasoning rather than relying on legacy IAM assumptions alone.
+* ⚡ Governing AI agents will require new patterns that combine continuous authorization and policy reasoning rather than relying on legacy IAM assumptions alone--what Rohit calls "governance" -- small "g". 
 
-* ⚡ The industry is clearly converging on the need for measurable GovOps practices, but developers still lack clear templates, benchmarks, and metrics for what “good” governance looks like. Without shared standards for transparency, risk, and accountability, the ecosystem risks fragmentation just as AI agents become more powerful and autonomous.
+* ⚡ Feedback on GovOps was positive at the MCP Dev Summit. Lots of MCP Gateways--all handling authorization differently, with no clear plan about how to unify risk management and transparency. Unless we change course, MCP and agentic AI security is going to be a nightmare collection of one-off solutions.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1OlUsblJ8J0QXorbS8y34PPGS4RtqJ8hh/view?usp=drive_link)
