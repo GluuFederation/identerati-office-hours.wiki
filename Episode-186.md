@@ -30,9 +30,34 @@ The MCP Dev Summit was last week in NYC. The conference grew from 300 to 1200 at
 * [This](https://mcpdevsummitna26.sched.com/event/2ILhz/workshop-enabling-mcp-at-enterprise-scale-navigating-authentication-and-governance-challenges-bill-maxwell-shannon-williams-obot-ai-pre-registration-required-additional-fee) is the only talk with “Governance” in the title, but their concept of governance is clearly wrong
 >Work through real governance scenarios: integrating remote MCP servers with an enterprise IdP, scoping tool access by user group, and applying controls at the individual tool level
 
+## Rohit's notes
+
+* Better software by construction: [Vera](https://veralang.dev/) and [goSplash.dev](https://gosplash.dev/) and [Rust+Verus](https://dl.acm.org/doi/10.1145/3586037) (As opposed to Clawdia or Carapace. Clawback)
+
+* Excited for the Unreasonable episode with Varun Pant — there’s something afoot around Automated Reasoning!
+ Early homework: [The Agentic Mullet: code in the front, proofs in the back | Amplify Partners](https://www.amplifypartners.com/blog-posts/the-agentic-mullet-code-in-the-front-proofs-in-the-back)
+
+* [The Agentic Mullet: code in the front, proofs in the back | Amplify Partners](https://www.amplifypartners.com/blog-posts/the-agentic-mullet-code-in-the-front-proofs-in-the-back) 
+
+* AAuth episode coming up too.
+
+* [CSA Agentic AI Security Summit 2026](https://events.zoom.us/ev/AlbEsx8zci7U4VMXtgQApvVJ3V1AuSC_OE2CPhz_tnDBn6dPSp5Z~AuWpDplu9nUHh2ye4kIk-s0_Xd1VZk159clPgPTYFsiC2rCMvcMLrsgBeA) April 29-30
+
+* [AI Agent Security Summit - Global Series : Call for Speakers @ ](https://sessionize.com/ai-agent-security-summit-global-series/)[Sessionize.com](http://sessionize.com/) 27 May (SF) and June 17 (NYC)
+
+* [Internet Identity Workshop](https://internetidentityworkshop.com/) - 20% off [link](http://www.eventbrite.com/e/1976966406741/?discount=IOH_XLII_20) for IIW, or use code `IOH_XLII_20`
+
+* [Agentic Identity Workshop](https://agenticinternetworkshop.org/) - 10% off [link](http://www.eventbrite.com/e/1976356257769/?discount=IOH_AIW2_10) for AIW, or use the code `IOH_AIW2_10`
+
 ## Takeaways 
 
-TBD
+* ⚡ MCP is rapidly evolving from a simple CGI-like protocol into a foundational middleware layer for AI agents. The introduction of “skills” shows the ecosystem is moving toward richer interoperability — but also raises urgent questions about metadata, access control, and safe usage.
+
+* ⚡ “Governance” was mentioned dozens of times at the MCP Dev Summit (North America 2026), yet there is still little shared understanding of what it actually means.
+
+* ⚡ The rise of agentic AI is exposing the limits of traditional identity and access models built for humans, browsers, and static roles. Governing AI agents will require new patterns that combine continuous authorization, mission context, observability, and policy reasoning rather than relying on legacy IAM assumptions alone.
+
+* ⚡ The industry is clearly converging on the need for measurable GovOps practices, but developers still lack clear templates, benchmarks, and metrics for what “good” governance looks like. Without shared standards for transparency, risk, and accountability, the ecosystem risks fragmentation just as AI agents become more powerful and autonomous.
 
 ## Livestream Audio Archive
 
