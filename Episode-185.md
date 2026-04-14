@@ -20,14 +20,6 @@ Technical teams are incredible at searching out issues building frameworks and a
 
 * [OWASP Security Champions Program](https://owasp.org/www-project-security-champions-guidebook/#:~:text=The%20OWASP%20Security%20Champions%20Guide%20is%20an,Next%20steps%20*%20New%20factors%20for%20consideration)
 
-## OWASP Security Champion Manifesto
-
-<img width="698" height="497" alt="OWASP-Security-Champion-Manifesto" src="https://github.com/user-attachments/assets/362bda58-061b-4868-9b79-dfe1567eac55" />
-
-## OWASP Security Champion Approach
-
-<img width="724" height="603" alt="Security-Chamption-Approach" src="https://github.com/user-attachments/assets/3ace88e8-67bf-4706-9d3f-5493c9db2099" />
-
 ## Takeaways 
 
 * ⚡ The “human gap” is not just user error—it is organizational blind spots. Shadow IT often appears because teams adopt SaaS tools, client-specific workflows, or M&A leftovers without involving identity and security early enough.
@@ -39,6 +31,16 @@ Technical teams are incredible at searching out issues building frameworks and a
 * ⚡ Human-centric security still has to be tied to business reality. Sean framed prioritization around business impact, while also arguing that many major incidents still begin with ordinary human mistakes like phishing, overprivilege, and weak credential practices.
 
 * ⚡ Culture matters, but it becomes real only when leadership reinforces it and operations embed it. Executives set the tone by modeling consultation with experts, while security teams make that culture tangible through cross-functional threat modeling, practical developer feedback, and review processes for risky new tools like browser agents.
+
+#### OWASP Security Champion Manifesto
+
+<img width="698" height="497" alt="OWASP-Security-Champion-Manifesto" src="https://github.com/user-attachments/assets/362bda58-061b-4868-9b79-dfe1567eac55" />
+
+#### OWASP Security Champion Approach
+
+<img width="724" height="603" alt="Security-Chamption-Approach" src="https://github.com/user-attachments/assets/3ace88e8-67bf-4706-9d3f-5493c9db2099" />
+
+
 
 ## Livestream Audio Archive
 
