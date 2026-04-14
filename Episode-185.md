@@ -20,9 +20,11 @@ Technical teams are incredible at searching out issues building frameworks and a
 
 * [OWASP Security Champions Program](https://owasp.org/www-project-security-champions-guidebook/#:~:text=The%20OWASP%20Security%20Champions%20Guide%20is%20an,Next%20steps%20*%20New%20factors%20for%20consideration)
 
-## OWASP Security Champion Screenshots
+## OWASP Security Champion Manifesto
 
 <img width="698" height="497" alt="OWASP-Security-Champion-Manifesto" src="https://github.com/user-attachments/assets/362bda58-061b-4868-9b79-dfe1567eac55" />
+
+## OWASP Security Champion Approach
 
 <img width="724" height="603" alt="Security-Chamption-Approach" src="https://github.com/user-attachments/assets/3ace88e8-67bf-4706-9d3f-5493c9db2099" />
 
