@@ -22,15 +22,13 @@ Technical teams are incredible at searching out issues building frameworks and a
 
 ## Takeaways 
 
-* ⚡ The “human gap” is not just user error—it is organizational blind spots. Shadow IT often appears because teams adopt SaaS tools, client-specific workflows, or M&A leftovers without involving identity and security early enough.
+* ⚡ Security works better when the security team partner with the humans. People are far more likely to disclose mistakes, workarounds, or unknown tools when they believe security is not there to yell at them.
 
-* ⚡ Security works better when the team is seen as a partner, not a cop. People are far more likely to disclose mistakes, risky workarounds, or unknown tools when they believe security is there to reduce impact rather than punish them.
+* ⚡ The point of security is risk reduction. A healthy program makes it easier for employees to report issues quickly, so the organization can contain damage instead of wasting time hiding mistakes.
 
-* ⚡ The point of security is risk reduction, not the fantasy of perfect prevention. A healthy program makes it easier for employees to report issues quickly, so the organization can contain damage instead of wasting time hiding mistakes.
+* ⚡ Human-centric security still has to be tied to business reality. The security team should frame around business impact.
 
-* ⚡ Human-centric security still has to be tied to business reality. Sean framed prioritization around business impact, while also arguing that many major incidents still begin with ordinary human mistakes like phishing, overprivilege, and weak credential practices.
-
-* ⚡ Culture matters, but it becomes real only when leadership reinforces it and operations embed it. Executives set the tone by modeling consultation with experts, while security teams make that culture tangible through cross-functional threat modeling, practical developer feedback, and review processes for risky new tools like browser agents.
+* ⚡ Culture matters, but it becomes real only when leadership reinforces it and operations embed it. Executives need to actively select an "approach". At the same time, it's clear that these approaches, e.g. the metrics, are not mature--we need more work here to make the governance behind the culture more effective. 
 
 #### OWASP Security Champion Manifesto
 
