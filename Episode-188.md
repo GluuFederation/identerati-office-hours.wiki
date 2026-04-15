@@ -1,7 +1,7 @@
 ## Title: Linux Security: Face Issues Before Attackers
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Peter Cummings](https://www.linkedin.com/in/pcummings/), Founder/CEO(https://linuxguard.io/) 
 
 ## Channels
 
@@ -19,12 +19,13 @@ https://linuxguard.io/blog/ivip-beyond-the-buzzword-toward-identity-reality
 https://linuxguard.io/blog/the-sudo-drift-catastrophe-when-privilege-sprawl-becomes-your-worst-nightmare
 https://linuxguard.io/blog/stop-cosplaying-cybersecurity-and-start-fixing-the-real-problems
 
-## Homework 
-
-
 ## Takeaways 
 
-TBD
+⚡VIP (Identity Visibility & Intelligence Platforms) is the latest identity security concept—but there’s debate if it’s truly new or just rebranded ideas.
+⚡Big problem today: Identity tools show who has access, but not what that access actually does → leading to blind approvals and weak security.
+⚡IVIP’s role: Bridges the gap between policy vs real-world access impact by providing deep visibility into entitlements and usage.
+⚡Untracked sudo access leads to privilege drift, creating hidden security risks—continuous visibility is the only way to stay in control.
+⚡Modern cybersecurity is failing because organizations prioritize strategy over visibility—while AI-driven attacks exploit unknown privileges at machine speed.
 
 ## Livestream Audio Archive
 
