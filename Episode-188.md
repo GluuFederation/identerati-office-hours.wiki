@@ -1,7 +1,7 @@
 ## Title: Linux Security: Face Issues Before Attackers
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Peter Cummings](https://www.linkedin.com/in/pcummings/), Founder/CEO(https://linuxguard.io/) 
+* Guest: [Peter Cummings](https://www.linkedin.com/in/pcummings/), Founder/CEO [Linuxguard(https://linuxguard.io/) 
 
 ## Channels
 
