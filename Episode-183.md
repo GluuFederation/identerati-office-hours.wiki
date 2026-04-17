@@ -19,7 +19,7 @@ AAuth (Agent Auth) is a proposed protocol for authenticating AI agents when they
 
 ## Takeaways 
 
-* ⚡ With AAuth, instead of a shared client ID, each agent instance has its own keys and identity, enabling precise, per-agent authorization and stronger security boundaries.
+* ⚡ With AAuth, instead of a shared client ID, each agent instance has its own keys and identity, enabling precise, per-agent accountability and stronger security boundaries.
 
 * ⚡ A "Person Server" is a new idea... a service not just for humans--anything can be a person--an organization, an agent, software! 
 
