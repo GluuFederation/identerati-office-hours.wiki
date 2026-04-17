@@ -23,7 +23,7 @@ AAuth (Agent Auth) is a proposed protocol for authenticating AI agents when they
 
 * ⚡ A "Person Server" is a new idea... a service not just for humans--anything can be a person--an organization, an agent, software! 
 
-* ⚡ "Mission Accomplished" -- with the help of the Authorization Server! Whereas OAuth flows require the agent to know the required scopes upfront—agents need a different north star. Enter the "mission" claim, expressed in English (ergonomic syntax on steroids!), links multiple authorization decisions into a coherent narrative, enabling better reasoning about why access is being requested.
+* ⚡ "Mission Accomplished" -- with the help of the Authorization Server! Whereas OAuth flows require the agent to know the required scopes upfront—agents need a different north star. Enter the "mission" claim, expressed in Markdown (ergonomic syntax on steroids!), links multiple authorization decisions into a coherent narrative, enabling better reasoning about why access is being requested.
 
 * ⚡ Resource-first interaction (v. Authorization Server first...) inverts the classic OAuth flow--kinda like UMA. Agents can start by calling a resource, which then returns requirements for authorization via a signed resource token.
 
