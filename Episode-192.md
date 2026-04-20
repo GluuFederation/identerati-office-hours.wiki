@@ -15,7 +15,7 @@ As autonomous agents become more capable, the coarse-grained permission model in
 ## Homework 
 
 *  Reimagining authorization for autonomous AI agents through intent-based, fine-grained, and dynamic access control strategies.
-(https://hosted-files.sched.co/mcpdevsummitna26/88/MCP%20Dev%20Summit%20North%20America%20-%20%20From%20Scopes%20To%20Intent.pdf?_gl=1*p5aohv*_gcl_au*MTk2ODQzNDI3Mi4xNzc2NzEwNDU4*FPAU*MTk2ODQzNDI3Mi4xNzc2NzEwNDU4)
+[https://hosted-files.sched.co/mcpdevsummitna26/88/MCP%20Dev%20Summit%20North%20America%20-%20%20From%20Scopes%20To%20Intent.pdf?_gl=1*p5aohv*_gcl_au*MTk2ODQzNDI3Mi4xNzc2NzEwNDU4*FPAU*MTk2ODQzNDI3Mi4xNzc2NzEwNDU4]
 
 ## Takeaways 
 
