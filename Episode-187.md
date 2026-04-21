@@ -18,6 +18,8 @@ Automated reasoning technologies — including solvers and theorem provers — h
 * [ACM Paper](https://dl.acm.org/doi/10.1145/3737447) — Why AI systems need machine-checkable certificates of correctness 
 * [Github Repo](https://github.com/leanprover/cslib) — Lean's answer to Mathlib but for CS: verified algorithms, data structures, and cryptographic foundations 
 * [Lean Project Homepage](https://leanprover.github.io/) — the theorem prover powering the autoformalization wave
+* [How Automated Reasoning checks in Amazon Bedrock transform generative AI compliance](https://aws.amazon.com/blogs/machine-learning/how-automated-reasoning-checks-in-amazon-bedrock-transform-generative-ai-compliance/)
+* [50 Years of Failure](https://d22yoqkt46k26p.cloudfront.net/graydon/talks/formal-world.pdf)
 
 ## Takeaways 
 
