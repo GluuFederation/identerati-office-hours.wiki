@@ -23,13 +23,13 @@ Automated reasoning technologies — including solvers and theorem provers — h
 
 ## Takeaways 
 
-* ⚡
+* ⚡ Formal reasoning is like the US Constitution. Although federal, state and local laws provide increasing specificity, the Constitution provides the core "bones" of the legal system--the stuff that must always be true. Enterprises won't be able to make policies to address every possible contingency. But the core policies prevent some unacceptable risks--e.g. max radiation. 
 
-* ⚡
+* ⚡  
 
-* ⚡
+* ⚡ 
 
-* ⚡
+* ⚡ 
 
 ## Livestream Audio Archive
 
