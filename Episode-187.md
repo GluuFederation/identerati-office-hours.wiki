@@ -29,7 +29,7 @@ Automated reasoning technologies — including solvers and theorem provers — h
 
 * ⚡ The “why now” inflection point is driven by five converging factors: (1) faster solvers, (2) mature theorem provers like Lean, (3) large formal libraries, (4) LLM-assisted auto-formalization, and (5) reinforcement learning on proof systems. Together, these create a feedback loop where models improve reasoning while formal systems ensure correctness.
 
-* ⚡ Formal methods remain limited by the difficulty of writing correct specifications and their inability to address non-functional concerns like performance or scalability. However, as AI increases both attack surface and system autonomy, deterministic external control layers are becoming essential for governing agents and preventing failure modes that probabilistic systems cannot reliably contain.
+* ⚡ Formal methods have challenges: performance, scale, difficulty of writing correct specifications. But it's clear that deterministic external control layers are necessary to control certain high value agentic business flows. 
 
 ## Livestream Audio Archive
 
