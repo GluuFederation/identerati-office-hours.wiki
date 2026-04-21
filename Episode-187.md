@@ -25,11 +25,11 @@ Automated reasoning technologies — including solvers and theorem provers — h
 
 * ⚡ Formal reasoning is like the US Constitution. Although federal, state and local laws provide increasing specificity, the Constitution provides the core "bones" of the legal system--the stuff that must always be true. Enterprises won't be able to make policies to address every possible contingency. But the core policies prevent some unacceptable risks--e.g. max radiation. 
 
-* ⚡  
+* ⚡  Relying on LLMs is not appropriate for some risks. For example, in the financial sector breaking regulations can result in fines or other business impacts.  Formal systems (e.g., SMT solvers or theorem provers) enforce correctness by enforcing mathematically provable constraints. This enables deterministic validation of policies (e.g., insurance claims rules or access controls) instead of approximate compliance checks. 
 
-* ⚡ 
+* ⚡ The “why now” inflection point is driven by five converging factors: (1) faster solvers, (2) mature theorem provers like Lean, (3) large formal libraries, (4) LLM-assisted auto-formalization, and (5) reinforcement learning on proof systems. Together, these create a feedback loop where models improve reasoning while formal systems ensure correctness.
 
-* ⚡ 
+* ⚡ Formal methods remain limited by the difficulty of writing correct specifications and their inability to address non-functional concerns like performance or scalability. However, as AI increases both attack surface and system autonomy, deterministic external control layers are becoming essential for governing agents and preventing failure modes that probabilistic systems cannot reliably contain.
 
 ## Livestream Audio Archive
 
