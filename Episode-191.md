@@ -2,6 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [George Fletcher](https://www.linkedin.com/in/gffletch/) 
+* Guest: [Karl McGuiness](https://www.linkedin.com/in/karlmcguinness/), ex-Okta Chief Product Architect
 
 ## Channels
 
@@ -17,9 +18,9 @@ Agent authentication, Agent trust/federation, User consent model, Securing the A
 
 ## Homework 
 
-* https://clawdrey.com/
-* https://w3c-cg.github.io/ai-agent-protocol/
-* https://www.linkedin.com/posts/karlmcguinness_a-lot-of-agent-security-design-still-assumes-activity-7441904391726546944-tOWo?utm_source=share&utm_medium=member_ios&rcm=ACoAAABDH-gBFLjRiOJgDNtbTFCY57NrHeD8TyY&lipi=urn%3Ali%3Apage%3Ad_flagship3_messaging_conversation_detail%3BWa2nSTvVQWKGXsQxpscjMw%3D%3D
+* [Sarah Cecchetti's](https://www.linkedin.com/in/sarahcecchetti/) OpenClaw Agent [Clawdrey Hepburn](https://clawdrey.com/)
+* [W3C Agent Network Protocol White Paper](https://w3c-cg.github.io/ai-agent-protocol/)
+* [Karl Post on Agent Security from March 2026](https://www.linkedin.com/posts/karlmcguinness_a-lot-of-agent-security-design-still-assumes-activity-7441904391726546944-tOWo)
 
 ## Takeaways 
 
