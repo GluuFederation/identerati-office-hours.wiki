@@ -1,4 +1,4 @@
-## Title: Beyond OAuth Scopes: The Case for Intent-Based Authorization in AI Agents
+## Title: Intent-Based Authorization in AI Agents
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Andres Aguiar](https://www.linkedin.com/in/aaguiar/), Okta/Auth0 Director of Product for the FGA portfolio
