@@ -20,8 +20,21 @@ Most teams have a comforting story about Linux security on paper, but the realit
 
 ## Takeaways 
 
-* TBD
+* ⚡ Linux remains the hidden foundation—and the biggest blind spot
+Despite cloud, containers, and AI layers, ~70%+ of enterprise workloads still rely on Linux, yet organizations routinely ignore its security posture.
+
+* ⚡ Identity governance breaks down at the OS layer
+Traditional IAM models (roles, groups, directories) don’t translate cleanly into Linux, where sudo, local configs, and emergent privilege paths create access that identity systems cannot accurately model.
+
+* ⚡ “Sudo drift” turns least privilege into full privilege
+Even well-controlled environments often allow users to escalate to root without friction, effectively bypassing PAM, MFA, and session controls once inside the system.
+
+* ⚡ Security failure is usually internal, not adversarial
+Misconfigurations, over-privileged engineers, shared SSH keys, and unsafe defaults create more real-world risk than external attackers—incidents are often self-inflicted.
+
+* ⚡ Continuous visibility beats periodic compliance
+Snapshot audits (e.g., SOC 2) miss real risk; effective Linux security requires real-time, system-level observability and continuous validation of what is actually true in the environment.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1tDxwMC6RgxYLOV3j61IEO2fwAanfA6At/view?usp=drive_link)
