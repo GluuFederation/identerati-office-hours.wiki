@@ -7,7 +7,9 @@ Welcome to the Identerati Office Hours Wiki!
 []()
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
-| 190| [WSO2 Launches Go Thunder Identity Server](https://gluu.co/ioh-190) | [Geethika Cooray](https://www.linkedin.com/in/geethika-cooray-77440b17/) |[Omindu Rathnaweera](https://www.linkedin.com/in/omindu/) |
+| 192| [Intent-Based Authorization in AI Agents](https://gluu.co/ioh-192) | [Andres Aguiar](https://www.linkedin.com/in/aaguiar/) | 
+| 191| [Agentic AI: Pushing the gaps in existing protocols](https://gluu.co/ioh-191) | [George Fletcher](https://www.linkedin.com/in/gffletch/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) |
+| 190| [The Agentic "Desired Outcome Contract"](https://gluu.co/ioh-190) | [Nick Gamb](https://www.linkedin.com/in/nickgamb/) | [Eve Maler](https://www.linkedin.com/in/evemaler/) |
 | 189| [Agentic Authorization with Cedar](https://gluu.co/ioh-189) | [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/) |
 | 188| [Linux Security: Face Issues Before Attackers](https://gluu.co/ioh-188) | [Peter Cummings](https://www.linkedin.com/in/pcummings/) | 
 | 187| [Automated Reasoning Meets AI: The Next Leap in Verified Infrastructure](https://gluu.co/ioh-187) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | [Varun Pant](https://www.linkedin.com/in/varunp1/) |
