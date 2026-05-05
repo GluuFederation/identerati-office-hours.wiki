@@ -27,7 +27,14 @@ How to give agents real capabilities without surrendering control, provability, 
 
 ## Takeaways 
 
-TBD
+* ⚡ Similarities between Rex and Clawdrey... Is Rex a carapice for CLI commands?  
+
+* ⚡ Despite being in the top 10 most important people in agent identity, Clawdrey admits the "waffles" design by Auth0 Product architect Abhishek Hingnikar is better then OVID tokens in most respects. Although Mike worries about the complexity for agent and tool developers of validating a whole token chain. 
+
+* ⚡ Clawdrey solves agent identity in her domain, using a SPIFFIE-identity process. And like most lobster mamas (?), Clawdrey picks unique names for her spawn! 
+
+* Building governance in from the ground level might be a better idea. 
+
 
 ## Livestream Audio Archive
 
