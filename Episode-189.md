@@ -35,7 +35,7 @@ How to give agents real capabilities without surrendering control, provability, 
 
 * ⚡ Building governance in from the ground level might be a better idea, like the Agent Governance Toolkit just contributed by Microsoft to the Agent AI Foundation (AAIF), a relatively new organization sub-chartered under the Linux Foundation--MCP is the anchor tenant. 
 
-⚡ The field is converging fast: multiple independent efforts are landing on the same architecture, like in the early days of identity federation.
+* ⚡ The field is converging fast: multiple independent efforts are landing on the same architecture, like in the early days of identity federation.
 
 ## Livestream Audio Archive
 
