@@ -21,6 +21,10 @@ How to give agents real capabilities without surrendering control, provability, 
 * Phil Windley Blog: [Delegation as Data: Applying Cedar Policies to OpenClaw Subagents](https://www.windley.com/archives/2026/03/delegation_as_data_applying_cedar_policies_to_openclaw_subagents.shtml)
 * Phil Windley Github Repo [OpenClaw Cedar Policy Demo](https://github.com/windley/openclaw-cedar-policy-demo)
 
+## Hot off the press
+
+* [Introducing Trusted Remote Execution: Policy-Enforced Scripts for AI Agents and Humans](https://aws.amazon.com/fr/blogs/opensource/introducing-trusted-remote-execution-policy-enforced-scripts-for-ai-agents-and-humans/)
+
 ## Takeaways 
 
 TBD
