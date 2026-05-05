@@ -31,7 +31,7 @@ How to give agents real capabilities without surrendering control, provability, 
 
 * ⚡ Despite being in the top 10 most important people in agent identity, Clawdrey admits the "waffles" design by Auth0 Product architect Abhishek Hingnikar is better then OVID tokens in most respects. Although Mike worries about the complexity for agent and tool developers of validating a whole token chain. 
 
-* ⚡ Clawdrey solves agent identity in her domain, using a SPIFFIE-identity process. And like most lobster mamas (?), Clawdrey picks unique names for her spawn! 
+* ⚡ Clawdrey solves agent identity in her domain, using a SPIFFIE-identity process. And like most lobster mamas (?), Clawdrey picks unique names for her spawn! Hopefully this pattern of software genesis is also moving to asymetric secrets based on hardware protected private keys. 
 
 * ⚡ Building governance in from the ground level might be a better idea, like the Agent Governance Toolkit just contributed by Microsoft to the Agent AI Foundation (AAIF), a relatively new organization sub-chartered under the Linux Foundation--MCP is the anchor tenant. 
 
