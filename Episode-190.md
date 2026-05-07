@@ -19,7 +19,7 @@ Agentic workflows need more than broad tool access: they need intent-bound autho
 
 ## Takeaways 
 
-* ⚡ Some common themes are emerging from the primordial soup of agentic standards. One is that we need both a natural language and machine structured capture to bound the authority granted to agents acting on behalf of humans. 
+* ⚡ Some common themes are emerging from the primordial soup of agentic standards. One is that we need both a natural language and machine structured ways to bound the authority granted to agents acting on behalf of humans.
 
 * ⚡ How do we express intent? Easier said then done, even with natural language. The DOC Protocol tries to solve this challenge in a more wholistic way. 
 
