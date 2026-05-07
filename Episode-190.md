@@ -19,8 +19,13 @@ Agentic workflows need more than broad tool access: they need intent-bound autho
 
 ## Takeaways 
 
-TBD
+* ⚡ Some common themes are emerging from the primordial soup of agentic standards. One is that we need both a natural language and machine structured capture to bound the authority granted to agents acting on behalf of humans. 
+
+* ⚡ How do we express intent? Easier said then done, even with natural language. The DOC Protocol tries to solve this challenge in a more wholistic way. 
+
+* ⚡ The use cases for agentic delegation vary across B2B, B2C, and C2B landscapes. For example "MyTerms" might be great to constrain authority for C2B but not for B2B. 
+
+* ⚡ Schema sounds boring, but without some strategy on how to describe entities, resources and actions, interoperability may remain out of reach. 
 
 ## Livestream Audio Archive
-
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1JjOVYSGQkIlW6I7URTerQEXtdwAPTl55/view?usp=drive_link)
