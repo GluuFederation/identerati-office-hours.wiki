@@ -14,9 +14,9 @@ There are so many unanswered questions about the critical challenge of agentic i
 
 ## Homework 
 
-* [Agent Identity: The Foundational Layer that AI Is Still Missing](https://www.diagrid.io/blog/agent-identity-the-foundational-layer-that-ai-is-still-missing)
-* [Cloud native agentic standards](https://www.cncf.io/blog/2026/03/23/cloud-native-agentic-standards/)
-* [A Novel Zero-Trust Identity Framework for Agentic AI: Decentralized Authentication and Fine-Grained Access Control](https://arxiv.org/abs/2505.19301)
+* Diagrid Blog [Agent Identity: The Foundational Layer that AI Is Still Missing](https://www.diagrid.io/blog/agent-identity-the-foundational-layer-that-ai-is-still-missing)
+* CNCF Blog [Cloud native agentic standards](https://www.cncf.io/blog/2026/03/23/cloud-native-agentic-standards/)
+* White Paper [A Novel Zero-Trust Identity Framework for Agentic AI: Decentralized Authentication and Fine-Grained Access Control](https://arxiv.org/abs/2505.19301)
 
 ## Takeaways 
 
