@@ -26,7 +26,13 @@ Agent authentication, Agent trust/federation, User consent model, Securing the A
 
 ## Takeaways 
 
-TBD
+⚡ The pattern of agents dynamically spawning ephemeral sub-agents (e.g. Clawdrew's spawn...) breaks existing software identity assumptions. In days of yore, admins exchanged SAML metadata. OpenID introduced Dynamic Client Registration. Verifiable Credential introduced attestation based client authentication. Now we're seeing CMID style client attestation patterns. The trend is more and more lightweight...
+
+⚡ Enterprises face a core security challenge, “continuity of authority” — determining whether an agent should continue acting constrained by it's original mission. How to create protocols to solve this problem might require throwing a lot of proverbial spagetti against the wall.
+
+⚡ Even if we had perfect tokens and trust models, there are still challenges about how we could federate authorization policies across domains. How will domains map or align the policy schema for actions, resources and context? AuthZen requests are nice, but not enough--enterprises need agreement that for any data provided, obligations and constraints will be honored downstream. 
+
+⚡ Our immediate challenge is balancing rapid deployment of agentic systems with limited ability to properly govern it. The standards community is no longer designing the city before construction; it’s zoning neighborhoods while skyscrapers are already going up.
 
 ## Livestream Audio Archive
 
