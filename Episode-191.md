@@ -21,6 +21,9 @@ Agent authentication, Agent trust/federation, User consent model, Securing the A
 * [W3C Agent Network Protocol White Paper](https://w3c-cg.github.io/ai-agent-protocol/)
 * [Karl'd Blog](https://notes.karlmcguinness.com/)
 
+### Sample mission
+>Pull the customer escalation history, draft a response, and send it to me before anything goes out.”
+
 ## Takeaways 
 
 TBD
