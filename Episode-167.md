@@ -6,6 +6,7 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/episode167-breakingthroughtheig7411799389683392512/theater/)
 * [Youtube Video](https://www.youtube.com/live/Sx4QatxUY-Q?si=JTBAt9dAgDxgNTPT)
+* [Short](https://youtube.com/shorts/ZrvC2u8R0Mc?si=oITjuQt9AXxTor8P)
 
 ## Description 
 
