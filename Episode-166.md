@@ -7,6 +7,7 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/episode166-introducingthezitade7411558782809378816/theater/)
 * [Youtube Video](https://www.youtube.com/live/fiJvVfigkKw?si=RtGzYMAH8CPV7qPE)
+* [Short](https://youtube.com/shorts/Srd9efoT4YY?si=6X59n0bkSK7eJUfI)
 
 ## Description 
 
