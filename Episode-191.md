@@ -18,9 +18,8 @@ Agent authentication, Agent trust/federation, User consent model, Securing the A
 
 ## Homework 
 
-* [Sarah Cecchetti's](https://www.linkedin.com/in/sarahcecchetti/) OpenClaw Agent [Clawdrey Hepburn](https://clawdrey.com/)
 * [W3C Agent Network Protocol White Paper](https://w3c-cg.github.io/ai-agent-protocol/)
-* [Karl Post on Agent Security from March 2026](https://www.linkedin.com/posts/karlmcguinness_a-lot-of-agent-security-design-still-assumes-activity-7441904391726546944-tOWo)
+* [Karl'd Blog](https://notes.karlmcguinness.com/)
 
 ## Takeaways 
 
