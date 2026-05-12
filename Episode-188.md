@@ -7,6 +7,7 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/7450998705404604416)
 * [Youtube Video](https://www.youtube.com/live/1FLxT10TorM?si=USCRaOItofSB0bie)
+* [Short](https://youtube.com/shorts/3qHs1qLz4xM?si=QCIjzezXgUYYIrXT)
 
 ## Description 
 
