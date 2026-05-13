@@ -9,6 +9,10 @@
 * [Linkedin Event](https://www.linkedin.com/events/7452821498291040257)
 * [Youtube Video](https://www.youtube.com/live/v_KMgAV_U6k)
 
+## Shorts
+
+* [George Fletcher](https://youtube.com/shorts/1lhf9O06u4A?si=5WEk5NZqlCCb5C94)
+* [Karl McGuiness](https://youtube.com/shorts/5HfrRdZ-vJc?si=XDjU-gkvZJ3u3Oda)
 
 ## Description 
 
