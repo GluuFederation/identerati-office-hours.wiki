@@ -9,6 +9,7 @@
 * [Linkedin Event](https://www.linkedin.com/events/7452821498291040257)
 * [Youtube Video](https://www.youtube.com/live/v_KMgAV_U6k)
 
+
 ## Description 
 
 The rapid deployment of agentic AI systems is illuminating the gaps in core industry protocols and creating an explosion of recommended extensions or brand new protocols to address the gaps. Proposals have been made to leverage what exists rather than just throw it all out and start over while other proposals have said that trying to build on existing standards unnecessarily constrains the available solution space. This session will dive into as many of these gaps as we can get to and hopefully drive discussion with the audience.
