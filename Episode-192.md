@@ -20,7 +20,15 @@ As autonomous agents become more capable, the coarse-grained permission model in
 
 ## Takeaways 
 
-TBD
+* ⚡  OAuth scopes are insufficient for agentic identity and have limited use for authorization--or worse, they're dangerous. 
+
+* ⚡ Intent-based authorization is really about runtime attenuation of authority. The intent helps justify why the capability align with the mission the human approved. 
+
+* ⚡ Prompt injection turns authorization into a runtime governance problem. Andres’ demo shows an agent tricked into sending an email, highlighting why authorization policies must constrain actions beyond simple API permissions.
+
+* ⚡ Intent inference is “not a solved problem. Enterprises should combine mission awareness with containment strategies that dynamically limit what tools an agents can use.
+
+* ⚡ The biggest near-term blocker may be infrastructure, not AI. Before companies can safely deploy agents, they need APIs and MCP servers with proper fine-grained authorization, dynamic token handling, and policy-aware runtimes—capabilities many enterprise systems still lack today. 
 
 ## Livestream Audio Archive
 
