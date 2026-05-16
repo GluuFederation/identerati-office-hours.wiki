@@ -1,7 +1,7 @@
 ## Title: MyTerms
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Iain  Henderson](https://www.linkedin.com/in/iainhenderson1/)
+* Guest: [Iain  Henderson](https://www.linkedin.com/in/iainhenderson1/), Person data Architect
 
 ## Channels
 
