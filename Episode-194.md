@@ -1,12 +1,12 @@
-## Title: MyTerms
+## Title: My Terms and IEEE 7012
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Iain  Henderson](https://www.linkedin.com/in/iainhenderson1/), Person data Architect
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7461539456098123776)
+* [Youtube Video](https://www.youtube.com/live/QkzUDUJokVo?si=JRZ5rZ3C3QWIqPGf)
 
 ## Description 
 
