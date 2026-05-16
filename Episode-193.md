@@ -1,4 +1,4 @@
-## Title: 
+## Title: OpenID4VCI Meets OAuth First-Party Apps
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Frederik Krogsdal Jacobsen](https://www.linkedin.com/in/fkjac/), Staff Software Engineer, [Idura](https://idura.eu/)
