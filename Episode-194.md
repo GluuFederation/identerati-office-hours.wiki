@@ -1,7 +1,7 @@
-## Title: Defining the AI Agent Taxonomy
+## Title: MyTerms
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Danny Zollner](https://www.linkedin.com/in/dannyzollner/), Identity Standards Architect @ Okta
+* Guest: [Iain  Henderson](https://www.linkedin.com/in/iainhenderson1/)
 
 ## Channels
 
@@ -10,13 +10,16 @@
 
 ## Description 
 
-There are so many unanswered questions about the critical challenge of agentic identity: What is an Agent? What is the lifecycle for AI Agents? Is there consensus on the schema and attributes for Agent? Should we differentiate between long-lived and ephemeral agents? Do agents need to register all sub-agents? If the sub-agent shares the subject claim, isn’t that dangerous? What does an agent identity need to have to perform a task? What does the authorizer need to know about it?  Or is this agentic identity model totally wrong???
+
 
 ## Homework 
 
-* Diagrid Blog [Agent Identity: The Foundational Layer that AI Is Still Missing](https://www.diagrid.io/blog/agent-identity-the-foundational-layer-that-ai-is-still-missing)
-* CNCF Blog [Cloud native agentic standards](https://www.cncf.io/blog/2026/03/23/cloud-native-agentic-standards/)
-* White Paper [A Novel Zero-Trust Identity Framework for Agentic AI: Decentralized Authentication and Fine-Grained Access Control](https://arxiv.org/abs/2505.19301)
+* My Terms [Video](https://www.youtube.com/watch?v=ODlVXwxax4Q)
+* [IEEE Standard for Machine Readable Personal Privacy Terms](https://ieeexplore.ieee.org/document/11360682)
+* [Customer Commons Website](https://customercommons.org/)
+* [MyTerms Website](https://myterms.info/)
+* [MyTerms Launch webinar](https://www.youtube.com/watch?v=Nphd8l7KLek)
+* [IEEE My Terms working group](https://standards.ieee.org/industry-connections/activities/)
 
 ## Takeaways 
 
