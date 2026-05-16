@@ -1,7 +1,7 @@
 ## Title: 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Frederik Krogsdal Jacobsen](https://www.linkedin.com/in/fkjac/), Staff Software Engineer, [Idura](https://idura.eu/)
 
 ## Channels
 
@@ -10,7 +10,15 @@
 
 ## Description 
 
+Could OpenID for Verifiable Credential Issuance reuse the new OAuth First-Party Applications draft instead of reinventing its own Interactive Authorization Endpoint? This session explores the overlap, the protocol quirks that still need solving, and whether shared security analysis and a plugin-style architecture make the dependency worthwhile. Discussions may ensue on redirect semantics, negotiation patterns, and fixes for AS mix-up attacks that could shape the future of digital credential flows.
+
 ## Homework 
+
+* Github Issue: [Revisiting building IAE on top of first party apps draft #719](https://github.com/openid/OpenID4VCI/issues/719)
+* Github Issue: [AS Mix-Up Attack on Interactive Authorization Endpoint](https://github.com/openid/OpenID4VCI/issues/595)
+* [OpenID for Verifiable Presentations 1.0](https://openid.net/specs/openid-4-verifiable-presentations-1_0.html)
+* [OAuth 2.0 for First-Party Applications IETF Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-first-party-apps/)
+
 
 ## Takeaways 
 
