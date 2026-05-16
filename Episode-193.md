@@ -18,6 +18,7 @@ Could OpenID for Verifiable Credential Issuance reuse the new OAuth First-Party 
 * Github Issue: [AS Mix-Up Attack on Interactive Authorization Endpoint](https://github.com/openid/OpenID4VCI/issues/595)
 * [OpenID for Verifiable Presentations 1.0](https://openid.net/specs/openid-4-verifiable-presentations-1_0.html)
 * [OAuth 2.0 for First-Party Applications IETF Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-first-party-apps/)
+* [IIW Notes](https://docs.google.com/document/d/1L8uXOWB8puyqNkntb5oHrGShX5sIQjXkBxFdi9c6K1Y/edit?tab=t.0)
 
 
 ## Takeaways 
