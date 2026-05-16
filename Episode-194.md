@@ -10,7 +10,7 @@
 
 ## Description 
 
-
+What if people—not platforms—set the terms for personal data sharing? This episode explores [MyTerms](https://myterms.info), the IEEE 7012 standard for machine-readable privacy agreements, and how it could replace today’s broken click-through consent model with negotiated digital contracts. We’ll discuss whether MyTerms could become the trust layer for AI agents, personalization, and the next generation of the Internet.
 
 ## Homework 
 
