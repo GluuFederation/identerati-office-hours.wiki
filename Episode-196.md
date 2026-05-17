@@ -15,6 +15,8 @@ Every year, important things happen at EIC and current trends coalesce. In 2009,
 
 ## Homework 
 
+* [EIC 2026 Agenda](https://www.kuppingercole.com/events/eic2026/agenda)
+
 ## Takeaways 
 
 TBD
