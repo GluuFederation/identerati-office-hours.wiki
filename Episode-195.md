@@ -1,7 +1,7 @@
 ## Title: The Crazy Road of Authorization: Are We Really Ready for Agents?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [[Bhavna Bhatnagar](https://www.linkedin.com/in/bhavna-bhatnagar/)](https://www.linkedin.com/in/bhavna-bhatnagar/) 
+* Guest: [Bhavna Bhatnagar](https://www.linkedin.com/in/bhavna-bhatnagar/) 
 
 ## Channels
 
