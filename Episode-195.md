@@ -1,4 +1,4 @@
-## Title: The Crazy Road of Authorization: Are We Really Ready for Agents?
+## Title: The Crazy Road of AuthZ: Are We Really Ready for Agents?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Bhavna Bhatnagar](https://www.linkedin.com/in/bhavna-bhatnagar/), Fractional CTO at VigourSoft Global Solutions
