@@ -7,6 +7,15 @@ Welcome to the Identerati Office Hours Wiki!
 []()
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 201| [AI Agents Need Intent, Not Roles: Introducing IBAC ](https://gluu.co/ioh-201) | [Yash Prakash](https://www.linkedin.com/in/yash-prakash-7392664/) |
+| 200| [Why Agentic AI Forces a Rethink of Least Privilege](https://gluu.co/ioh-200) | [Eric Olden](https://www.linkedin.com/in/boughtnotsold/) |
+| 199| [.](.) | [.](.) |
+| 198| [Mix-Up Attacks in MCP: Multi-Issuer Confusion and Mitigations](https://gluu.co/ioh-198) | [Emily Lauber](https://www.linkedin.com/in/emlauber/) | 
+| 197| [Defining the AI Agent Taxonomy](https://gluu.co/ioh-197) | [Danny Zollner](https://www.linkedin.com/in/dannyzollner/) | 
+| 196| [EIC 2026 Debrief](https://gluu.co/ioh-196) | [Sebastian Rohr](https://www.linkedin.com/in/sebastianrohr/) | [André Koot](https://www.linkedin.com/in/meneer/) |
+| 195| [The Crazy Road of AuthZ: Are we really ready for agents?](https://gluu.co/ioh-195) | [Bhavna Bhatnagar](https://www.linkedin.com/in/bhavna-bhatnagar/) | 
+| 194| [My Terms and IEEE 7012](https://gluu.co/ioh-194) | [Iain  Henderson](https://www.linkedin.com/in/iainhenderson1/) | 
+| 193| [OpenID4VCI Meets OAuth First-Party Apps](https://gluu.co/ioh-193) | [Frederik Krogsdal Jacobsen](https://www.linkedin.com/in/fkjac/) | 
 | 192| [Intent-Based Authorization in AI Agents](https://gluu.co/ioh-192) | [Andres Aguiar](https://www.linkedin.com/in/aaguiar/) | 
 | 191| [Agentic AI: Pushing the gaps in existing protocols](https://gluu.co/ioh-191) | [George Fletcher](https://www.linkedin.com/in/gffletch/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) |
 | 190| [The Agentic "Desired Outcome Contract"](https://gluu.co/ioh-190) | [Nick Gamb](https://www.linkedin.com/in/nickgamb/) | [Eve Maler](https://www.linkedin.com/in/evemaler/) |
