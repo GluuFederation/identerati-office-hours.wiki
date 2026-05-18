@@ -1,7 +1,7 @@
-## Title:
+## Title: The Authentic Identity Challenge
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), .
+* Guest: [Neda Eskandari](https://www.linkedin.com/in/neda-eskandari/), Head of New Products [Paravision](https://www.paravision.ai/)
 
 ## Channels
 
