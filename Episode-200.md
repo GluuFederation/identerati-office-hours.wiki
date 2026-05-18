@@ -1,7 +1,7 @@
-## Title: 
+## Title: Why Agentic AI Forces a Rethink of Least Privilege
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.) 
+* Guest: [Eric Olden](https://www.linkedin.com/in/boughtnotsold/), Co-Founder / CEO Strata Identity
 
 ## Channels
 
@@ -10,7 +10,13 @@
 
 ## Description 
 
+AI agents don’t follow static workflows, which means traditional “least privilege” models quickly collapse into overpermissioned chaos. This IOH will explore why task-scoped authorization is essential for agentic systems, and what role AI Identity Gateways can play by implementing least-privilege by minting new tokens based on context, intent, and risk. 
+
 ## Homework 
+
+* [Why Agentic AI Forces a Rethink of Least Privilege](https://www.strata.io/blog/why-agentic-ai-forces-a-rethink-of-least-privilege/)
+* [Why One Compromised Agent Can Take Down Everything You Built](https://www.strata.io/agentic-identity-sandbox/why-one-compromised-agent-can-take-down-everything-you-built/)
+* [How I Stopped Worrying and Learned To Love Agentic Anthropomorphism](https://www.linkedin.com/pulse/how-i-stopped-worrying-learned-love-agentic-eric-olden-ykinc)
 
 ## Takeaways 
 
