@@ -23,8 +23,14 @@ Could OpenID for Verifiable Credential Issuance reuse the new OAuth First-Party 
 
 ## Takeaways 
 
-TBD
+* ⚡ OpenID4VCI does not need to reinvent interactive authorization if OAuth First-Party Apps already solves most of the flow. But a profile is probably needed for some of the wallet specific trust models. 
+
+* ⚡ Wallet trust frameworks could safely extend “first-party” concepts into regulated third-party ecosystems.
+
+* ⚡ Wallets are evolving from passive credential holders into personal identity orchestration engines! When will they incorporate MyTerms? 
+
+* ⚡ A new class of hybrid wallets are emerging that have some of the benefits of "restorability". Cloud wallets are also more accessible, and may be a bridge from the current OpenID-based systems (or OpenID-like...) that exist today in some countries, like the Nordics. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1Rj6IYjX9ZiCDA2tnSA_47JnIbgXzBmVf/view?usp=drive_link)
