@@ -1,7 +1,7 @@
-## Title:
+## Title: When Identity Isn't Enough: Securing AI Agents at Runtime
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), .
+* Guest: [Roshan Shaik](https://www.linkedin.com/in/roshanshaik/), Founder & CEO [RuntimeAI](https://www.runtimeai.io/)
 
 ## Channels
 
@@ -10,13 +10,12 @@
 
 ## Description 
 
-Coming Soon
+AI agents authenticate with valid credentials, pass MFA, and then commit fraud — bulk data exports, cross-tenant queries, unauthorized payments — all with a clean token. The identity layer tells you who the agent is; it doesn't tell you what the agent should be doing. This session covers the emerging runtime enforcement layer for agentic AI: behavioral baselines, real-time fraud scoring, and why the post-2012 identity stack (DPoP, MTLS, device-bound sessions) is necessary but not sufficient when the threat is an authenticated agent acting outside its declared scope.
 
 ## Homework 
 
-* 
-
-* 
+* [FBI IC3 PSA on AI-enabled OAuth token attacks (May 2026)](https://www.ic3.gov/PSA/2026/PSA260521)
+* "Identity ≠ AI Security" : [(RuntimeAI post, 4.5K impressions, strong identity community discussion)](https://www.linkedin.com/feed/update/urn:li:activity:7462524693179379713/) RuntimeAI platform overview:(https://www.runtimeai.io/)
 
 ## Takeaways 
 
