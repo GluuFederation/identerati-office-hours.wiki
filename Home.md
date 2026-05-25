@@ -7,6 +7,7 @@ Welcome to the Identerati Office Hours Wiki!
 []()
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 202| [When Identity Isn't Enough: Securing AI Agents at Runtime](https://gluu.co/ioh-202) | [Roshan Shaik](https://www.linkedin.com/in/roshanshaik/) |
 | 201| [AI Agents Need Intent, Not Roles: Introducing IBAC ](https://gluu.co/ioh-201) | [Yash Prakash](https://www.linkedin.com/in/yash-prakash-7392664/) |
 | 200| [Why Agentic AI Forces a Rethink of Least Privilege](https://gluu.co/ioh-200) | [Eric Olden](https://www.linkedin.com/in/boughtnotsold/) |
 | 199| [.](.) | [.](.) |
