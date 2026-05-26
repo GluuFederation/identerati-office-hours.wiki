@@ -23,17 +23,16 @@ What if people—not platforms—set the terms for personal data sharing? This e
 
 ## Takeaways 
 
-MyTerms flips privacy from organization-first to person-first.
-IEEE 7012 treats the individual as the “first party,” allowing people—or their agents—to propose their own machine-readable privacy terms instead of blindly accepting endless cookie banners and contracts of adhesion.
-Cookie banners are the killer-app problem MyTerms wants to solve.
-Ian Henderson argued that users overwhelmingly want a universal “service-only” privacy signal that eliminates repetitive consent popups while still preserving compliance records for regulators and businesses.
-AI agents may finally make personal privacy negotiation practical.
-The original MyTerms vision assumed individuals would eventually have software agents, wallets, browsers, or plugins capable of automatically negotiating privacy preferences on their behalf—a concept that now feels realistic because of modern agentic AI.
-Enforcement is envisioned as automated online dispute resolution (ODR).
-Instead of requiring individuals to sue companies manually, MyTerms proposes machine-readable contracts combined with automated evidence gathering and dispute workflows—for example, detecting unauthorized third-party cookies after a “service-only” agreement.
-Adoption will likely start with small organizations—not Big Tech.
-Henderson expects early adoption from businesses that do not depend on surveillance advertising, using MyTerms as a trust mark and standardized privacy agreement, while pressure gradually builds on larger platforms through consumer expectations and reputational accountability.
+* ⚡  The most important innovation is that MyTerms flips privacy from organization-first to person-first. IEEE 7012 treats the individual as the “first party,” allowing people—or their agents—to propose their own machine-readable privacy terms instead of blindly accepting endless cookie banners and contracts of adhesion.
+
+* ⚡  Cookie banners are the first target problem MyTerms wants to solve. Users overwhelmingly want a universal “service-only” privacy signal that eliminates repetitive consent popups while still preserving compliance records for regulators and businesses.
+
+* ⚡  PrivacyClaw? AI agents may finally make personal privacy negotiation practical. The original MyTerms vision assumed individuals would eventually have software agents. 23 years later... the tech has finally caught up to the vision? 
+
+* ⚡  Enforcement is envisioned as automated online dispute resolution (ODR). Instead of requiring individuals to sue companies manually, MyTerms proposes machine-readable contracts combined with automated evidence gathering and dispute workflows—for example, detecting unauthorized third-party cookies after a “service-only” agreement.
+
+* ⚡  Adoption will likely start with small organizations—not Big Tech, which is 99.9% of the businesses out there. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/1m4Td1ngjxK88Ml8ezHtorOl8h57KUUJX/view?usp=drive_link)
