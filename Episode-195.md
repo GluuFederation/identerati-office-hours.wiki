@@ -18,7 +18,7 @@ In the 2000s, Bhavna helped build one of the first commercial policy decision po
 
 ## Takeaways 
 
-1. ⚡ Agentic authorization is exposing how immature enterprise authz--even for workforce applications. Many systems still rely on scattered `if/else` logic, static RBAC, and unclear enforcement boundaries. 
+1. ⚡ Agentic authorization is exposing immature enterprise authz--even for workforce applications. Many systems still rely on scattered `if/else` logic, static RBAC, and unclear enforcement boundaries. 
 
 2. ⚡ Software identity is now less stable than human identity. The industry hasn't settled on a strategy for how to identify agents (or sub-agents), agents are using new infrastructure (MCP) and it's not clear how to identify the human behind the agent, or the human's intent. 
 
