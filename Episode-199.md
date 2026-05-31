@@ -10,7 +10,7 @@
 
 ## Description 
 
-Governance starts with inventory. This episode explores the Authorization Capability Catalog (ACC), a machine-readable inventory of enterprise authorization capabilities that shifts governance from identities and roles to discrete (action, resource) operations like approve:loan or transfer:bank-account. We’ll discuss how capability-centric governance unlocks entirely new dashboards for operational risk, compliance automation, third-party exposure, agentic authorization, and revenue-weighted security insights—forming the foundation for the emerging discipline of GovOps.
+This episode explores the Authorization Capability Catalog (ACC), a GovOps YAML model that maps enterprise capabilities to risk, controls, and compliance objectives. Instead of centering governance on identities (human or software), the ACC treats capabilities as the basic unit of governance. We’ll discuss how capability-centric governance unlocks new visibility into enterprise risk, agentic AI permissions, third-party exposure, and compliance automation. And why the ACC is the right place for GovOps to start. 
 
 ## Homework 
 
