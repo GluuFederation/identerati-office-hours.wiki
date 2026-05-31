@@ -2,7 +2,6 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Sebastian Rohr](https://www.linkedin.com/in/sebastianrohr/), The Identity Beer Guy
-* Guest: [André Koot](https://www.linkedin.com/in/meneer/), IAM Strategist at [SonicBee](https://www.sonicbee.eu/)
 
 ## Channels
 
