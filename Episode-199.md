@@ -12,7 +12,7 @@
 
 * [Why the ACC Is the Foundation of GovOps](https://gluufederation.medium.com/why-the-acc-is-the-foundation-of-govops-4022c6865fc0)
 * [ACC Design Document (draft)](https://github.com/GovOpsWG/TAC/blob/main/orbit/authorization-capability-catalog-design.md)
-* [Draft AuthZEN Policy Store Format](https://htmlpreview.github.io/?https://github.com/nynymike/AuthZen_Policy_Store/blob/main/draft-schwartz-authzen-policy-store.html)
+* [AuthZEN Policy Store Format (draft)](https://htmlpreview.github.io/?https://github.com/nynymike/AuthZen_Policy_Store/blob/main/draft-schwartz-authzen-policy-store.html)
 
 ## Homework 
 
