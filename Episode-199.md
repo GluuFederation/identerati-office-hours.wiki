@@ -1,12 +1,12 @@
 ## Title: What is the GovOps ACC (Authorization Capability Catalog)
 
-* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), GovOps Technical Initiative Co-Chair
 * Co-Host: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), GovOps Technical Initiative Co-Chair
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7466978598932078593)
+* [Youtube Video](https://www.youtube.com/live/oCzh9aTUgTg?si=nm8U-dYuf_jW3vY3)
 
 ## Description 
 
