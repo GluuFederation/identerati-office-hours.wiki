@@ -14,6 +14,7 @@ There are so many unanswered questions about the critical challenge of agentic i
 
 ## Homework 
 
+* Linkedin Article by Danny: [Towards a Common Taxonomy of AI Agents](https://www.linkedin.com/pulse/towards-common-taxonomy-ai-agents-danny-zollner-nqlhc/)
 * Diagrid Blog [Agent Identity: The Foundational Layer that AI Is Still Missing](https://www.diagrid.io/blog/agent-identity-the-foundational-layer-that-ai-is-still-missing)
 * CNCF Blog [Cloud native agentic standards](https://www.cncf.io/blog/2026/03/23/cloud-native-agentic-standards/)
 * White Paper [A Novel Zero-Trust Identity Framework for Agentic AI: Decentralized Authentication and Fine-Grained Access Control](https://arxiv.org/abs/2505.19301)
