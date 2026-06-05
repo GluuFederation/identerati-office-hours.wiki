@@ -21,8 +21,15 @@ There are so many unanswered questions about the critical challenge of agentic i
 
 ## Takeaways 
 
-TBD
+* ⚡ Taxonomy is like a "shared vocabulary". If we can't agree what these over-used English words mean--like "governance", "policy", "agent" and "sub-agent"--we're never going to get anywhere. 
+
+* ⚡ If an agent falls in the woods, and no one hears it, does it exist? Danny suggested a persistent identity record as one of the determinative indicators of an agents existence. 
+
+* ⚡ RBAC is already straining to scale to address human/workforce access control. Today's entitlement and role-management models are cumbersome, incomplete, and ain't gonna work to control access for gazillions of autonomous software actors.
+
+* ⚡ Agent identity doesn't solve agent authorization. Creating an identity record for an agent is easier than determining what it should be allowed to do safely, dynamically, and with least privilege. And is that narrative even right? Maybe claims of the agent (or the human) won't even matter to determine if an enterprise should allow an action on a resource. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+[here](https://drive.google.com/file/d/14TpavYc_jwd1XFpmE8NBssinjJm8A6vY/view?usp=drive_link)
+[Transcript](https://github.com/user-attachments/files/28646796/episode-197_-defining-the-ai-agent-taxonomy-Jun-04-2026-restream.txt)
