@@ -26,7 +26,7 @@ MCP deployments increasingly involve multiple authorization servers / identity p
 
 * ⚡ Issuer validation is the critical mitigation. Clients must remember which authorization server they started with and verify that the same issuer completes the flow. Or perhaps we can add the original target AS into the access token. 
 
-* ⚡ Not all OAuth Authorization Server JWTs contain an `iss` claim--right Auth0? 
+* ⚡ Not all OAuth Authorization Server JWTs contain an `iss` claim--right Auth0? But RFC 9068 "JWT Access Tokens" defines `iss` as REQUIRED, and RFC 9207 "OAuth 2.0 Authorization Server Issuer Identification", adds the issuer as a "response parameter", similar to the `state` param.
 
 * ⚡ Vibe coding probably won't help, unless the developer specifies the exact OAuth RFCs and profiles to use. And this is hard even for Identerati. 
 
