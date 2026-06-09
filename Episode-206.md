@@ -1,7 +1,7 @@
-## Title:
+## Title: Agent Trust Registries
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), .
+* Guest: [Eleanor Hayes Meritt](https://www.linkedin.com/in/eleanormeritt/), President [ARCON](https://arconnet.com/)
 
 ## Channels
 
