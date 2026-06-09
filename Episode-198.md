@@ -1,7 +1,7 @@
 ## Title: Mix-Up Attacks in MCP: Multi-Issuer Confusion and Mitigations
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Emily Lauber](https://www.linkedin.com/in/emlauber/)
+* Guest: [Emily Lauber](https://www.linkedin.com/in/emlauber/), 
 
 ## Channels
 
@@ -28,7 +28,7 @@ MCP deployments increasingly involve multiple authorization servers / identity p
 
 * ⚡ Not all OAuth Authorization Server JWTs contain an `iss` claim--right Auth0? But RFC 9068 "JWT Access Tokens" defines `iss` as REQUIRED, and RFC 9207 "OAuth 2.0 Authorization Server Issuer Identification", adds the issuer as a "response parameter", similar to the `state` param.
 
-* ⚡ Vibe coding probably won't help, unless the developer specifies the exact OAuth RFCs and profiles to use. And this is hard even for Identerati. 
+* ⚡ Vibe coding probably won't help, unless the developer specifies the exact OAuth RFCs and profiles to use. 
 
 ## Livestream Audio Archive
 
