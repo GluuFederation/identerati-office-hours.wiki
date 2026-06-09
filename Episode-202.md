@@ -16,7 +16,7 @@ AI agents authenticate with valid credentials, pass MFA, and then commit fraud â
 
 * [FBI IC3 PSA on AI-enabled OAuth token attacks (May 2026)](https://www.ic3.gov/PSA/2026/PSA260521)
 * "Identity â‰  AI Security" : [RuntimeAI post, 4.5K impressions, strong identity community discussion](https://www.linkedin.com/feed/update/urn:li:activity:7462524693179379713/) 
-RuntimeAI platform overview: https://www.runtimeai.io/
+* RuntimeAI platform overview: https://www.runtimeai.io/
 
 ## Takeaways 
 
