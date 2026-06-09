@@ -24,9 +24,9 @@ MCP deployments increasingly involve multiple authorization servers / identity p
 
 * ⚡ PKCE doesn't stop mix-up attacks. PKCE proves the client relationship, but it doesn't verify that the response came from the authorization server the client intended to use.
 
-* ⚡ Issuer validation is the critical mitigation. Clients must remember which authorization server they started with and verify that the same issuer completes the flow. Or perhaps we can add the original target AS into the access token. 
+* ⚡ Issuer validation is the critical mitigation. Clients must remember which authorization server they started with and verify that the same issuer completes the flow. 
 
-* ⚡ Not all OAuth Authorization Server JWTs contain an `iss` claim--right Auth0? But RFC 9068 "JWT Access Tokens" defines `iss` as REQUIRED, and RFC 9207 "OAuth 2.0 Authorization Server Issuer Identification", adds the issuer as a "response parameter", similar to the `state` param.
+* ⚡ Not all OAuth Authorization Server JWTs contain an iss claim--right [Auth0](https://www.linkedin.com/preload/#)? But RFC 9068 "JWT Access Tokens" defines iss as REQUIRED, and RFC 9207 "OAuth 2.0 Authorization Server Issuer Identification", adds the issuer as a "response parameter", similar to the state param.
 
 * ⚡ Vibe coding probably won't help, unless the developer specifies the exact OAuth RFCs and profiles to use. 
 
