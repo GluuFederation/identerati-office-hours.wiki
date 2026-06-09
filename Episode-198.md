@@ -17,6 +17,7 @@ MCP deployments increasingly involve multiple authorization servers / identity p
 * [MCP Dev Summit Slides](https://hosted-files.sched.co/mcpdevsummitna26/ed/MixUpAttackPrevention_MCP.pdf?_gl=1*ooofze*_gcl_au*NDA0MDc5NzYuMTc3OTA2NTk3MQ..*FPAU*NDA0MDc5NzYuMTc3OTA2NTk3MQ..)
 * [RFC 9207: OAuth 2.0 Authorization Server Issuer Identification](https://datatracker.ietf.org/doc/html/rfc9207#name-response-parameter-iss)
 * [RFC 9068: JWT Access Tokens](https://datatracker.ietf.org/doc/html/rfc9068)
+* [RFC 8414: OAuth 2.0 Authorization Server Metadata](https://datatracker.ietf.org/doc/html/rfc8414)
 
 ## Takeaways 
 
