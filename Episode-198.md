@@ -31,8 +31,8 @@ MCP deployments increasingly involve multiple authorization servers / identity p
 
 * ⚡ Vibe coding probably won't help, unless the developer specifies the exact OAuth RFCs and profiles to use. 
 
-## Livestream Audio Archive
+## Livestream Archive
 
-[here](https://drive.google.com/file/d/1W4RAE-LxSsem8kHk0-jLvEtEdOxkoYIF/view?usp=drive_link)
-[Transcript](https://github.com/user-attachments/files/28768823/episode-198_-mix-up-attacks-in-mcp_-multi-issuer-confusion-and-mitigations-Jun-09-2026-restream.txt)
+* [audio](https://drive.google.com/file/d/1W4RAE-LxSsem8kHk0-jLvEtEdOxkoYIF/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/28768823/episode-198_-mix-up-attacks-in-mcp_-multi-issuer-confusion-and-mitigations-Jun-09-2026-restream.txt)
 
