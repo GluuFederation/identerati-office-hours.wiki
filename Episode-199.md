@@ -26,18 +26,17 @@ This episode explores the Authorization Capability Catalog (ACC), a GovOps YAML 
 
 ## Takeaways 
 
-* ⚡ Governance has focused on identities, but risk lives in capabilities. Humans aren't risky. The actions they do on resources are...
-
-* ⚡ Agentic AI is exposing the limits of identity-centric governance. But is Agentic AI the force strong enough to push the capabilities rock up the Sisyphean hill? By making the ACC the first deliverable, GovOps accepts as a given that capabilities are the unit of governance.
-
 * ⚡  The ACC creates a machine-readable inventory of capabilities and shared lexicon in Gemara YAML format, GovOps enables new metrics and dashboards for risk management. 
 
-* ⚡ Compliance proves a minimum standard; governance manages business risk. Capability metadata enables dashboards that connect authorization decisions to risk, impact, geography, and regulatory concerns.
+* ⚡ Governance has focused on identities, but risk lives in capabilities. Humans aren't risky. The actions they do on resources are...
 
-* ⚡ 
+* ⚡ By making the ACC the first deliverable, GovOps accepts as a given that capabilities are the unit of governance. But is Agentic AI the force strong enough to push the capabilities rock up the Sisyphean hill?
 
-* ⚡ 
+* ⚡ Join the GovOps Group on Linkedin: https://gluu.co/govops-group
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+Transcript: 
+
+* [Transcript](https://github.com/user-attachments/files/28856832/episode-199_-what-is-the-govops-acc-.authorization-capability-catalog.-Jun-11-2026-restream.txt)
+* [audio](https://drive.google.com/file/d/1ty-xm0LK5AW9CfPlqvYxmxu6UUx25Kwf/view?usp=drive_link)
