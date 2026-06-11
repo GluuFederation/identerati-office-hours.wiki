@@ -19,9 +19,17 @@ This episode explores the Authorization Capability Catalog (ACC), a GovOps YAML 
 * [AuthZEN Policy Store Format (draft)](https://htmlpreview.github.io/?https://github.com/nynymike/AuthZen_Policy_Store/blob/main/draft-schwartz-authzen-policy-store.html)
 * [Agent Security is a Systems Problem](https://arxiv.org/pdf/2605.18991)
 
+## Correction: 
+
+* Alan Karp correction: The 1966 paper "Programming Semantics for Multiprogrammed Computations" by Jack Dennis and Earl Van Horn established foundational concepts for capability-based addressing and the object-capability model.
+
+
 ## Takeaways 
 
-TBD
+* ⚡ 
+* ⚡ 
+* ⚡ 
+* ⚡ 
 
 ## Livestream Audio Archive
 
