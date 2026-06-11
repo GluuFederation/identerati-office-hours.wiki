@@ -19,16 +19,23 @@ This episode explores the Authorization Capability Catalog (ACC), a GovOps YAML 
 * [AuthZEN Policy Store Format (draft)](https://htmlpreview.github.io/?https://github.com/nynymike/AuthZen_Policy_Store/blob/main/draft-schwartz-authzen-policy-store.html)
 * [Agent Security is a Systems Problem](https://arxiv.org/pdf/2605.18991)
 
-## Correction: 
+## Comment: 
 
 * Alan Karp correction: The 1966 paper "Programming Semantics for Multiprogrammed Computations" by Jack Dennis and Earl Van Horn established foundational concepts for capability-based addressing and the object-capability model.
 
 
 ## Takeaways 
 
+* ⚡ Governance has focused on identities, but risk lives in capabilities. Humans aren't risky. The actions they do on resources are...
+
+* ⚡ Agentic AI is exposing the limits of identity-centric governance. But is Agentic AI the force strong enough to push the capabilities rock up the Sisyphean hill? By making the ACC the first deliverable, GovOps accepts as a given that capabilities are the unit of governance.
+
+* ⚡  The ACC creates a machine-readable inventory of capabilities and shared lexicon in Gemara YAML format, GovOps enables new metrics and dashboards for risk management. 
+
+* ⚡ Compliance proves a minimum standard; governance manages business risk. Capability metadata enables dashboards that connect authorization decisions to risk, impact, geography, and regulatory concerns.
+
 * ⚡ 
-* ⚡ 
-* ⚡ 
+
 * ⚡ 
 
 ## Livestream Audio Archive
