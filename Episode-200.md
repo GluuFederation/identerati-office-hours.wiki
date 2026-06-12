@@ -14,6 +14,7 @@ AI agents don’t follow static workflows, which means traditional “least priv
 
 ## Homework 
 
+* [Rubrik Aquires Strata Press Release](https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Advances-Identity-Resilience-Through-Strata-Acquisition-and-Identity-Roll-Forward-Innovation/default.aspx)
 * [Why Agentic AI Forces a Rethink of Least Privilege](https://www.strata.io/blog/why-agentic-ai-forces-a-rethink-of-least-privilege/) via [Linkedin Post](https://www.linkedin.com/posts/boughtnotsold_linkedin-activity-7423089141850075136-mB9k)
 * [Why One Compromised Agent Can Take Down Everything You Built](https://www.strata.io/agentic-identity-sandbox/why-one-compromised-agent-can-take-down-everything-you-built/)
 * [How I Stopped Worrying and Learned To Love Agentic Anthropomorphism](https://www.linkedin.com/pulse/how-i-stopped-worrying-learned-love-agentic-eric-olden-ykinc)
