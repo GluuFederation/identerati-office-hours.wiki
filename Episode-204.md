@@ -14,7 +14,7 @@ OAuth assumes a client presents the right grant and gets a token. But what happe
 
 ## Homework 
 
-* [OAuth Client Challenge Protocol](https://datatracker.ietf.org/doc/draft-kahrer-oauth-client-challenge-protocol/)
+* IETF Draft [OAuth Client Challenge Protocol](https://datatracker.ietf.org/doc/draft-kahrer-oauth-client-challenge-protocol/)
 
 ## Takeaways 
 
