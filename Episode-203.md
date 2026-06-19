@@ -5,14 +5,12 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7473563900026716160)
+* [Youtube Video](https://www.youtube.com/live/DKf0mIkiBJ0?si=K03zAOfOIwi1IeMd)
 
 ## Description 
 
 For years we told ourselves identity was solved. We know who you are, we know what you're allowed to do, ship it. Then we hired agents that act on their own, and the tidy story started to fray. Authentication and authorization tell us who's at the door and what they can touch. Neither was built for the questions agentic systems now force into the control plane, and they're governance questions: Who created this entity? Who trained it? Who authorized it? Who can revoke it? Who is it economically aligned to? This session is about that gap, and what changes when we treat authorship as identity's third pillar. Steve shares why he launched AuthR as an open protocol to give that pillar a home.
-
-Coming Soon
 
 ## Homework 
 
@@ -25,7 +23,7 @@ Opinion](https://www.cio.com/article/4170235/the-death-of-identity-as-we-know-it
 
 ## Takeaways 
 
-
+- 
 
 ## Livestream Audio Archive
 
