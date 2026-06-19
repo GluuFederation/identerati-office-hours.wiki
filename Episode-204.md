@@ -10,13 +10,11 @@
 
 ## Description 
 
-Coming Soon
+OAuth assumes a client presents the right grant and gets a token. But what happens when the authorization server needs more proof mid-flight—an attestation, a verifiable presentation, or evidence that the client is authorized to perform a high-risk action? In this episode, we discuss the OAuth Client Challenge Protocol draft, a new proposal that enables dynamic, just-in-time authorization by allowing authorization servers to challenge clients for additional proof before issuing tokens.
 
 ## Homework 
 
-* 
-
-* 
+* [OAuth Client Challenge Protocol](https://datatracker.ietf.org/doc/draft-kahrer-oauth-client-challenge-protocol/)
 
 ## Takeaways 
 
