@@ -7,6 +7,9 @@ Welcome to the Identerati Office Hours Wiki!
 []()
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 205| [The Authentic Identity Challenge](https://gluu.co/ioh-205) | [Neda Eskandari](https://www.linkedin.com/in/neda-eskandari/) |
+| 204| [OAuth Client Challenge Protocol](https://gluu.co/ioh-204) | [Judith Kahrer](https://www.linkedin.com/in/judith-k-3269a6a9/) |
+| 203| [We Solved Identity. Then We Hired Agents](https://gluu.co/ioh-203) | [Steve Tout](https://www.linkedin.com/in/stevetout/) |
 | 202| [When Identity Isn't Enough: Securing AI Agents at Runtime](https://gluu.co/ioh-202) | [Roshan Shaik](https://www.linkedin.com/in/roshanshaik/) |
 | 201| [AI Agents Need Intent, Not Roles: Introducing IBAC ](https://gluu.co/ioh-201) | [Yash Prakash](https://www.linkedin.com/in/yash-prakash-7392664/) |
 | 200| [Why Agentic AI Forces a Rethink of Least Privilege](https://gluu.co/ioh-200) | [Eric Olden](https://www.linkedin.com/in/boughtnotsold/) |
