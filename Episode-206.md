@@ -10,7 +10,7 @@
 
 ## Description 
 
-Most money is fungible, almost by definition. But what happens when digital money like Bitcoin starts carrying identity, reputation, provenance, and policy with it? This episode explores that collision and why the future of commerce may depend on making money smarter without making it less useful. If money becomes non-fungible, the implications extend far beyond payments, reshaping how we think about identity, privacy, surveillance, security, and individual autonomy.
+Most money is fungible--in the past, one would say this was true by definition. But what happens when digital money like Bitcoin starts carrying identity, reputation, provenance, and policy with it? This episode explores that collision and why the future of commerce may depend on making money smarter without making it less useful. If money becomes non-fungible, the implications extend far beyond payments, reshaping how we think about identity, privacy, surveillance, security, and individual autonomy.
 
 ## Homework 
 
