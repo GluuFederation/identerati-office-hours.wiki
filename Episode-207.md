@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7473855959300222977)
+* [Youtube Video](https://www.youtube.com/live/HlReqCO7ae8)
 
 ## Description 
 
