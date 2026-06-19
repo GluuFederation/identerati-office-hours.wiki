@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7473556905626394624)
+* [Youtube Video](https://www.youtube.com/live/UTakt14XlBM?si=IviogPpzyhNRFNyS)
 
 ## Description 
 
@@ -24,4 +24,4 @@ AI agents authenticate with valid credentials, pass MFA, and then commit fraud â
 
 ## Livestream Audio Archive
 
-[here](https://drive.google.com/file/d/1LnJF5OGlarJW8P_swk9WQlQBYMOn8pzj)
+[Will be here](.)
