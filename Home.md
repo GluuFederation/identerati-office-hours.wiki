@@ -7,6 +7,8 @@ Welcome to the Identerati Office Hours Wiki!
 []()
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 207| [Agent Trust Registries](https://gluu.co/ioh-207) | [Eleanor Hayes Meritt](https://www.linkedin.com/in/eleanormeritt/) |
+| 206| [Non Fungible Bitcoin](https://gluu.co/ioh-206) | [David Birch](https://www.linkedin.com/in/dgwbirch/) |
 | 205| [The Authentic Identity Challenge](https://gluu.co/ioh-205) | [Neda Eskandari](https://www.linkedin.com/in/neda-eskandari/) |
 | 204| [OAuth Client Challenge Protocol](https://gluu.co/ioh-204) | [Judith Kahrer](https://www.linkedin.com/in/judith-k-3269a6a9/) |
 | 203| [We Solved Identity. Then We Hired Agents](https://gluu.co/ioh-203) | [Steve Tout](https://www.linkedin.com/in/stevetout/) |
