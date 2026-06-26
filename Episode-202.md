@@ -20,7 +20,7 @@ AI agents authenticate with valid credentials, pass MFA, and then commit fraud �
 
 ## Takeaways 
 
-* ⚡ OAuth tokens and API keys are now high-value resources. AI agents can't be trusted to use them properly. So it's best to just replace their tokens with internal tokens without them knowing. 
+* ⚡ OAuth tokens and API keys are now high-value resources. AI agents can't be trusted to use them properly. So one strategy is to just replace their tokens with internal tokens without them knowing. However, it raises some interesting trust model questions in the applications. If the applications don't care about the contents of the JWTs, it's fine. But what if the application does care about the contents of the token, e.g. the issuer and claims?
 
 * ⚡ Runtime behavior analysis is a good idea. By having a baseline, anomaly detection can stop abuse even when authentication and authorization technically succeed.
 
