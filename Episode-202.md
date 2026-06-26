@@ -20,7 +20,15 @@ AI agents authenticate with valid credentials, pass MFA, and then commit fraud �
 
 ## Takeaways 
 
-* 
+* ⚡ OAuth tokens and API keys are now high-value resources. AI agents can't be trusted to use them properly. So it's best to just replace their tokens with internal tokens without them knowing. 
+
+* ⚡ Runtime behavior analysis is a good idea. By having a baseline, anomaly detection can stop abuse even when authentication and authorization technically succeed.
+
+* ⚡ Agent governance needs inventory plus policy. Register the agent, understand its model, version, permissions, destinations, and then enforce policy inline as it acts.
+
+* ⚡ Expressing the authorization policies is still a challenge. An AI can convert an English language prompt into Rego, but an AI can't then also check if the Rego policy is right. 
+
+* ⚡ OAuth + SPIFFE can work for agent identity. 
 
 ## Livestream Audio Archive
 
