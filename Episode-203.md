@@ -23,7 +23,13 @@ Opinion](https://www.cio.com/article/4170235/the-death-of-identity-as-we-know-it
 
 ## Takeaways 
 
-- 
+* ⚡ AuthR = Authorship Representation. It indicates a challenge when there are multiple principals--agents, humans, organizations--and it may be hard to determine which originates the original agentic action. 
+
+* ⚡ Steve argues "Intent" may be the new perimeter. Eve Maler, Nick Gamb, Dick Hardt, Karl McGuinness agree that "intent" is an important part of agentic authorization. 
+
+* ⚡ Agent governance has to move into runtime. AuthR’s bet is that agentic systems need embedded governance for intent, scope, provenance, drift, and revocation—not just more attributes bolted onto OAuth.
+
+* ⚡ Agentic security is embryonic. What is the right identifier for agents and sub-agents? What credentials should agents use for authentication? What claims are needed to describe agents? Do agents attest or register? How are agents discovered? What tokens are issued to agents? What flows are used to obtain those tokens? How do we write the authz policies absed on those tokens? How do we govern--manage risk, and hold entities accountable? And there are a myriad more questions... so much of this is unknown right now. 
 
 ## Livestream Audio Archive
 
