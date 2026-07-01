@@ -31,6 +31,7 @@ Opinion](https://www.cio.com/article/4170235/the-death-of-identity-as-we-know-it
 
 * ⚡ Agentic security is embryonic. What is the right identifier for agents and sub-agents? What credentials should agents use for authentication? What claims are needed to describe agents? Do agents attest or register? How are agents discovered? What tokens are issued to agents? What flows are used to obtain those tokens? How do we write the authz policies absed on those tokens? How do we govern--manage risk, and hold entities accountable? And there are a myriad more questions... so much of this is unknown right now. 
 
-## Livestream Audio Archive
+## Livestream Archive
 
-[Will be here](.)
+* [audio](https://drive.google.com/file/d/1M0W5gpA94ZVE3zY61UOIm5nOYuNBNABe/view?usp=drive_link)
+* [transcript](https://github.com/user-attachments/files/29561048/episode-203_-we-solved-identity.-then-we-hired-agents.-Jun-30-2026-restream.txt)
