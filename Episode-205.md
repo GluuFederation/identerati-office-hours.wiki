@@ -22,8 +22,17 @@ Deepfakes are getting better. Are our identity defenses keeping up? In this epis
 
 ## Takeaways 
 
-* 
+* ⚡  **Authentic identity is layered.** PAD covers physical presentation attacks, while deepfakes and injection attacks are digital threats; they need different controls. 
+
+* ⚡ **Certifications are necessary but not sufficient.** They show minimum conformance, while head-to-head tests like DHS RIVR show comparative performance. 
+
+* ⚡ **Deepfakes are outrunning standards.** PAD standards are mature, but deepfake standards and benchmarks are still catching up to fast-moving AI attacks. 
+
+* ⚡ **Buyers need to interrogate vendors.** Ask how often models are updated, how systems are trained, and how diverse the benchmarks are. 
+
+* ⚡ **Passive liveness can improve usability.** A strong passive system can reduce friction, especially for older users, while still performing well if properly designed and benchmarked. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+* [Audio](.)
+* [Transcript](https://github.com/user-attachments/files/29763185/episode-205_-the-authentic-identity-challenge-Jul-07-2026-restream.txt)
