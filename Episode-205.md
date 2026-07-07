@@ -22,7 +22,7 @@ Deepfakes are getting better. Are our identity defenses keeping up? In this epis
 
 ## Takeaways 
 
-* ⚡  **Authentic identity is layered.** PAD covers physical presentation attacks, while deepfakes and injection attacks are digital threats; they need different controls. 
+* ⚡  **Authentic identity is layered.** Presentation Attack Detection ("PAD") covers physical presentation attacks (e.g. a mask), while deepfakes and injection attacks are digital threats; they need different controls. Deepfake attacks are about the media itself (e.g. image manipulation). Injection attacks are about how the media gets into the identity system, e.g. inject a pre-recorded video.
 
 * ⚡ **Certifications are necessary but not sufficient.** They show minimum conformance, while head-to-head tests like DHS RIVR show comparative performance. 
 
