@@ -18,8 +18,15 @@ Most money is fungible--in the past, one would say this was true by definition. 
 
 ## Takeaways 
 
-* 
+* ⚡ Fungibility means interchangeability. Dollars are fungible because any $10 bill can satisfy a $10 obligation. Non-fungible assets are unique--a stolen painting is returned to the family generations later.
+
+* ⚡ Bitcoin behaves more like property than money. Dave’s core claim was that Bitcoin is not truly fungible: its provenance can matter, and that makes it closer to a unique property asset than interchangeable money.
+
+* ⚡ Digital assets may force law to recognize a new property category. Dave framed crypto assets as potentially “things in wallets”: assets controlled by possession of private keys, distinct from traditional physical property or contractual claims.
+
+* ⚡ Stablecoins may matter more than cryptocurrency itself. Dave was skeptical that cryptocurrency is necessarily the future of money, but argued that stablecoins are likely the practical starting point for new digital financial rails.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+* [Audio](https://drive.google.com/file/d/1MEs6yc9np5a2Qvei2iyuhqD0vXlKwAsU/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/29857913/episode-206_-non-fungible-bitcoin-Jul-09-2026-restream.txt)
