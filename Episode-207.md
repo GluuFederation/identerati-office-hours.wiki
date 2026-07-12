@@ -7,6 +7,7 @@
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
+* [Short](.)
 
 ## Description 
 
@@ -23,6 +24,7 @@ Can a computer prove something is unquestionably true? In this episode, we discu
 * ⚡ 
 * ⚡ 
 
-## Livestream Audio Archive
+## Livestream Archive
 
-[Will be Here](.)
+* [Audio](.)
+* [Transcript](.)
