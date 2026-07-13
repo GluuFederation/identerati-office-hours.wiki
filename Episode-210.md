@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7482543284532293632)
+* [Youtube Video](https://www.youtube.com/live/A2qPvcq9pqY)
 
 ## Description 
 
@@ -16,10 +16,14 @@ AI agents increasingly delegate work across chains of agents and tools—but tod
 
 * OAuth Draft: [Attenuating Authorization Tokens for Agentic Delegation Chains](https://datatracker.ietf.org/doc/draft-niyikiza-oauth-attenuating-agent-tokens/)
 
-## Takeaways 
+## Takeaways
 
-* 
+* ⚡
+* ⚡
+* ⚡
+* ⚡
 
-## Livestream Audio Archive
+## Livestream Archive
 
-[Will be Here](.)
+* [Audio](.)
+* [Transcript](.)
