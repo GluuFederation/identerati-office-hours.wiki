@@ -1,27 +1,30 @@
 ## Title:
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), .
+* Guest: [...](.)
 
 ## Channels
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
+* [Short](.)
 
-## Description 
+## Description
 
-Coming Soon
+...
 
-## Homework 
+## Homework
 
-* 
+*[...](.)
 
-* 
+## Takeaways
 
-## Takeaways 
+* ⚡
+* ⚡
+* ⚡
+* ⚡
 
-* 
+## Livestream Archive
 
-## Livestream Audio Archive
-
-[Will be Here](.)
+* [Audio](.)
+* [Transcript](.)
