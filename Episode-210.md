@@ -1,7 +1,7 @@
 ## Title: Attenuating Agentic Delegation Tokens
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Niki](https://www.linkedin.com/in/niki-aimable/)](https://www.linkedin.com/in/niki-aimable/), Security Engineering @Snap
+* Guest: [Aimable Niyikiza](https://www.linkedin.com/in/niki-aimable/)](https://www.linkedin.com/in/niki-aimable/), Security Engineering @Snap
 
 ## Channels
 
