@@ -1,4 +1,4 @@
-## Title: The Laws of AIdentity
+## Title: The 7 Laws of AIdentity
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Patrick Parker](https://www.linkedin.com/in/patrickparker/), Founder and CEO [EmpowerID](http://www.empowerid.com/)
