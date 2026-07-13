@@ -16,10 +16,14 @@ AI agents do more than present identity—they generate intent, delegate authori
 
 * Linkedin Article: [The Laws of AIdentity](https://www.linkedin.com/pulse/laws-aidentity-patrick-parker-zn9pe/)
 
-## Takeaways 
+## Takeaways
 
-* 
+* ⚡
+* ⚡
+* ⚡
+* ⚡
 
-## Livestream Audio Archive
+## Livestream Archive
 
-[Will be Here](.)
+* [Audio](.)
+* [Transcript](.)
