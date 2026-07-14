@@ -16,6 +16,7 @@ Can a computer prove something is unquestionably true? In this episode, we discu
 ## Homework 
 
 * [The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://a.co/d/019q3IcL)
+* [Lean FRO](https://lean-lang.org/fro/)
 
 ### Lean in the Real World
 
