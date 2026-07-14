@@ -3,6 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Identerati and legendary Product Manager
 
+<img width="1000" height="1500" alt="proof-in-code" src="https://github.com/user-attachments/assets/ff69d460-88af-422c-a396-e01a2ef3b66b" />
+
 ## Channels
 
 * [Linkedin Event](https://www.linkedin.com/events/7482202329719468032)
