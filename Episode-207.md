@@ -13,7 +13,7 @@
 
 ## Description 
 
-| <img width="200" alt="Book cover" src="https://github.com/user-attachments/assets/23502b06-998e-4eed-be87-beac2a318b20" /> | Can a computer prove something is unquestionably true? In this episode, we discuss Kevin Hartnett’s The Proof in the Code and the rise of Lean from a Microsoft Research project to a powerful tool for mathematics and AI. We explore how formal proofs could transform human–computer collaboration, software assurance, and our understanding of truth. |
+<img width="200" alt="Book cover" src="https://github.com/user-attachments/assets/23502b06-998e-4eed-be87-beac2a318b20" /> Can a computer prove something is unquestionably true? In this episode, we discuss Kevin Hartnett’s The Proof in the Code and the rise of Lean from a Microsoft Research project to a powerful tool for mathematics and AI. We explore how formal proofs could transform human–computer collaboration, software assurance, and our understanding of truth. 
 
 ## Homework 
 
