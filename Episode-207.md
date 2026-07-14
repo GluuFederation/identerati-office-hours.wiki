@@ -15,7 +15,8 @@ Can a computer prove something is unquestionably true? In this episode, we discu
 
 ## Homework 
 
-* [The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://a.co/d/019q3IcL)
+* [The Proof in the Code - Quanta Books](https://www.quantabooks.org/books/the-proof-in-the-code/)
+* Amazon Link: [The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://a.co/d/019q3IcL)
 * [Lean FRO](https://lean-lang.org/fro/)
 
 ### Lean in the Real World
@@ -24,6 +25,23 @@ Can a computer prove something is unquestionably true? In this episode, we discu
 * Microsoft: [Verifying Rust cryptography in SymCrypt, from standards to code](https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/)
 * Meta: [Teaching AI advanced mathematical reasoning](https://ai.meta.com/blog/ai-math-theorem-proving/), 2022 e.g. [Facebook Atlas](https://github.com/facebookresearch/atlas-lean)
 * Google AlphaProof: [AI achieves silver-medal standard solving International Mathematical Olympiad problems](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/)
+
+### Rohit's links
+* [Leanstral: Open-Source foundation for trustworthy vibe-coding | Mistral AI](https://mistral.ai/news/leanstral/)
+* [Pramaana Labs - AI That Proves Its Work](https://pramaanalabs.ai/)
+* [Math, Inc.](https://www.math.inc/)
+* [Axiom](https://axiommath.ai/)
+* [Harmonic](https://harmonic.fun/)
+* [sflean.group @ Mox SF, 1680 Mission St (ask for the door code in Discord) | sflean](https://sflean.group/)
+* [Mathematics from Scratch with Lean Kick-off - Google Slides](https://docs.google.com/presentation/d/1hX1fNA-IHYq_7TiLUSg80qGCMH9XgvGxzvIvOel1qoc/edit?slide=id.g385e9b2009c_0_50#slide=id.g385e9b2009c_0_50)
+[SFLean Mock Slides July 6 archive](https://sflean.group/files/2026-07-06-gerhard/sflean-mock-slides-july-6-archive.pdf)
+* [Sigil Logic](https://sigillogic.com/)
+* [(30) Archway Labs: About | LinkedIn](https://www.linkedin.com/company/archway-labs/about/)
+* [Archway — Formal verification for AI agents in enterprise code](https://archway-labs.ai/)
+* [Jane Street Blog - Formal methods and the future of programming](https://blog.janestreet.com/formal-methods-at-jane-street-index/)
+* [Kevin Hartnett](https://kevinstenhartnett.com/)
+* [Lean 4 Web](https://live.lean-lang.org/)
+* [Future of Mathematics Symposium - Stanford University](https://events.stanford.edu/event/future-of-mathematics-symposium)
 
 ## Takeaways 
 
