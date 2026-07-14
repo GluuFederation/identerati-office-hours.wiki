@@ -3,8 +3,6 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Identerati and legendary Product Manager
 
-
-
 ## Channels
 
 * [Linkedin Event](https://www.linkedin.com/events/7482202329719468032)
@@ -57,5 +55,5 @@
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1moDEYI7ebghKVywblTvhtUdntS2dPrva/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/30024132/episode-207_-book-club_-the-proof-in-the-code-Jul-14-2026-restream.txt)
