@@ -3,7 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Identerati and legendary Product Manager
 
-<img width=200 alt="Book Cover" src="https://github.com/user-attachments/assets/ff69d460-88af-422c-a396-e01a2ef3b66b" />
+
 
 ## Channels
 
@@ -13,7 +13,7 @@
 
 ## Description 
 
-Can a computer prove something is unquestionably true? In this episode, we discuss Kevin Hartnett’s The Proof in the Code and the rise of Lean from a Microsoft Research project to a powerful tool for mathematics and AI. We explore how formal proofs could transform human–computer collaboration, software assurance, and our understanding of truth.
+| Can a computer prove something is unquestionably true? In this episode, we discuss Kevin Hartnett’s The Proof in the Code and the rise of Lean from a Microsoft Research project to a powerful tool for mathematics and AI. We explore how formal proofs could transform human–computer collaboration, software assurance, and our understanding of truth. | <img width=200 alt="Book Cover" src="https://github.com/user-attachments/assets/ff69d460-88af-422c-a396-e01a2ef3b66b" /> |
 
 ## Homework 
 
