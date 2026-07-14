@@ -18,6 +18,7 @@ Can a computer prove something is unquestionably true? In this episode, we discu
 * [The Proof in the Code - Quanta Books](https://www.quantabooks.org/books/the-proof-in-the-code/)
 * Amazon Link: [The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://a.co/d/019q3IcL)
 * [Lean FRO](https://lean-lang.org/fro/)
+* [Kevin Hartnett](https://kevinstenhartnett.com/)
 
 ### Lean in the Real World
 
@@ -39,7 +40,6 @@ Can a computer prove something is unquestionably true? In this episode, we discu
 * [(30) Archway Labs: About | LinkedIn](https://www.linkedin.com/company/archway-labs/about/)
 * [Archway — Formal verification for AI agents in enterprise code](https://archway-labs.ai/)
 * [Jane Street Blog - Formal methods and the future of programming](https://blog.janestreet.com/formal-methods-at-jane-street-index/)
-* [Kevin Hartnett](https://kevinstenhartnett.com/)
 * [Lean 4 Web](https://live.lean-lang.org/)
 * [Future of Mathematics Symposium - Stanford University](https://events.stanford.edu/event/future-of-mathematics-symposium)
 
