@@ -15,10 +15,8 @@ Can a computer prove something is unquestionably true? In this episode, we discu
 
 ## Homework 
 
-* [The Proof in the Code - Quanta Books](https://www.quantabooks.org/books/the-proof-in-the-code/) by [Kevin Hartnett](https://kevinstenhartnett.com/)
-* Amazon Link: [The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://a.co/d/019q3IcL)
+* [The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://www.quantabooks.org/books/the-proof-in-the-code/) by [Kevin Hartnett](https://kevinstenhartnett.com/) published by Quanta Books, available on [Amazon](https://a.co/d/019q3IcL)
 * [Lean FRO](https://lean-lang.org/fro/)
-
 
 ### Lean in the Real World
 
