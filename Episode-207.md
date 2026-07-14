@@ -45,10 +45,15 @@
 
 ## Takeaways 
 
-* ⚡ 
-* ⚡ 
-* ⚡ 
-* ⚡ 
+* ⚡ Lean is moving from mathematical research into production software engineering. AWS uses Lean to specify and prove Cedar’s security properties before testing the production Rust implementation against the formal model, while Microsoft uses Lean and Aeneas to verify Rust cryptography that ships in Windows.
+
+* ⚡ Lean gives AI something ordinary language models lack: an objective definition of success. Meta’s HTPS and Google DeepMind’s AlphaProof search through proof steps and use Lean to determine whether the result is actually correct, turning theorem proving into a reinforcement-learning environment rather than a plausibility contest.
+
+* ⚡ Autoformalization may solve Lean’s biggest AI bottleneck: insufficient training data. DeepMind uses Gemini to translate informal problems into formal statements, while Meta’s ATLAS project is converting entire mathematics textbooks into a large, reusable Lean library—although the generated material still requires evaluation, curation and human review.
+
+* ⚡ Lean changes collaboration as much as it changes verification. Formalized results become reusable building blocks that humans and AI can inspect, combine and extend, making mathematics and verified software development operate more like open-source engineering around shared repositories such as Mathlib.
+
+* ⚡ Lean’s strategic importance is now clearer than its long-term economic model. Amazon, Microsoft, Meta and Google are deriving substantial value from Lean, strengthening the case for sustained industry funding—but the core ecosystem still needs a durable foundation, maintenance organization and post-FRO funding commitment.
 
 ## Livestream Archive
 
