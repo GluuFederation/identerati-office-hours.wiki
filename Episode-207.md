@@ -3,7 +3,7 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Identerati and legendary Product Manager
 
-<img alt="Book Cover" src="https://github.com/user-attachments/assets/ff69d460-88af-422c-a396-e01a2ef3b66b" />
+<img width=400 alt="Book Cover" src="https://github.com/user-attachments/assets/ff69d460-88af-422c-a396-e01a2ef3b66b" />
 
 ## Channels
 
