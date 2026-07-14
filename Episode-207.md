@@ -23,6 +23,7 @@ Can a computer prove something is unquestionably true? In this episode, we discu
 * Amazon: [Cedar](https://aws.amazon.com/blogs/opensource/lean-into-verified-software-development/), 2024
 * Microsoft: [Verifying Rust cryptography in SymCrypt, from standards to code](https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/)
 * Meta: [Teaching AI advanced mathematical reasoning](https://ai.meta.com/blog/ai-math-theorem-proving/), 2022 e.g. [Facebook Atlas](https://github.com/facebookresearch/atlas-lean)
+* Google: [AI achieves silver-medal standard solving International Mathematical Olympiad problems](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/)
 
 ## Takeaways 
 
