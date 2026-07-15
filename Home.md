@@ -7,6 +7,10 @@ Welcome to the Identerati Office Hours Wiki!
 []()
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 211| [Non-Human Identity Is the Dress Rehearsal for AI Agents](https://gluu.co/ioh-211) | [Robert Yu](https://www.linkedin.com/in/robert-yang-yu-38476350/) |
+| 210| [Attenuating Agentic Delegation Tokens](https://gluu.co/ioh-210) | [Aimable (Niki) Niyikiza](https://www.linkedin.com/in/yash-prakash-7392664/) |
+| 209| [The Laws of AIdentity](https://gluu.co/ioh-209) | [Patrick Parker](https://www.linkedin.com/in/patrickparker/) |
+| 208| [Proof of Continuity: From Capabilities to Continuous Authority](https://gluu.co/ioh-208) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) |
 | 207| [Agent Trust Registries](https://gluu.co/ioh-207) | [Eleanor Hayes Meritt](https://www.linkedin.com/in/eleanormeritt/) |
 | 206| [Non Fungible Bitcoin](https://gluu.co/ioh-206) | [David Birch](https://www.linkedin.com/in/dgwbirch/) |
 | 205| [The Authentic Identity Challenge](https://gluu.co/ioh-205) | [Neda Eskandari](https://www.linkedin.com/in/neda-eskandari/) |
