@@ -1,7 +1,7 @@
 ## Title: Non-Human Identity Is the Dress Rehearsal for AI Agents
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Robert Yu](https://www.linkedin.com/in/robert-yang-yu-38476350/), Founder/CEO [IDYSSEUS] (https://idysseus.com/)
+* Guest: [Robert Yu](https://www.linkedin.com/in/robert-yang-yu-38476350/), Founder/CEO [IDYSSEUS](https://idysseus.com/)
 
 ## Channels
 
