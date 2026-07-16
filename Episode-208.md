@@ -38,11 +38,9 @@ In distributed systems and AI agent workflows, the next executor may not yet exi
 #### Equations
 * <img width="400" alt="208-1" src="https://github.com/user-attachments/assets/6ade8cb7-23fe-4fb6-90d0-9da54871a992" />
 
-* 
-<img width="400" alt="208-2" src="https://github.com/user-attachments/assets/fc59ea0c-4e95-41bc-bc1f-a389fee3abde" />
+* <img width="400" alt="208-2" src="https://github.com/user-attachments/assets/fc59ea0c-4e95-41bc-bc1f-a389fee3abde" />
 
-* 
-<img width="400" alt="208-3" src="https://github.com/user-attachments/assets/fa965b94-b66e-43a8-b684-de80378d6433" />
+* <img width="400" alt="208-3" src="https://github.com/user-attachments/assets/fa965b94-b66e-43a8-b684-de80378d6433" />
 
 
 ## Livestream Archive
