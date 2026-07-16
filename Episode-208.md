@@ -21,14 +21,29 @@ In distributed systems and AI agent workflows, the next executor may not yet exi
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ Possessing a token proves control, not causality. Proof-of-Continuity adds the missing temporal question: Is this action a valid continuation of the authority that initiated the execution?
 
-#### Diagrams from Gallo
+* ⚡ Authority must only shrink as execution progresses. Every hop must prove its relationship to the previous hop, and permissions removed earlier cannot be recombined or restored later.
+
+* ⚡ Continuity solves the “unknown next executor” problem. Instead of delegating authority to a future workload that may not yet exist, the successor proves its connection to the execution’s past.
+
+* ⚡ Lineage prevents an agent from combining unrelated tokens—or using its own ambient privileges—to turn one authorized task into a different, more powerful action.  This is particularly important for AI agents holding multiple authority sources. 
+
+* ⚡ The paper defines a security invariant, not yet a complete protocol. Practical adoption still requires cryptographic relationship proofs, revocation, branching execution, cross-domain semantic translation, and integration profiles for OAuth/JWT systems.
+
+#### Diagrams from Episode
 
 [208-diagrams-from-gallo.pdf](https://github.com/user-attachments/files/30090886/208-diagrams-from-gallo.pdf)
+
+#### Equations
+* <img width="835" height="218" alt="208-1" src="https://github.com/user-attachments/assets/6ade8cb7-23fe-4fb6-90d0-9da54871a992" />
+
+* 
+<img width="1336" height="287" alt="208-2" src="https://github.com/user-attachments/assets/fc59ea0c-4e95-41bc-bc1f-a389fee3abde" />
+
+* 
+<img width="1075" height="412" alt="208-3" src="https://github.com/user-attachments/assets/fa965b94-b66e-43a8-b684-de80378d6433" />
+
 
 ## Livestream Archive
 
