@@ -26,6 +26,10 @@ In distributed systems and AI agent workflows, the next executor may not yet exi
 * ⚡
 * ⚡
 
+* Diagrams from Gallo
+
+[208-diagrams-from-gallo.pdf](https://github.com/user-attachments/files/30090886/208-diagrams-from-gallo.pdf)
+
 ## Livestream Archive
 
 * [Audio](.)
