@@ -17,6 +17,7 @@ In distributed systems and AI agent workflows, the next executor may not yet exi
 
 * WhitePaper [Proof-of-Continuity: A Temporal Model for Authority Propagation in Distributed Systems and AI Agents](https://arxiv.org/abs/2607.08906)
 * Linkedin Post [Cloud-native AI agent security](https://www.linkedin.com/posts/nicolagallo83_cloud-native-ai-agent-security-imagine-activity-7482347743152353281-VJgP)
+* [Why PIC](https://www.pic-protocol.org/why-pic/)
 
 ## Takeaways
 
