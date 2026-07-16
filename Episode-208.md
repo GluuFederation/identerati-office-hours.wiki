@@ -47,4 +47,4 @@ In distributed systems and AI agent workflows, the next executor may not yet exi
 
 * [Audio](https://drive.google.com/file/d/1hvkbxGiE9Puxi9cvLR0j22F60XmCfnYH/view?usp=drive_link)
 * [Transcript](https://github.com/user-attachments/files/30094776/episode-208_-proof-of-continuity_-from-capabilities-to-continuous-authority-Jul-16-2026-restream.txt)
-[episode-208_-proof-of-continuity_-from-capabilities-to-continuous-authority-Jul-16-2026-restream.txt](https://github.com/user-attachments/files/30094776/episode-208_-proof-of-continuity_-from-capabilities-to-continuous-authority-Jul-16-2026-restream.txt)
+
