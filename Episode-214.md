@@ -1,7 +1,7 @@
-## Title:
+## Title: How Enterprises Can Get the Most Out of Identity Solution Providers
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), .
+* Guest: [Paul Lanzi](https://www.linkedin.com/in/planzi), Founder & Principal Consultant of IDenovate 
 
 ## Channels
 
@@ -10,18 +10,20 @@
 
 ## Description 
 
-Coming Soon
+Celebrate! You (or maybe your boss) has found THE killer identity startup -- it solves a long-standing problem in your Enterprise Identity ecosystem and they're eager to deploy a free Proof of Concept tenant for you. Smooth sailing ahead… right? In this session, we'll give you 8 actionable tips for how you, Enterprise Identity practitioner, can get the most out of working with identity solution providers, from micro-sized startups to macro-sized Microsofts. If you've ever felt like you and your identity solution provider are in different orbits, this session is for you. We'll talk about achieving mutually beneficial outcomes -- meeting your business goals and theirs. Peek behind the curtain on what drives identity solution makers -- and derisk those POCs so they don't turn into a Piece of Crap!
 
 ## Homework 
 
-* 
+* No Homework this week! Just tune in for the conversation! 
 
-* 
+## Takeaways
 
-## Takeaways 
+* ⚡
+* ⚡
+* ⚡
+* ⚡
 
-* 
+## Livestream Archive
 
-## Livestream Audio Archive
-
-[Will be Here](.)
+* [Audio](.)
+* [Transcript](.)
