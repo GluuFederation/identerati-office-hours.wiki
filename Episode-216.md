@@ -1,7 +1,7 @@
 ## Title:
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), .
+* Guest: [Richard Kersey](https://www.linkedin.com/in/richardkersey), Founder of [Chirpper](https://chirpper.com/), an invite-only social network built around a novel trust architecture.
 
 ## Channels
 
