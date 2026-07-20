@@ -1,4 +1,4 @@
-## Title: How Enterprises Can Get the Most Out of Identity Solution Providers
+## Title: Get the Most Out of Identity Solution Providers
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Paul Lanzi](https://www.linkedin.com/in/planzi), Founder & Principal Consultant of IDenovate 
