@@ -10,18 +10,26 @@
 
 ## Description 
 
-Coming Soon
+As organizations rush to deploy "Know Your Agent" (KYA) registries and traditional enterprise identity metrics to manage agentic AI, they are hitting an architectural wall. This session breaks down why registration-time verification and reactive, runtime detection filters are a structural trap. Richard will discuss why agentic AI forces a shift from human identity verification to decentralized accountability, and how engineering leaders can build a "TrustChain" using social lineage to secure automated networks without compromising anonymity.
 
 ## Homework 
 
-* 
+* Written Interview on Identity & Bot Registries: https://techround.co.uk/interviews/richard-kersey-founder-chirpper/
 
-* 
+* Analysis on Privacy & Automated Surveillance Risk: https://cybernews.com/privacy/age-tokens-privacy-surveillance-risk/
+
+* Video Podcast Interview (Dynamic Q&A Context): https://www.youtube.com/watch?v=zVrgz7fvI5E
+
+* Platform Architecture Context: https://chirpper.com/blog
 
 ## Takeaways 
 
-* 
+* ⚡ 
+* ⚡ 
+* ⚡ 
+* ⚡ 
 
-## Livestream Audio Archive
+## Livestream Archive
 
-[Will be Here](.)
+* [Audio](.)
+* [Transcript](.)
