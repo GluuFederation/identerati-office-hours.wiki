@@ -18,12 +18,13 @@ AI agents do more than present identity—they generate intent, delegate authori
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ Split actors first. Without distinct identities for the human, agent, authorizer, credential holder, and executor, neither accountability nor precise authorization is possible.
+* ⚡ Authorize the verb, not just the noun. An agent’s specific intent emerges after delegation, so material actions must be evaluated when generated.
+* ⚡ A gateway is only one control point. Continuous authorization must extend through discovery, invocation, credential use, execution, and outcome.
+* ⚡ Agents should receive results, not credentials. Brokered execution can preserve delegated authority while keeping OAuth tokens and secrets outside the agent.
+* ⚡ The laws can become enterprise risk controls. Capability metadata can connect agent operations to risk classification, segregation of duties, reporting, and GovOps metrics.
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1NgiYWtH-3JEyjyZnlyRDnZpWSdOZF14e/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/30241039/episode-209_-the-7-laws-of-aidentity-Jul-21-2026-restream.txt)
