@@ -19,7 +19,7 @@ AI agents do more than present identity—they generate intent, delegate authori
 
 ## Takeaways
 
-* ⚡ Without distinct identities for the human, agent, authorizer, credential holder, and executor, neither accountability nor precise authorization is possible.
+* ⚡ Without distinct identities for the human, agent, authorizer, credential holder, and executor, accountability is impossible.
 * ⚡ An agent’s specific intent emerges after delegation, so material actions must be evaluated when generated.
 * ⚡ A gateway is only one control point. Continuous authorization must extend through discovery, invocation, credential use, execution, and outcome.
 * ⚡ Agents should receive results, not credentials. Brokered execution can preserve delegated authority while keeping OAuth tokens and secrets outside the agent.
