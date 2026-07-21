@@ -15,6 +15,7 @@ AI agents do more than present identity—they generate intent, delegate authori
 ## Homework 
 
 * Linkedin Article: [The Laws of AIdentity](https://www.linkedin.com/pulse/laws-aidentity-patrick-parker-zn9pe/)
+* WSJ Video: [We Let AI Run a Vending Machine. It Lost All the Money.](https://youtu.be/SpPhm7S9vsQ?si=j3MWaDW4KzxuE--O)
 
 ## Takeaways
 
