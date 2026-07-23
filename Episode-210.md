@@ -18,12 +18,15 @@ AI agents increasingly delegate work across chains of agents and tools—but tod
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ Attenuation is not automatically least privilege. Two individually narrowed tokens can potentially be recombined to recreate dangerous authority. AAT therefore depends on each invocation being tied to one task-specific, traceable delegation chain.
+
+* ⚡ AAT prioritizes provability over policy expressiveness. Instead of embedding a general-purpose policy language, the proposal uses a small set of structurally comparable constraints so a verifier can prove that every delegation becomes narrower.
+
+* ⚡ Offline verification is the feature—and the tradeoff. Agents can derive and verify delegated authority without returning to the authorization server, but revocation becomes harder. The current answer is primarily short-lived tokens, which may still be inadequate for one-time actions such as wire transfers.
+
+* ⚡ The architecture fits distributed agents better than agents sharing one process. Each sub-agent should control its own key pair, but proof of possession means little when every agent can read the same process memory. Ephemeral agent identity and accountability remain unresolved implementation questions.
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1ShzE6kry9zeRvKcHAX3hj2can1j7sO3O/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/30318958/episode-210_-attenuating-agentic-delegation-tokens-Jul-23-2026-restream.txt)
