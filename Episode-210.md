@@ -15,6 +15,7 @@ AI agents increasingly delegate work across chains of agents and tools—but tod
 ## Homework 
 
 * OAuth Draft: [Attenuating Authorization Tokens for Agentic Delegation Chains](https://datatracker.ietf.org/doc/draft-niyikiza-oauth-attenuating-agent-tokens/)
+* [Tenuo](https://tenuo.ai/)
 
 ## Takeaways
 
