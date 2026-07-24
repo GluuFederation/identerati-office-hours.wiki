@@ -10,7 +10,9 @@
 
 ## Description 
 
-As organizations rush toward AI agents, many still lack visibility and governance over the non-human identities (NHIs) they already depend on. Service accounts, tokens, and workload identities now outnumber human users by as much as 100:1, yet many remain unowned, over-privileged, and unmanaged. This episode explores why NHIs are the “dress rehearsal” for agent identity governance and how the same challenges—discovery, ownership, least privilege, and lifecycle management—become even more complex when dealing with autonomous, non-deterministic AI agents. The key takeaway: if an organization cannot govern a service account today, it will struggle to govern an AI agent tomorrow.
+Every identity team is racing toward AI agents, but most can't yet answer a simpler question: can they see and
+govern the non-human identities they already have? Service accounts, tokens, and workload identities already
+outnumber humans by as much as 100 to 1, and most sit ungoverned, unowned, and unmeasured. This episode argues that non-human identity is the dress rehearsal for agent identity — the discovery, ownership, least-privilege, and lifecycle problems agents will force on us are the same ones NHIs have exposed for years, only harder, because an agent's behavior is non-deterministic and its footprint is often ephemeral. The through-line: if you can't govern a service account today, you won't govern an agent tomorrow.
 
 ## Homework 
 
