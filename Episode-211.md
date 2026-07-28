@@ -24,12 +24,17 @@ outnumber humans by as much as 100 to 1, and most sit ungoverned, unowned, and u
 
 ## Takeaways 
 
-* ⚡ 
-* ⚡ 
-* ⚡ 
-* ⚡ 
+* ⚡ There are four types of agents: (1) task-bound utility agents, (2) autonomous agents, (3) unsanctioned “shadow AI”, and (4) AI features embedded inside SaaS platforms. 
+
+* ⚡ Reasoning is non-deterministic, but execution is finite. Downstream agent gateway, MCP tools, and enterprise assets—are still deterministic and usually rely on traditional non-human identities and credentials.
+
+* ⚡ Robert asserts that an NHI inventory is a prerequisite for agent governance. His central argument was that organizations must inventory, classify, and remediate both non-human identities and their entitlements before deploying agents at scale. Otherwise, they cannot reliably revoke credentials, certify access, or understand the potential blast radius.
+
+* ⚡ Mike asserts that identities--human, software, organizational--are a requirement for an action on a resource, i.e. a capability. How humans and software entities register and get identities is out of scope. For authz, all we need are tokens asserting these claims signed by a trusted issuer. 
+
+* ⚡ Agent authorization requires more than identifying the principal. Robert argued that an agent gateway should evaluate intent, business scope, risk, identity relationships, entitlements, and domain-specific transaction rules—then issue a narrowly scoped, ephemeral token for execution.
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/13-z5CIoYHjR-I5SjdewABP3ISh1-dGjm/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/30477066/episode-211_-nhi-is-the-dress-rehearsal-for-ai-agents-Jul-28-2026-restream.txt)
