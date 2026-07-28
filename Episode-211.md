@@ -32,7 +32,7 @@ outnumber humans by as much as 100 to 1, and most sit ungoverned, unowned, and u
 
 * ⚡ Mike asserts that for authz, all we need are attestations and assertions from trusted issuers, and policies about what capabilities they unlock. All the related identities--human, software, organizational--are needed for accountability if something goes wrong. 
 
-* ⚡ Agent authorization requires more than identifying the principal. Robert argued that an agent gateway should evaluate intent, business scope, risk, identity relationships, entitlements, and domain-specific transaction rules—then issue a narrowly scoped, ephemeral token for execution.
+* ⚡ Agent authorization requires more than identifying the principal. Robert argued that an agent gateway should evaluate intent, business scope, risk, identity relationships, entitlements, and domain-specific transaction rules—then issue a narrowly scoped, ephemeral token for execution. Sort of like the OAuth Transaction Token Draft, see: https://gluu.co/trat
 
 ## Livestream Archive
 
