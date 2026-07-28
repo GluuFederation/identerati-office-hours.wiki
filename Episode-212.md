@@ -5,23 +5,29 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7487965434458152960)
+* [Youtube Video](https://www.youtube.com/live/BCribpdAq_Y?si=53ZMnNs5wvM1fJIB)
 
 ## Description 
 
-Coming Soon
+Fresh off 2026-07-28 MCP spec release, there's no better time to zoom in on MCP authorization. This session focuses on how auth has grown up in the new spec. Authorization now sits cleanly on OAuth 2.1 and OpenID Connect, with hardened issuer and token validation, plus cleaner client registration and a stable Enterprise-Managed Authorization extension that eases the repeated consent prompts in enterprise deployments. From there we get honest about what is still unsolved, where agent and human identity blur, how least privilege holds up in a stateless world, and what identity teams should migrate first.
 
 ## Homework 
 
-* 
+* MCP SDK betas for 2026-07-28 to see how the new spec lands in the SDKs. - https://blog.modelcontextprotocol.io/posts/sdk-betas-2026-07-28/
 
-* 
+* Why MCP Security Matters: The New Attack Surface of Agentic AI for the threat framing behind why auth matters here. - https://medium.com/@ayshsandu/why-mcp-security-matters-the-new-attack-surface-of-agentic-ai-9fd3bd2aec92
 
-## Takeaways 
+* The Evolution of MCP Auth: Every Spec, Every Lesson, 2024-11-05 to 2026-07-28 for the full arc of how the authorization model got here. - https://medium.com/@ayshsandu/the-evolution-of-mcp-auth-every-spec-every-lesson-2024-11-05-2026-07-28-draft-e3f165a12fdb
 
-* 
+## Takeaways
 
-## Livestream Audio Archive
+* ⚡
+* ⚡
+* ⚡
+* ⚡
 
-[Will be Here](.)
+## Livestream Archive
+
+* [Audio](.)
+* [Transcript](.)
