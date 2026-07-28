@@ -30,7 +30,7 @@ outnumber humans by as much as 100 to 1, and most sit ungoverned, unowned, and u
 
 * ⚡ Robert asserts that an NHI inventory is a prerequisite for agent governance. His central argument was that organizations must inventory, classify, and remediate both non-human identities and their entitlements before deploying agents at scale. Otherwise, they cannot reliably revoke credentials, certify access, or understand the potential blast radius.
 
-* ⚡ Mike asserts that identities--human, software, organizational--are a requirement for an action on a resource, i.e. a capability. How humans and software entities register and get identities is out of scope. For authz, all we need are tokens asserting these claims signed by a trusted issuer. 
+* ⚡ Mike asserts that identities--human, software, organizational--are a requirement for an action on a resource, i.e. a capability.  For authz, all we need are attestations and assertions from trusted issuers.
 
 * ⚡ Agent authorization requires more than identifying the principal. Robert argued that an agent gateway should evaluate intent, business scope, risk, identity relationships, entitlements, and domain-specific transaction rules—then issue a narrowly scoped, ephemeral token for execution.
 
