@@ -20,6 +20,8 @@ Fresh off 2026-07-28 MCP spec release, there's no better time to zoom in on MCP 
 
 * The Evolution of MCP Auth: Every Spec, Every Lesson, 2024-11-05 to 2026-07-28 for the full arc of how the authorization model got here. - https://medium.com/@ayshsandu/the-evolution-of-mcp-auth-every-spec-every-lesson-2024-11-05-2026-07-28-draft-e3f165a12fdb
 
+* [New MCP specification addresses the main barrier to enterprise adoption](https://arstechnica.com/ai/2026/07/with-a-stateless-makeover-new-mcp-spec-targets-enterprise-scale/)
+
 ## Takeaways
 
 * ⚡
