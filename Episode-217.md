@@ -14,7 +14,8 @@ Topics to cover: Adoption, Measurement, Recovery and migration, Residual threats
 
 ## Homework 
 
-* [Pass the Passkey: A Novel Attack Surface in Passwordless Authentication](https://unit42.paloaltonetworks.com/passwordless-authentication-security-risks/)
+* Article: [Pass the Passkey: A Novel Attack Surface in Passwordless Authentication](https://unit42.paloaltonetworks.com/passwordless-authentication-security-risks/)
+* Webinar: [The Great Authentication Bake-Off: Passkeys Edition](https://fidoalliance.org/event/sponsored-webinar-the-great-authentication-bake-off-passkeys-edition/)
 
 ## Takeaways
 
