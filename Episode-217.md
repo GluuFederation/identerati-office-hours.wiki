@@ -16,10 +16,14 @@ Topics to cover: Adoption, Measurement, Recovery and migration, Residual threats
 
 * [Pass the Passkey: A Novel Attack Surface in Passwordless Authentication](https://unit42.paloaltonetworks.com/passwordless-authentication-security-risks/)
 
-## Takeaways 
+## Takeaways
 
-* 
+* ⚡
+* ⚡
+* ⚡
+* ⚡
 
-## Livestream Audio Archive
+## Livestream Archive
 
-[Will be Here](.)
+* [Audio](.)
+* [Transcript](.)
