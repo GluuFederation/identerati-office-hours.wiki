@@ -1,7 +1,7 @@
-## Title:
+## Title: 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), .
+* Guest:  [Rolf Lindemann](https://www.linkedin.com/in/rolf-lindemann-a0678248/), VP Products at [OneSpan](https://onespan.com)
 
 ## Channels
 
@@ -10,13 +10,11 @@
 
 ## Description 
 
-Coming Soon
+Topics to cover: Adoption, Measurement, Recovery and migration, Residual threats, Transaction security, Phishing-resistant accounts not only phishing resistant credentials, relationship to digital credentials!
 
 ## Homework 
 
-* 
-
-* 
+* [Pass the Passkey: A Novel Attack Surface in Passwordless Authentication](https://unit42.paloaltonetworks.com/passwordless-authentication-security-risks/)
 
 ## Takeaways 
 
