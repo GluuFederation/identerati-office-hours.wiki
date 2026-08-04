@@ -24,12 +24,13 @@ Fresh off 2026-07-28 MCP spec release, there's no better time to zoom in on MCP 
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ CIMD enables stateless client onboarding, but identifies a software class—not an individual agent instance.
+* ⚡ The new iss check reduces mix-up attacks, but protection depends on authorization servers actually returning it.
+* ⚡ Declaring application_type: native prevents CLI and desktop clients from being rejected for using localhost callbacks. 
+* ⚡ Stateless MCP removes fragile session binding, but host identity and instance-level revocation remain unfinished.
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1UHXWtb9o1M0FZibeGErhPE5y-Z9AgunS/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/30711883/episode-212_-mcp-auth-grows-up_-inside-the-2026-07-28-spec-Aug-04-2026-restream.txt)
+
