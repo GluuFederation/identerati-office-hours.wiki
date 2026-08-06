@@ -22,12 +22,15 @@ Since joining the CNCF, Cedar is evolving from an AWS-originated policy language
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ CNCF membership will help Cedar move beyond its AWS origins, but Amazon still provides the key leadership, and that's fine! Every open source project needs some organization or other group to drive it forward. 
+
+* ⚡ Analyzability is the differentiator, but are the tools up to the job? How can organizations turn formal reasoning into simple, “push-button” answers that ordinary developers and auditors can use without writing formal specifications.
+
+* ⚡ AI agents and MCP may become Cedar’s strongest adoption path. Cedar can derive schemas from MCP tool definitions, govern which tools agents may invoke, and formally identify whether an AI-generated policy change makes particular actions more or less permissive.
+
+* ⚡ Open source and community governance is a requirement for adoption, but it doesn't necessarily lead to adoption. Adoption requires canonical tools, packaging, tutorials, case studies, and community outreach. The CNCF provides some of the metaphorical lanes, but the project must still drive everything.
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1mEtQPz2NZ9v98pEcGQnW46QXmz6R5FeB/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/30803867/episode-213_-cncf-cedar-update-Aug-06-2026-restream.txt)
