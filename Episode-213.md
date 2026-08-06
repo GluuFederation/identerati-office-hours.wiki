@@ -16,6 +16,9 @@ Since joining the CNCF, Cedar is evolving from an AWS-originated policy language
 
 * [How we built Cedar: A verification-guided approach](https://www.amazon.science/publications/how-we-built-cedar-a-verification-guided-approach)
 * [Cedar: A new language for expressive, fast, safe, and analyzable authorization](https://www.amazon.science/publications/cedar-a-new-language-for-expressive-fast-safe-and-analyzable-authorization)
+* [Emina Torlak](https://www.linkedin.com/in/emina-torlak-00451013/) presentation at AWS ReInvent  [The Science behind the Cedar Policy Engine Design](https://www.youtube.com/watch?v=k6pPcnLuOXY&t=1779s) - 23 min video
+* [AWS re:Inforce 2025 - How MongoDB uses Cedar policy language for fine-grained authorization](https://youtu.be/Ui7cFy23Y9o?si=CSyMaoAKksBlq379)
+* Amazon Science Article (Background): [A gentle introduction to automated reasoning](https://www.amazon.science/blog/a-gentle-introduction-to-automated-reasoning)
 
 ## Takeaways
 
