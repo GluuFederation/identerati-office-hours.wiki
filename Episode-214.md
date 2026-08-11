@@ -14,9 +14,9 @@ Celebrate! You (or maybe your boss) has found THE killer identity startup -- it 
 
 ## Takeaways
 
-* ⚡ Define POC success before you start. Agree on what you are proving, including technical fit, support, roadmap, and the working relationship—not just “does the software run?”
+* ⚡ Define POC success and timeframe before you start. Agree on what you are proving, including technical fit, support, roadmap, and the working relationship—not just “does the software run?”
 
-* ⚡ Find the right enterprise champion. The best champion often sits between engineering and executive leadership—such as an enterprise, security, or system architect—with enough technical depth and organizational influence to move the deal forward.
+* ⚡ Find the right enterprise champion. The best champion often sits between engineering and executive leadership—such as an enterprise, security, or system architect—with enough technical depth, organizational influence and management bandwidth to move the deal forward.
 
 * ⚡ Understand what the other side values. Enterprises care about risk, features, price, and support. Startups may care enormously about references, case studies, logos, revenue timing, and proving themselves at enterprise scale. Better outcomes come when both sides understand those incentives.
 
