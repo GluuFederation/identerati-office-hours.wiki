@@ -13,7 +13,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 215| [Hold-Govops](.) | [.](.) |
 | 214| [Get the Most Out of Identity Solution Providers](https://gluu.co/ioh-214) | [Paul Lanzi](https://www.linkedin.com/in/planzi/) |
 | 213| [CNCF Cedar Update](https://gluu.co/ioh-213) | [John Kastner](https://www.linkedin.com/in/john-kastner-906378174/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |
-| 212| [.](https://gluu.co/ioh-212) | [.](.) |
+| 212| [MCP Auth Grows Up: Inside the 2026-07-28 Spec](https://gluu.co/ioh-212) | [Ayesha Dissanayaka](https://www.linkedin.com/in/ayeshadissanayaka/) |
 | 211| [Non-Human Identity Is the Dress Rehearsal for AI Agents](https://gluu.co/ioh-211) | [Robert Yu](https://www.linkedin.com/in/robert-yang-yu-38476350/) |
 | 210| [Attenuating Agentic Delegation Tokens](https://gluu.co/ioh-210) | [Aimable (Niki) Niyikiza](https://www.linkedin.com/in/yash-prakash-7392664/) |
 | 209| [The Laws of AIdentity](https://gluu.co/ioh-209) | [Patrick Parker](https://www.linkedin.com/in/patrickparker/) |
