@@ -25,5 +25,5 @@ Celebrate! You (or maybe your boss) has found THE killer identity startup -- it 
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/18kOpbq0q1Dw0Fr5_2rxqIgw6KRk43Phn/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/30949319/episode-214_-get-the-most-out-of-identity-solution-providers-Aug-11-2026-restream.txt)
