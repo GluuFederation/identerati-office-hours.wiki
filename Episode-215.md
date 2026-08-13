@@ -22,8 +22,6 @@ AWS’s new open source Dogwood project extends Cedar with temporal policies tha
 
 ## Takeaways 
 
-* ⚡ Dogwood adds time and history to authorization. Instead of evaluating one action at a time, policies can govern an agent’s entire trajectory—for example, limiting total spend across many transactions.
-
 * ⚡ Temporal policy makes the PDP stateful. Dogwood can maintain session or durable state, and AWS’s production implementation compiles Dogwood policies to SQL to leverage transactions, concurrency control, durability, and auditability.
 
 * ⚡ Dogwood trades some Cedar analyzability for expressiveness. Temporal logic, regex, macros, and other features expand what policies can express, while creating new challenges for formal reasoning and verification.
