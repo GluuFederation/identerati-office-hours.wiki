@@ -18,6 +18,8 @@ AWS’s new open source Dogwood project extends Cedar with temporal policies tha
 
 * [Dogwood Github](https://github.com/dogwood-policy/dogwood)
 
+* [Janssen Issue to Support Dogwood](https://github.com/JanssenProject/jans/issues/14736)
+
 ## Takeaways 
 
 TBD
