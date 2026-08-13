@@ -2,6 +2,7 @@ Welcome to the Identerati Office Hours Wiki!
 
 * [LinkedIn Home](https://www.linkedin.com/company/identerati-office-hours)
 * [YouTube Home](https://gluu.co/live)
+* [Spotify Home](https://gluu.co/ioh-spotify)
 
 ## Episodes
 []()
