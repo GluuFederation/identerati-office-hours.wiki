@@ -26,6 +26,6 @@ TBD
 
 ## Livestream Audio Archive
 
-* [Audio Will be Here](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/15TE2L5XpLJNCGTD82VXUynZz4ekDyn0E/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/31043696/episode-215_-cedar-gets-temporal_-meet-dogwood-Aug-13-2026-restream.txt)
 
