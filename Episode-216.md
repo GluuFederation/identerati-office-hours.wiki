@@ -24,12 +24,12 @@ How could social media networks do a better job at personal identification? How 
 
 ## Takeaways 
 
-* ⚡ 
-* ⚡ 
-* ⚡ 
-* ⚡ 
+* ⚡ Bot defenses are reactive. Adding registration friction hurts humans more than scalable bot farms.
+* ⚡ Accountability doesn’t require identity. Chirpper links reputation to who vouched for whom, creating two-way accountability.
+* ⚡ The real threat is coordinated bot networks. A single bot matters less than thousands acting together to manipulate a conversation.
+* ⚡ "TrustChain" trades friction for quality. Social lineage may preserve anonymity while making bad actors impose a cost on their sponsors.
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1ubCsV-K_ab6re43RGLktVoH-UUDpVv3S/view?usp=drive_link)
+* [episode-216_-why-_know-your-agent_-frameworks-fail-ai-security-Aug-18-2026-restream.txt](https://github.com/user-attachments/files/31191102/episode-216_-why-_know-your-agent_-frameworks-fail-ai-security-Aug-18-2026-restream.txt)
