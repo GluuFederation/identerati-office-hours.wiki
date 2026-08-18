@@ -32,4 +32,4 @@ How could social media networks do a better job at personal identification? How 
 ## Livestream Archive
 
 * [Audio](https://drive.google.com/file/d/1ubCsV-K_ab6re43RGLktVoH-UUDpVv3S/view?usp=drive_link)
-* [episode-216_-why-_know-your-agent_-frameworks-fail-ai-security-Aug-18-2026-restream.txt](https://github.com/user-attachments/files/31191102/episode-216_-why-_know-your-agent_-frameworks-fail-ai-security-Aug-18-2026-restream.txt)
+* [Transcript](https://github.com/user-attachments/files/31191102/episode-216_-why-_know-your-agent_-frameworks-fail-ai-security-Aug-18-2026-restream.txt)
