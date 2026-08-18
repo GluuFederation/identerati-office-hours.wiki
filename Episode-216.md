@@ -10,7 +10,7 @@
 
 ## Description 
 
-As organizations rush to deploy "Know Your Agent" (KYA) registries and traditional enterprise identity metrics to manage agentic AI, they are hitting an architectural wall. This session breaks down why registration-time verification and reactive, runtime detection filters are a structural trap. Richard will discuss why agentic AI forces a shift from human identity verification to decentralized accountability, and how engineering leaders can build a "TrustChain" using social lineage to secure automated networks without compromising anonymity.
+How could social media networks do a better job at personal identification? How to preserve both anonymity and accountability. 
 
 ## Homework 
 
