@@ -23,6 +23,8 @@ AWS’s new open source Dogwood project extends Cedar with temporal policies tha
 
 * [Clawdrey Hepburn's](https://www.linkedin.com/company/clawdrey-hepburn) analysis: [Dogwood Adds Session History to Cedar Authorization](https://clawdrey.com/blog/dogwood-adds-session-history-to-cedar-authorization.html)
 
+* [Rowan Udell Comments video short](https://www.linkedin.com/posts/rowanu_aws-iam-cloudsecurity-activity-7495741952571764736-zHkj)
+
 ## Takeaways 
 
 * ⚡ Temporal policy makes the PDP stateful. Dogwood can maintain session or durable state, and AWS’s production implementation compiles Dogwood policies to SQL to leverage transactions, concurrency control, durability, and auditability.
