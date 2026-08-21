@@ -9,9 +9,9 @@ Welcome to the Identerati Office Hours Wiki!
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
 | 218| [Agent Trust Registries](https://gluu.co/ioh-218) | [Eleanor Hayes Meritt](https://www.linkedin.com/in/eleanormeritt/) |
-| 217| [Hold-Govops](.) | [.](.) |
+| 217| [5 billion passkeys. Are we done yet?](https://gluu.co/ioh-217) | [Rolf Linderman](https://www.linkedin.com/in/rolf-lindemann-a0678248/) |
 | 216| [Why "Know Your Agent" Frameworks Fail AI Security](https://gluu.co/ioh-216) | [Richard Kersey](https://www.linkedin.com/in/richardkersey/) |
-| 215| [Hold-Govops](.) | [.](.) |
+| 215| [Cedar Gets Temporal: Meet Dogwood](https://gluu.co/ioh-215) | [Marc Brooker](https://www.linkedin.com/in/marc-brooker-b431772b/) |
 | 214| [Get the Most Out of Identity Solution Providers](https://gluu.co/ioh-214) | [Paul Lanzi](https://www.linkedin.com/in/planzi/) |
 | 213| [CNCF Cedar Update](https://gluu.co/ioh-213) | [John Kastner](https://www.linkedin.com/in/john-kastner-906378174/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |
 | 212| [MCP Auth Grows Up: Inside the 2026-07-28 Spec](https://gluu.co/ioh-212) | [Ayesha Dissanayaka](https://www.linkedin.com/in/ayeshadissanayaka/) |
