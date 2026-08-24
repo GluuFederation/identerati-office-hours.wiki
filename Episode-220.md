@@ -6,14 +6,12 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7497775746959106048)
+* [Youtube Video](https://www.youtube.com/live/-tX_YeaxFMc)
 
 ## Description 
 
-Identity infrastructure answers who called. Agentic systems must also answer what was actually running.
-
-Imran Siddique, Chief Platform Officer at OPAQUE, will show how hardware attestation can verify an agent’s runtime state beyond tokens and audit logs. He’ll cover agentrust-io projects including TRACE, Agent Manifest, and Confidential MCP, plus real failure modes and the work’s direction within the Agentic AI Foundation.
+Identity infrastructure answers who called. Agentic systems must also answer what was actually running. Imran Siddique, Chief Platform Officer at OPAQUE, will show how hardware attestation can verify an agent’s runtime state beyond tokens and audit logs. He’ll cover agentrust-io projects including TRACE, Agent Manifest, and Confidential MCP, plus real failure modes and the work’s direction within the Agentic AI Foundation.
 
 ## Homework 
 
@@ -23,8 +21,13 @@ Imran Siddique, Chief Platform Officer at OPAQUE, will show how hardware attesta
 
 ## Takeaways 
 
-* 
+* ⚡ 
+* ⚡ 
+* ⚡ 
+* ⚡ 
+* ⚡ 
 
-## Livestream Audio Archive
+## Archive
 
-[Will be Here](.)
+* [audio](.)
+* [transcript](.)
