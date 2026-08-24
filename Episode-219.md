@@ -1,4 +1,4 @@
-## Title:
+## Title: Agentgateway: Keep Infrastructure Out of Your AI Agents
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Christian Posta](https://www.linkedin.com/in/ceposta/), Field CTO, [Solo.io](https://solo.io)
@@ -6,7 +6,7 @@
 ## Channels
 
 * [Linkedin Event](.)
-* [Youtube Video](.)
+* [Youtube Video](https://www.youtube.com/live/o4jcSuO2JNs)
 
 ## Description 
 
