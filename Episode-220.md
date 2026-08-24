@@ -11,7 +11,9 @@
 
 ## Description 
 
-Identity infrastructure answers one question well: who called. Agentic systems need a harder one answered: what was actually running when it called. An agent is not a single artifact. It is a model, a system prompt, a tool roster, memory, delegated credentials, and the code wrapped around all of it, and every one of those can change between the moment you authorize the agent and the moment it acts. Imran Siddique, Chief Platform Officer at OPAQUE, will walk through what the full trust surface of an agent looks like, why tokens and audit logs stop short of covering it, and how hardware attestation lets a third party verify what an agent was without having to trust the operator running it. He will show the open work he leads at agentrust-io: TRACE, a record format for runtime attestation evidence; Agent Manifest, which binds the ten artifacts that define an agent to hardware; and Confidential MCP, a gateway that evaluates Cedar authorization policies on every tool call inside a trusted execution environment. Expect concrete failure modes from shipped code, including a live bypass where fingerprinting a component by its manifest alone let a swapped payload through unchanged, plus where this work is heading inside the Agentic AI Foundation.
+Identity infrastructure answers who called. Agentic systems must also answer what was actually running.
+
+Imran Siddique, Chief Platform Officer at OPAQUE, will show how hardware attestation can verify an agent’s runtime state beyond tokens and audit logs. He’ll cover agentrust-io projects including TRACE, Agent Manifest, and Confidential MCP, plus real failure modes and the work’s direction within the Agentic AI Foundation.
 
 ## Homework 
 
