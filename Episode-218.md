@@ -27,8 +27,13 @@ Much work is required to institutionalize Trust Registries but the time to start
 
 ## Takeaways 
 
-* 
+* ⚡ Agent trust is contextual, not binary. The question is whether there is enough evidence to trust this agent for this action, right now.
+* ⚡ Accountability has to lead back to people and organizations. A registry should tell you who owns the agent, who built it, and who is responsible when something goes wrong.
+* ⚡ Attestation connects identity to the running agent. A registry entry alone is not enough; you need evidence that the software executing now is actually the registered agent.
+* ⚡ Capability, authorization, and intent are different. What an agent can do is not the same as what it may do or what it is trying to do now.
+* ⚡ Trust registries are evidence infrastructure. They feed identity, authorization, governance, and audit systems rather than replacing any of them.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+* [here](https://drive.google.com/file/d/1blZUB70Hd9gcogyOijheYVmveRXPfw2D/view?usp=drive_link)
+* [transcript](https://github.com/user-attachments/files/31435739/episode-218_-agent-trust-registries-Aug-25-2026-restream.txt)
