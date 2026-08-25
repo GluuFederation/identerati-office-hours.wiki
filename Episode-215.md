@@ -35,8 +35,7 @@ AWS’s new open source Dogwood project extends Cedar with temporal policies tha
 
 * ⚡ Policy governance becomes harder as policy languages get more powerful. The ultimate goal is still to answer simple questions—“Can my agent expose this data?”—with a crisp yes or no, even when many policies and engines are involved.
 
-## Non-analyzable use cases: 
-
+* ⚡ Three non-analyzable use cases:
 >(1) Account-scoped temporal rules (account lockout after 3 wrong tries, credential-change cooldown). These need IDP cluster session sharing or lockout is gone. 
 
 >(2) Instance-scoped history ("max N tool calls per conversation"). Here local state is correct if the agent restarts, the conversation is over anyway. This is Dogwood's stateful authorizer.
