@@ -35,13 +35,13 @@ AWS’s new open source Dogwood project extends Cedar with temporal policies tha
 
 * ⚡ Policy governance becomes harder as policy languages get more powerful. The ultimate goal is still to answer simple questions—“Can my agent expose this data?”—with a crisp yes or no, even when many policies and engines are involved.
 
-## Janssen Cedarling Team analysis
+## Non-analyzable use cases: 
 
->Account-scoped temporal rules (the Admin UI cases  lockout after 3 failures, reset rate limits, credential-change cooldown). These need server-authoritative history or they fail open  client-side state resets on a page refresh and the lockout is gone. But here's the thing @Yuriy Zabrovarnyy  spotted Dogwood lowers to plain Cedar and the temporal parts just become context.* values. So for this use case cedarling needs zero changes author in Dogwood, lower to plain Cedar at build time, Auth Server fills the context values from session infra (Mike's point  it already tracks this stuff),ike any other policy. No WASM bloat, no round trip,server stays source of truth.
+>(1) Account-scoped temporal rules (account lockout after 3 wrong tries, credential-change cooldown). These need IDP cluster session sharing or lockout is gone. 
 
->Instance-scoped history (the actual AWS agent case  "max N tool calls per conversation"). Here local state is correct if the agent restarts, the conversation is over anyway. This is tDogwood's stateful authorizer in cedarling makes sense  as a separate native-only experimental crate behind a bootstrap property, never in the default build.
+>(2) Instance-scoped history ("max N tool calls per conversation"). Here local state is correct if the agent restarts, the conversation is over anyway. This is Dogwood's stateful authorizer.
 
-> Computed providers (regex/rhai over request fieldd as context  they need a Dogwood runtime at evaltime, wherever evaluation happens. I think that's the "Dogwood-lite at the edge" idea, and it drags in the whole rhai/WASM-size question....
+>(3) Computed providers (regex/rhai over request field as context)
 
 
 ## Livestream Audio Archive
