@@ -9,6 +9,8 @@ Welcome to the Identerati Office Hours Wiki!
 []()
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|
+| 220| [Proof, Not Promises: Attesting What Your AI Agent Is](https://gluu.co/ioh-220) | [Imran Siddique](https://www.linkedin.com/in/imransiddique1986/) |
+| 219| [Agentgateway: Keep Infrastructure Out of Your AI Agents](https://gluu.co/ioh-219) | [Christian Posta](https://www.linkedin.com/in/ceposta/) |
 | 218| [Agent Trust Registries](https://gluu.co/ioh-218) | [Eleanor Hayes Meritt](https://www.linkedin.com/in/eleanormeritt/) |
 | 217| [5 billion passkeys. Are we done yet?](https://gluu.co/ioh-217) | [Rolf Linderman](https://www.linkedin.com/in/rolf-lindemann-a0678248/) |
 | 216| [Why "Know Your Agent" Frameworks Fail AI Security](https://gluu.co/ioh-216) | [Richard Kersey](https://www.linkedin.com/in/richardkersey/) |
