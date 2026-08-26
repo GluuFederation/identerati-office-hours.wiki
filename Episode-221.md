@@ -5,14 +5,16 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7498462448765677569)
+* [Youtube Video](https://www.youtube.com/live/toOrLRYg_nw)
 
 ## Description 
 
 AI agents are rapidly moving from assistants that generate suggestions to systems that can transact. That changes the security model: the important question is no longer just “What did the AI say?” but “What did the AI actually do, and was it allowed to do it?” Jimmy Mesta will explore what security looks like in an agentic world and the challenge of giving agents enough autonomy to be useful without giving them unlimited authority. Drawing on lessons from building AgentKeeper, Jimmy will discuss an action-centric approach to agent security including seeing what agents are doing in real time, evaluating actions in context, enforcing policy at the point of action, and maintaining the evidence needed to understand what happened. Jimmy will outline security needed in a world where autonomous agents are going to become a normal part of how organizations work.
 
 ## Homework 
+
+AgentKeeper Blogs: 
 
 * https://agentkeeper.dev/research/ai-agent-runtime-threat-model
 
@@ -22,7 +24,7 @@ AI agents are rapidly moving from assistants that generate suggestions to system
 
 ## Takeaways 
 
-* 
+TBD
 
 ## Livestream Audio Archive
 
