@@ -7,7 +7,8 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/7493364396576886784)
 * [Youtube Video](https://www.youtube.com/live/v98lD7YmYnk)
-* [Short](https://youtube.com/shorts/P5uBWyit3Hs)
+* [Short](https://youtube.com/shorts/P5uBWyit3Hs) - Safety v. Liveness
+* [Short](https://www.youtube.com/shorts/0I4kbgHR7dw) - Composition
 
 ## Description 
 
