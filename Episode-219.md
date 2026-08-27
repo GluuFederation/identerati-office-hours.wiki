@@ -21,8 +21,15 @@ The [Linux Foundation Agentic AI Foundation](https://aaif.io/) (AAIF) recently a
 
 ## Takeaways 
 
-* TBD
+* ⚡ You can’t govern what you can’t see. agentgateway first provides observability; authorization, quotas, tracing, and other controls follow.
+
+* ⚡ agentgateway is CEL-native, Cedar-compatible but not Cedar-integrated. CEL makes sense for gateway expressions and transformations. For HTTP, connect Cedar through ext_authz. For MCP, implement a Cedar-backed ExtMcp policy processor. The latter is particularly compelling because it gives Cedar access to the MCP arguments that agentgateway deliberately withholds from native request-time RBAC.
+
+* ⚡ agentgateway provides a way to use services that require credentials by vaulting them, on the theory that at least in the gateway, we can better protect them. 
+
+* ⚡ An agent gateway is infrastructure, not a security panacea. Zero Trust still requires enforcement throughout the stack—not one giant trusted gateway.
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+* [audio](https://drive.google.com/file/d/1T8qGDk9eWD72YOkSG6QYFaWwpvL9flbR/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/31533684/episode-219_-agentgateway_-keep-infrastructure-out-of-your-ai-agents-Aug-27-2026-restream.txt)
