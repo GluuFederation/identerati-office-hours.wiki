@@ -17,6 +17,7 @@ The [Linux Foundation Agentic AI Foundation](https://aaif.io/) (AAIF) recently a
 * [agentgateway Github](https://github.com/agentgateway/agentgateway)
 * [Enterprise MCP gateway security in practice with agentgateway](https://aaif.io/blog/enterprise-mcp-gateway-security-in-practice-with-agentgateway)
 * [What Is an Agent Gateway, and Why Does Agentic AI Need One?](https://www.kubermatic.com/blog/what-is-an-agent-gateway/)
+* Linkedin Post[Credential Vault Animation](https://www.linkedin.com/posts/ceposta_credentials-vault-security-share-7487737108825288704-g6Dc)
 
 ## Takeaways 
 
