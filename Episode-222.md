@@ -14,6 +14,8 @@ AI agents escaping sandboxes make great headlines—but what do these incidents 
 
 ## Homework 
 
+* Techcrunch article: [Nvidia closes in on Hugging Face acquisition](https://techcrunch.com/2026/08/26/nvidia-closes-in-on-hugging-face-acquisition/)
+
 * Greg Brockman blog: [The Defender’s Window](https://blog.gregbrockman.com/the-defenders-window)
 
 * Gary Marcus blog: [5 lessons from the OpenAI / Hugging Face incident](https://garymarcus.substack.com/p/5-lessons-from-the-openai-hugging)
