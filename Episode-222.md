@@ -1,7 +1,7 @@
 ## Title: Sandbox Escape: AI Agents Gone Rogue
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Henrique Bernardes B Teixeira](https://www.linkedin.com/in/bernardes/)
+* Guest: [Henrique Teixeira](https://www.linkedin.com/in/bernardes/), SVP Strategy @ [Saviynt](https://saviynt.com/)
 
 ## Channels
 
