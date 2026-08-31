@@ -1,7 +1,10 @@
 ## Title:
 
-* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), .
+* GovOps Co-Chair: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* GovOps Co-Chair: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/)
+* Standards Editor: [Dinesh Rajasekharan](https://www.linkedin.com/in/dineshrajasekharan/)
+* Metrics Editor: [Vidyaa Ganesh](https://www.linkedin.com/in/vidyaaganesh/)
+* Architecture Editor: [Debayan Basu](https://www.linkedin.com/in/debayanbasu/)
 
 ## Channels
 
@@ -10,13 +13,15 @@
 
 ## Description 
 
-Coming Soon
+With it's first release, OWASP GovOps officially starts iterating three deliverables: (1) a new standard for inventorying enterprise authorization capabilities; (2) an architecture describing GovOps; (3) metrics to give enterprise governors the observability they need to prioritize risks. In this episode, we'll have a brief discussions with the editors to discuss initial thoughts on how GovOps will evolve in the next few months. 
 
 ## Homework 
 
-* 
+* [GovOps Names Editors and Forms Steering Committee for Three Core Deliverables](https://www.linkedin.com/pulse/govops-names-editors-forms-steering-committee-three-core-deliverables-7enkc)
 
-* 
+* [GovOps Github Home](https://github.com/GovOpsWG/GovOps)
+
+* [GovOps Linkedin Group](https://gluu.co/govops-group)
 
 ## Takeaways 
 
