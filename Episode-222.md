@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7500294888643522560)
+* [Youtube Video](https://www.youtube.com/live/OJERSxztRX8)
 
 ## Description 
 
@@ -26,6 +26,7 @@ AI agents escaping sandboxes make great headlines—but what do these incidents 
 
 * 
 
-## Livestream Audio Archive
+## Archive
 
-[Will be Here](.)
+* [audio](.)
+* [transcript](.)
