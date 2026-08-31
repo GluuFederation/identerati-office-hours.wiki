@@ -10,7 +10,7 @@
 
 ## Description 
 
-
+AI agents escaping sandboxes make great headlines—but what do these incidents actually tell us about enterprise AI risk? Mike and Henrique examine the OpenAI/Hugging Face incident, the hype around “rogue” agents, and where the real security failures occurred. Up for discussion is sandboxing, runtime observability, authorization, and why governing what an agent can do may matter more than trying to predict what it will do.
 
 ## Homework 
 
