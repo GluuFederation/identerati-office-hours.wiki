@@ -36,5 +36,5 @@ Much work is required to institutionalize Trust Registries but the time to start
 
 ## Livestream Audio Archive
 
-* [here](https://drive.google.com/file/d/1blZUB70Hd9gcogyOijheYVmveRXPfw2D/view?usp=drive_link)
+* [here](https://drive.google.com/file/d/1blZUB70Hd9gcogyOijheYVmveRXPfw2D)
 * [transcript](https://github.com/user-attachments/files/31435739/episode-218_-agent-trust-registries-Aug-25-2026-restream.txt)
