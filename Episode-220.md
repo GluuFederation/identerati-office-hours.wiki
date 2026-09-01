@@ -8,6 +8,7 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/7497775746959106048)
 * [Youtube Video](https://www.youtube.com/live/-tX_YeaxFMc)
+* [Short](https://youtube.com/shorts/Q0nHja39604?si=SX4f1xE7K83FwrVs): 30 days later: Prove the same agent is in prod?
 
 ## Description 
 
