@@ -15,10 +15,11 @@ Identity infrastructure answers who called. Agentic systems must also answer wha
 
 ## Homework 
 
-* https://github.com/agentrust-io/trace-spec — TRACE, the attestation record format. Start with the spec README and the conformance levels.
-* https://github.com/agentrust-io/cmcp — Confidential MCP. The most mature running code, and the fastest way to see enforcement rather than description.
-* https://agentrust-io.com/ — project hub, for the audience.
-* CSA Webinar: [The Verifiable Agent Virtual Briefing](https://events.zoom.us/e/view/ZkQndrCWSvS01Vjg2uSSwg/purchase)
+* [TRACE](https://github.com/agentrust-io/trace-spec), the attestation record format. Start with the spec README and the conformance levels.
+* [Confidential MCP](https://github.com/agentrust-io/cmcp) — . The most mature running code, and the fastest way to see enforcement rather than description.
+* [AgenTrust-IO Project Hub](https://agentrust-io.com) - home to incubate several projects
+* [CSA](https://cloudsecurityalliance.org/) Webinar: [The Verifiable Agent Virtual Briefing](https://events.zoom.us/e/view/ZkQndrCWSvS01Vjg2uSSwg/purchase)
+* Imran's new book [Architecting at Scale: A Practical Guide to Large-Scale System Design: From Monolith to AI-Native, Beyond Scaling Servers](https://a.co/d/0akEfSSA)
 
 ## Takeaways 
 
@@ -31,4 +32,4 @@ Identity infrastructure answers who called. Agentic systems must also answer wha
 ## Archive
 
 * [audio](.)
-* [transcript](.)
+* [transcript](https://github.com/user-attachments/files/31706486/episode-220_-proof.-not-promises_-attesting-what-your-ai-agent-is-Sep-01-2026-restream.txt)
