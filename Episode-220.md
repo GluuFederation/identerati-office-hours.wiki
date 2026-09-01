@@ -23,8 +23,6 @@ Identity infrastructure answers who called. Agentic systems must also answer wha
 
 ## Takeaways 
 
-* ⚡ Form Imran's perspective, "authorization" decides whether an action is allowed; governance asks whether the agent is behaving as intended over time—and whether you can observe, control, and correct it.
- 
 * ⚡ Deployment intent is not proof of runtime state. Agent Manifest addresses the “day 1 versus day 30” problem: can you prove the model, policy, and other artifacts running now are what you approved?
 
 * ⚡ Attestation comes in different assurance levels. Software hashes and signatures provide useful evidence, but TPMs and TEEs can provide much stronger guarantees because the governed workload cannot simply rewrite the evidence.
