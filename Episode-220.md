@@ -35,7 +35,7 @@ Identity infrastructure answers who called. Agentic systems must also answer wha
 
 ## Trace Trust Record
 
-<img width="961" height="349" alt="trust-record" src="https://github.com/user-attachments/assets/70e57217-f6ca-40b0-98e4-9d6e564746a1" />
+<img alt="trust-record" src="https://github.com/user-attachments/assets/70e57217-f6ca-40b0-98e4-9d6e564746a1" />
 
 ## Archive
 
