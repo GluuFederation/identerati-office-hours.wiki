@@ -25,7 +25,7 @@ Identity infrastructure answers who called. Agentic systems must also answer wha
 
 * ⚡ Deployment intent is not proof of runtime state. Agent Manifest addresses the “day 1 versus day 30” problem: can you prove the model, policy, and other artifacts running now are what you approved?
 
-* ⚡ Attestation comes in different assurance levels. Software hashes and signatures provide useful evidence, but TPMs and TEEs can provide much stronger guarantees because the governed workload cannot simply rewrite the evidence.
+* ⚡ Attestation comes in different assurance levels. TPMs, TEEs and Virtual Confidential Computing can provide much stronger guarantees because the governed workload cannot simply rewrite the evidence.
 
 * ⚡ TRACE is evidence, not telemetry. Telemetry can be a firehose; TRACE is intended to preserve the durable facts an auditor or investigator needs to reconstruct what happened.
 
