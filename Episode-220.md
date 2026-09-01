@@ -33,8 +33,6 @@ Identity infrastructure answers who called. Agentic systems must also answer wha
 
 * ⚡ Default deny fits agentic systems particularly well. Instead of trying to enumerate everything an unpredictable agent must not do, declare what it may do and deny everything else.
 
-* ⚡ The emerging trust architecture is a chain, not a product. The goal is composable, open infrastructure rather than another monolithic
-
 ## Trace Trust Record
 
 <img width="961" height="349" alt="trust-record" src="https://github.com/user-attachments/assets/70e57217-f6ca-40b0-98e4-9d6e564746a1" />
