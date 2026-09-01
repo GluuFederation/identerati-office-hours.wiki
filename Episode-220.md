@@ -18,6 +18,7 @@ Identity infrastructure answers who called. Agentic systems must also answer wha
 * https://github.com/agentrust-io/trace-spec — TRACE, the attestation record format. Start with the spec README and the conformance levels.
 * https://github.com/agentrust-io/cmcp — Confidential MCP. The most mature running code, and the fastest way to see enforcement rather than description.
 * https://agentrust-io.com/ — project hub, for the audience.
+* CSA Webinar: [The Verifiable Agent Virtual Briefing](https://events.zoom.us/e/view/ZkQndrCWSvS01Vjg2uSSwg/purchase)
 
 ## Takeaways 
 
