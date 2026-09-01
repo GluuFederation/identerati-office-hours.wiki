@@ -31,5 +31,5 @@ Identity infrastructure answers who called. Agentic systems must also answer wha
 
 ## Archive
 
-* [audio](.)
+* [audio](https://drive.google.com/file/d/1Bum9eU3qu4oLhfCw830GuA3RRbL5VXna/view?usp=drive_link)
 * [transcript](https://github.com/user-attachments/files/31706486/episode-220_-proof.-not-promises_-attesting-what-your-ai-agent-is-Sep-01-2026-restream.txt)
