@@ -24,8 +24,9 @@ AgentKeeper Blogs:
 
 ## Takeaways 
 
-TBD
+* ⚡  
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+* [audio](https://drive.google.com/file/d/1nHst8S7jh2XvTtyhROtlPYOvTT85DHLM/view)
+* [transcript](https://github.com/user-attachments/files/31809034/episode-221_-the-security-problem-starts-when-ai-agents-act-Sep-03-2026-restream.txt)
