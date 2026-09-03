@@ -24,7 +24,15 @@ AgentKeeper Blogs:
 
 ## Takeaways 
 
-* ⚡  
+* ⚡  Security moves from prompts to actions. Every tool call, file operation, command and network request becomes a security decision point.
+
+* ⚡  Identity enables accountability, but identity alone cannot constrain agents. Long-running chains of agents, tools and delegated tasks require action-level authorization and traceability.
+
+* ⚡  Agent runtime security needs multiple signals. Hooks provide pre-execution control, while eBPF, logs and cloud telemetry reveal what actually happened.
+
+* ⚡  Observe first, then enforce. Learn normal behavior in audit mode before rapidly allowing, warning or blocking actions with deterministic policies.
+
+* ⚡  Governance is bigger than compliance. Enterprises must connect policy, enforcement, evidence and business risk—even when compliance frameworks have not caught up.
 
 ## Livestream Audio Archive
 
