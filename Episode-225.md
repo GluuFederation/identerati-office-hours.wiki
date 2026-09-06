@@ -1,4 +1,4 @@
-## Title:
+## Title: Agentic Identity & AI Security — Then vs. Now
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Tanu Kaushik](https://www.linkedin.com/in/tanuk1/), Senior Manager IAM, [ebay](https://ebay.com)
