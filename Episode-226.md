@@ -11,7 +11,9 @@
 
 ## Description 
 
-In 2014, the EIC award for Best Innovation/New Standard in Information Security went to Kantara Initiative for the UMA (User Managed Access) standard, which "allows users to regain control over their data and has a significant potential for improving privacy on the Internet." That was 12 years ago. Has the Internet re-discovered UMA? Has agentic security finally provided the forcing function for Alice-to-Bob sharing? Is UMA ready to rise to the challenge? Tune in to find out with three Umatarians, Eve, Nick and Mike.
+"May your agent touch my stuff?" Answering it needs an authority on the owner's side, one the resource server does not control, and it needs a negotiation to fill that authority in while the owner is elsewhere. UMA worked this out in 2018. What it did not anticipate is a requester that arrives thousands of times a day, holds its own key, and can be asked to agree to something. 
+
+UMA for Agents is a profile of User-Managed Access 2.0: the party asking for access is an autonomous agent, it belongs to somebody else, and the person who owns the resource is not at the keyboard. Will the UMA for Agents profile finally help Alice and Bob share? Tune in to find out with three Umatarians, Eve, Nick and Mike.
 
 ## Homework 
 
