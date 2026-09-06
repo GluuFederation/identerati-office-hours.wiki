@@ -21,7 +21,7 @@ We had the answer to authorization 20 years ago. Most organizations just never i
 
 * [UMA Grant](https://docs.kantarainitiative.org/uma/wg/rec-oauth-uma-grant-2.0.html) and [UMA Federated Authz](https://docs.kantarainitiative.org/uma/wg/rec-oauth-uma-federated-authz-2.0.html)
 
-* [2011 Kuppinger Cole Awards](https://www.kuppingercole.com/blog/buthmann/award2014)
+* [2014 Kuppinger Cole Awards](https://www.kuppingercole.com/blog/buthmann/award2014)
 >The award for Best Innovation/New Standard in Information Security in 2014 goes to Kantara Initiative for the UMA (User Managed Access) standard. This new standard allows users to regain control over their data and has a significant potential for improving privacy on the Internet.
 
 
