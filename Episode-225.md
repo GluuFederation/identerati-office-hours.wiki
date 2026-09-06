@@ -12,6 +12,10 @@
 
 A lot has happened since Tanu's talk at Identiverse a few months back: "Runtime Identity: Trust at the Speed of AI". Although it's just been four human months, it's been 4 years in agent time. Agentic identity moved from prediction to urgent reality. New standards, vendor platforms, and real-world breaches confirm that AI agents need distinct identities, constrained delegation, external policy enforcement, and verifiable human intent. This episode compares what we expected with what happened—and identifies the next agentic security challenges.
 
+## Homework
+
+* [Identiverse Talk](https://identiverse.com/idv26/session/?idvid=4191301) "Runtime Identity: Trust at the Speed of AI" 
+
 ## Takeaways
 
 * ⚡
