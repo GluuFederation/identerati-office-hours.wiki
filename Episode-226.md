@@ -11,14 +11,11 @@
 
 ## Description 
 
-Has the Internet discovered UMA 
+In 2014, the EIC award for Best Innovation/New Standard in Information Security went to Kantara Initiative for the UMA (User Managed Access) standard, which "allows users to regain control over their data and has a significant potential for improving privacy on the Internet." That was 12 years ago. Has the Internet re-discovered UMA? Has agentic security finally provided the forcing function for Alice-to-Bob sharing? Is UMA ready to rise to the challenge? Tune in to find out with three Umatarians, Eve, Nick and Mike.
 
 ## Homework 
 
 * [UMA Grant](https://docs.kantarainitiative.org/uma/wg/rec-oauth-uma-grant-2.0.html) and [UMA Federated Authz](https://docs.kantarainitiative.org/uma/wg/rec-oauth-uma-federated-authz-2.0.html)
-
-* [2014 Kuppinger Cole Awards](https://www.kuppingercole.com/blog/buthmann/award2014)
->The award for Best Innovation/New Standard in Information Security in 2014 goes to Kantara Initiative for the UMA (User Managed Access) standard. This new standard allows users to regain control over their data and has a significant potential for improving privacy on the Internet.
 
 * [UMA Wikipedia Page](https://en.wikipedia.org/wiki/User-Managed_Access)
 
