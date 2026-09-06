@@ -6,7 +6,7 @@
 ## Channels
 
 * [Linkedin Event](.)
-* [Youtube Video](.)
+* [Youtube Video](https://www.youtube.com/live/TXRFJqimiNY)
 
 ## Description 
 
