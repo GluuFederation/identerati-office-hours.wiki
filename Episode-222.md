@@ -24,7 +24,13 @@ AI agents escaping sandboxes make great headlines—but what do these incidents 
 
 ## Takeaways 
 
-* 
+* ⚡ A general interest security story, like the The Hugging Face incident, is a historical marker and provides a great foundation to talk about the challenges, failures, and impacts of AI gone wrong. Who benefits from this story? OpenAI scored even more free PR for their badass hacking tool (that they maybe shouldn't have released in the first place), Hugging Face got acquired by NVIDIA, and we got a cautionary tale that will be a great question for trivial pursuit IT edition in 2042. 
+
+* ⚡ Shared secrets are the root of all evil. Why is software using shared secrets when even humans are moving away from it. The root of trust should be anchored in the hardware TEE. 
+
+* ⚡ Terms like "identity", "governance", "policy" and "authorization" have been diluted by an ocean of market jargon-ization. Tech leaders need to reclaim these terms especially in the nextgen architecture.
+
+* ⚡ With regard to Hugging Face incident itself, basic controls could have prevented the breach. Network restrictions, credential hygiene, runtime monitoring, and human intervention were all missing or ineffective. More than anything, it points to an overconfident OpenAI engineering team. And the “rogue AI” narrative conveniently advertises how powerful the models are. 
 
 ## Archive
 
