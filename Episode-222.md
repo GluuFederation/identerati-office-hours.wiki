@@ -35,4 +35,4 @@ AI agents escaping sandboxes make great headlines—but what do these incidents 
 ## Archive
 
 * [audio](https://drive.google.com/file/d/1g9kzXfPFiG81PDjL6ctOPxcCE7l0oJ52/view?usp=drive_link)
-* [transcript](.)
+* [transcript](https://github.com/user-attachments/files/31978374/episode-222_-sandbox-escape_-ai-agents-gone-rogue-Sep-08-2026-restream.txt)
