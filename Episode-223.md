@@ -31,9 +31,10 @@ With it's first release, OWASP GovOps officially starts iterating three delivera
 
 * ⚡ Is governance "how to set rules for what the rules can be"?  Is governance "how you know you have the right policies"? Is governance "risk management, accountability, and observability"? GovOps will need to be precise to define the line between authorization and governance. 
 
+* ⚡ AuthZen is useful to show the direction of travel for authorization: moving toward the standard PARC request shape. Any application that supports AuthZen is GovOps ready. 
+
 * ⚡ Will GovOps stop AI from killing humanity? We need observability to correlate authorized purpose with runtime behavior, and to compare actual capability use against enterprise policy. Capability_id helps to correlate these things. 
 
-* ⚡ AuthZen is useful to show the direction of travel for authorization: moving toward the standard PARC request shape. Any application that supports AuthZen is GovOps ready. 
 
 ## Livestream Audio Archive
 
