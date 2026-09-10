@@ -3,7 +3,6 @@
 * GovOps Co-Chair: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * GovOps Co-Chair: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/)
 * Standards Editor: [Dinesh Rajasekharan](https://www.linkedin.com/in/dineshrajasekharan/)
-* Metrics Editor: [Vidyaa Ganesh](https://www.linkedin.com/in/vidyaaganesh/)
 * Architecture Editor: [Debayan Basu](https://www.linkedin.com/in/debayanbasu/)
 
 ## Channels
