@@ -38,4 +38,4 @@ With it's first release, OWASP GovOps officially starts iterating three delivera
 ## Livestream Audio Archive
 
 * [transcript](https://github.com/user-attachments/files/32075626/episode-223_-govops-version-0.0.1-Sep-10-2026-restream.txt)
-* [audio]()
+* [audio](https://drive.google.com/file/d/18Jt7DPWLaKJnhACAAHkmcncibojFFoUq)
