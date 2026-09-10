@@ -22,6 +22,7 @@ With it's first release, OWASP GovOps officially starts iterating three delivera
 * [GovOps Linkedin Group](https://gluu.co/govops-group)
 * [Going Beyond Zero: A New Paradigm For Enterprise Security](https://blog.google/security/going-beyond-zero-a-new-paradigm-for-enterprise-security/)
 * [The AI Researcher Who Just Quit Anthropic Says It’s ‘Crunch Time for Humanity’](https://www.wired.com/story/anthropic-researcher-quits-jacob-coxon-ai-fears-humanity)
+* [How We Built Safety Into Muse](https://research.meta.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse)
 
 ## Takeaways 
 
