@@ -18,10 +18,9 @@ With it's first release, OWASP GovOps officially starts iterating three delivera
 ## Homework 
 
 * [GovOps Names Editors and Forms Steering Committee for Three Core Deliverables](https://www.linkedin.com/pulse/govops-names-editors-forms-steering-committee-three-core-deliverables-7enkc)
-
 * [GovOps Github Home](https://github.com/GovOpsWG/GovOps)
-
 * [GovOps Linkedin Group](https://gluu.co/govops-group)
+* [Going Beyond Zero: A New Paradigm For Enterprise Security](https://blog.google/security/going-beyond-zero-a-new-paradigm-for-enterprise-security/)
 
 ## Takeaways 
 
