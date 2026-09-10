@@ -25,8 +25,17 @@ With it's first release, OWASP GovOps officially starts iterating three delivera
 
 ## Takeaways 
 
-* 
+* ⚡ Why now: enterprise IT was already having trouble governing complex interconnected microservice clouds. Agents just make it worse. GovOps takes the position that extending the "identity-centric" approach to agents and software just won't work. Agents are too ephemeral and the policies we need to control access won't fit nicely into the old RBAC model which is foundational to modern IGA. GovOps aligns with Google Beyond Zero: "Resource and Action-based security". 
+
+* ⚡ Compliance needs to become realtime and operational and not backwards looking. 
+
+* ⚡ Is governance "how to set rules for what the rules can be"?  Is governance "how you know you have the right policies"? Is governance "risk management, accountability, and observability"? GovOps will need to be precise to define the line between authorization and governance. 
+
+* ⚡ Will GovOps stop AI from killing humanity? We need observability to correlate authorized purpose with runtime behavior, and to compare actual capability use against enterprise policy. Capability_id helps to correlate these things. 
+
+* ⚡ AuthZen is useful to show the direction of travel for authorization: moving toward the standard PARC request shape. Any application that supports AuthZen is GovOps ready. 
 
 ## Livestream Audio Archive
 
-[Will be Here](.)
+* [transcript](https://github.com/user-attachments/files/32075626/episode-223_-govops-version-0.0.1-Sep-10-2026-restream.txt)
+* [audio]()
