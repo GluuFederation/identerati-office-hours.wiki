@@ -26,6 +26,8 @@ We had the answer to authorization 20 years ago. Most organizations just never i
 
 * [Authorization in Action](https://www.manning.com/books/authorization-in-action) by [Phil Windley](https://www.linkedin.com/in/windley/) Foreward by [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/) 
 
+* [Google Beyond Zero Architecture Blog](https://blog.google/security/going-beyond-zero-a-new-paradigm-for-enterprise-security/)
+
 ## Takeaways
 
 * ⚡ We're never going to get 100% developer adoption of policy engines. Developers who don't use policy engines will need to do the hard work: make sure authz decisions are properly logged, make sure evidence is collected. Not using an external policy engine also reduces the quality of the evidence because the decision, exercise of the capability and observation functions are all provided by the same entity. 
