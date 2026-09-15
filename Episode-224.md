@@ -24,8 +24,7 @@ We had the answer to authorization 20 years ago. Most organizations just never i
 * [2014 Kuppinger Cole Awards](https://www.kuppingercole.com/blog/buthmann/award2014)
 >The award for Best Innovation/New Standard in Information Security in 2014 goes to Kantara Initiative for the UMA (User Managed Access) standard. This new standard allows users to regain control over their data and has a significant potential for improving privacy on the Internet.
 
-* [Authorization in Action](https://www.manning.com/books/authorization-in-action)
-
+* [Authorization in Action](https://www.manning.com/books/authorization-in-action) by [Phil Windley](https://www.linkedin.com/in/windley/) Foreward by [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/) 
 
 ## Takeaways
 
