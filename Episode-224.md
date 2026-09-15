@@ -28,10 +28,13 @@ We had the answer to authorization 20 years ago. Most organizations just never i
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ We're never going to get 100% developer adoption of policy engines. Developers who don't use policy engines will need to do the hard work: make sure authz decisions are properly logged, make sure evidence is collected. Not using an external policy engine also reduces the quality of the evidence because the decision, exercise of the capability and observation functions are all provided by the same entity. 
+
+* ⚡ Perhaps adoption of AuthZen faces hurdles because developers don't seem to care about the shape of the request. OpenFGA, SpiceDB and OPA are reporting low usage of AuthZen interfaces because the end-users seem to prefer their purpose-built authz request shapes. Mike also raised lack of agreement on the contents of the authz request, and even to the extent that profiles are developed, if they'll be able to meet the actual requirements for federated trust. 
+
+* ⚡ 
+
+* ⚡ New access-control models need a corresponding governance model. Enterprises must govern attributes, policy versions, distribution, decisions, and evidence—not merely replace RBAC with another “BAC.”
 
 ## Livestream Archive
 
