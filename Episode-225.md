@@ -18,10 +18,13 @@ A lot has happened since Tanu's talk at Identiverse a few months back: "Runtime 
 
 ## Takeaways
 
-* ⚡ Human approval does not scale. Repeated prompts create fatigue and turn “human in the loop” into “always click yes.”
-* ⚡ Policy must live outside the agent. MCP gateways are useful choke points, but real security requires authorization in depth.
+* ⚡ Policy must live outside the agent. Zero Trust has required downstream enforcement for more than a decade. But that does not eliminate the need for endpoint policy—to constrain behavior, improve observability and detect threats earlier.
+
 * ⚡ Agent identity cannot simply copy human IAM. Ephemeral agents, delegation chains and mixed human-workload lifecycles demand a new model.
+
 * ⚡ You cannot govern what you cannot see. Runtime observability must connect intent, identity, delegation and the capabilities actually exercised.
+
+* ⚡ Like passkeys, by anchoring agent identity to a hardware secure enclave, we can eliminate shared secrets (and reduce all the attack surface area that then ensues). 
 
 ## Livestream Archive
 
