@@ -24,7 +24,7 @@ A lot has happened since Tanu's talk at Identiverse a few months back: "Runtime 
 
 * ⚡ You cannot govern what you cannot see. Runtime observability must connect intent, identity, delegation and the capabilities actually exercised.
 
-* ⚡ Like passkeys, by anchoring agent identity to a hardware secure enclave, we can eliminate shared secrets (and reduce all the attack surface area that then ensues). 
+* ⚡ Like passkeys, by anchoring agent identity to a hardware secure enclave, we can eliminate shared secrets and reduce all the attack surface area that ensues. 
 
 ## Livestream Archive
 
