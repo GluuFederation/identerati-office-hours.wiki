@@ -28,5 +28,6 @@ A lot has happened since Tanu's talk at Identiverse a few months back: "Runtime 
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1lqXOgHAzm7jGAuKkNAR7X7baISoGuUa-/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/32360411/episode-225_-agentic-identity-.-ai-security-.-then-vs.-now-Sep-17-2026-restream.txt)
+
