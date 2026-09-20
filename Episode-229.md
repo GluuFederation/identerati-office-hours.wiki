@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7507568663517016064)
+* [Youtube Video](https://www.youtube.com/live/EPWR-bGQlJg)
 
 ## Description 
 
@@ -14,14 +14,16 @@ In this episode, we explore how [Oblique](https://oblique.security/) automates o
 
 ## Homework 
 
-* 
+*  [Oblique Security](https://oblique.security/)
 
-* 
+## Takeaways
 
-## Takeaways 
+* ⚡
+* ⚡
+* ⚡
+* ⚡
 
-* 
+## Livestream Archive
 
-## Livestream Audio Archive
-
-[Will be Here](.)
+* [Audio](.)
+* [Transcript](.)
