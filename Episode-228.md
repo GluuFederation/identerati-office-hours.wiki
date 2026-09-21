@@ -5,8 +5,8 @@
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7507910407353880576)
+* [Youtube Video](https://www.youtube.com/live/dJ6bCSez8po)
 
 ## Description 
 
@@ -29,11 +29,3 @@ AI agents are already inside the enterprise — booking meetings, processing inv
 * [Audio](.)
 * [Transcript](.)
 * 
-
-## Takeaways 
-
-* 
-
-## Livestream Audio Archive
-
-[Will be Here](.)
