@@ -18,10 +18,14 @@ Coming Soon
 
 * 
 
-## Takeaways 
+## Takeaways
 
-* 
+* ⚡
+* ⚡
+* ⚡
+* ⚡
 
-## Livestream Audio Archive
+## Livestream Archive
 
-[Will be Here](.)
+* [Audio](.)
+* [Transcript](.)
