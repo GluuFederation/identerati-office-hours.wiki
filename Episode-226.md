@@ -25,10 +25,15 @@ UMA for Agents is a profile of User-Managed Access 2.0: the party asking for acc
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ UMA’s resource-centric model fits an agentic world where agents are numerous, ephemeral and difficult to inventory.
+“Bring your own authorization server” could give people and organizations greater control over their policies, privacy and consent.
+
+* ⚡ Personal AI may act as consent intelligence—applying advance directives, asking for approval or negotiating access when the resource owner is unavailable.
+
+* ⚡ Authorization must cover more than access. Restrictions, obligations and terms of use need to be recorded and enforceable without sacrificing interoperability.
+
+* ⚡ Agent authorization requires evidence. Signed terms, verified claims and execution logs are needed to prove what was requested, approved and ultimately done.
+
 
 ## Livestream Archive
 
