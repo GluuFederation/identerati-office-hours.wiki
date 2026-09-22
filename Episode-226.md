@@ -32,5 +32,5 @@ UMA for Agents is a profile of User-Managed Access 2.0: the party asking for acc
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1SAHCHSrmcelDdtiM_hn0M4YitRE-BTyj/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/32532567/episode-226_-uma--what.s-next-Sep-22-2026-restream.txt)
