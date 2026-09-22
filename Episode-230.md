@@ -15,7 +15,7 @@ Google’s Facade uses deep contextual anomaly detection to find suspicious insi
 ## Homework 
 
 * White Paper: [Facade: High-Precision Insider Threat Detection Using Deep Contextual Anomaly Detection](https://www.usenix.org/conference/usenixsecurity26/presentation/kantchelian)
-* [Blackhat 2025 presentation](FACADE High-Precision Insider Threat Detection Using Contrastive Learning)
+* [Blackhat 2025 presentation](https://elie.net/talk/facade-high-precision-insider-threat-detection-using-contrastive-learning)
 * [Facade Github](https://github.com/google/facade)
 
 ## Takeaways
