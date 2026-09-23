@@ -1,4 +1,4 @@
-## Title:
+## Title: Beyond Zero: Enterprise security for the AI era
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Joe Valente](https://www.linkedin.com/in/josephvalente/), ex-Google, Co-Author of Beyond Zero White Paper
