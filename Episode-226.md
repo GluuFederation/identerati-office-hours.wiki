@@ -8,7 +8,7 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/7502483581873733632)
 * [Youtube Video](https://www.youtube.com/live/13swPYSBVow)
-* [Short - Eve](https://youtube.com/shorts/-earzKJ87cE)
+* [Short](https://youtube.com/shorts/-earzKJ87cE)
 
 ## Description 
 
