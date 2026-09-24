@@ -1,16 +1,16 @@
-## Title:
+## Title: Navigating IAM Market Evolution
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [.](.), .
+* Guest: [Homan Farahmand](https://www.linkedin.com/in/hfarahmand/), Founder and Principal Advisor, Control Architecture Institute
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
+* [Linkedin Event](https://www.linkedin.com/events/7508914102572953600)
+* [Youtube Video](https://www.youtube.com/live/5jvLnuOUGis)
 
 ## Description 
 
-Coming Soon
+Identity and access management has quietly become critical enterprise infrastructure. Yet organizations still buy IAM capabilities from a fragmented market that introduces and promotes new categories every year. This session focuses on shifting the IAM leader’s role from chasing market categories to navigating the market with a stable, practical framework. Together, we will map the organization’s IAM coverage surface; prioritize it by risk, gaps, and ownership; examine how each capability is delivered and operated; assess vendors based on the coverage they actually provide; and translate the resulting picture into terms that boards and executive stakeholders can understand and support. The session is designed for IAM program leaders and the architects who work alongside them.
 
 ## Homework 
 
