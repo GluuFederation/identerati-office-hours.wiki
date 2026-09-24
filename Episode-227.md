@@ -29,6 +29,7 @@ Across the planet, Digital ID Ecosystems are being built using technology from a
 
 * ⚡ Relying parties may fund the ecosystem. Market expansion, lower liability, fraud reduction, and potentially lower insurance costs provide stronger incentives than credential issuance alone.
 
+* ⚡ Identity federation is ultimately data federation. Shared data carries provenance, accuracy, freshness, usage restrictions, and privacy obligations—not just an access decision.
 
 ## Livestream Archive
 
