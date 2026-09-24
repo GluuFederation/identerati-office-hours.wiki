@@ -1,7 +1,7 @@
 ## Title: Trust in Digital ID Ecosystems
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [David Kelts](https://www.linkedin.com/in/dkelts/)
+* Guest: [David Kelts](https://www.linkedin.com/in/dkelts/), Identerati at Large
 
 ## Channels
 
