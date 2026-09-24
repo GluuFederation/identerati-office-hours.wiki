@@ -21,10 +21,14 @@ Across the planet, Digital ID Ecosystems are being built using technology from a
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ Issuance is not adoption. A digital credential has little value until enough relying parties accept it and deliver useful services.
+
+* ⚡ Trust is multidirectional. Users, issuers, relying parties, wallets, and readers must trust one another—not merely validate a credential’s signature.
+
+* ⚡ Federations turn values into enforceable rules. They can give users simple trust signals about privacy, data resale, surveillance, and accountability without expecting them to read contracts.
+
+* ⚡ Relying parties may fund the ecosystem. Market expansion, lower liability, fraud reduction, and potentially lower insurance costs provide stronger incentives than credential issuance alone.
+
 
 ## Livestream Archive
 
