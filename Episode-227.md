@@ -21,15 +21,15 @@ Across the planet, Digital ID Ecosystems are being built using technology from a
 
 ## Takeaways
 
-* ⚡ Issuance is not adoption. A digital credential has little value until enough relying parties accept it and deliver useful services.
+* ⚡ Issuance != adoption. Digital credentials have little value until enough relying parties accept it and deliver useful services. Whether that's opening a bank account, paying your taxes, verifying your personhood for a dating site... it's the use of the cred that drives the ROI. 
 
 * ⚡ Trust is multidirectional. Users, issuers, relying parties, wallets, and readers must trust one another—not merely validate a credential’s signature.
 
-* ⚡ Federations turn values into enforceable rules. They can give users simple trust signals about privacy, data resale, surveillance, and accountability without expecting them to read contracts.
+* ⚡ Federations define the tools and rules. The "tools' are the technical bits like protocols, schema, and cryptography. The "rules" describe the legal agreements, business processes (like enrollment), compliance frameworks and other non-technical bits. [Eve Maler](https://www.linkedin.com/preload/?_bprMode=vanilla#) likes to say the "BLT" - business, legal techincal... similar idea. 
 
-* ⚡ Relying parties may fund the ecosystem. Market expansion, lower liability, fraud reduction, and potentially lower insurance costs provide stronger incentives than credential issuance alone.
+* ⚡ Relying parties may fund the ecosystem because they gain the most value from the federation. Issuers might see adoption as ROI if the goal is to improve citizen's lives. Market expansion, lower liability, fraud reduction, and potentially lower insurance costs provide stronger incentives and may help catalyze an federation ecosystem.
 
-* ⚡ Identity federation is ultimately data federation. Shared data carries provenance, accuracy, freshness, usage restrictions, and privacy obligations—not just an access decision.
+* ⚡ Data federations go beyond identity. It's not just about access. Data has strings--obligation, and privacy obligations.  Most identity federations (post WiFi federations like EduRoam), have increasing complexity with regard to handing the data federation aspects.
 
 ## Livestream Archive
 
