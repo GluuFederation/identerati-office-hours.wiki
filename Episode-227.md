@@ -33,5 +33,6 @@ Across the planet, Digital ID Ecosystems are being built using technology from a
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1FnYz1206xf_Skva00Q5PiwuvVKAVTXGg/view?usp=drive_link)
+
+* [Transcript](https://github.com/user-attachments/files/32628676/episode-227_-trust-in-digital-id-ecosystems-Sep-24-2026-restream.txt)
