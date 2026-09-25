@@ -14,7 +14,7 @@ Verifiable credentials are destined for a bigger purpose than human identity and
 
 ## Homework
 
-* Lockstep blog: [If data is a resource, then let’s talk about data assays, , 10/21/2022 ](https://lockstep.com.au/if-data-is-a-resource-then-lets-talk-about-data-assays)
+* Lockstep blog: [If data is a resource, then let’s talk about data assays](https://lockstep.com.au/if-data-is-a-resource-then-lets-talk-about-data-assays)
 
 * Authenticate Conference 2022 handout: [Leading at the Edge: FIDO and the Normalization of Cryptography](https://lockstep.com.au/wp-content/uploads/2023/09/FIDO-and-Nornalisation-of-Cryptography-Steve-Wilson-AuthenticateCon-2022-0.7-HANDOUTS.pdf)
  
