@@ -1,13 +1,12 @@
-## Title: Protecting data value in digital production lines
+## Title: Protecting Data Value in Digital Production Lines
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Stephen Wilson](https://www.linkedin.com/in/lockstep/), Data Protection leader/Principal Consultant [Lockstep Technologies](http://www.lockstep.com.au/technologies)
 
 ## Channels
 
-* [Linkedin Event](.)
-* [Youtube Video](.)
-* [Short](.)
+* [Linkedin Event](https://www.linkedin.com/events/7509329808615550976)
+* [Youtube Video](https://www.youtube.com/live/eQphurbIz18)
 
 ## Description
 
