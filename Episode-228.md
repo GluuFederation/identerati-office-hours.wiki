@@ -19,13 +19,17 @@ AI agents are already inside the enterprise — booking meetings, processing inv
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ David’s definition of agent governance starts with purpose. Identify the agent, document its model, data sources and tools, and assign an accountable owner. Then examine whether its actions remain within the job it was created to perform.
+
+* ⚡ Identity Jedi challenged what human IGA actually delivers. Access certifications confirm assigned permissions, but reveal little about how people use them between reviews. As David put it: “We were just checking a box, a very expensive one.”
+
+* ⚡ Agents expose the implicit trust built into existing processes. Organizations assume people will use approved access appropriately and investigate problems later. Agents’ speed makes that assumption harder to sustain.
+
+* ⚡ Compliance budgets shaped the products customers received. Customers paid to pass audits, so vendors prioritized those features. Maybe today there is an opportunity to focus on agent security before audit requirements establish another compliance-driven purchasing cycle.
+
+* ⚡ Using an agent’s plan to narrow access before execution. If the agent identifies the tools and actions it needs, the system could issue only the authorization needed for that work. This as an opportunity to improve just-in-time access, although transaction speed is still a practical consideration.
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
-* 
+* [Audio](https://drive.google.com/file/d/1xmBzz5BouZLXyQfofMsl0D3xrET4pc09/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/32830582/episode-228_-your-agents-don.t-have-passwords-Sep-29-2026-restream.txt)
