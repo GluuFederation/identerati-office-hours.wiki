@@ -2,7 +2,7 @@
 
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Katerina Kalimeri](https://www.linkedin.com/in/katerinakalimeri/), Director, Cyber Security [EY]
+* Guest: [Katerina Kalimeri](https://www.linkedin.com/in/katerinakalimeri/), Director, Cyber Security 
 
 ## Channels
 
