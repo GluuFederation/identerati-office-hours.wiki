@@ -8,7 +8,7 @@ Welcome to the Identerati Office Hours Wiki!
 ## Episodes
 []()
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
-|---------|-------------------------------------------------------------------------|---------|---------|---------|.
+|---------|-------------------------------------------------------------------------|---------|---------|---------|
 
 
 | 221 | [The Security Problem Starts When AI Agents Act](https://gluu.co/ioh-221) | [Jimmy Mesta](https://www.linkedin.com/in/jimmymesta/) |
