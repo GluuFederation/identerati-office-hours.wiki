@@ -10,95 +10,95 @@ Welcome to the Identerati Office Hours Wiki!
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
 |---------|-------------------------------------------------------------------------|---------|---------|---------|.
 
-| 222| [Sandbox Escape: AI Agents Gone Rogue](https://gluu.co/ioh-222) | [Henrique Bernardes B Teixeira](https://www.linkedin.com/in/bernardes/) |
-| 221| [The Security Problem Starts When AI Agents Act](https://gluu.co/ioh-221) | [Jimmy Mesta](https://www.linkedin.com/in/jimmymesta/) |
-| 220| [Proof, Not Promises: Attesting What Your AI Agent Is](https://gluu.co/ioh-220) | [Imran Siddique](https://www.linkedin.com/in/imransiddique1986/) |
-| 219| [Agentgateway: Keep Infrastructure Out of Your AI Agents](https://gluu.co/ioh-219) | [Christian Posta](https://www.linkedin.com/in/ceposta/) |
-| 218| [Agent Trust Registries](https://gluu.co/ioh-218) | [Eleanor Hayes Meritt](https://www.linkedin.com/in/eleanormeritt/) |
-| 217| [5 billion passkeys. Are we done yet?](https://gluu.co/ioh-217) | [Rolf Linderman](https://www.linkedin.com/in/rolf-lindemann-a0678248/) |
-| 216| [Why "Know Your Agent" Frameworks Fail AI Security](https://gluu.co/ioh-216) | [Richard Kersey](https://www.linkedin.com/in/richardkersey/) |
-| 215| [Cedar Gets Temporal: Meet Dogwood](https://gluu.co/ioh-215) | [Marc Brooker](https://www.linkedin.com/in/marc-brooker-b431772b/) |
-| 214| [Get the Most Out of Identity Solution Providers](https://gluu.co/ioh-214) | [Paul Lanzi](https://www.linkedin.com/in/planzi/) |
-| 213| [CNCF Cedar Update](https://gluu.co/ioh-213) | [John Kastner](https://www.linkedin.com/in/john-kastner-906378174/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |
-| 212| [MCP Auth Grows Up: Inside the 2026-07-28 Spec](https://gluu.co/ioh-212) | [Ayesha Dissanayaka](https://www.linkedin.com/in/ayeshadissanayaka/) |
-| 211| [Non-Human Identity Is the Dress Rehearsal for AI Agents](https://gluu.co/ioh-211) | [Robert Yu](https://www.linkedin.com/in/robert-yang-yu-38476350/) |
-| 210| [Attenuating Agentic Delegation Tokens](https://gluu.co/ioh-210) | [Aimable (Niki) Niyikiza](https://www.linkedin.com/in/yash-prakash-7392664/) |
-| 209| [The Laws of AIdentity](https://gluu.co/ioh-209) | [Patrick Parker](https://www.linkedin.com/in/patrickparker/) |
-| 208| [Proof of Continuity: From Capabilities to Continuous Authority](https://gluu.co/ioh-208) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) |
-| 207| [Agent Trust Registries](https://gluu.co/ioh-207) | [Eleanor Hayes Meritt](https://www.linkedin.com/in/eleanormeritt/) |
-| 206| [Non Fungible Bitcoin](https://gluu.co/ioh-206) | [David Birch](https://www.linkedin.com/in/dgwbirch/) |
-| 205| [The Authentic Identity Challenge](https://gluu.co/ioh-205) | [Neda Eskandari](https://www.linkedin.com/in/neda-eskandari/) |
-| 204| [OAuth Client Challenge Protocol](https://gluu.co/ioh-204) | [Judith Kahrer](https://www.linkedin.com/in/judith-k-3269a6a9/) |
-| 203| [We Solved Identity. Then We Hired Agents](https://gluu.co/ioh-203) | [Steve Tout](https://www.linkedin.com/in/stevetout/) |
-| 202| [When Identity Isn't Enough: Securing AI Agents at Runtime](https://gluu.co/ioh-202) | [Roshan Shaik](https://www.linkedin.com/in/roshanshaik/) |
-| 201| [AI Agents Need Intent, Not Roles: Introducing IBAC ](https://gluu.co/ioh-201) | [Yash Prakash](https://www.linkedin.com/in/yash-prakash-7392664/) |
-| 200| [Why Agentic AI Forces a Rethink of Least Privilege](https://gluu.co/ioh-200) | [Eric Olden](https://www.linkedin.com/in/boughtnotsold/) |
-| 199| [.](.) | [.](.) |
-| 198| [Mix-Up Attacks in MCP: Multi-Issuer Confusion and Mitigations](https://gluu.co/ioh-198) | [Emily Lauber](https://www.linkedin.com/in/emlauber/) | 
-| 197| [Defining the AI Agent Taxonomy](https://gluu.co/ioh-197) | [Danny Zollner](https://www.linkedin.com/in/dannyzollner/) | 
-| 196| [EIC 2026 Debrief](https://gluu.co/ioh-196) | [Sebastian Rohr](https://www.linkedin.com/in/sebastianrohr/) | [André Koot](https://www.linkedin.com/in/meneer/) |
-| 195| [The Crazy Road of AuthZ: Are we really ready for agents?](https://gluu.co/ioh-195) | [Bhavna Bhatnagar](https://www.linkedin.com/in/bhavna-bhatnagar/) | 
-| 194| [My Terms and IEEE 7012](https://gluu.co/ioh-194) | [Iain  Henderson](https://www.linkedin.com/in/iainhenderson1/) | 
-| 193| [OpenID4VCI Meets OAuth First-Party Apps](https://gluu.co/ioh-193) | [Frederik Krogsdal Jacobsen](https://www.linkedin.com/in/fkjac/) | 
-| 192| [Intent-Based Authorization in AI Agents](https://gluu.co/ioh-192) | [Andres Aguiar](https://www.linkedin.com/in/aaguiar/) | 
-| 191| [Agentic AI: Pushing the gaps in existing protocols](https://gluu.co/ioh-191) | [George Fletcher](https://www.linkedin.com/in/gffletch/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) |
-| 190| [The Agentic "Desired Outcome Contract"](https://gluu.co/ioh-190) | [Nick Gamb](https://www.linkedin.com/in/nickgamb/) | [Eve Maler](https://www.linkedin.com/in/evemaler/) |
-| 189| [Agentic Authorization with Cedar](https://gluu.co/ioh-189) | [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/) |
-| 188| [Linux Security: Face Issues Before Attackers](https://gluu.co/ioh-188) | [Peter Cummings](https://www.linkedin.com/in/pcummings/) | 
-| 187| [Automated Reasoning Meets AI: The Next Leap in Verified Infrastructure](https://gluu.co/ioh-187) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | [Varun Pant](https://www.linkedin.com/in/varunp1/) |
-| 186| [MCP Dev Summit 2026 - Debrief](https://gluu.co/ioh-186) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |
-| 185| [The Human Gap in Your Identity Program](https://gluu.co/ioh-185) | [Sean Juroviesky](https://www.linkedin.com/in/sean-juroviesky/) | 
-| 184| [The intersection of IAM, AI and Web3](https://gluu.co/ioh-184) | [Jeremy Wan](https://www.linkedin.com/in/jeremy-w-11114529/) | 
-| 183| [Bots With Keys: Welcome to AAuth](https://gluu.co/ioh-183) | [Dick Hardt](https://www.linkedin.com/in/dickhardt/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) 
-| 182| [SAML v. OpenID Connect v. OAuth](https://gluu.co/ioh-182) | [Mark Dobrinic](https://www.linkedin.com/in/mark-dobrinic-4754524/) | 
-| 181| [Catalyzing Authz-Aware Developers?](https://gluu.co/ioh-181) | [Eli Israel](https://www.linkedin.com/in/eliasisrael/) | 
-| 180| [When AI Agents Take the Lead, Who Do They Become?](https://gluu.co/ioh-180) | [Frances Zelazny](https://www.linkedin.com/in/franceszelazny/) | 
-| 179| [Identity-Centric to Proof-Centric Authz Models](https://gluu.co/ioh-179) | [Alan Karp](https://www.linkedin.com/in/alanhkarp/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/)
-| 178| [Who Governs the Bots?](https://gluu.co/ioh-178) | [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/) | 
-| 177| [Post-Quantum Cryptography: Transition in IAM](https://gluu.co/ioh-177) | [Udara Pathum](https://www.linkedin.com/in/hwupathum/) | 
-| 176| [Secrets Leak! ... Why Do We Have Secrets?](https://gluu.co/ioh-176) | [Dwayne McDaniel ](https://www.linkedin.com/in/dwaynemcdaniel/) | 
-| 175| [Agentic Transaction Tokens](https://gluu.co/ioh-175) | [Ashay Raut](https://www.linkedin.com/in/ashay-r-b06b1647/) | 
-| 174| [When AI Agents Take the Lead, Who Do They Become?](https://gluu.co/ioh-174) | [Frances Zelazny](https://www.linkedin.com/in/franceszelazny/) | 
-| 173| [From CIDO to IPO: Applying Product Ownership to Identity](https://gluu.co/ioh-173) | [Eve Maler](https://www.linkedin.com/in/evemaler/) | 
-| 172| [Citizen Login with Inji Wallet](https://gluu.co/ioh-172) | [Vishwa Vaidyanathan](https://www.linkedin.com/in/vishwanath-vaidyanathan-86986146/) | [Sanchi Singh](https://www.linkedin.com/in/sanchi-singh-166289177/)
-| 171| [Dynamic Authorization Update](https://gluu.co/ioh-171) | [Phil Windley](https://www.linkedin.com/in/windley/) | 
-| 170| [You're Thinking About Agent Authorization Wrong](https://gluu.co/ioh-170) | [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/) | 
-| 169| [QR Code Identity Presentation](https://gluu.co/ioh-169) | [Resham Chugani](https://www.linkedin.com/in/resham-chugani-18287224) | [Jeremi Joslin](https://www.linkedin.com/in/jeremijoslin/) | 
-| 168| [SAFE-MCP for Agentic AI](https://gluu.co/ioh-168) | [Frederick Kautz](https://www.linkedin.com/in/fkautz/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/)
-| 167| [Breaking through the IGA visibility wall](https://gluu.co/ioh-167) | [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/) | 
-| 166| [Zitadel](https://gluu.co/ioh-166) | [Florian Forster](https://www.linkedin.com/in/forsterflorian/) | 
-| 165| [AI Should Not Be the Governor](https://gluu.co/ioh-165) | [Lewin Wanzer](https://www.linkedin.com/in/lewinwanzer/) | 
-| 164| [Siros Foundation](https://gluu.co/ioh-164) | [Leif Johansson](https://www.linkedin.com/in/leifjohansson/) | 
-| 163| [Update from DR (Title TBD)](https://gluu.co/ioh-163) | [Armando J. Manzueta Peña](https://www.linkedin.com/in/ajmanzueta/) | 
-| 162| [State of MCP Server Identity Security???](https://gluu.co/ioh-162) | [Tal Skverer](https://www.linkedin.com/in/reverser/) | 
-| 161| [GovOps Holiday Special](https://gluu.co/ioh-161) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | 
-| 160| [Redefining Data Security for AI Agents](https://gluu.co/ioh-160) | [Justin McCarthy](https://www.linkedin.com/in/justinmccarthy/) | [Amol Kabe](https://www.linkedin.com/in/amolkabe/) | 
-| 159| [The Rise of JIT Access](https://gluu.co/ioh-159) | [Shashwat Sehgal](https://www.linkedin.com/in/shashwatsehgal/) | 
-| 158| [What Is Declarative IGA?](https://gluu.co/ioh-158) | [Brian Iverson](https://www.linkedin.com/in/fearofmimes/) | [Manoj Kumar](https://www.linkedin.com/in/teampax/) | 
-| 157| [Third Party Risk Mgt (TPRM) needs an intervention](https://gluu.co/ioh-157) | [Kamal Govindaswamy](https://www.linkedin.com/in/kgswamy/) | 
-| 156.5| [Gartner IAM Authz Chat with Sarah](https://gluu.co/ioh-156.5) | [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/)  | 
-| 156| [OPA - SpiceDB Connector](https://gluu.co/ioh-156) | [Roland Baum](https://www.linkedin.com/in/roland-baum/) | 
-| 155| [Applying Governance to Digital Trust](https://gluu.co/ioh-155) | [Scott Perry](https://www.linkedin.com/in/scott-perry-1b7a254/) | 
-| 154| [Twilio Acquires Stytch: The Future of Agent-Ready Identity](https://gluu.co/ioh-154) | [Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/) | 
-| 153| [AI Agents and the Layers of Trust: From Confusion to Decentralized Machine Identity](https://gluu.co/ioh-153) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) | 
-| 152| [Citizen Identity: Lessons from Social Security](https://gluu.co/ioh-152) | [Leland Dudek](https://www.linkedin.com/in/leland-dudek/) | 
-| 151.875| [KubeCon Live: Taming Kubernetes Access Control](https://gluu.co/ioh-151.875) | [Lucas Käldström](https://www.linkedin.com/in/luxas/) |
-| 151.75| [KubeCon Live: Token Exchange Trends](https://gluu.co/ioh-151.75) | [Marc Boorshtein](https://www.linkedin.com/in/marc-boorshtein-5979a82/) |
-| 151.5| [AI Agent Kubecon Debrief](https://gluu.co/ioh-151.5) | [Alex Olivier](https://www.linkedin.com/in/alexolivier/) |
-| 151| [Dashlane: Stronger Logins with FIDO2 Security Keys](https://gluu.co/ioh-151) | [Rew Islam](https://www.linkedin.com/in/rewislam/) |
-| 150| [Agentic Access: OAuth Gets You In, Zero Trust Keeps You Safe](https://gluu.co/ioh-150) | [Nick Taylor](https://www.linkedin.com/in/nickytonline/) 
-| 149.5| [OAuth Client ID Metadata Document](https://gluu.co/ioh-149.5) | [Aaron Parecki](https://www.linkedin.com/in/aaronparecki/) |
-| 149| [The C-Suite Guide to IAM Advisory](https://gluu.co/ioh-149) | [Pawan Nallan Chakravartula](https://www.linkedin.com/in/pawanatsecurdi/) | 
-| 148.5| [Governing risk in the AI Era](https://gluu.co/ioh-148.5) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | [Andor Kesselman](https://www.linkedin.com/in/andorsk/) | 
-| 148| [Yes, we need an identity data lake](https://gluu.co/ioh-148) | [Nicholas Bowerman](https://www.linkedin.com/in/nicholas-bowerman-71072116a/) | 
-| 147| [Dynamic Security Orchestration](https://gluu.co/ioh-147) | [Darran Rolls](https://www.linkedin.com/in/darran-rolls/) |
-| 146| [Top 5 Reasons To Use Cedar](https://gluu.co/ioh-146) | [Emina Torlak](https://www.linkedin.com/in/emina-torlak-00451013/) | 
-| 145| [Breaking Identity With AI Agents](https://gluu.co/ioh-145) | [Arnaud Lacour](https://www.linkedin.com/in/arnaudlacour/) | [Richard Bird](https://www.linkedin.com/in/rbird/) | 
-| 144| [SpiceDB: Lessons learned from the first 5 years](https://gluu.co/ioh-144) | [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/) | 
-| 143| [Unlocking Continuous Zero Trust Authorization with Cedar](https://gluu.co/ioh-143) | [Justin McCarthy](https://www.linkedin.com/in/justinmccarthy/) | 
-| 142| [IGA: From automation to intelligence](https://gluu.co/ioh-142) | [Manoj Kumar](https://www.linkedin.com/in/teampax/) | 
-| 141| [OBO OAuth](https://gluu.co/ioh-141) | [Thilina Senarath](https://www.linkedin.com/in/shashimal97/) | [Ayesha Dissanayaka](https://www.linkedin.com/in/ayeshadissanayaka/) | 
-| 140| [Digital identity, sovereignty, and the erosion of foundational principles](https://gluu.co/ioh-140) | [Christopher Allen](https://www.linkedin.com/in/christophera/) | 
+| 222 | [Sandbox Escape: AI Agents Gone Rogue](https://gluu.co/ioh-222) | [Henrique Bernardes B Teixeira](https://www.linkedin.com/in/bernardes/) |
+| 221 | [The Security Problem Starts When AI Agents Act](https://gluu.co/ioh-221) | [Jimmy Mesta](https://www.linkedin.com/in/jimmymesta/) |
+| 220 | [Proof, Not Promises: Attesting What Your AI Agent Is](https://gluu.co/ioh-220) | [Imran Siddique](https://www.linkedin.com/in/imransiddique1986/) |
+| 219 | [Agentgateway: Keep Infrastructure Out of Your AI Agents](https://gluu.co/ioh-219) | [Christian Posta](https://www.linkedin.com/in/ceposta/) |
+| 218 | [Agent Trust Registries](https://gluu.co/ioh-218) | [Eleanor Hayes Meritt](https://www.linkedin.com/in/eleanormeritt/) |
+| 217 | [5 billion passkeys. Are we done yet?](https://gluu.co/ioh-217) | [Rolf Linderman](https://www.linkedin.com/in/rolf-lindemann-a0678248/) |
+| 216 | [Why "Know Your Agent" Frameworks Fail AI Security](https://gluu.co/ioh-216) | [Richard Kersey](https://www.linkedin.com/in/richardkersey/) |
+| 215 | [Cedar Gets Temporal: Meet Dogwood](https://gluu.co/ioh-215) | [Marc Brooker](https://www.linkedin.com/in/marc-brooker-b431772b/) |
+| 214 | [Get the Most Out of Identity Solution Providers](https://gluu.co/ioh-214) | [Paul Lanzi](https://www.linkedin.com/in/planzi/) |
+| 213 | [CNCF Cedar Update](https://gluu.co/ioh-213) | [John Kastner](https://www.linkedin.com/in/john-kastner-906378174/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |
+| 212 | [MCP Auth Grows Up: Inside the 2026-07-28 Spec](https://gluu.co/ioh-212) | [Ayesha Dissanayaka](https://www.linkedin.com/in/ayeshadissanayaka/) |
+| 211 | [Non-Human Identity Is the Dress Rehearsal for AI Agents](https://gluu.co/ioh-211) | [Robert Yu](https://www.linkedin.com/in/robert-yang-yu-38476350/) |
+| 210 | [Attenuating Agentic Delegation Tokens](https://gluu.co/ioh-210) | [Aimable (Niki) Niyikiza](https://www.linkedin.com/in/yash-prakash-7392664/) |
+| 209 | [The Laws of AIdentity](https://gluu.co/ioh-209) | [Patrick Parker](https://www.linkedin.com/in/patrickparker/) |
+| 208 | [Proof of Continuity: From Capabilities to Continuous Authority](https://gluu.co/ioh-208) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) |
+| 207 | [Agent Trust Registries](https://gluu.co/ioh-207) | [Eleanor Hayes Meritt](https://www.linkedin.com/in/eleanormeritt/) |
+| 206 | [Non Fungible Bitcoin](https://gluu.co/ioh-206) | [David Birch](https://www.linkedin.com/in/dgwbirch/) |
+| 205 | [The Authentic Identity Challenge](https://gluu.co/ioh-205) | [Neda Eskandari](https://www.linkedin.com/in/neda-eskandari/) |
+| 204 | [OAuth Client Challenge Protocol](https://gluu.co/ioh-204) | [Judith Kahrer](https://www.linkedin.com/in/judith-k-3269a6a9/) |
+| 203 | [We Solved Identity. Then We Hired Agents](https://gluu.co/ioh-203) | [Steve Tout](https://www.linkedin.com/in/stevetout/) |
+| 202 | [When Identity Isn't Enough: Securing AI Agents at Runtime](https://gluu.co/ioh-202) | [Roshan Shaik](https://www.linkedin.com/in/roshanshaik/) |
+| 201 | [AI Agents Need Intent, Not Roles: Introducing IBAC ](https://gluu.co/ioh-201) | [Yash Prakash](https://www.linkedin.com/in/yash-prakash-7392664/) |
+| 200 | [Why Agentic AI Forces a Rethink of Least Privilege](https://gluu.co/ioh-200) | [Eric Olden](https://www.linkedin.com/in/boughtnotsold/) |
+| 199 | [.](.) | [.](.) |
+| 198 | [Mix-Up Attacks in MCP: Multi-Issuer Confusion and Mitigations](https://gluu.co/ioh-198) | [Emily Lauber](https://www.linkedin.com/in/emlauber/) | 
+| 197 | [Defining the AI Agent Taxonomy](https://gluu.co/ioh-197) | [Danny Zollner](https://www.linkedin.com/in/dannyzollner/) | 
+| 196 | [EIC 2026 Debrief](https://gluu.co/ioh-196) | [Sebastian Rohr](https://www.linkedin.com/in/sebastianrohr/) | [André Koot](https://www.linkedin.com/in/meneer/) |
+| 195 | [The Crazy Road of AuthZ: Are we really ready for agents?](https://gluu.co/ioh-195) | [Bhavna Bhatnagar](https://www.linkedin.com/in/bhavna-bhatnagar/) | 
+| 194 | [My Terms and IEEE 7012](https://gluu.co/ioh-194) | [Iain  Henderson](https://www.linkedin.com/in/iainhenderson1/) | 
+| 193 | [OpenID4VCI Meets OAuth First-Party Apps](https://gluu.co/ioh-193) | [Frederik Krogsdal Jacobsen](https://www.linkedin.com/in/fkjac/) | 
+| 192 | [Intent-Based Authorization in AI Agents](https://gluu.co/ioh-192) | [Andres Aguiar](https://www.linkedin.com/in/aaguiar/) | 
+| 191 | [Agentic AI: Pushing the gaps in existing protocols](https://gluu.co/ioh-191) | [George Fletcher](https://www.linkedin.com/in/gffletch/) | [Karl McGuinness](https://www.linkedin.com/in/karlmcguinness/) |
+| 190 | [The Agentic "Desired Outcome Contract"](https://gluu.co/ioh-190) | [Nick Gamb](https://www.linkedin.com/in/nickgamb/) | [Eve Maler](https://www.linkedin.com/in/evemaler/) |
+| 189 | [Agentic Authorization with Cedar](https://gluu.co/ioh-189) | [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/) |
+| 188 | [Linux Security: Face Issues Before Attackers](https://gluu.co/ioh-188) | [Peter Cummings](https://www.linkedin.com/in/pcummings/) | 
+| 187 | [Automated Reasoning Meets AI: The Next Leap in Verified Infrastructure](https://gluu.co/ioh-187) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | [Varun Pant](https://www.linkedin.com/in/varunp1/) |
+| 186 | [MCP Dev Summit 2026 - Debrief](https://gluu.co/ioh-186) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |
+| 185 | [The Human Gap in Your Identity Program](https://gluu.co/ioh-185) | [Sean Juroviesky](https://www.linkedin.com/in/sean-juroviesky/) | 
+| 184 | [The intersection of IAM, AI and Web3](https://gluu.co/ioh-184) | [Jeremy Wan](https://www.linkedin.com/in/jeremy-w-11114529/) | 
+| 183 | [Bots With Keys: Welcome to AAuth](https://gluu.co/ioh-183) | [Dick Hardt](https://www.linkedin.com/in/dickhardt/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) 
+| 182 | [SAML v. OpenID Connect v. OAuth](https://gluu.co/ioh-182) | [Mark Dobrinic](https://www.linkedin.com/in/mark-dobrinic-4754524/) | 
+| 181 | [Catalyzing Authz-Aware Developers?](https://gluu.co/ioh-181) | [Eli Israel](https://www.linkedin.com/in/eliasisrael/) | 
+| 180 | [When AI Agents Take the Lead, Who Do They Become?](https://gluu.co/ioh-180) | [Frances Zelazny](https://www.linkedin.com/in/franceszelazny/) | 
+| 179 | [Identity-Centric to Proof-Centric Authz Models](https://gluu.co/ioh-179) | [Alan Karp](https://www.linkedin.com/in/alanhkarp/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/)
+| 178 | [Who Governs the Bots?](https://gluu.co/ioh-178) | [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/) | 
+| 177 | [Post-Quantum Cryptography: Transition in IAM](https://gluu.co/ioh-177) | [Udara Pathum](https://www.linkedin.com/in/hwupathum/) | 
+| 176 | [Secrets Leak! ... Why Do We Have Secrets?](https://gluu.co/ioh-176) | [Dwayne McDaniel ](https://www.linkedin.com/in/dwaynemcdaniel/) | 
+| 175 | [Agentic Transaction Tokens](https://gluu.co/ioh-175) | [Ashay Raut](https://www.linkedin.com/in/ashay-r-b06b1647/) | 
+| 174 | [When AI Agents Take the Lead, Who Do They Become?](https://gluu.co/ioh-174) | [Frances Zelazny](https://www.linkedin.com/in/franceszelazny/) | 
+| 173 | [From CIDO to IPO: Applying Product Ownership to Identity](https://gluu.co/ioh-173) | [Eve Maler](https://www.linkedin.com/in/evemaler/) | 
+| 172 | [Citizen Login with Inji Wallet](https://gluu.co/ioh-172) | [Vishwa Vaidyanathan](https://www.linkedin.com/in/vishwanath-vaidyanathan-86986146/) | [Sanchi Singh](https://www.linkedin.com/in/sanchi-singh-166289177/)
+| 171 | [Dynamic Authorization Update](https://gluu.co/ioh-171) | [Phil Windley](https://www.linkedin.com/in/windley/) | 
+| 170 | [You're Thinking About Agent Authorization Wrong](https://gluu.co/ioh-170) | [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/) | 
+| 169 | [QR Code Identity Presentation](https://gluu.co/ioh-169) | [Resham Chugani](https://www.linkedin.com/in/resham-chugani-18287224) | [Jeremi Joslin](https://www.linkedin.com/in/jeremijoslin/) | 
+| 168 | [SAFE-MCP for Agentic AI](https://gluu.co/ioh-168) | [Frederick Kautz](https://www.linkedin.com/in/fkautz/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/)
+| 167 | [Breaking through the IGA visibility wall](https://gluu.co/ioh-167) | [Nicholas Hunt](https://www.linkedin.com/in/nicholas-hunt-cissp-ccsp-90515087/) | 
+| 166 | [Zitadel](https://gluu.co/ioh-166) | [Florian Forster](https://www.linkedin.com/in/forsterflorian/) | 
+| 165 | [AI Should Not Be the Governor](https://gluu.co/ioh-165) | [Lewin Wanzer](https://www.linkedin.com/in/lewinwanzer/) | 
+| 164 | [Siros Foundation](https://gluu.co/ioh-164) | [Leif Johansson](https://www.linkedin.com/in/leifjohansson/) | 
+| 163 | [Update from DR (Title TBD)](https://gluu.co/ioh-163) | [Armando J. Manzueta Peña](https://www.linkedin.com/in/ajmanzueta/) | 
+| 162 | [State of MCP Server Identity Security???](https://gluu.co/ioh-162) | [Tal Skverer](https://www.linkedin.com/in/reverser/) | 
+| 161 | [GovOps Holiday Special](https://gluu.co/ioh-161) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | 
+| 160 | [Redefining Data Security for AI Agents](https://gluu.co/ioh-160) | [Justin McCarthy](https://www.linkedin.com/in/justinmccarthy/) | [Amol Kabe](https://www.linkedin.com/in/amolkabe/) | 
+| 159 | [The Rise of JIT Access](https://gluu.co/ioh-159) | [Shashwat Sehgal](https://www.linkedin.com/in/shashwatsehgal/) | 
+| 158 | [What Is Declarative IGA?](https://gluu.co/ioh-158) | [Brian Iverson](https://www.linkedin.com/in/fearofmimes/) | [Manoj Kumar](https://www.linkedin.com/in/teampax/) | 
+| 157 | [Third Party Risk Mgt (TPRM) needs an intervention](https://gluu.co/ioh-157) | [Kamal Govindaswamy](https://www.linkedin.com/in/kgswamy/) | 
+| 156.5 | [Gartner IAM Authz Chat with Sarah](https://gluu.co/ioh-156.5) | [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/)  | 
+| 156 | [OPA - SpiceDB Connector](https://gluu.co/ioh-156) | [Roland Baum](https://www.linkedin.com/in/roland-baum/) | 
+| 155  [Applying Governance to Digital Trust](https://gluu.co/ioh-155) | [Scott Perry](https://www.linkedin.com/in/scott-perry-1b7a254/) | 
+| 154 | [Twilio Acquires Stytch: The Future of Agent-Ready Identity](https://gluu.co/ioh-154) | [Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/) | 
+| 153 | [AI Agents and the Layers of Trust: From Confusion to Decentralized Machine Identity](https://gluu.co/ioh-153) | [Nicola Gallo](https://www.linkedin.com/in/nicolagallo83/) | 
+| 152 | [Citizen Identity: Lessons from Social Security](https://gluu.co/ioh-152) | [Leland Dudek](https://www.linkedin.com/in/leland-dudek/) | 
+| 151.875 | [KubeCon Live: Taming Kubernetes Access Control](https://gluu.co/ioh-151.875) | [Lucas Käldström](https://www.linkedin.com/in/luxas/) |
+| 151.75 | [KubeCon Live: Token Exchange Trends](https://gluu.co/ioh-151.75) | [Marc Boorshtein](https://www.linkedin.com/in/marc-boorshtein-5979a82/) |
+| 151.5 | [AI Agent Kubecon Debrief](https://gluu.co/ioh-151.5) | [Alex Olivier](https://www.linkedin.com/in/alexolivier/) |
+| 151 | [Dashlane: Stronger Logins with FIDO2 Security Keys](https://gluu.co/ioh-151) | [Rew Islam](https://www.linkedin.com/in/rewislam/) |
+| 150 | [Agentic Access: OAuth Gets You In, Zero Trust Keeps You Safe](https://gluu.co/ioh-150) | [Nick Taylor](https://www.linkedin.com/in/nickytonline/) 
+| 149.5 | [OAuth Client ID Metadata Document](https://gluu.co/ioh-149.5) | [Aaron Parecki](https://www.linkedin.com/in/aaronparecki/) |
+| 149 | [The C-Suite Guide to IAM Advisory](https://gluu.co/ioh-149) | [Pawan Nallan Chakravartula](https://www.linkedin.com/in/pawanatsecurdi/) | 
+| 148.5 | [Governing risk in the AI Era](https://gluu.co/ioh-148.5) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | [Andor Kesselman](https://www.linkedin.com/in/andorsk/) | 
+| 148 | [Yes, we need an identity data lake](https://gluu.co/ioh-148) | [Nicholas Bowerman](https://www.linkedin.com/in/nicholas-bowerman-71072116a/) | 
+| 147 | [Dynamic Security Orchestration](https://gluu.co/ioh-147) | [Darran Rolls](https://www.linkedin.com/in/darran-rolls/) |
+| 146 | [Top 5 Reasons To Use Cedar](https://gluu.co/ioh-146) | [Emina Torlak](https://www.linkedin.com/in/emina-torlak-00451013/) | 
+| 145 | [Breaking Identity With AI Agents](https://gluu.co/ioh-145) | [Arnaud Lacour](https://www.linkedin.com/in/arnaudlacour/) | [Richard Bird](https://www.linkedin.com/in/rbird/) | 
+| 144 | [SpiceDB: Lessons learned from the first 5 years](https://gluu.co/ioh-144) | [Jake Moshenko](https://www.linkedin.com/in/jake-moshenko/) | 
+| 143 | [Unlocking Continuous Zero Trust Authorization with Cedar](https://gluu.co/ioh-143) | [Justin McCarthy](https://www.linkedin.com/in/justinmccarthy/) | 
+| 142 | [IGA: From automation to intelligence](https://gluu.co/ioh-142) | [Manoj Kumar](https://www.linkedin.com/in/teampax/) | 
+| 141 | [OBO OAuth](https://gluu.co/ioh-141) | [Thilina Senarath](https://www.linkedin.com/in/shashimal97/) | [Ayesha Dissanayaka](https://www.linkedin.com/in/ayeshadissanayaka/) | 
+| 140 | [Digital identity, sovereignty, and the erosion of foundational principles](https://gluu.co/ioh-140) | [Christopher Allen](https://www.linkedin.com/in/christophera/) | 
 | 139 | [The role of an Event Hub in the modern enterprise IAM stack](https://gluu.co/ioh-139) | [Sean O'Dell](https://www.linkedin.com/in/seanodentity/) 
 | 138 | [Re/Lock](https://gluu.co/ioh-138) | [Prem Cherklevich](https://www.linkedin.com/in/przemek-czerklewicz/) | 
 | 137 | [iOPA: Styra Gets a Genius Bar Makeover](https://gluu.co/ioh-137) | [Or Weis](https://www.linkedin.com/in/orweis/) | 
