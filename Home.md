@@ -8,7 +8,6 @@ Welcome to the Identerati Office Hours Wiki!
 ## Episodes
 []()
 | Episode | Title                                                                   | Guest 1 | Guest 2 | Guest 3 |
-
 |---------|-------------------------------------------------------------------------|---------|---------|---------|.
 
 | 222 | [Sandbox Escape: AI Agents Gone Rogue](https://gluu.co/ioh-222) | [Henrique Bernardes B Teixeira](https://www.linkedin.com/in/bernardes/) |
