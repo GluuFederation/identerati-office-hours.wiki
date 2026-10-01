@@ -8,6 +8,8 @@ Welcome to the Identerati Office Hours Wiki!
 ## Episodes
 | Episode | Title | Guest 1 | Guest 2 | Guest 3 | Guest 4 |
 | --- | --- | --- | --- | --- | --- |
+| 223 | [GovOps: Meet the Editors](https://gluu.co/ioh-223) | [Vidyaa Ganesh](https://www.linkedin.com/in/vidyaaganesh/) | [Dinesh Rajasekharan](hhttps://www.linkedin.com/in/dineshrajasekharan/) | [Debayan Basu](https://www.linkedin.com/in/debayanbasu/) | [Rohit Khare](hhttps://www.linkedin.com/in/rohitkhare/) |
+| 222 | [Sandbox Escape: AI Agents Gone Rogue](https://gluu.co/ioh-222) | [Henrique Bernardes B Teixeira](https://www.linkedin.com/in/bernardes/) | 
 | 221 | [The Security Problem Starts When AI Agents Act](https://gluu.co/ioh-221) | [Jimmy Mesta](https://www.linkedin.com/in/jimmymesta/) |  |  |  |
 | 220 | [Proof, Not Promises: Attesting What Your AI Agent Is](https://gluu.co/ioh-220) | [Imran Siddique](https://www.linkedin.com/in/imransiddique1986/) |  |  |  |
 | 219 | [Agentgateway: Keep Infrastructure Out of Your AI Agents](https://gluu.co/ioh-219) | [Christian Posta](https://www.linkedin.com/in/ceposta/) |  |  |  |
