@@ -8,7 +8,16 @@ Welcome to the Identerati Office Hours Wiki!
 ## Episodes
 | Episode | Title | Guest 1 | Guest 2 | Guest 3 | Guest 4 |
 | --- | --- | --- | --- | --- | --- |
-| 223 | [GovOps: Meet the Editors](https://gluu.co/ioh-223) | [Vidyaa Ganesh](https://www.linkedin.com/in/vidyaaganesh/) | [Dinesh Rajasekharan](hhttps://www.linkedin.com/in/dineshrajasekharan/) | [Debayan Basu](https://www.linkedin.com/in/debayanbasu/) | [Rohit Khare](hhttps://www.linkedin.com/in/rohitkhare/) |
+| 232 | [Navigating IAM Market Evolution](https://gluu.co/ioh-232) | [Homan Farahmand](https://www.linkedin.com/in/hfarahmand/) | 
+| 231 | [Beyond Zero: Enterprise security for the AI era](https://gluu.co/ioh-231) | [Joe Valente](https://www.linkedin.com/in/josephvalente/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | 
+| 230 | [Facade: Insider Threat Detection](https://gluu.co/ioh-230) | [Casper Neo](https://www.linkedin.com/in/casper-neo/) |  |
+| 229 | [Oblique Security: Automated, Explainable, Self-Service IGA](https://gluu.co/ioh-229) | [Maya Kaczorowski](https://www.linkedin.com/in/mayakaczorowski/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |  
+| 228 | [Your Agents Don't Have Passwords](https://gluu.co/ioh-228) | [David Lee](https://www.linkedin.com/in/identityjedi/) |  |  
+| 227 | [Trust in Digital ID Ecosystems](https://gluu.co/ioh-227) | [David Kelts](https://www.linkedin.com/in/dkelts/) |  |  |
+| 226 | [UMA--What's Next](https://gluu.co/ioh-226) | [Nick Gamb](https://www.linkedin.com/in/nickgamb/) | [Eve Maler](https://www.linkedin.com/in/evemaler/) |  |  |
+| 225 | [Agentic Identity & AI Security — Then vs. Now](https://gluu.co/ioh-225) | [Tanu Kaushik](https://www.linkedin.com/in/tanuk1/) |  |  | 
+| 224 | [We Told You Authorization Matters](https://gluu.co/ioh-224) | [David Brossard](https://www.linkedin.com/in/davidbrossard/) |  |  |  |
+| 223 | [GovOps: Meet the Editors](https://gluu.co/ioh-223) | [Vidyaa Ganesh](https://www.linkedin.com/in/vidyaaganesh/) | [Dinesh Rajasekharan](https://www.linkedin.com/in/dineshrajasekharan/) | [Debayan Basu](https://www.linkedin.com/in/debayanbasu/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |
 | 222 | [Sandbox Escape: AI Agents Gone Rogue](https://gluu.co/ioh-222) | [Henrique Bernardes B Teixeira](https://www.linkedin.com/in/bernardes/) | 
 | 221 | [The Security Problem Starts When AI Agents Act](https://gluu.co/ioh-221) | [Jimmy Mesta](https://www.linkedin.com/in/jimmymesta/) |  |  |  |
 | 220 | [Proof, Not Promises: Attesting What Your AI Agent Is](https://gluu.co/ioh-220) | [Imran Siddique](https://www.linkedin.com/in/imransiddique1986/) |  |  |  |
