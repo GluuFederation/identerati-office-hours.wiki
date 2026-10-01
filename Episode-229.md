@@ -28,5 +28,7 @@ Most identity governance assumes someone owns identity. But often at a startup n
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1lz1_TaKVWivNult9Yc8HPj7wDQ8S1KRs/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/32935589/episode-229_-oblique_-iga-without-an-identity-team-Oct-01-2026-restream.txt)
+
+
