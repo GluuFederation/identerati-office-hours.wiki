@@ -21,10 +21,11 @@ Most identity governance assumes someone owns identity. But often at a startup n
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ Small teams still need IGA. One security generalist may handle the same access reviews and provisioning work as an enterprise team.
+* ⚡ Start with useful coverage. Reasonable defaults and even screenshots can deliver value before every app has an integration.
+* ⚡ A complete user list is still hard. Employees, contractors and guests are scattered across HR systems, identity providers and apps.
+* ⚡ Use AI to focus human review. Suggest rules and surface exceptions; trace access paths to find the configuration that needs fixing.
+* ⚡ Agent access has two distinct cases: Agents using human credentials (impersonation) v. standalone workloads. They need different approaches to inventory and governance.
 
 ## Livestream Archive
 
