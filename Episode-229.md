@@ -7,7 +7,7 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/7507568663517016064)
 * [Youtube Video](https://www.youtube.com/live/EPWR-bGQlJg)
-* [Short](.)
+* [Short](https://youtube.com/shorts/uQ7HjUgKI8U)
 
 ## Description 
 
@@ -17,7 +17,7 @@ Most identity governance assumes someone owns identity. But often at a startup n
 
 *  [Oblique Security](https://oblique.security/)
 *  [Guide to user access reviews for small teams](https://oblique.security/guides/user-access-reviews)
-*  [Identerati Office Hours, Episode 020](https://www.youtube.com/live/bZ8yVX0IYJo)
+*  [IOH #20 - Identity Governance for the Whole Enterprise](https://gluu.co/ioh-20)
 
 ## Takeaways
 
