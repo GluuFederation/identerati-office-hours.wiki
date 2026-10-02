@@ -8,6 +8,8 @@ Welcome to the Identerati Office Hours Wiki!
 ## Episodes
 | Episode | Title | Guest 1 | Guest 2 | Guest 3 | Guest 4 |
 | --- | --- | --- | --- | --- | --- |
+| 234 | [Protecting Data Value in Digital Production Lines](https://gluu.co/ioh-234) | [Stephen Wilson](https://www.linkedin.com/in/lockstep/) | 
+| 233 | [Agents have keys. Who checks what they did with them?](https://gluu.co/ioh-233) | [Steven Mih](https://www.linkedin.com/in/stevenmih/) | 
 | 232 | [Navigating IAM Market Evolution](https://gluu.co/ioh-232) | [Homan Farahmand](https://www.linkedin.com/in/hfarahmand/) | 
 | 231 | [Beyond Zero: Enterprise security for the AI era](https://gluu.co/ioh-231) | [Joe Valente](https://www.linkedin.com/in/josephvalente/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) | 
 | 230 | [Facade: Insider Threat Detection](https://gluu.co/ioh-230) | [Casper Neo](https://www.linkedin.com/in/casper-neo/) |  |
