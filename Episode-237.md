@@ -12,7 +12,7 @@
 
 ## Description
 
-AI agent security is quickly developing around agent registries, workload identity, runtime attestation and delegated authorization. But these controls solve different problems. Before an agent runs, an organization should know who owns it, what it is approved to do and which digital identity it is allowed to use. When the agent starts, it should prove that it really is the approved agent. Even then, it should not automatically inherit the authority of a person, organization or another agent. That authority should be separately delegated and checked when the agent takes an action. We’ll explore a practical model built around three simple ideas: approve before runtime, verify at runtime, and authorize at action time. Cross-industry examples—from financial services and procurement to IAM, healthcare, manufacturing, telecom, retail and public-sector services—will show why a trusted agent can still be unauthorized, why authority should become tighter as actions become more consequential, and how we keep a clear record of who asked, which agent acted, under whose authority and what ultimately happened.
+AI agent security requires three distinct controls: approve before runtime, verify at runtime, and authorize at action time. We’ll explore how agent registries, workload identity, runtime attestation and delegated authorization fit together—and why a trusted agent can still be unauthorized. Cross-industry examples will show how to tighten authority for consequential actions and record who asked, which agent acted, under whose authority and what happened.
 
 ## Homework
 
