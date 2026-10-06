@@ -1,6 +1,7 @@
 ## Title: Detecting One Bad Access Among Billions
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Co-Host: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Product Manager & Software Architect • Simplifying Security
 * Guest: [Casper Neo](https://www.linkedin.com/in/casper-neo/), Founder and CEO, Palace Cybersecurity 
 
 ## Channels
