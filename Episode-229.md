@@ -1,6 +1,7 @@
 ## Title: Oblique: IGA without an identity team
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Co-Host: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), Product Manager & Software Architect
 * Guest: [Maya Kaczorowski](https://www.linkedin.com/in/mayakaczorowski/),  Co-Founder / CEO Oblique Security
 
 ## Channels
