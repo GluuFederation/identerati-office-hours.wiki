@@ -15,7 +15,9 @@ Most enterprises still treat authentication as a one-time gate: verify the user,
 
 ## Homework
 
-*[...](.)
+* [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)
+* [OpenID Shared Signals Working Group](https://openid.net/wg/sharedsignals/)
+* [CISA Zero Trust Maturity Model](https://www.cisa.gov/zero-trust-maturity-model)
 
 ## Takeaways
 
