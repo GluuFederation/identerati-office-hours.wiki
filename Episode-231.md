@@ -33,6 +33,6 @@ Google’s ground breaking Beyond Zero architecture could influence the security
 
 ## Livestream Archive
 
-* [Audio](.)
+* [Audio](https://drive.google.com/file/d/1AfoNKUT01MdXov_BTfBq4CIq7mOoixPg/view)
 * [Transcript](https://github.com/user-attachments/files/33225429/episode-231_-beyond-zero_-enterprise-security-for-the-ai-era-Oct-08-2026-restream.txt)
 
