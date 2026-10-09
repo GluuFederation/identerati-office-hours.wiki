@@ -21,7 +21,7 @@ Google’s Facade uses deep contextual anomaly detection to find suspicious insi
 
 ## Takeaways
 
-* ⚡ An allowed access can still lack a business justification. Facade targets abuse of existing permissions, including access to sensitive information outside an employee’s work.
+* ⚡ An allowed action on a resource can still lack a business justification. Facade targets abuse of existing permissions, including access to sensitive information outside an employee’s work.
 
 * ⚡ Coworker relationships help explain resource access. Facade compares who an employee works with against who previously accessed a resource. A first-time access may be reasonable when their peers already work with it.
 
