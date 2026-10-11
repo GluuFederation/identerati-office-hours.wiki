@@ -11,6 +11,8 @@
 
 ## Description
 
+GovOps Co-Chairs discuss each of the 8 proposed GovOps principles and make cases for and against inclusion. 
+
 ##### GovOps Core Principles: 
 * 🔹 Governance is a continuous operational discipline, not a periodic exercise.
 * 🔹 Capabilities, defined as (action, resource_type) pairs, are the unit of governance, not identities or roles.
@@ -25,7 +27,7 @@
 
 ## Homework
 
-*[...](.)
+* [GovOps Slides](https://gluu.co/arch-slides) 
 
 ## Takeaways
 
