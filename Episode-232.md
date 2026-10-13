@@ -15,6 +15,11 @@ Identity and access management has quietly become critical enterprise infrastruc
 ## Homework 
 
 * https://research.controlarch.org/navigating-iam-market-evolution
+* Book [Play Bigger](https://a.co/d/0aTbCpq7)
+
+## Images
+
+
 
 ## Takeaways
 
