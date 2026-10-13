@@ -19,7 +19,7 @@ Identity and access management has quietly become critical enterprise infrastruc
 
 ## GovOps Layers
 
-<img width="821" height="727" alt="Flower-Petal-2" src="https://github.com/user-attachments/assets/06b69801-5ec2-4bd4-98ce-cec4f75da34d" />
+<img alt="Flower-Petal-2" src="https://github.com/user-attachments/assets/06b69801-5ec2-4bd4-98ce-cec4f75da34d" />
 
 ## Takeaways
 
