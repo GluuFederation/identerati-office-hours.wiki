@@ -30,5 +30,5 @@ Identity and access management has quietly become critical enterprise infrastruc
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/18jxtc_t1-ooiO1-FlOPz9epxMxSWFptD/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/33451836/episode-232_-navigating-iam-market-evolution-Oct-13-2026-restream.txt)
