@@ -21,12 +21,17 @@ Identity work has gotten good at saying who an agent is: keys, delegation, manda
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ An agent’s diary is not evidence. Steven’s invoice-processing agents exposed the problem: CFOs needed to stand behind the work, but ordinary logs could be missing or changed. His approach captures signed, tamper-evident records as actions happen.
+
+* ⚡ A signed lie is still a lie. Cryptography can protect a statement from alteration. It cannot prove the statement is true. If an agent claims it paid an invoice, ask for evidence from the receiving side.
+
+* ⚡ Capture the history before you know the questions. Record who delegated the work, what was authorized, what checks occurred, and what the agent did. Preserve that context from the start so auditors and investigators have something to examine later.
+
+* ⚡ Agent oversight needs a regular review cycle. Steven recommends daily evaluation of recorded actions, with weekly expert review of a sample. For judgments such as whether an agent pressured a customer, use an explicit rubric and check whether automated evaluations agree with human experts.
+
+* ⚡ Prove the outcome—and how the agent achieved it. Logins, usage, and user satisfaction give an incomplete picture of agent performance. Steven’s business case is evidence that the job was completed under agreed criteria. That supports measuring value and paying for outcomes.
 
 ## Livestream Archive
 
 * [Audio](.)
-* [Transcript](.)
+* [Transcript](https://github.com/user-attachments/files/33515980/episode-233_-agents-have-keys.-who-checks-what-they-did-with-them_-Oct-15-2026-restream.txt)
