@@ -23,10 +23,15 @@ Identity and access management has quietly become critical enterprise infrastruc
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ IAM needs a stable operating model. Many programs are reactive--built after successive audit findings and tool purchases. Managing critical infrastructure requires accountability that survives changes in projects, products, and teams.
+
+* ⚡ Build a control coverage matrix. Map governance, runtime, and observability controls across workforce, customers, devices, workloads, and partners. Prioritize each area by risk, control gaps, and whether a specific person owns it.
+
+* ⚡ Explain IAM needs through operational risk. Showing executives a red, yellow, and green coverage matrix. Make missing controls, missing owners, and improvement work visible in terms they understand.
+
+* ⚡ Assess vendors by breadth, depth, and architectural fit. A single vendor score can conceal uneven capabilities. Map products to your coverage needs, then identify where specialist vendors must fill the gaps.
+
+* ⚡ Move toward programmable controls and managed policies. Store code and policies in repositories so they can be reviewed, tested, and deployed programmatically. Define policies—even in plain English.
 
 ## Livestream Archive
 
