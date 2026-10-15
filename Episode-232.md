@@ -17,10 +17,6 @@ Identity and access management has quietly become critical enterprise infrastruc
 * https://research.controlarch.org/navigating-iam-market-evolution
 * Book [Play Bigger](https://a.co/d/0aTbCpq7)
 
-## GovOps Layers
-
-<img alt="Flower-Petal-2" src="https://github.com/user-attachments/assets/06b69801-5ec2-4bd4-98ce-cec4f75da34d" />
-
 ## Takeaways
 
 * ⚡ IAM needs a stable operating model. Many programs are reactive--built after successive audit findings and tool purchases. Managing critical infrastructure requires accountability that survives changes in projects, products, and teams.
