@@ -7,7 +7,7 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/7511917931618897921)
 * [Youtube Video](https://www.youtube.com/live/rtaGKb-aEaw)
-* [Short](.)
+* [Short](https://youtube.com/shorts/ssrwcLkOsoU)
 
 ## Description
 
@@ -33,5 +33,5 @@ Identity work has gotten good at saying who an agent is: keys, delegation, manda
 
 ## Livestream Archive
 
-* [Audio](.)
+* [Audio](https://drive.google.com/file/d/1omWog-rrJvJW7dOzl8SMBMkftLUB7s2F/view?usp=drive_link)
 * [Transcript](https://github.com/user-attachments/files/33515980/episode-233_-agents-have-keys.-who-checks-what-they-did-with-them_-Oct-15-2026-restream.txt)
