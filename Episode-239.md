@@ -7,15 +7,15 @@
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
-* [Short](.)
 
 ## Description
 
-...
+COAZ defines how to turn application operations into AuthZEN authorization requests using declarative mappings of subjects, actions, resources, and context. COAZ-MCP applies that framework to MCP, letting tools declare how their arguments and token claims become fine-grained authorization inputs. The drafts explain how gateways or servers can enforce those decisions, use default mappings, and require multiple approvals for a single tool call.
 
 ## Homework
 
-*[...](.)
+* [COAZ: A Framework for Mapping Information Models to AuthZEN Authorization Requests - Draft 1](https://openid.github.io/authzen/authzen-coaz-framework-1_0.html)
+* [COAZ-MCP: COAZ Binding for the Model Context Protocol - Draft 1](https://openid.github.io/authzen/authzen-coaz-mcp-binding-1_0.html)
 
 ## Takeaways
 
