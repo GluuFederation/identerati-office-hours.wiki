@@ -1,4 +1,4 @@
-## Title: Authzen COAZ
+## Title: Making MCP Calls COAZy with AuthZEN
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Alex Olivier](https://www.linkedin.com/in/alexolivier/), Co-founder & CPO [Cerbos](https://www.cerbos.dev/)
