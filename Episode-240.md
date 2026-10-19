@@ -14,7 +14,7 @@ Drawing on 200+ real-world breaches since 2017, it shows which identities attack
 
 ## Homework
 
-*[The State of NHI & AI Agent Breach Report 2026](https://nhimg.org/nhi-ai-agent-breaches-report)
+* [The State of NHI & AI Agent Breach Report 2026](https://nhimg.org/nhi-ai-agent-breaches-report)
 
 ## Takeaways
 
