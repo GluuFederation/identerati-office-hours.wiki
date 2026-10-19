@@ -1,4 +1,4 @@
-## Title: Principles of GovOps
+## Title: The Principles of GovOps
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), GovOps Co-Chair
 * Guest: * Co-Host: [Rohit Khare](https://www.linkedin.com/in/rohitkhare/), GovOps Co-Chair
@@ -7,7 +7,6 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/7515122960396124160)
 * [Youtube Video](https://www.youtube.com/live/xTqdeZfV_OY)
-* [Short](.)
 
 ## Description
 
