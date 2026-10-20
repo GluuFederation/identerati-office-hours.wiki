@@ -19,11 +19,9 @@ In this episode, we explore how enterprises can securely embrace agentic AI whil
 
 ## Homework
 
-*OWASP: [Top 10 for Agentic Applications](https://genai.owasp.org/) — Explore emerging security risks and recommended safeguards for autonomous AI agents.
-
-NIST: [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — Understand approaches to managing AI-related risks, trustworthiness, and governance.
-
-OAuth: [OAuth 2.0 Security Best Current Practice (RFC 9700)](https://www.rfc-editor.org/rfc/rfc9700.html) — Review modern authorization security principles relevant to delegated access.
+* [OWASP- Top 10 for Agentic Applications](https://genai.owasp.org/) — Explore emerging security risks and recommended safeguards for autonomous AI agents.
+* [NIST- AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — Understand approaches to managing AI-related risks, trustworthiness, and governance.
+* [OAuth- OAuth 2.0 Security Best Current Practice ](https://www.rfc-editor.org/rfc/rfc9700.html) — Review modern authorization security principles relevant to delegated access.
 
 ## Takeaways
 
