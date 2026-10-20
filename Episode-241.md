@@ -1,7 +1,7 @@
 ## Title: Securing the Agentic Enterprise
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [...](.)
+* Guest: [Marc Sorel](https://www.linkedin.com/in/marc-sorel-747140a/), Partner at [McKinsey & Company](http://www.mckinsey.com/)
 
 ## Channels
 
