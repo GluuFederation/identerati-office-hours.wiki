@@ -11,27 +11,30 @@
 
 ## Description
 
-As enterprises increasingly adopt agentic AI, autonomous agents are transforming how organizations operate, make decisions, and interact with digital systems. But as these agents gain the ability to access sensitive data, invoke APIs, and execute tasks independently, they introduce new challenges for identity, security, and governance.
+As enterprises rapidly adopt agentic AI, autonomous systems are transforming how organizations operate, make decisions, and manage critical workflows. However, this shift introduces new cybersecurity challenges, particularly around nonhuman identities, dynamic access privileges, autonomous decision-making, and real-time threat detection.
 
-Traditional identity and access management approaches were designed primarily for humans and applications, not autonomous agents acting on behalf of users and organizations. Securing the agentic enterprise requires a new approach to establishing trust, managing non-human identities, enforcing fine-grained authorization, and ensuring accountability across AI-driven workflows.
+Traditional cybersecurity architectures were designed primarily for human users and predictable access patterns. AI agents, by contrast, can independently access sensitive information, execute multistep workflows, and interact with enterprise systems at machine speed. This requires organizations to rethink identity and access management, continuous authorization, runtime protection, and security governance.
 
-We'll discuss the evolving role of identity, authorization, delegation, and Zero Trust principles in building a secure foundation for the next generation of autonomous enterprise systems.
+We'll discuss how organizations can secure autonomous agents through identity governance, behavioral monitoring, runtime enforcement, and AI-driven security operations while maintaining visibility, accountability, and control.
 
 ## Homework
 
+* McKinsey & Company: The Rise of Agentic AI and the Future of Cybersecurity — Explore how autonomous AI systems are reshaping enterprise security architectures, cybersecurity spending, and emerging market opportunities.
 * [OWASP- Top 10 for Agentic Applications](https://genai.owasp.org/) — Explore emerging security risks and recommended safeguards for autonomous AI agents.
 * [NIST- AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — Understand approaches to managing AI-related risks, trustworthiness, and governance.
 * [OAuth- OAuth 2.0 Security Best Current Practice ](https://www.rfc-editor.org/rfc/rfc9700.html) — Review modern authorization security principles relevant to delegated access.
 
 ## Takeaways
 
-* ⚡ Identity is the foundation of agentic security: Every AI agent needs a verifiable identity, clearly defined permissions, and accountability for its actions.
+* ⚡ Identity and Access Management Must Evolve: Traditional IAM models are insufficient for autonomous agents. Enterprises need continuous authorization, least-privilege access, and lifecycle management for dynamic, short-lived nonhuman identities.
 
-* ⚡ Authorization must evolve beyond traditional access controls: Fine-grained, context-aware authorization and least-privilege access are essential for managing autonomous agents.
+* ⚡ Runtime Security Is Critical: Security must extend beyond authentication to continuously monitor agent behavior, detect anomalies, enforce policies, and prevent unauthorized actions in real time.
 
-* ⚡ Trust requires continuous verification: Zero Trust principles, secure delegation, and ongoing monitoring help prevent unauthorized actions and reduce security risks.
+* ⚡ AI Is Transforming Security Operations: Agentic AI is accelerating the shift toward automated security operations centers, where AI-driven detection, response, and remediation operate under human supervision.
 
-* ⚡ Governance enables responsible AI adoption: Enterprises need visibility, auditability, and human oversight to securely scale agentic AI while maintaining control over sensitive data and critical systems.
+* ⚡ Cybersecurity Investment Priorities Are Shifting: Enterprises are expected to increase spending on AI security, particularly in identity governance, runtime protection, data security, and automated threat detection.
+
+* ⚡ Governance and Accountability Remain Essential: Securing the agentic enterprise requires transparent decision-making, end-to-end activity logging, auditable workflows, and strong controls to ensure autonomous agents operate within enterprise policies.
 
 ## Livestream Archive
 
