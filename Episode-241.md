@@ -15,7 +15,7 @@ As enterprises increasingly adopt agentic AI, autonomous agents are transforming
 
 Traditional identity and access management approaches were designed primarily for humans and applications, not autonomous agents acting on behalf of users and organizations. Securing the agentic enterprise requires a new approach to establishing trust, managing non-human identities, enforcing fine-grained authorization, and ensuring accountability across AI-driven workflows.
 
-In this episode, we explore how enterprises can securely embrace agentic AI while maintaining visibility, control, and trust. We'll discuss the evolving role of identity, authorization, delegation, and Zero Trust principles in building a secure foundation for the next generation of autonomous enterprise systems.
+We'll discuss the evolving role of identity, authorization, delegation, and Zero Trust principles in building a secure foundation for the next generation of autonomous enterprise systems.
 
 ## Homework
 
