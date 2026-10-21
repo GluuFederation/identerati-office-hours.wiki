@@ -33,5 +33,6 @@ Verifiable credentials are destined for a bigger purpose than human identity and
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1fV0WzKPpge6gICfl81Gz6BGJp7hGXA2C/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/33780897/episode-234_-protecting-data-value-in-digital-production-lines-Oct-21-2026-restream.txt)
+
