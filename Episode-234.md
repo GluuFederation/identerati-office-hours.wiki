@@ -21,10 +21,15 @@ Verifiable credentials are destined for a bigger purpose than human identity and
  
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+- ⚡ Why send a doctor to the post office to prove they’re a doctor? The provider register already establishes that. Issue a credential for the relevant attribute instead of repeating identity checks.
+
+- ⚡ One universal credential won’t fit everyone’s risk. Banks and health services need different evidence. Some fragmentation gives relying parties the freedom to make decisions suited to their responsibilities.
+
+- ⚡ An agent’s “wallet” might contain one key. Protect that key and let the agent sign its work. QR codes, credential pickers, and other human presentation conventions aren't needed.
+
+- ⚡ Leave a signed mark at every transformation. Permission to use training data, an assessment against an ethics standard, and the processor’s signature each tell a different part of the production story.
+
+- ⚡ What’s the story behind this data? A digital bill of materials should help explain how it was produced, which agents handled it, and where their authority came from. That moves the discussion toward agentic accountability.
 
 ## Livestream Archive
 
