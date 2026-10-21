@@ -21,15 +21,15 @@ Verifiable credentials are destined for a bigger purpose than human identity and
  
 ## Takeaways
 
-- ⚡ Why send a doctor to the post office to prove they’re a doctor? The provider register already establishes that. Issue a credential for the relevant attribute instead of repeating identity checks.
+* ⚡ I was surprised how aligned Steve is with GovOps. He seems to agree that we need to base trust on many credentials (tokens, artifacts... whatever you want to call them) that are issued by an array of authorities . He sees the need for better evidence collection for accountability. He likes the idea of identity anchored in hardware. No... I didn't pay him to say all that stuff. 
 
-- ⚡ One universal credential won’t fit everyone’s risk. Banks and health services need different evidence. Some fragmentation gives relying parties the freedom to make decisions suited to their responsibilities.
+* ⚡ Credential issuer fragmentation gives relying parties the freedom to make decisions with more granularity. Fragmentation is good--who wants one uber-issuer? It's just not realistic. 
 
-- ⚡ An agent’s “wallet” might contain one key. Protect that key and let the agent sign its work. QR codes, credential pickers, and other human presentation conventions aren't needed.
+* ⚡ An agent’s “wallet” isn't what you think. Agents (software) don't need the human presentation hacks like QR codes for cross device presentation or credential pickers. VC's is just a metaphor for agents identity is based on the protection of a private key (hopefully using hardware).
 
-- ⚡ Leave a signed mark at every transformation. Permission to use training data, an assessment against an ethics standard, and the processor’s signature each tell a different part of the production story.
+* ⚡ Leave a signed mark at every transformation. Permission to use training data, an assessment against an ethics standard, and the processor’s signature each tell a different part of the production story. This aligns well with GovOps TRACE evidence. 
 
-- ⚡ What’s the story behind this data? A digital bill of materials should help explain how it was produced, which agents handled it, and where their authority came from. That moves the discussion toward agentic accountability.
+* ⚡ Data comes with strings. A digital bill of materials should help explain how it was produced, which agents handled it, and where their authority came from.  
 
 ## Livestream Archive
 
