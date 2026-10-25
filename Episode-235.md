@@ -15,7 +15,7 @@ GovOps Co-Chairs discuss each of the 8 proposed GovOps principles and make cases
 ##### GovOps Core Principles: 
 * 🔹 Governance is a continuous operational discipline, not a periodic exercise.
 * 🔹 Capabilities, defined as (action, resource_type) pairs, are the unit of governance, not identities or roles.
-* 🔹 Governance involves three core activities: risk management, accountability, and observability. 
+* 🔹 Governance requires three core activities: risk management, accountability, and observability. 
 * 🔹 Shared secrets are bad
 
 ##### GovOps Supporting Principles: 
