@@ -16,7 +16,7 @@ GovOps Co-Chairs discuss each of the 8 proposed GovOps principles and make cases
 * 🔹 Governance is a continuous operational discipline, not a periodic exercise.
 * 🔹 Capabilities, defined as (action, resource_type) pairs, are the unit of governance, not identities or roles.
 * 🔹 Governance involves three core activities: risk management, accountability, and observability. 
-* 🔹 True identity is rooted in hardware-backed key protection.
+* 🔹 Shared secrets are bad
 
 ##### GovOps Supporting Principles: 
 * 💡 Governance assumes bad things will happen.
