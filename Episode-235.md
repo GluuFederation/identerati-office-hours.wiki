@@ -27,7 +27,7 @@ GovOps Co-Chairs discuss each of the 8 proposed GovOps principles and make cases
 ## Homework
 
 * [GovOps Slides](https://gluu.co/arch-slides) 
-* [Governance v. Access v. Identity](https://www.linkedin.com/pulse/governance-v-access-identity-mike-schwartz-ifzgc)
+* Linkedin Article by Mike: [Governance v. Access v. Identity](https://www.linkedin.com/pulse/governance-v-access-identity-mike-schwartz-ifzgc)
 
 ## Takeaways
 
