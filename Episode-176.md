@@ -7,8 +7,8 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/7434739624339570688)
 * [Youtube Video](https://www.youtube.com/live/jSxjkxilzLU?si=UOz9b_bKHWp_Tl_U)
-* [Short 1](https://youtube.com/shorts/8Hoz26b0ICQ?si=2KjczIp-hPGihD__)
-* [Short 2](.)
+* [Short 1 - Friction between shipping code and security](https://youtube.com/shorts/8Hoz26b0ICQ?si=2KjczIp-hPGihD__)
+* [Short - Old stuff never goes away](https://youtube.com/shorts/RUH1lqQuRpw?si=mTf-iROlBr8DkPx1)
 
 ## Description 
 
