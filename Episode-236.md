@@ -20,6 +20,8 @@ AI agents use MCP tools to take actions, but broad credentials and prompt inject
 
 * [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/). Read for: tool poisoning, scope creep, token mismanagement, intent-flow subversion, shadow servers, missing audit. The talk maps each gateway function to the items it closes.
 
+* [Linkedin Post](https://www.linkedin.com/posts/novrosenman_iam-agentidentity-mcp-share-7518690689635975168-kv1f)
+
 ## Takeaways
 
 * ⚡
