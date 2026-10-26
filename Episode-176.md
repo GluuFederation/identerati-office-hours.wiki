@@ -39,6 +39,8 @@ Whether you’re responsible for IAM, security operations, or overall cyber resi
 
 * ⚡ Detecting IDP attacks are hard, simply because it's hard to detect the signal from the noise with disparate authentication systems. In Solar Winds, the first clue about an attack were tokens issued without corresponding MFA events. In order to detect this threat, you need to join both event logs, and implement some simple sanity checks, for example, a declarative statement like "All tokens that protect email capabilities require verified MFA events".
 
-## Livestream Audio Archive
+## Livestream Archive
 
-[here](https://drive.google.com/file/d/1kkpK-YYpPE8MzGYb5E_BIexJT3do0Pwm/view?usp=drive_link)
+* [Audio](https://drive.google.com/file/d/1kkpK-YYpPE8MzGYb5E_BIexJT3do0Pwm/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/33944828/Episode.176_.All.your.accounts.belong.to.us_.IDP.s.under.attack.txt)
+
