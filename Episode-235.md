@@ -31,12 +31,16 @@ GovOps Co-Chairs discuss each of the 8 proposed GovOps principles and make cases
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ "Evidence" is becoming a primary concern for AI practitioners. 
+
+* ⚡ Maybe "Access Governance" is making sure you have the right policies, and enough policies. "Governance" is an effort to help governors understand IT risk — where controls are working, where the gaps are, and where to invest.
+
+* ⚡ Externalizing authorization is just not happening. No one is talking about it. 
+
+* ⚡ Lurk on the GovOps Linkedin Group https://gluu.co/govops-group if you want to see how we're progressing. 
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1YOag_Lo3yWsbE9nvWAqIkD_sgIGGL6a1)
+* [Transcript](https://github.com/user-attachments/files/34049361/episode-235_-principles-of-govops-Oct-27-2026-restream.txt)
+
