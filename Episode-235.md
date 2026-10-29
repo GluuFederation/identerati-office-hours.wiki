@@ -7,6 +7,7 @@
 
 * [Linkedin Event](https://www.linkedin.com/events/7515122960396124160)
 * [Youtube Video](https://www.youtube.com/live/xTqdeZfV_OY)
+* [Short](https://youtube.com/shorts/IG6GPDAd72E?si=cJyj2cgZPtGIqmIB) - Rohit describes how agents change the threat model for governance.
 
 ## Description
 
