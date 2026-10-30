@@ -24,10 +24,13 @@ AI agents use MCP tools to take actions, but broad credentials and prompt inject
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ Start with the agents that pose the most risk. Prioritizes agents that write production code over harmless chat assistants. When an agent starts taking consequential actions, track its activity and identify its owner.
+
+* ⚡ The gateway becomes critical runtime infrastructure. A provisioning delay may be tolerable; a gateway outage stops agents from working. Gateways must be highly availability alongside policies controlling which agents can use which tools.
+
+* ⚡ Authorizing a tool isn’t enough—its arguments matter. Permission to read a database may need limits on the source or columns accessed.
+
+* ⚡ AI-generated policies still need human accountability. AI can help develop policies, but the person managing the agent or approving its policy must stand behind the result. You can’t blame the agent for the policy it created.
 
 ## Livestream Archive
 
