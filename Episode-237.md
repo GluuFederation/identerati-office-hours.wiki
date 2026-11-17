@@ -21,12 +21,19 @@ AI agent security requires three distinct controls: approve before runtime, veri
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ Trust does not automatically confer authority. Establishing which agent is running is separate from deciding whether it may perform a particular action on a resource under current conditions.
+
+* ⚡ Agent registries perform a similar role to federations, for example the OBIE "Directory" of banks and payment processors. 
+
+* ⚡ Delegation should preserve accountability and limit authority. For agents acting on behalf of humans, retain the human’s business authority and give the agent bounded delegation. Easier said then done, but that's the goal. 
+
+* ⚡ Authorization depends on trusted, sufficiently fresh context. A claim’s presence does not make it trustworthy; its source matters. Ensure suspensions, revocations, and emergency risk changes reach PDP's quickly.
+
+* ⚡ Evidence must connect permission to execution and outcome. Recording an authorization decision does not prove an action occurred. Accountability requires correlated evidence of who delegated authority, which agent acted, which policy version applied, and what was actually committed.
 
 ## Livestream Archive
 
 * [Audio](.)
-* [Transcript](.)
+* [Transcript](https://github.com/user-attachments/files/34999684/episode-237_-trust-before-runtime_-authority-at-action-time-Nov-17-2026-restream.txt)
+
+
