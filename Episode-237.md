@@ -33,7 +33,7 @@ AI agent security requires three distinct controls: approve before runtime, veri
 
 ## Livestream Archive
 
-* [Audio](.)
+* [Audio](https://drive.google.com/file/d/1s6aflZrLrthrlOd5-i4-gfvfVvWIwi1K/view?usp=sharing)
 * [Transcript](https://github.com/user-attachments/files/34999684/episode-237_-trust-before-runtime_-authority-at-action-time-Nov-17-2026-restream.txt)
 
 
