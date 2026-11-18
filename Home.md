@@ -8,6 +8,7 @@ Welcome to the Identerati Office Hours Wiki!
 ## Episodes
 | Episode | Title | Guest 1 | Guest 2 | Guest 3 | Guest 4 |
 | --- | --- | --- | --- | --- | --- |
+| 235 | [The Principles of GovOps](https://gluu.co/ioh-235) | [Mike Schwartz](https://www.linkedin.com/in/nynymike/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |  
 | 234 | [Protecting Data Value in Digital Production Lines](https://gluu.co/ioh-234) | [Stephen Wilson](https://www.linkedin.com/in/lockstep/) | 
 | 233 | [Agents have keys. Who checks what they did with them?](https://gluu.co/ioh-233) | [Steven Mih](https://www.linkedin.com/in/stevenmih/) | 
 | 232 | [Navigating IAM Market Evolution](https://gluu.co/ioh-232) | [Homan Farahmand](https://www.linkedin.com/in/hfarahmand/) | 
