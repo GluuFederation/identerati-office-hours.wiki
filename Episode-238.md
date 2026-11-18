@@ -1,7 +1,9 @@
 ## Title: Have you considered "less" privilege?
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Co-Host: [Rohit Khare](https://www.linkedin.com/flagship-web/in/rohitkhare/), Co-Chair OWASP GovOps WG
 * Guest: [Rowan Udell](https://www.linkedin.com/in/rowanu/), AWS Cloud Consultant
+* Guest: [John Udell](https://www.linkedin.com/flagship-web/in/jon-udell-45915/), Freelance Writer, InfoWorld
 
 ## Channels
 
