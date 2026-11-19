@@ -19,7 +19,8 @@
 * [Data perimeters on AWS](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_data-perimeters.html)
 * [Designing Least Privilege AWS IAM Policies for People](https://alsmola.medium.com/designing-least-privilege-aws-iam-policies-for-people-ea4185c8a44b)
 * 2026 Version: [TrailTool: CloudTrail for AI Agents](https://engseclabs.com/blog/cloudtrail-for-ai-agents/)
-* [Bram](https://judell.github.io/bram/)
+* Jon's Agentic Sofware Development Bot: [Bram](https://judell.github.io/bram/)
+* Rowan's Book: [The Practical AWS IAM Guide](https://awsiamguide.com/)
 
 ## Takeaways
 
