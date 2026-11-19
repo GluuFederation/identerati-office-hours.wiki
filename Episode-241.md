@@ -19,22 +19,15 @@ We'll discuss how organizations can secure autonomous agents through identity go
 
 ## Homework
 
-* McKinsey & Company: The Rise of Agentic AI and the Future of Cybersecurity — Explore how autonomous AI systems are reshaping enterprise security architectures, cybersecurity spending, and emerging market opportunities.
-* [OWASP- Top 10 for Agentic Applications](https://genai.owasp.org/) — Explore emerging security risks and recommended safeguards for autonomous AI agents.
-* [NIST- AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — Understand approaches to managing AI-related risks, trustworthiness, and governance.
-* [OAuth- OAuth 2.0 Security Best Current Practice ](https://www.rfc-editor.org/rfc/rfc9700.html) — Review modern authorization security principles relevant to delegated access.
+* McKinsey Insight Article: [Securing the agentic enterprise: Opportunities for cybersecurity providers](https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/securing-the-agentic-enterprise-opportunities-for-cybersecurity-providers)
 
 ## Takeaways
 
-* ⚡ Identity and Access Management Must Evolve: Traditional IAM models are insufficient for autonomous agents. Enterprises need continuous authorization, least-privilege access, and lifecycle management for dynamic, short-lived nonhuman identities.
-
-* ⚡ Runtime Security Is Critical: Security must extend beyond authentication to continuously monitor agent behavior, detect anomalies, enforce policies, and prevent unauthorized actions in real time.
-
-* ⚡ AI Is Transforming Security Operations: Agentic AI is accelerating the shift toward automated security operations centers, where AI-driven detection, response, and remediation operate under human supervision.
-
-* ⚡ Cybersecurity Investment Priorities Are Shifting: Enterprises are expected to increase spending on AI security, particularly in identity governance, runtime protection, data security, and automated threat detection.
-
-* ⚡ Governance and Accountability Remain Essential: Securing the agentic enterprise requires transparent decision-making, end-to-end activity logging, auditable workflows, and strong controls to ensure autonomous agents operate within enterprise policies.
+* ⚡ 
+* ⚡ 
+* ⚡ 
+* ⚡ 
+* ⚡ 
 
 ## Livestream Archive
 
