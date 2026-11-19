@@ -11,11 +11,7 @@
 
 ## Description
 
-As enterprises rapidly adopt agentic AI, autonomous systems are transforming how organizations operate, make decisions, and manage critical workflows. However, this shift introduces new cybersecurity challenges, particularly around nonhuman identities, dynamic access privileges, autonomous decision-making, and real-time threat detection.
-
-Traditional cybersecurity architectures were designed primarily for human users and predictable access patterns. AI agents, by contrast, can independently access sensitive information, execute multistep workflows, and interact with enterprise systems at machine speed. This requires organizations to rethink identity and access management, continuous authorization, runtime protection, and security governance.
-
-We'll discuss how organizations can secure autonomous agents through identity governance, behavioral monitoring, runtime enforcement, and AI-driven security operations while maintaining visibility, accountability, and control.
+As AI agents reshape the enterprise attack surface, McKinsey predicts a fundamental shift in cybersecurity spending toward continuous authorization, runtime enforcement, and governance of autonomous systems. What does this mean for traditional identity architectures, security operations, and emerging cybersecurity providers? We'll examine where the biggest market opportunities lie and how identity professionals can prepare for the agentic enterprise.
 
 ## Homework
 
