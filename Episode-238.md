@@ -19,15 +19,16 @@
 * [Data perimeters on AWS](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_data-perimeters.html)
 * [Designing Least Privilege AWS IAM Policies for People](https://alsmola.medium.com/designing-least-privilege-aws-iam-policies-for-people-ea4185c8a44b)
 * 2026 Version: [TrailTool: CloudTrail for AI Agents](https://engseclabs.com/blog/cloudtrail-for-ai-agents/)
+* [Access approvals considered harmful](https://alsmola.medium.com/access-approvals-considered-harmful-f24fa2fe2f87)
 * Jon's Agentic Sofware Development Bot: [Bram](https://judell.github.io/bram/)
 * Rowan's Book: [The Practical AWS IAM Guide](https://awsiamguide.com/)
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ "Less" privilege is a better goal. "Least" is some ideal, probably unattainable state. The import thing is to keep pruning standing permissions for humans. 
+* ⚡ Answering “did contractor@company.com update this S3 bucket in the last 30 days?” could mean sifting through terabytes of logs, toiling with custom queries, and correlating role assumptions by hand.
+* ⚡ Evidence enables enterprises to create a profile of standing privileges for a human, which can be used to remove standing permissions. However coverage is important--this approach produces no results for systems that don't produce evidence.
+* ⚡ Evidence is also useful for validating and/or verifying changes. For example, a policy was updated to $100 max first time purchases in category 3 regions. Does any evidence contradict this policy? 
 
 ## Livestream Archive
 
