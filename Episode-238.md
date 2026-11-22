@@ -32,5 +32,6 @@
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1qI7YXcIJH_AWRI6-7wWswt09dA8HS31y)
+* [episode-238_-have-you-considered-_less_-privilege_-Nov-19-2026-restream.txt](https://github.com/user-attachments/files/35223871/episode-238_-have-you-considered-_less_-privilege_-Nov-19-2026-restream.txt)
+
