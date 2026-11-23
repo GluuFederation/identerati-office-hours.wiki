@@ -1,7 +1,7 @@
 ## Title: mDLs and the future of online identity verification
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [[Bill Fisher](https://www.linkedin.com/in/billfshr/), Security Engineer [NIST National Cybersecurity Center of Excellence](http://www.nist.gov/)
+* Guest: [Bill Fisher](https://www.linkedin.com/in/billfshr/), Security Engineer [NIST National Cybersecurity Center of Excellence](http://www.nist.gov/)
 
 ## Channels
 
