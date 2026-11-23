@@ -19,7 +19,7 @@ The discussion also covers the current mDL ecosystem, its business value, and th
 
 * [Digital Identities– Mobile Driver’s License (mDL)](https://csrc.nist.gov/pubs/sp/1800/42/2pd)
 
-* Updated guidelines [ Mobile Driver’s License (mDL)](https://pages.nist.gov/nccoe-mdl-project-static-website/)
+* [Updated guidelines– Mobile Driver’s License (mDL)](https://pages.nist.gov/nccoe-mdl-project-static-website/)
 
 ## Takeaways
 
