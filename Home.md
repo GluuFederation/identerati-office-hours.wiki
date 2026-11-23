@@ -8,6 +8,10 @@ Welcome to the Identerati Office Hours Wiki!
 ## Episodes
 | Episode | Title | Guest 1 | Guest 2 | Guest 3 | Guest 4 |
 | --- | --- | --- | --- | --- | --- |
+| 242 | [Will Agent Passkeys Become a Thing?](https://gluu.co/ioh-242) | [Tanu Kaushik](https://www.linkedin.com/in/tanuk1/) | [Nick Steele](https://www.linkedin.com/in/nickelsteele/) |  
+| 241 | [Securing the Agentic Enterprise](https://gluu.co/ioh-241) | [Marc Sorel](https://www.linkedin.com/in/marc-sorel-747140a/) 
+| 240 | [2026 NHI & AI Agent Breach Report](https://gluu.co/ioh-240) | [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/) 
+| 239 | [Making MCP Calls COAZy with AuthZEN](https://gluu.co/ioh-239) | [Alex Olivier](https://www.linkedin.com/in/alexolivier/) 
 | 238 | [Have you considered "less" privilege?](https://gluu.co/ioh-238) | [Rowan Udell](https://www.linkedin.com/in/rowanu/) | [Rohit Khare](https://www.linkedin.com/in/rohitkhare/) |  
 | 237 | [Trust Before Runtime: Authority at Action Time](https://gluu.co/ioh-237) | [Katerina Kalimeri](https://www.linkedin.com/in/katerinakalimeri/) | 
 | 236.5 | [IIW 43 WIMSE Update](https://gluu.co/ioh-236.5) | [Pieter Kasselman](https://www.linkedin.com/in/pieter-kasselman-0259862/) | [Yaroslav Rosomakho](https://www.linkedin.com/in/yaroslavrosomakho/) |  
