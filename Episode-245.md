@@ -7,7 +7,6 @@
 
 * [Linkedin Event](.)
 * [Youtube Video](.)
-* [Short](.)
 
 ## Description
 
