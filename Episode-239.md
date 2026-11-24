@@ -20,7 +20,7 @@ COAZ defines how to turn application operations into AuthZEN authorization reque
 
 ## Takeaways
 
-* ⚡ COAZ is attempting to bring interoperability to authorization requests beyond the shape of the request, i.e. what values go in the Subject, Action, Resource and Context. The goal is to map these to common use cases, like MCP. 
+* ⚡ COAZ is attempting to bring interoperability to authorization requests beyond the shape of the request, i.e. what values go in the Subject, Action, Resource and Context. 
 
 * ⚡ The goal is to enable tool authors to declare authorization requirements, which could be enforced in the infrastructure. 
 
