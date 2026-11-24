@@ -14,8 +14,9 @@ COAZ defines how to turn application operations into AuthZEN authorization reque
 
 ## Homework
 
+* [Getting Cozy with COAZ: Securing APIs and AI Agents with Standardized Authorization]()
 * [COAZ: A Framework for Mapping Information Models to AuthZEN Authorization Requests - Draft 1](https://openid.github.io/authzen/authzen-coaz-framework-1_0.html)
-* [COAZ-MCP: COAZ Binding for the Model Context Protocol - Draft 1](https://openid.github.io/authzen/authzen-coaz-mcp-binding-1_0.html)
+* Article: [COAZ-MCP: COAZ Binding for the Model Context Protocol - Draft 1](https://openid.github.io/authzen/authzen-coaz-mcp-binding-1_0.html) by By Atul Tulshibagwale and Alex Olivier
 
 ## Takeaways
 
