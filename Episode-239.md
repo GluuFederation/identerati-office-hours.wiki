@@ -27,5 +27,7 @@ COAZ defines how to turn application operations into AuthZEN authorization reque
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1kaFsoiRdAlC-x8tn9X0F1Fl5JaTx6_v8)
+* [Transcript](https://github.com/user-attachments/files/35358549/episode-239_-making-mcp-calls-coazy-with-authzen-Nov-24-2026-restream.txt)
+
+
