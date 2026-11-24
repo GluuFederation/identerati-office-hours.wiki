@@ -10,6 +10,7 @@
 * [Linkedin Event](https://www.linkedin.com/events/7517715726791614464)
 * [Youtube Video](https://www.youtube.com/live/Bf_RDyWu-BY?si=M7_6kiSdLylB9Ins)
 * [Rowan Short](https://youtube.com/shorts/bEXs05iIlqI)
+* [Jon Short](https://youtube.com/shorts/DrmnG4sk0TU)
 
 ## Description
 
