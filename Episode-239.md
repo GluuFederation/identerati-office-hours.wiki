@@ -26,7 +26,7 @@ COAZ defines how to turn application operations into AuthZEN authorization reque
 
 * ⚡ Alex reiterates that true agent security requires defense in depth. Authorization should occur at multiple layers: the agent, the IDP (or other token issuers), the sandbox, the fleet substrate, the agent gateways, MCP gateways, MCP servers, downstream applications, the databases and maybe even the kernels (see Cisco OpenAI announcement today--eBPF Nerd alert!).
 
-* ⚡ MCP only defines one a means to convey a single token. If we want a collection of independently verifiable tokens to provide richer authorization context, it will have to figured out later.
+* ⚡ MCP only defines transport of one token. A collection of independently verifiable tokens to provide richer authorization context will have to figured out later. How will AuthZen map token issuers to token types so they are referenceable in policy? 
 
 * ⚡ Will the mapping + CEL will be too much cognitive load for MCP tool authors? The path to adoption is still unclear, so it's too early to tell. 
 
