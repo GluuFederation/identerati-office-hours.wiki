@@ -20,10 +20,15 @@ COAZ defines how to turn application operations into AuthZEN authorization reque
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ COAZ is attempting to bring interoperability to authorization requests beyond the shape of the request, i.e. what values go in the Subject, Action, Resource and Context. The goal is to map these to common use cases, like MCP. 
+
+* ⚡ The goal is to enable tool authors to declare authorization requirements, which could be enforced in the infrastructure. 
+
+* ⚡ Alex reiterates that true agent security requires defense in depth. Authorization should occur at multiple layers: the agent, the IDP (or other token issuers), the sandbox, the fleet substrate, the agent gateways, MCP gateways, MCP servers, downstream application, the database and maybe even the kernel.
+
+* ⚡ MCP only defines one a means to convey a single token. If we want a collection of independently verifiable tokens to provide richer authorization context, it will have to figured out later.
+
+* ⚡ Will the mapping + CEL will be too much cognitive load for MCP tool authors? The path to adoption is still unclear, so it's too early to tell. 
 
 ## Livestream Archive
 
