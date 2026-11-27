@@ -8,6 +8,7 @@ Welcome to the Identerati Office Hours Wiki!
 ## Episodes
 | Episode | Title | Guest 1 | Guest 2 | Guest 3 | Guest 4 |
 | --- | --- | --- | --- | --- | --- |
+| 243 | [Leading the Modern Identity Operating Model: Managing Human, Nonhuman & AI Identities](https://gluu.co/ioh-243) | [Becky Sandberg](https://www.linkedin.com/in/beckysandberg/) |  
 | 242 | [Will Agent Passkeys Become a Thing?](https://gluu.co/ioh-242) | [Tanu Kaushik](https://www.linkedin.com/in/tanuk1/) | [Nick Steele](https://www.linkedin.com/in/nickelsteele/) |  
 | 241 | [Securing the Agentic Enterprise](https://gluu.co/ioh-241) | [Marc Sorel](https://www.linkedin.com/in/marc-sorel-747140a/) 
 | 240 | [2026 NHI & AI Agent Breach Report](https://gluu.co/ioh-240) | [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/) 
