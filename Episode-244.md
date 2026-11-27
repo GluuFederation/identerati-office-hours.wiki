@@ -14,11 +14,11 @@ This episode explores how Intention Engineering enables mathematically verifiabl
 
 ## Homework
 
-* AFA Protocol demo video : (https://afaprotocol.com/watch.html)
+* [AFA Protocol demo video] : (https://afaprotocol.com/watch.html)
 
-* AFA Litepaper and Case Study: (https://shorturl.at/JqUn2)
+* [AFA Litepaper and Case Study] : (https://shorturl.at/JqUn2)
 
-* What an agent record proves: (https://afaprotocol.com/security.html)
+* [What an agent record proves] : (https://afaprotocol.com/security.html)
 
 ## Takeaways
 
