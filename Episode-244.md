@@ -14,7 +14,7 @@ This episode explores how Intention Engineering enables mathematically verifiabl
 
 ## Homework
 
-* AFA Protocol demo video : [Going Beyond Zero: A New Paradigm For Enterprise Security](https://afaprotocol.com/watch.html)
+* AFA Protocol demo video : (https://afaprotocol.com/watch.html)
 
 * AFA Litepaper and Case Study: (https://shorturl.at/JqUn2)
 
