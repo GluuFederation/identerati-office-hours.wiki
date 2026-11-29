@@ -14,9 +14,9 @@ Legacy Active Directory has shaped enterprise authorization for decades, but age
 
 ## Homework
 
-* ⚡ [Semperis Unveils Lightning Platform](https://www.semperis.com/press-release/semperis-unveils-lightning-platform-to-accelerate-ai-identity-detection-and-response) – November 2026
-* ⚡ [Authorization in Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id) — Microsoft's response to the limitations of traditional identity types.
-* ⚡ [Checklist: Prepare Your Identity Fabric for the Agentic Era](https://www.semperis.com/blog/checklist-prepare-your-identity-fabric-for-the-agentic-era) – by identerati [Alex Weinert](https://www.linkedin.com/in/alexweinert/), July 2026
+* [Semperis Unveils Lightning Platform](https://www.semperis.com/press-release/semperis-unveils-lightning-platform-to-accelerate-ai-identity-detection-and-response) – November 2026
+* [Authorization in Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id) — Microsoft's response to the limitations of traditional identity types.
+* [Checklist: Prepare Your Identity Fabric for the Agentic Era](https://www.semperis.com/blog/checklist-prepare-your-identity-fabric-for-the-agentic-era) – by identerati [Alex Weinert](https://www.linkedin.com/in/alexweinert/), July 2026
 
 ## Takeaways
 
