@@ -14,9 +14,8 @@ Most identity teams are small, and the work keeps growing. Becky Sandberg has sp
 
 ## Homework
 
-* [Book's central theme](https://modernidentityoperatingmodel.com/) 
+* [Book's Website](https://modernidentityoperatingmodel.com/) 
 * Buy the Book on [Amazon](https://www.amazon.com/dp/B0HSN4Z171)
-* [Website](https://beckysandberg.com/) Author of The Modern Identity Operating Model, and maker of family cookbooks
 
 ## Takeaways
 
