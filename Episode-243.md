@@ -1,4 +1,4 @@
-## Title: Leading the Modern Identity Operating Model: Managing Human, Nonhuman & AI Identities
+## Title: The Modern Identity Operating Model
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Becky Sandberg](https://www.linkedin.com/in/beckysandberg/), IAM and IGA Leader [From the Recipe Box]
