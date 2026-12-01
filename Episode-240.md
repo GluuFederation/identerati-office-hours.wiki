@@ -15,6 +15,7 @@ Drawing on 200+ real-world breaches since 2017, it shows which identities attack
 ## Homework
 
 * [The State of NHI & AI Agent Breach Report 2026](https://nhimg.org/nhi-ai-agent-breaches-report)
+* [Going Beyond Zero: A New Paradigm For Enterprise Security](https://blog.google/security/going-beyond-zero-a-new-paradigm-for-enterprise-security/)
 
 ## Takeaways
 
