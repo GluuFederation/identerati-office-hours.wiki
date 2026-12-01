@@ -1,7 +1,7 @@
 ## Title: AuthZ Post Active Directory: Breaking Free
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/), Director of Product Management, Semperis
+* Guest: [Sarah Cecchetti](https://www.linkedin.com/in/sarahcecchetti/), Director of Product Management, [Semperis](https://www.semperis.com/)
 
 ## Channels
 
