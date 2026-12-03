@@ -1,7 +1,7 @@
 ## Title: OAuth2 vs GNAP: Your MCP Gateway Identity Architecture
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [...](.)
+* Guest: [Robert Broeckelmann](https://www.linkedin.com/in/robert-broeckelmann-cissp-7567b517/), Security Architect / Consultant
 
 ## Channels
 
