@@ -4,10 +4,12 @@ Welcome to the Identerati Office Hours Wiki!
 * [IOH on YouTube](https://gluu.co/live)
 * [YouTube Shorts](https://gluu.co/shorts)
 * [Spotify Home](https://gluu.co/ioh-spotify)
-
+[]()
 ## Episodes
 | Episode | Title | Guest 1 | Guest 2 | Guest 3 | Guest 4 |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | 
+| 245 | [mDLs and the future of online identity verification ](https://gluu.co/ioh-245) | [Bill Fisher](https://www.linkedin.com/in/billfshr/) |  
+| 244 | [Intention Engineering: Mathematically Proven Agent Audits](https://gluu.co/ioh-244) | [Chiziterem Uwaga](https://www.linkedin.com/in/chiziterem-uwaga/) |  
 | 243 | [Leading the Modern Identity Operating Model: Managing Human, Nonhuman & AI Identities](https://gluu.co/ioh-243) | [Becky Sandberg](https://www.linkedin.com/in/beckysandberg/) |  
 | 242 | [Will Agent Passkeys Become a Thing?](https://gluu.co/ioh-242) | [Tanu Kaushik](https://www.linkedin.com/in/tanuk1/) | [Nick Steele](https://www.linkedin.com/in/nickelsteele/) |  
 | 241 | [Securing the Agentic Enterprise](https://gluu.co/ioh-241) | [Marc Sorel](https://www.linkedin.com/in/marc-sorel-747140a/) 
