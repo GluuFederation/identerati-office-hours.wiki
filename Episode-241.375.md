@@ -1,0 +1,32 @@
+## Title: GovOps 4 Layers
+
+* Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
+* Guest: [Ian Glazer](https://www.linkedin.com/in/sarahcecchetti/), Director of Product Management, [Semperis](https://www.semperis.com/)
+
+## Channels
+
+* [Linkedin Event](https://www.linkedin.com/events/7532937017718923264)
+* [Youtube Video](https://www.youtube.com/live/EhoiKiBUsFk)
+
+## Description
+
+Live from the Gartner IAM floor, an interview with Ian Glazer about what identity and access management means today. 
+
+## Homework
+
+* [Semperis Unveils Lightning Platform](https://www.semperis.com/press-release/semperis-unveils-lightning-platform-to-accelerate-ai-identity-detection-and-response) – November 2026
+* [Authorization in Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/authorization-agent-id) — Microsoft's response to the limitations of traditional identity types.
+* [Checklist: Prepare Your Identity Fabric for the Agentic Era](https://www.semperis.com/blog/checklist-prepare-your-identity-fabric-for-the-agentic-era) – by identerati [Alex Weinert](https://www.linkedin.com/in/alexweinert/), July 2026
+
+## Takeaways
+
+* ⚡ 
+* ⚡ 
+* ⚡ 
+* ⚡ 
+* ⚡ 
+
+## Livestream Archive
+
+* [Audio](.)
+* [Transcript](.)
