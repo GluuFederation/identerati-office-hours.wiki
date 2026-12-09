@@ -23,7 +23,7 @@ Live from the Gartner IAM exhibition floor, an interview with Ian Glazer about w
 
 * ⚡ Write policy for agent classes and identify individual instances when it matters. Ian expects much of the policy work to focus on what a class of agents, such as HR agents, can do and under what conditions. He called that a “business rule book for agents.” 
 
-* ⚡ Accountability needs more than raw system logs. Ian distinguished a steady stream of log rows from what he called a “higher order interpretation” of system activity.  
+* ⚡ Accountability needs more than raw system logs. What we need is a “higher order interpretation” of system activity.  
 
 ## Livestream Archive
 
