@@ -28,5 +28,5 @@ Live from the Gartner IAM exhibition floor, an interview with Ian Glazer about w
 ## Livestream Archive
 
 To be uploaded soon: 
-[Audio](.)
+* [Audio](.)
 * [Transcript](https://github.com/user-attachments/files/36127858/episode-241.375_-gartner-iam-2026-interview_-ian-glazer.-crowdstrike-Dec-09-2026-restream.txt)
