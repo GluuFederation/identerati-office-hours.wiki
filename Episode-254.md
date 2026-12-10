@@ -1,7 +1,7 @@
 ## Title: The Mesh: Global Programmable Trust for the Agentic Internet
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Manu Fontaine](https://www.linkedin.com/in/manufontaine/), Founder & CEO at Hushmesh Inc.
+* Guest: [Manu Fontaine](https://www.linkedin.com/in/manufontaine/), Founder & CEO at [Hushmesh Inc.](https://hushmesh.com/)
 
 ## Channels
 
