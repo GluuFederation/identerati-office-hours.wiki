@@ -12,6 +12,7 @@ Welcome to the Identerati Office Hours Wiki!
 | 244 | [Intention Engineering: Mathematically Proven Agent Audits](https://gluu.co/ioh-244) | [Chiziterem Uwaga](https://www.linkedin.com/in/chiziterem-uwaga/) |  
 | 243 | [Leading the Modern Identity Operating Model: Managing Human, Nonhuman & AI Identities](https://gluu.co/ioh-243) | [Becky Sandberg](https://www.linkedin.com/in/beckysandberg/) |  
 | 242 | [Will Agent Passkeys Become a Thing?](https://gluu.co/ioh-242) | [Tanu Kaushik](https://www.linkedin.com/in/tanuk1/) | [Nick Steele](https://www.linkedin.com/in/nickelsteele/) |  
+| 241.25 | [Gartner IAM 2026 Interview: David Mahdi, Saviynt](https://gluu.co/ioh-241-25) | [David Mahdi](https://www.linkedin.com/in/dmahdi/) 
 | 241 | [Securing the Agentic Enterprise](https://gluu.co/ioh-241) | [Marc Sorel](https://www.linkedin.com/in/marc-sorel-747140a/) 
 | 240 | [2026 NHI & AI Agent Breach Report](https://gluu.co/ioh-240) | [Lalit Choda](https://www.linkedin.com/in/lalit-choda-5b924120/) 
 | 239 | [Making MCP Calls COAZy with AuthZEN](https://gluu.co/ioh-239) | [Alex Olivier](https://www.linkedin.com/in/alexolivier/) 
