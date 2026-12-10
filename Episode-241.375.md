@@ -1,7 +1,7 @@
 ## Title: GovOps 4 Layers
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Ian Glazer](https://www.linkedin.com/in/sarahcecchetti/), Director of Product Management, [Semperis](https://www.semperis.com/)
+* Guest: [Ian Glazer](https://www.linkedin.com/flagship-web/in/iglazer/), Head of Continuous Identity Product Strategy, [CrowdStrike](https://crowdstrike.com)
 
 ## Channels
 
@@ -10,7 +10,7 @@
 
 ## Description
 
-Live from the Gartner IAM exhibition floor, an interview with Ian Glazer about what identity and access management means today, how it's adapting to agentic AI, thoughts about how governance needs to evolve, and many other pearls of wisdom from the co-founder of ID Pro, which is just one of many accomplishments in the identity space over the last 20+ years.
+Live from the Gartner IAM exhibition floor, an interview with Ian Glazer about what identity and access management means today, how it's adapting to agentic AI, thoughts about how governance needs to evolve, and many other pearls of wisdom from the co-founder of ID Pro.
 
 
 ## Takeaways
@@ -27,6 +27,5 @@ Live from the Gartner IAM exhibition floor, an interview with Ian Glazer about w
 
 ## Livestream Archive
 
-To be uploaded soon: 
-* [Audio](.)
+* [Audio](https://drive.google.com/file/d/1BZJjucgIQJuiaPyQpGmk6DxbYwCShGKh/view?usp=drive_link)
 * [Transcript](https://github.com/user-attachments/files/36127858/episode-241.375_-gartner-iam-2026-interview_-ian-glazer.-crowdstrike-Dec-09-2026-restream.txt)
