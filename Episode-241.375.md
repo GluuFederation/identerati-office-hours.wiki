@@ -10,7 +10,7 @@
 
 ## Description
 
-Live from the Gartner IAM exhibition floor, an interview with Ian Glazer about what identity and access management means today, how it's adapting to agentic AI, thoughts about how governance needs to evolve, and many other pearls of wisdom from the co-founder of ID Pro.
+Live from the Gartner IAM exhibition floor, an interview with Ian Glazer about what identity and access management means today, how it's adapting to agentic AI, thoughts about how governance needs to evolve, and many other pearls of wisdom from the co-founder of [IDPro](https://idpro.org/).
 
 
 ## Takeaways
