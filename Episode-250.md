@@ -1,7 +1,7 @@
 ## Title:
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [...](.)
+* Guest: [Joshua Woodruff](https://www.linkedin.com/in/joshwoodruff/), Founder/CEO [MassiveScale.AI](https://www.massivescale.ai/)
 
 ## Channels
 
