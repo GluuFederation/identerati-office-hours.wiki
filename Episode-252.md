@@ -3,6 +3,8 @@
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Richard Li](https://www.linkedin.com/in/richardli/), Founder/CEO [Polar Sky](https://www.polarsky.ai/)
 
+## Channels
+
 * [Linkedin Event](.)
 * [Youtube Video](.)
 * [Short](.)
