@@ -1,7 +1,7 @@
 ## Title:
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [...](.)
+* Guest: [Ievgeniia Zhovtobriukh](https://www.linkedin.com/in/iezh/), Group Product Manager [Google](https://goo.gle/3DLEokh)
 
 ## Channels
 
