@@ -1,7 +1,7 @@
 ## Title: Continuous Authorization: Beyond the Login Event
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
-* Guest: [Damodhara Palavali](https://www.linkedin.com/in/damodharap/), Software Engineer, Social Security Administration 
+* Guest: [Damodhara Palavali](https://www.linkedin.com/in/damodharap/), [Software Engineer, Social Security Administration](http://www.ssa.gov/)
 
 ## Channels
 
