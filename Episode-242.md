@@ -33,9 +33,9 @@ The mission of the Agentic Authentication Technical Working Group (AATWG) is to 
 
 ## More info on contributions
 
-<img width="930" height="382" alt="Screenshot 2026-12-15 at 3 36 11 PM" src="https://github.com/user-attachments/assets/3c2bb57a-49b6-47ad-9c64-6d5af4a37f34" />
+<img alt="Screenshot 2026-12-15 at 3 36 11 PM" src="https://github.com/user-attachments/assets/3c2bb57a-49b6-47ad-9c64-6d5af4a37f34" />
 
-<img width="930" height="382" alt="image" src="https://github.com/user-attachments/assets/1e9bab48-aaff-4b13-90b9-53517f69f800" />
+<img alt="image" src="https://github.com/user-attachments/assets/1e9bab48-aaff-4b13-90b9-53517f69f800" />
 
 
 
