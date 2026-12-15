@@ -15,6 +15,7 @@ The mission of the Agentic Authentication Technical Working Group (AATWG) is to 
 
 ## Homework
 
+* [FIDO Alliance to Develop Standards for Trusted AI Agent Interactions](https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/)
 * [FIDO Alliance-FIDO Alliance and Agentic AI](https://fidoalliance.org/fido-alliance-agentic-ai/) — Explore FIDO's approach to developing open, interoperable standards for secure agentic authentication and commerce.
 * [FIDO Alliance-Working Groups](https://fidoalliance.org/overview/working-groups/) — Learn about the technical working groups advancing authentication, secure delegation, and trusted agent-initiated transactions.
 
