@@ -23,20 +23,13 @@ The mission of the Agentic Authentication Technical Working Group (AATWG) is to 
 
 * ⚡ FIDO’s agent challenge is linking a human approval to an agent running somewhere else. Nick pointed to personal assistants that operate from cloud browsers. The service needs to distinguish the agent from the human and verify that the human authorized it from a device they control.
 
-* ⚡ Agent permissions should be narrow, short-lived, and tied to verifiable intent. Tanu argued that once an agent authenticates, the relying party still needs to check whether the action falls within what the human actually approved. 
+* ⚡ What's the human's intent or "Mandate"? In e-commerce, that could mean a "Checkout Mandate," which tells the merchant what the agent is authorized to buy. Or it could mean a "Payment Mandate," which tells the merchant how that checkout can be paid. Other mandates could address other use cases. 
+
+* ⚡ The AATWG is one of the first to use SD-JWT as a credential format. It allows the merchant to verify the purchase stayed within the shoppers instructions while seeing only the details it needs. An SD-JWT can include multiple signed JWTs. 
 
 * ⚡ Five hundred agents sharing one API key look like one actor. Nick called out the accountability problem with standing access and shared credentials. Distinct workload identities, short-lived tokens, and proof of possession give services a way to tell which agent is acting.
 
-* ⚡ Payment mandates could provide a template for consent across the web. Nick saw AP2 and Verifiable Intent as a starting point for approvals such as letting an agent access a service or change account settings. Tanu highlighted how Verifiable Intent can link the person, the instruction, and the transaction in one record.
-
 * ⚡ A valid signature still leaves a question of institutional trust. Tanu asked who vouches for the signer and what assurance the relying party needs. She argued that payments, healthcare, and government could share a protocol while applying different policies for assurance, liability, and regulation.
-
-## More info on contributions
-
-<img alt="Screenshot 2026-12-15 at 3 36 11 PM" src="https://github.com/user-attachments/assets/3c2bb57a-49b6-47ad-9c64-6d5af4a37f34" />
-
-<img alt="image" src="https://github.com/user-attachments/assets/1e9bab48-aaff-4b13-90b9-53517f69f800" />
-
 
 
 ## Livestream Archive
