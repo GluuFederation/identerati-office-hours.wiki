@@ -2,7 +2,7 @@
 
 * Host: [Mike Schwartz](https://www.linkedin.com/in/nynymike/), Founder/CEO [Gluu](https://gluu.org)
 * Guest: [Tanu Kaushik](https://www.linkedin.com/in/tanuk1/), Sr Manager at [eBay](https://www.ebay.com/)
-* Guest: [Nick Steele](https://www.linkedin.com/in/nickelsteele/), Trust, Identity, Decentralization at [OpenAI](https://openai.com/)
+* Guest: [Nick Steele](https://www.linkedin.com/in/nickelsteele/), Member of Technical Staff on the Agent Security Team, at [OpenAI](https://openai.com/)
 
 ## Channels
 
