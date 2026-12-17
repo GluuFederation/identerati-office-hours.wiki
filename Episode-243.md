@@ -10,7 +10,7 @@
 
 ## Description
 
-Most identity teams are small, and the work keeps growing. Becky Sandberg has spent 28 years in identity and just published The Modern Identity Operating Model. She joins to talk about what an operating model really is, why human, nonhuman, and AI identities each need their own answer for who owns them and how they are managed, and where a small team should start.
+Most identity teams are small, and the work keeps growing. Becky Sandberg has spent 28 years in identity and just published **The Modern Identity Operating Model**. She joins to talk about what an operating model really is, why human, nonhuman, and AI identities each need their own answer for who owns them and how they are managed, and where a small team should start.
 
 ## Homework
 
