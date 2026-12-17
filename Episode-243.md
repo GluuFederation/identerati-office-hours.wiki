@@ -20,12 +20,18 @@ Most identity teams are small, and the work keeps growing. Becky Sandberg has sp
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ Becky put governance, policies, ownership, and organizational change upstream of the technology. 
+
+* ⚡ Every identity needs an owner, a purpose, and a way to stop it. Becky applied that test to humans, traditional non-human identities such as service accounts, and AI. Her framing was practical: figure out what each identity can do, who owns it, and how to shut it off.
+
+* ⚡ Becky wants security, IT, HR, application owners, GRC, and audit involved in setting standards. She distinguished executive accountability from the board’s responsibility to know whether the identity program is healthy.
+
+* ⚡ Measure drift before it becomes routine. Becky used accounts that remain active after someone leaves to show how the same data serves different audiences. Operators need to know which accounts to close, leaders need to see patterns such as contractor offboarding lagging employee offboarding, and the governors needs to know whether the trend is improving.
+
+* ⚡ Least privilege depends on what applications can actually enforce. Becky challenged the assumption that every system can grant a narrowly scoped capability. She pointed to legacy applications with coarse entitlements and enterprises with thousands of AD groups whose permissions nobody can explain.
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1UhESn868oVDT3CoC3yvtIEYFFhZcjyx0)
+* [Transcript](https://github.com/user-attachments/files/36521591/2026-12-17-IOH-243-becky-sandberg.txt)
+
