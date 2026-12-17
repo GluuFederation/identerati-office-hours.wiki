@@ -15,6 +15,7 @@ Most identity teams are small, and the work keeps growing. Becky Sandberg has sp
 ## Homework
 
 * [Book's Website](https://modernidentityoperatingmodel.com/) 
+* [Glossary](https://modernidentityoperatingmodel.com/glossary)
 * Buy the Book on [Amazon](https://www.amazon.com/dp/B0HSN4Z171)
 
 ## Takeaways
