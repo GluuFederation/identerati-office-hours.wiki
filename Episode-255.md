@@ -11,7 +11,7 @@
 
 ## Description
 
-...
+When an AI coding agent says a job is done, what evidence backs it up? This week on Identerati Office Hours, we look at Bernstein, an open-source tool that records agent decisions and signs receipts so others can check whether the recorded details have changed. In our tests, two runs were marked complete while fixes remained unmerged, raising a question for anyone building or governing agents: what should an agent have to prove before we call its work done?
 
 ## Homework
 
