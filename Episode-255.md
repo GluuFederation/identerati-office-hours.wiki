@@ -15,7 +15,8 @@
 
 ## Homework
 
-*[...](.)
+* [Bernstein](https://bernstein.run/) bernstein is an open-source governance layer for ai agents. it runs coding agents in parallel, each in its own git worktree. you set the merge rules. bernstein checks the changes and records each decision.
+* White Paper [Open Receipts, Not Logs: Offline-Verifiable Run Records for AI Agent Coordination](https://zenodo.org/records/25415771)
 
 ## Takeaways
 
