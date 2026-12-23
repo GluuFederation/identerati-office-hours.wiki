@@ -34,5 +34,5 @@ This episode explores how Intention Engineering enables mathematically verifiabl
 
 ## Livestream Archive
 
-* [Audio](.)
-* [Transcript](.)
+* [Audio](https://drive.google.com/file/d/1AW1cmH0QA2v0OokvKAJM1uYDF3db2H8u/view?usp=drive_link)
+* [Transcript](https://github.com/user-attachments/files/36779130/episode-244_-intention-engineering_-mathematically-proven-agent-audits-Dec-22-2026-restream.txt)
