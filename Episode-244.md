@@ -22,10 +22,15 @@ This episode explores how Intention Engineering enables mathematically verifiabl
 
 ## Takeaways
 
-* ⚡
-* ⚡
-* ⚡
-* ⚡
+* ⚡ An audit should let you reconstruct what happened. AFA protocol grew out of a practical problem: once customers put autonomous agents to work, his team needed a reliable way to explain what happened during a run.
+
+* ⚡ Scattered log entries leave gaps in the story. Ordinary logs are isolated “action points.” An auditor also needs to see how those events fit together and what authorized the action.
+
+* ⚡ The sequence is part of the evidence. Changing the order of steps changes the record’s meaning. For an audit, an approval has to be placed in relation to the action it covers.
+
+* ⚡ Start collecting evidence at the tool boundary. The model is nondeterministic and the tool call as the point where the agent attempts a concrete action. That makes the tool boundary a practical place to capture what the agent tried to do.
+
+* ⚡ Audit evidence can improve the next policy. Seeing where an agent deviated helps teams investigate why and identify rules they hadn’t defined for downstream services.
 
 ## Livestream Archive
 
